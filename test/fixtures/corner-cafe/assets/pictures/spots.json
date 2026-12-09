@@ -1,0 +1,11 @@
+{
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "a cup of coffee",
+    "search": "coffee cup",
+    "file": "hero.png",
+    "alt": "A cup of coffee on a wooden table",
+    "decorative": false
+  }
+}

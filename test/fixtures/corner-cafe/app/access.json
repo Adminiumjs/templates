@@ -1,0 +1,51 @@
+{
+  "publicAccess": [
+    {
+      "table": "messages",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "email",
+        "message"
+      ],
+      "requires": [
+        "name",
+        "email",
+        "message"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "email"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "message",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "menu",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "name",
+        "price"
+      ]
+    }
+  ]
+}

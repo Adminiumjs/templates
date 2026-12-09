@@ -1,0 +1,16 @@
+{
+  "ref": "corner-cafe-menu",
+  "template": "page-crud",
+  "title": {
+    "key": "corner-cafe.menu",
+    "fallback": "Menu"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "list",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "menu"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "corner-cafe",
+  "name": "Corner Café",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "corner-cafe.description",
+    "fallback": "Corner Café, made with Adminium."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.3.95"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Corner Café"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

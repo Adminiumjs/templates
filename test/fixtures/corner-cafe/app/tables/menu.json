@@ -1,0 +1,39 @@
+{
+  "ref": "menu",
+  "label": {
+    "en-US": "Menu item"
+  },
+  "labelPlural": {
+    "en-US": "Menu"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "default": "",
+      "label": {
+        "en-US": "Name"
+      },
+      "rules": {
+        "personal": false
+      }
+    },
+    {
+      "ref": "price",
+      "type": "decimal",
+      "precision": 8,
+      "scale": 2,
+      "default": 0,
+      "label": {
+        "en-US": "Price"
+      }
+    }
+  ]
+}
