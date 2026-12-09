@@ -1,0 +1,101 @@
+# Publishing on merge. Each template folder the push changed (and any folder the ledger has no
+# release of yet) becomes the next version of add-on template-<slug>: manifest made, pictures
+# re-encoded, `adminium template check --catalog` passed offline, packed, uploaded to
+# downloads.adminium.dev/add-ons/<key>/ and read back, its listing shots made from that package;
+# then RELEASES.json is committed. adminium.dev's release sync reads it.
+#
+# BEFORE THE FIRST RUN: the Adminiumjs organization grants this repository the variables
+# R2_ACCOUNT_ID + R2_BUCKET and the secrets R2_ACCESS_KEY_ID + R2_SECRET_ACCESS_KEY (the downloads
+# bucket, write-once, as for the add-ons repository); for the listing shots LISTING_SHOTS_BUCKET +
+# LISTING_SHOTS_BASE_URL and LISTING_SHOTS_ACCESS_KEY_ID + LISTING_SHOTS_SECRET_ACCESS_KEY.
+#
+# THE LEDGER COMMIT goes to main over SSH with the write deploy key in the secret
+# TEMPLATES_LEDGER_DEPLOY_KEY: main's ruleset lets deploy keys past it (GitHub Actions' own token
+# can't be a ruleset bypass). The key is only in that last step's environment, never the engine's.
+name: Publish
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'templates/*/**' # a template folder; scripts/publish.mjs also publishes nothing for a push that changes none
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read # the ledger commit goes with the deploy key
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          ref: main
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+
+      - name: Refuse to start without the bucket credentials
+        env:
+          R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          HAS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID != '' }}
+          HAS_SECRET: ${{ secrets.R2_SECRET_ACCESS_KEY != '' }}
+          HAS_DEPLOY_KEY: ${{ secrets.TEMPLATES_LEDGER_DEPLOY_KEY != '' }}
+        run: |
+          missing=()
+          [ "$HAS_DEPLOY_KEY" = true ] || missing+=('secret TEMPLATES_LEDGER_DEPLOY_KEY')
+          [ -n "$R2_ACCOUNT_ID" ] || missing+=('variable R2_ACCOUNT_ID')
+          [ -n "$R2_BUCKET" ] || missing+=('variable R2_BUCKET')
+          [ "$HAS_KEY_ID" = true ] || missing+=('secret R2_ACCESS_KEY_ID')
+          [ "$HAS_SECRET" = true ] || missing+=('secret R2_SECRET_ACCESS_KEY')
+          if [ "${#missing[@]}" -gt 0 ]; then echo "::error::not granted to this repository: ${missing[*]}"; exit 1; fi
+
+      - name: Install the pinned engine, browser and picture re-encoder
+        run: |
+          npm ci --prefix engine --ignore-scripts --no-audit --no-fund
+          node scripts/verify-lock.mjs
+          engine/node_modules/.bin/playwright install --with-deps chromium
+
+      - name: Build, upload, shoot
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          LISTING_SHOTS_BUCKET: ${{ vars.LISTING_SHOTS_BUCKET }}
+          LISTING_SHOTS_BASE_URL: ${{ vars.LISTING_SHOTS_BASE_URL }}
+          LISTING_SHOTS_ACCESS_KEY_ID: ${{ secrets.LISTING_SHOTS_ACCESS_KEY_ID }}
+          LISTING_SHOTS_SECRET_ACCESS_KEY: ${{ secrets.LISTING_SHOTS_SECRET_ACCESS_KEY }}
+        run: node scripts/publish.mjs --before "$BEFORE" --after "$AFTER"
+
+      - name: Commit the ledger
+        env:
+          DEPLOY_KEY: ${{ secrets.TEMPLATES_LEDGER_DEPLOY_KEY }}
+          REPO: ${{ github.repository }}
+        run: |
+          git diff --quiet -- RELEASES.json && { echo "no new release"; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add RELEASES.json
+          git commit -m "chore: release $(node -e 'const r=require("./RELEASES.json").releases.at(-1);console.log(r.key+" "+r.version)')"
+          key="$RUNNER_TEMP/ledger-key"
+          umask 077
+          printf '%s\n' "$DEPLOY_KEY" > "$key"
+          # GitHub's published host key (api.github.com/meta), so nothing else can answer as github.com.
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts"
+          git remote set-url origin "git@github.com:$REPO.git"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          rm -f "$key"

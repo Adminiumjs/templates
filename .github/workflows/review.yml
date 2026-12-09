@@ -1,0 +1,59 @@
+# The review's first job: runs on the pull request's own code with a read-only token and no secret.
+# It proves the branch changes one template folder, then reviews that folder on the pinned engine
+# with no network but loopback (scripts/offline.sh). Nothing it makes is trusted: "Review (trusted)"
+# reads the folder again itself and posts the result; this job's report and shots are only for the
+# author.
+name: Review
+on:
+  pull_request:
+    paths:
+      - 'templates/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+
+      - name: One template folder only
+        id: guard
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: |
+          [[ "$BASE_REF" =~ ^[A-Za-z0-9/_.-]+$ ]] || { echo "the base is not a branch name"; exit 1; }
+          node scripts/guard.mjs "origin/$BASE_REF"
+
+      - name: Install the pinned engine, browser and picture re-encoder
+        run: |
+          npm ci --prefix engine --ignore-scripts --no-audit --no-fund
+          node scripts/verify-lock.mjs
+          engine/node_modules/.bin/playwright install --with-deps chromium
+
+      - name: Review it, offline
+        timeout-minutes: 15
+        env:
+          FOLDER: ${{ steps.guard.outputs.folder }}
+        run: node scripts/review.mjs "$FOLDER"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: review
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 7
