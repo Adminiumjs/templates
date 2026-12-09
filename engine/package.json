@@ -1,0 +1,11 @@
+{
+  "name": "templates-check-engine",
+  "private": true,
+  "description": "The Adminium engine, browser, accessibility checker and picture re-encoder the review runs, pinned: npm ci installs exactly package-lock.json (every package by its sha512).",
+  "dependencies": {
+    "@adminiumjs/adminium": "0.3.95",
+    "axe-core": "4.13.0",
+    "playwright": "1.65.2",
+    "sharp": "0.35.6"
+  }
+}

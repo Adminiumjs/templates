@@ -1,0 +1,13 @@
+{
+  "name": "adminiumjs-templates",
+  "private": true,
+  "description": "The catalog's site templates for Adminium: review, then publishing on merge.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
