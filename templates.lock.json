@@ -3,8 +3,8 @@
   "note": "What the review and the check run on: the engine (engine/package-lock.json pins every npm package by sha512; the commit is the release tag's). A template needs no app package. Refresh with: node scripts/update-lock.mjs",
   "engine": {
     "package": "@adminiumjs/adminium",
-    "version": "0.3.95",
-    "commit": "e3fb66d0ad65aa51b9882bf7edb48744e5a20b81",
-    "integrity": "sha512-LOkhgbPciWnpAjhXm5YfozIOIYn17T+JsiQCUKkziedfkKpluoRw4K3iaC2fhD64VZPR89cKwxWv4RyMsIIsBA=="
+    "version": "0.4.19",
+    "commit": "33800e94d5efacbeb30cd8a35e28520cf8c05100",
+    "integrity": "sha512-iupKF8CtOOCHVple7Rzfbzkp58NzBunzy+2QT6dTusMDbw1C0HhZRK6NkS/upqj53tLnnvpSPIVR3BUhsfC7Zw=="
   }
 }
