@@ -1,0 +1,16 @@
+{
+  "ref": "low-tide-walks-places",
+  "template": "page-crud",
+  "title": {
+    "key": "low-tide-walks.places",
+    "fallback": "Places asked for"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "places"
+  }
+}

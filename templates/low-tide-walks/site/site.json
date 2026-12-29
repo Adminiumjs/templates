@@ -1,0 +1,1235 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#eaeff1",
+        "surface-2": "#d6dfe3",
+        "fg": "#11222b",
+        "fg-muted": "#4a5d67",
+        "border": "#c3cfd5",
+        "accent": "#15506a",
+        "accent-fg": "#ffffff",
+        "accent-2": "#ffd11a",
+        "accent-2-fg": "#11222b"
+      },
+      "dark": {
+        "bg": "#0d171c",
+        "surface": "#15232a",
+        "surface-2": "#1f313a",
+        "fg": "#eef4f6",
+        "fg-muted": "#aebfc7",
+        "border": "#34474f",
+        "accent": "#8cc7dd",
+        "accent-fg": "#0d171c",
+        "accent-2": "#ffd11a",
+        "accent-2-fg": "#11222b"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Overpass",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Overpass",
+      "body": "Overpass"
+    },
+    "radius": "s",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo",
+          "dark": "logo-dark"
+        },
+        "style": {
+          "textSize": "xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "walks",
+          "join"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "l",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-name",
+                "kind": "link",
+                "label": "site.name",
+                "link": {
+                  "kind": "page",
+                  "page": "home"
+                },
+                "logo": {
+                  "src": "logo-white",
+                  "dark": "logo-ink"
+                },
+                "style": {
+                  "textSize": "4xl"
+                }
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line.b"
+              },
+              {
+                "id": "footer-season",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.season"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          },
+          {
+            "id": "footer-nav",
+            "kind": "nav",
+            "pages": [
+              "home",
+              "walks",
+              "join"
+            ]
+          }
+        ],
+        "phone": {
+          "columns": 1
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "height": "screen",
+            "content": "wide",
+            "paddingBlock": "xl",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "focus": "bottom"
+              }
+            },
+            {
+              "id": "hero-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold",
+                    "width": "wide",
+                    "self": "start"
+                  }
+                },
+                {
+                  "id": "hero-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "hero.lead",
+                  "style": {
+                    "textSize": "l",
+                    "width": "narrow",
+                    "self": "start"
+                  }
+                },
+                {
+                  "id": "hero-ask",
+                  "kind": "button",
+                  "label": "hero.ask",
+                  "link": {
+                    "kind": "page",
+                    "page": "join"
+                  },
+                  "look": "primary",
+                  "style": {
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  }
+                }
+              ]
+            }
+          ],
+          "phone": {
+            "paddingBlock": "l"
+          }
+        },
+        {
+          "id": "how",
+          "kind": "section",
+          "name": "How a walk goes",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "how-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "how-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "boots",
+                    "alt": "boots.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "how-steps",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "how-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "how.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "bold"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "step-1",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "step-1-no",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "step.1.no",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "bold",
+                            "font": "heading"
+                          }
+                        },
+                        {
+                          "id": "step-1-words",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "step-1-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "step.1.title",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "bold"
+                              }
+                            },
+                            {
+                              "id": "step-1-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.1.text",
+                              "style": {
+                                "textSize": "l",
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "how-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "step-2",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "step-2-no",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "step.2.no",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "bold",
+                            "font": "heading"
+                          }
+                        },
+                        {
+                          "id": "step-2-words",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "step-2-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "step.2.title",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "bold"
+                              }
+                            },
+                            {
+                              "id": "step-2-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.2.text",
+                              "style": {
+                                "textSize": "l",
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "how-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "step-3",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "step-3-no",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "step.3.no",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "bold",
+                            "font": "heading"
+                          }
+                        },
+                        {
+                          "id": "step-3-words",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "step-3-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "step.3.title",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "bold"
+                              }
+                            },
+                            {
+                              "id": "step-3-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.3.text",
+                              "style": {
+                                "textSize": "l",
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "band",
+          "kind": "section",
+          "name": "Good to know",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "band-title",
+              "kind": "text",
+              "as": "heading",
+              "level": 2,
+              "text": "band.title",
+              "style": {
+                "textSize": "6xl",
+                "weight": "bold"
+              }
+            }
+          ]
+        },
+        {
+          "id": "finds",
+          "kind": "section",
+          "name": "What we find",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "finds-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "finds-1",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "pool",
+                    "alt": "pool.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "finds-2",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "crab",
+                    "alt": "crab.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "finds-3",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "birds",
+                    "alt": "birds.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "walks-home",
+          "kind": "section",
+          "name": "The walks",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "walks-home-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "walks-home-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "walks-home-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "walks.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "walks-home-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "walks.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "walks-home-ask",
+                      "kind": "button",
+                      "label": "walks.ask",
+                      "link": {
+                        "kind": "page",
+                        "page": "join"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "walks-home-prices",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "walks",
+                    "name": "name",
+                    "price": "price",
+                    "group": "kind",
+                    "description": "description",
+                    "currency": "EUR",
+                    "note": "walks.note"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "slipway",
+          "kind": "section",
+          "name": "The slipway",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "slipway-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "slipway",
+                "alt": "slipway.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walks",
+      "address": "walks",
+      "title": "walks.title",
+      "description": "walks.description",
+      "sections": [
+        {
+          "id": "walks-top",
+          "kind": "section",
+          "name": "The walks",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "shade": "bottom",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "walks-top-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "group",
+                "alt": "group.alt"
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "walks-top-words",
+              "kind": "stack",
+              "style": {
+                "height": "half",
+                "justify": "end",
+                "align": "start",
+                "gap": "m"
+              },
+              "children": [
+                {
+                  "id": "walks-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "walks.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "walks-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "walks.lead",
+                  "style": {
+                    "textSize": "l",
+                    "width": "narrow",
+                    "self": "start"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "walks-list",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "walks-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "walks-prices-col",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "stretch"
+                  },
+                  "children": [
+                    {
+                      "id": "walk-prices",
+                      "kind": "part",
+                      "part": "price-list",
+                      "settings": {
+                        "entry": "walks",
+                        "name": "name",
+                        "price": "price",
+                        "group": "kind",
+                        "description": "description",
+                        "currency": "EUR",
+                        "title": "walks.list",
+                        "note": "walks.note"
+                      }
+                    },
+                    {
+                      "id": "walks-ask",
+                      "kind": "button",
+                      "label": "walks.ask",
+                      "link": {
+                        "kind": "page",
+                        "page": "join"
+                      },
+                      "look": "primary",
+                      "style": {
+                        "self": "start"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "walks-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "weed",
+                    "alt": "weed.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "address": "join",
+      "title": "join.title",
+      "description": "join.description",
+      "sections": [
+        {
+          "id": "join",
+          "kind": "section",
+          "name": "Come along",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "join-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "join-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "crab",
+                    "alt": "crab.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  }
+                },
+                {
+                  "id": "join-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "2xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "join-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "join.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "join-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "join.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "join-form",
+                      "kind": "form",
+                      "entry": "places",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "join.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "email",
+                          "label": "join.email",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "walk",
+                          "label": "join.walk",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "day",
+                          "label": "join.day",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "people",
+                          "label": "join.people",
+                          "kind": "number",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "join.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "join.send",
+                      "done": "join.done"
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Questions",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-rain",
+                      "kind": "disclosure",
+                      "summary": "faq.rain.q",
+                      "children": [
+                        {
+                          "id": "faq-rain-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.rain.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-dog",
+                      "kind": "disclosure",
+                      "summary": "faq.dog.q",
+                      "children": [
+                        {
+                          "id": "faq-dog-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.dog.a"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "faq-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "ripples",
+                    "alt": "ripples.alt"
+                  },
+                  "style": {
+                    "ratio": "photo"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Low Tide Walks",
+      "home.title": "Home",
+      "home.description": "Small guided walks on the shore at low tide, for all ages.",
+      "hero.title": "The beach is bigger when the sea goes out",
+      "hero.lead": "We walk at low tide in groups of eight, with a guide who knows which stones to look under.",
+      "hero.ask": "Ask for a place",
+      "hero.alt": "A wide wet beach at low tide, a line of walkers small in the distance",
+      "how.title": "How a walk goes",
+      "step.1.no": "1",
+      "step.1.title": "We watch the tide",
+      "step.1.text": "You get the time the evening before, because the sea decides it.",
+      "step.2.no": "2",
+      "step.2.title": "We meet at the slipway",
+      "step.2.text": "Boots help. We lend rubber boots in every size.",
+      "step.3.no": "3",
+      "step.3.title": "We take our time",
+      "step.3.text": "We turn stones, look, and put them back the way they were.",
+      "walks.title": "Walks",
+      "walks.description": "Every walk with its length and its price per person.",
+      "walks.heading": "The walks",
+      "walks.lead": "All of them start at the slipway and end where we began.",
+      "walks.list": "Prices per person",
+      "walks.note": "Children under six walk for free.",
+      "walks.ask": "Ask for a place",
+      "join.title": "Come along",
+      "join.description": "Ask for a place on a walk.",
+      "join.heading": "Come along",
+      "join.lead": "Tell us which walk and which day. We write back within a day with the time of the tide.",
+      "faq.rain.q": "What if it rains?",
+      "faq.rain.a": "We walk in rain. In a storm we call it off and you choose another day.",
+      "faq.dog.q": "May I bring my dog?",
+      "faq.dog.a": "Yes, on a lead. Not on the seabird walk.",
+      "join.name": "Your name",
+      "join.email": "Your e-mail address",
+      "join.walk": "Which walk?",
+      "join.day": "Which day?",
+      "join.people": "How many of you?",
+      "join.note": "Anything we should know?",
+      "join.send": "Ask for a place",
+      "join.done": "Thank you. We write back within a day.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "The tide took this page",
+      "missing.text": "It may have moved, or the address has a typo.",
+      "missing.home": "Back to the home page",
+      "footer.season": "We walk from March to October.",
+      "footer.line.b": "The old slipway, Your Town",
+      "band.title": "Eight walkers, one guide. Boots lent, under six free.",
+      "footer.credits": "Photographs made with ChatGPT for this template.",
+      "boots.alt": "Rubber boots walking through shallow water over rippled sand",
+      "pool.alt": "A starfish and anemones in a clear rock pool",
+      "crab.alt": "A small shore crab held over wet sand",
+      "birds.alt": "Oystercatchers at the edge of the water",
+      "slipway.alt": "An old stone slipway running down to the beach",
+      "group.alt": "Walkers in rubber boots crouching round a rock pool",
+      "weed.alt": "Brown and green seaweed on dark wet rock",
+      "ripples.alt": "Rippled sand with thin channels of water",
+      "rows.easy": "Easy",
+      "rows.half-a-day": "Half a day",
+      "rows.evening": "Evening",
+      "rows.rock-pools": "Rock pools",
+      "rows.crabs-anemones-and-starfish-in-the-pools-below": "Crabs, anemones and starfish in the pools below the point, two hours",
+      "rows.shells-for-small-hands": "Shells for small hands",
+      "rows.a-slow-hour-on-the-sand-for-families": "A slow hour on the sand for families, buckets included",
+      "rows.round-the-lighthouse": "Round the lighthouse",
+      "rows.up-the-cliff-path-and-back-along-the": "Up the cliff path and back along the beach, with a stop for soup",
+      "rows.seabirds-on-the-ledges": "Seabirds on the ledges",
+      "rows.four-hours-with-a-telescope-and-somebody-who": "Four hours with a telescope and somebody who knows the calls",
+      "rows.sunset-at-the-far-bay": "Sunset at the far bay",
+      "rows.we-walk-out-with-the-tide-and-home": "We walk out with the tide and home by lantern",
+      "rows.night-shore": "Night shore",
+      "rows.torches-glowing-plankton-if-we-are-lucky-and": "Torches, glowing plankton if we are lucky, and hot chocolate",
+      "rows.lighthouse": "Lighthouse",
+      "rows.sunset": "Sunset",
+      "rows.seabirds": "Seabirds"
+    },
+    "de": {
+      "site.name": "Low Tide Walks",
+      "home.title": "Start",
+      "home.description": "Kleine geführte Wanderungen bei Ebbe, für jedes Alter.",
+      "hero.title": "Der Strand wird größer, wenn das Meer geht",
+      "hero.lead": "Wir gehen bei Ebbe in Gruppen zu acht, mit einer Begleitung, die weiß, unter welche Steine man schauen muss.",
+      "hero.ask": "Platz anfragen",
+      "hero.alt": "Ein weiter nasser Strand bei Ebbe, in der Ferne klein eine Reihe von Wandernden",
+      "how.title": "So läuft eine Wanderung",
+      "step.1.no": "1",
+      "step.1.title": "Wir schauen auf die Gezeiten",
+      "step.1.text": "Die Uhrzeit kommt am Abend davor, denn das Meer bestimmt sie.",
+      "step.2.no": "2",
+      "step.2.title": "Wir treffen uns an der Rampe",
+      "step.2.text": "Feste Schuhe helfen. Gummistiefel leihen wir in jeder Größe.",
+      "step.3.no": "3",
+      "step.3.title": "Wir lassen uns Zeit",
+      "step.3.text": "Wir drehen Steine um, schauen und legen sie zurück, wie sie lagen.",
+      "walks.title": "Wanderungen",
+      "walks.description": "Alle Wanderungen mit Dauer und Preis pro Person.",
+      "walks.heading": "Die Touren",
+      "walks.lead": "Alle beginnen an der Rampe und enden dort wieder.",
+      "walks.list": "Preise pro Person",
+      "walks.note": "Kinder unter sechs gehen kostenlos mit.",
+      "walks.ask": "Platz anfragen",
+      "join.title": "Mitkommen",
+      "join.description": "Einen Platz bei einer Wanderung anfragen.",
+      "join.heading": "Komm mit",
+      "join.lead": "Sag uns, welche Wanderung und welcher Tag. Wir schreiben innerhalb eines Tages mit der Uhrzeit der Ebbe zurück.",
+      "faq.rain.q": "Und wenn es regnet?",
+      "faq.rain.a": "Bei Regen gehen wir. Bei Sturm sagen wir ab, und du suchst dir einen anderen Tag aus.",
+      "faq.dog.q": "Darf mein Hund mit?",
+      "faq.dog.a": "Ja, an der Leine. Nur nicht zu den Seevögeln.",
+      "join.name": "Dein Name",
+      "join.email": "Deine E-Mail-Adresse",
+      "join.walk": "Welche Wanderung?",
+      "join.day": "Welcher Tag?",
+      "join.people": "Wie viele seid ihr?",
+      "join.note": "Sollen wir etwas wissen?",
+      "join.send": "Platz anfragen",
+      "join.done": "Danke. Wir schreiben innerhalb eines Tages zurück.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Diese Seite hat die Flut geholt",
+      "missing.text": "Vielleicht ist sie umgezogen, oder die Adresse hat einen Tippfehler.",
+      "missing.home": "Zur Startseite",
+      "footer.season": "Wir gehen von März bis Oktober.",
+      "footer.line.b": "An der alten Rampe, Deine Stadt",
+      "band.title": "Acht Leute, ein Guide. Stiefel leihen wir, unter sechs gratis.",
+      "boots.alt": "Gummistiefel gehen durch flaches Wasser über gerippten Sand",
+      "pool.alt": "Ein Seestern und Anemonen in einem klaren Gezeitentümpel",
+      "crab.alt": "Eine kleine Strandkrabbe in der Hand über nassem Sand",
+      "birds.alt": "Austernfischer am Rand des Wassers",
+      "slipway.alt": "Eine alte steinerne Rampe, die zum Strand hinunterführt",
+      "group.alt": "Wandernde in Gummistiefeln hocken um einen Gezeitentümpel",
+      "weed.alt": "Braune und grüne Algen auf dunklem nassem Fels",
+      "ripples.alt": "Gerippter Sand mit schmalen Wasserläufen",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt.",
+      "rows.easy": "Leicht",
+      "rows.half-a-day": "Halber Tag",
+      "rows.evening": "Abends",
+      "rows.rock-pools": "Gezeitentümpel",
+      "rows.crabs-anemones-and-starfish-in-the-pools-below": "Krebse, Seeanemonen und Seesterne in den Tümpeln unter der Landspitze, zwei Stunden",
+      "rows.shells-for-small-hands": "Muscheln für kleine Hände",
+      "rows.a-slow-hour-on-the-sand-for-families": "Eine gemütliche Stunde im Sand für Familien, Eimer inklusive",
+      "rows.round-the-lighthouse": "Rund um den Leuchtturm",
+      "rows.up-the-cliff-path-and-back-along-the": "Den Klippenweg hinauf und am Strand zurück, mit Suppenpause",
+      "rows.seabirds-on-the-ledges": "Seevögel auf den Felsbändern",
+      "rows.four-hours-with-a-telescope-and-somebody-who": "Vier Stunden mit Fernrohr und jemandem, der die Rufe kennt",
+      "rows.sunset-at-the-far-bay": "Sonnenuntergang in der fernen Bucht",
+      "rows.we-walk-out-with-the-tide-and-home": "Wir gehen mit der Ebbe hinaus und mit der Laterne heim",
+      "rows.night-shore": "Strand bei Nacht",
+      "rows.torches-glowing-plankton-if-we-are-lucky-and": "Taschenlampen, mit etwas Glück leuchtendes Plankton, und heiße Schokolade",
+      "rows.lighthouse": "Leuchtturm",
+      "rows.sunset": "Sonnenuntergang",
+      "rows.seabirds": "Seevögel"
+    }
+  }
+}

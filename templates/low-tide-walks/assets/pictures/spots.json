@@ -1,0 +1,119 @@
+{
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-6cada5d6.webp",
+    "alt": "The logo: a wading bird on the water, and the name Low Tide Walks",
+    "decorative": false
+  },
+  "logo-dark": {
+    "label": "Logo-dark",
+    "shape": "wide",
+    "shows": "the logo for a dark page",
+    "search": "",
+    "file": "logo-dark-3c34ec02.webp",
+    "alt": "The logo: a wading bird on the water, and the name Low Tide Walks",
+    "decorative": false
+  },
+  "logo-white": {
+    "label": "Logo-white",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-white-d71b8bce.webp",
+    "alt": "The logo: a wading bird on the water, and the name Low Tide Walks",
+    "decorative": false
+  },
+  "logo-ink": {
+    "label": "Logo-ink",
+    "shape": "wide",
+    "shows": "the logo in ink",
+    "search": "",
+    "file": "logo-ink-5464dcb5.webp",
+    "alt": "The logo: a wading bird on the water, and the name Low Tide Walks",
+    "decorative": false
+  },
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "the beach at low tide",
+    "search": "beach low tide",
+    "file": "hero-6660f254.webp",
+    "alt": "A wide wet beach at low tide, a line of walkers small in the distance",
+    "decorative": false
+  },
+  "pool": {
+    "label": "Pool",
+    "shape": "tall",
+    "shows": "a rock pool",
+    "search": "rock pool starfish",
+    "file": "pool-a88bf79d.webp",
+    "alt": "A starfish and anemones in a clear rock pool",
+    "decorative": false
+  },
+  "crab": {
+    "label": "Crab",
+    "shape": "tall",
+    "shows": "a shore crab",
+    "search": "shore crab hand",
+    "file": "crab-f2bfa29a.webp",
+    "alt": "A small shore crab held over wet sand",
+    "decorative": false
+  },
+  "group": {
+    "label": "Group",
+    "shape": "wide",
+    "shows": "walkers at a pool",
+    "search": "people rock pool",
+    "file": "group-4caed9a0.webp",
+    "alt": "Walkers in rubber boots crouching round a rock pool",
+    "decorative": false
+  },
+  "boots": {
+    "label": "Boots",
+    "shape": "tall",
+    "shows": "boots in the water",
+    "search": "rubber boots beach",
+    "file": "boots-b1aaa280.webp",
+    "alt": "Rubber boots walking through shallow water over rippled sand",
+    "decorative": false
+  },
+  "ripples": {
+    "label": "Ripples",
+    "shape": "wide",
+    "shows": "rippled sand",
+    "search": "sand ripples",
+    "file": "ripples-072b0a97.webp",
+    "alt": "Rippled sand with thin channels of water",
+    "decorative": false
+  },
+  "slipway": {
+    "label": "Slipway",
+    "shape": "wide",
+    "shows": "the slipway",
+    "search": "stone slipway",
+    "file": "slipway-539ea373.webp",
+    "alt": "An old stone slipway running down to the beach",
+    "decorative": false
+  },
+  "birds": {
+    "label": "Birds",
+    "shape": "tall",
+    "shows": "seabirds",
+    "search": "oystercatcher",
+    "file": "birds-e83891e8.webp",
+    "alt": "Oystercatchers at the edge of the water",
+    "decorative": false
+  },
+  "weed": {
+    "label": "Weed",
+    "shape": "square",
+    "shows": "seaweed",
+    "search": "seaweed rock",
+    "file": "weed-bc880efd.webp",
+    "alt": "Brown and green seaweed on dark wet rock",
+    "decorative": false
+  }
+}

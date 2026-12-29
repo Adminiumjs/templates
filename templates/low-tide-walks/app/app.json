@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 1,
+  "key": "low-tide-walks",
+  "name": "Low Tide Walks",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "low-tide-walks.description",
+    "fallback": "Guided walks on the shore, and the people who ask to come."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Low Tide Walks",
+        "de-DE": "Low Tide Walks"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}
