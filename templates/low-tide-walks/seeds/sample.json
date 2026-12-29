@@ -1,0 +1,77 @@
+{
+  "format": "adminium.sample/1",
+  "app": "low-tide-walks",
+  "tables": [
+    {
+      "ref": "walks",
+      "rows": [
+        {
+          "name": "Rock pools",
+          "description": "Crabs, anemones and starfish in the pools below the point, two hours",
+          "price": 18,
+          "kind": "Easy"
+        },
+        {
+          "name": "Shells for small hands",
+          "description": "A slow hour on the sand for families, buckets included",
+          "price": 9,
+          "kind": "Easy"
+        },
+        {
+          "name": "Round the lighthouse",
+          "description": "Up the cliff path and back along the beach, with a stop for soup",
+          "price": 34,
+          "kind": "Half a day"
+        },
+        {
+          "name": "Seabirds on the ledges",
+          "description": "Four hours with a telescope and somebody who knows the calls",
+          "price": 38,
+          "kind": "Half a day"
+        },
+        {
+          "name": "Sunset at the far bay",
+          "description": "We walk out with the tide and home by lantern",
+          "price": 24,
+          "kind": "Evening"
+        },
+        {
+          "name": "Night shore",
+          "description": "Torches, glowing plankton if we are lucky, and hot chocolate",
+          "price": 26,
+          "kind": "Evening"
+        }
+      ]
+    },
+    {
+      "ref": "places",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "email": "ada@example.com",
+          "walk": "Rock pools",
+          "day": "2027-04-10",
+          "people": 3,
+          "note": "Two children, seven and nine.",
+          "confirmed": true
+        },
+        {
+          "name": "Ben Sample",
+          "email": "ben@example.org",
+          "walk": "Sunset",
+          "day": "2027-04-16",
+          "people": 2,
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "email": "chloe@example.net",
+          "walk": "Seabirds",
+          "day": "2027-04-24",
+          "people": 1,
+          "note": "May I bring my own telescope?"
+        }
+      ]
+    }
+  ]
+}

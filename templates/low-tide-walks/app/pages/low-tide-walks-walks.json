@@ -1,0 +1,16 @@
+{
+  "ref": "low-tide-walks-walks",
+  "template": "page-crud",
+  "title": {
+    "key": "low-tide-walks.walks",
+    "fallback": "Walks"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "map",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "walks"
+  }
+}

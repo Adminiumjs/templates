@@ -1,0 +1,63 @@
+{
+  "publicAccess": [
+    {
+      "table": "walks",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "name",
+        "description",
+        "price",
+        "kind"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "id.asc"
+      }
+    },
+    {
+      "table": "places",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "email",
+        "walk",
+        "day",
+        "people",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "email",
+        "walk",
+        "day",
+        "people"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "email"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    }
+  ]
+}

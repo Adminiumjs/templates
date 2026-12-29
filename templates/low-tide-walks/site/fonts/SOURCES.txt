@@ -1,0 +1,2 @@
+overpass-400.woff2 https://raw.githubusercontent.com/RedHatOfficial/Overpass/master/fonts/webfonts/Overpass-Regular.woff2
+overpass-700.woff2 https://raw.githubusercontent.com/RedHatOfficial/Overpass/master/fonts/webfonts/Overpass-Bold.woff2
