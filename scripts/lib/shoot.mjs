@@ -131,6 +131,17 @@ export function startPreview(folder, port, { env = process.env, engine = ENGINE,
   return { ready, stop, child };
 }
 
+/** Down the page and back up: a picture further down loads only once it comes near, and stays an empty frame until then. */
+async function walkDown(page) {
+  await page.evaluate(async () => {
+    for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight) {
+      scrollTo({ top: y, behavior: 'instant' });
+      await new Promise((done) => setTimeout(done, 120));
+    }
+    scrollTo({ top: 0, behavior: 'instant' });
+  });
+}
+
 /**
  * Rows and pictures arrive after the page: wait until it has asked for nothing for a moment, its
  * pictures are in and its fonts ready, ten seconds at most. (Playwright's own "network idle" never
@@ -209,6 +220,8 @@ export async function shoot({ folder, shotsDir, port, env = process.env, launch,
           findings.push({ level: 'must-fix', code: 'page-blank', where, words: 'the page drew nothing' });
           continue;
         }
+        await settle(page, () => asked);
+        await walkDown(page);
         await settle(page, () => asked);
         await page.screenshot({ path: join(shotsDir, one.file), fullPage: true });
         shots.push(one.file);
