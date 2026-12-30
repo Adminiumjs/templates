@@ -1,4 +1,39 @@
 {
   "schemaVersion": 1,
-  "releases": []
+  "releases": [
+    {
+      "name": "@adminiumjs/add-on-template-low-tide-walks",
+      "key": "template-low-tide-walks",
+      "version": "1.0.0",
+      "integrity": "sha512-H05ov0TGysNj33Ao74sfkjraahY8PwJzMm2vdCzSzZUGR/h16AF+TEk/KLbjmxa6IVicdMXhbZhLjw9asdff/Q==",
+      "fileCount": 30,
+      "publishedAt": "2026-12-30T14:35:52.000Z",
+      "shots": [
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/home-desktop-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/home-desktop-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/home-phone-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/home-phone-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/home-tablet-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/home-tablet-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/join-desktop-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/join-desktop-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/join-phone-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/join-phone-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/join-tablet-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/join-tablet-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/missing-desktop-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/missing-desktop-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/missing-phone-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/missing-phone-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/missing-tablet-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/missing-tablet-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-desktop-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-desktop-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-phone-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-phone-light.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-tablet-dark.png",
+        "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-tablet-light.png"
+      ]
+    }
+  ]
 }
