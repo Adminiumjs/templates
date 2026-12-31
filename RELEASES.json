@@ -33,6 +33,44 @@
         "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/walks-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "walks",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/walks-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/walks-light-t.webp"
+        },
+        {
+          "page": "join",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/join-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/join-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "walks",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/walks-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/walks-dark-t.webp"
+        },
+        {
+          "page": "join",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/join-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-low-tide-walks/1.0.0/listing/join-dark-t.webp"
+        }
       ]
     },
     {
@@ -78,6 +116,56 @@
         "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/test-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/test-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/test-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "frames",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/frames-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/frames-light-t.webp"
+        },
+        {
+          "page": "test",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/test-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/test-light-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/shop-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/shop-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "frames",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/frames-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/frames-dark-t.webp"
+        },
+        {
+          "page": "test",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/test-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/test-dark-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/shop-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bottom-row/1.0.0/listing/shop-dark-t.webp"
+        }
       ]
     },
     {
@@ -116,6 +204,44 @@
         "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/prices-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/prices-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/prices-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/prices-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/prices-light-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/book-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/book-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/prices-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/prices-dark-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/book-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-comb-clover/1.0.0/listing/book-dark-t.webp"
+        }
       ]
     },
     {
@@ -154,6 +280,44 @@
         "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/order-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/order-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/order-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "menu",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/menu-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/menu-light-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/order-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/order-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "menu",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/menu-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/menu-dark-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/order-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-crumb-kettle/1.0.0/listing/order-dark-t.webp"
+        }
       ]
     },
     {
@@ -192,6 +356,44 @@
         "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/walks-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/walks-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/walks-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "walks",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/walks-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/walks-light-t.webp"
+        },
+        {
+          "page": "join",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/join-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/join-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "walks",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/walks-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/walks-dark-t.webp"
+        },
+        {
+          "page": "join",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/join-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fern-fog/1.0.0/listing/join-dark-t.webp"
+        }
       ]
     },
     {
@@ -230,6 +432,44 @@
         "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/prices-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/prices-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/prices-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/prices-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/prices-light-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/book-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/book-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/prices-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/prices-dark-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/book-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-loud-fringe/1.0.0/listing/book-dark-t.webp"
+        }
       ]
     },
     {
@@ -268,6 +508,44 @@
         "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/order-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/order-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/order-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "bread",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/bread-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/bread-light-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/order-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/order-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "bread",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/bread-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/bread-dark-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/order-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-moonproof/1.0.0/listing/order-dark-t.webp"
+        }
       ]
     },
     {
@@ -313,6 +591,56 @@
         "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/weddings-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/weddings-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/weddings-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "flowers",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/flowers-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/flowers-light-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/order-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/order-light-t.webp"
+        },
+        {
+          "page": "weddings",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/weddings-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/weddings-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "flowers",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/flowers-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/flowers-dark-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/order-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/order-dark-t.webp"
+        },
+        {
+          "page": "weddings",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/weddings-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nine-stems/1.0.0/listing/weddings-dark-t.webp"
+        }
       ]
     },
     {
@@ -351,6 +679,44 @@
         "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/missing-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/missing-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/missing-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "menu",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/menu-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/menu-light-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/book-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/book-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "menu",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/menu-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/menu-dark-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/book-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pizzeria-ventolina/1.0.0/listing/book-dark-t.webp"
+        }
       ]
     },
     {
@@ -396,6 +762,56 @@
         "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/trial-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/trial-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/trial-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "sessions",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/sessions-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/sessions-light-t.webp"
+        },
+        {
+          "page": "coaches",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/coaches-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/coaches-light-t.webp"
+        },
+        {
+          "page": "trial",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/trial-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/trial-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "sessions",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/sessions-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/sessions-dark-t.webp"
+        },
+        {
+          "page": "coaches",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/coaches-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/coaches-dark-t.webp"
+        },
+        {
+          "page": "trial",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/trial-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-plate-nine/1.0.0/listing/trial-dark-t.webp"
+        }
       ]
     },
     {
@@ -448,6 +864,68 @@
         "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/quote-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/quote-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/quote-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/prices-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/prices-light-t.webp"
+        },
+        {
+          "page": "paper",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/paper-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/paper-light-t.webp"
+        },
+        {
+          "page": "quote",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/quote-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/quote-light-t.webp"
+        },
+        {
+          "page": "house",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/house-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/house-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/prices-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/prices-dark-t.webp"
+        },
+        {
+          "page": "paper",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/paper-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/paper-dark-t.webp"
+        },
+        {
+          "page": "quote",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/quote-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/quote-dark-t.webp"
+        },
+        {
+          "page": "house",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/house-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-bleed-trim/1.0.0/listing/house-dark-t.webp"
+        }
       ]
     },
     {
@@ -500,6 +978,68 @@
         "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/shop-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/shop-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/shop-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "scents",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/scents-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/scents-light-t.webp"
+        },
+        {
+          "page": "samples",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/samples-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/samples-light-t.webp"
+        },
+        {
+          "page": "session",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/session-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/session-light-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/shop-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/shop-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "scents",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/scents-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/scents-dark-t.webp"
+        },
+        {
+          "page": "samples",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/samples-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/samples-dark-t.webp"
+        },
+        {
+          "page": "session",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/session-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/session-dark-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/shop-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-nightjar/1.0.0/listing/shop-dark-t.webp"
+        }
       ]
     },
     {
@@ -552,6 +1092,68 @@
         "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/shop-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/shop-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/shop-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "books",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/books-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/books-light-t.webp"
+        },
+        {
+          "page": "evenings",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/evenings-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/evenings-light-t.webp"
+        },
+        {
+          "page": "reserve",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/reserve-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/reserve-light-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/shop-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/shop-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "books",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/books-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/books-dark-t.webp"
+        },
+        {
+          "page": "evenings",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/evenings-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/evenings-dark-t.webp"
+        },
+        {
+          "page": "reserve",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/reserve-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/reserve-dark-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/shop-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-long-shelf/1.0.0/listing/shop-dark-t.webp"
+        }
       ]
     },
     {
@@ -604,6 +1206,68 @@
         "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/table-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/table-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/table-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "coffees",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/coffees-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/coffees-light-t.webp"
+        },
+        {
+          "page": "bar",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/bar-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/bar-light-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/order-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/order-light-t.webp"
+        },
+        {
+          "page": "table",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/table-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/table-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "coffees",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/coffees-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/coffees-dark-t.webp"
+        },
+        {
+          "page": "bar",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/bar-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/bar-dark-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/order-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/order-dark-t.webp"
+        },
+        {
+          "page": "table",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/table-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-sleeve-notes/1.0.0/listing/table-dark-t.webp"
+        }
       ]
     },
     {
@@ -656,6 +1320,68 @@
         "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/shop-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/shop-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/shop-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "kits",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/kits-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/kits-light-t.webp"
+        },
+        {
+          "page": "gear",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/gear-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/gear-light-t.webp"
+        },
+        {
+          "page": "rent",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/rent-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/rent-light-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/shop-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/shop-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "kits",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/kits-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/kits-dark-t.webp"
+        },
+        {
+          "page": "gear",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/gear-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/gear-dark-t.webp"
+        },
+        {
+          "page": "rent",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/rent-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/rent-dark-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/shop-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-second-pitch/1.0.0/listing/shop-dark-t.webp"
+        }
       ]
     },
     {
@@ -694,6 +1420,44 @@
         "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/trays-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/trays-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/trays-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "slices",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/slices-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/slices-light-t.webp"
+        },
+        {
+          "page": "trays",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/trays-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/trays-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "slices",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/slices-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/slices-dark-t.webp"
+        },
+        {
+          "page": "trays",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/trays-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-trancio-rosa/1.0.0/listing/trays-dark-t.webp"
+        }
       ]
     },
     {
@@ -739,6 +1503,56 @@
         "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/projects-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/projects-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/projects-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "projects",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/projects-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/projects-light-t.webp"
+        },
+        {
+          "page": "office",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/office-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/office-light-t.webp"
+        },
+        {
+          "page": "ask",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/ask-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/ask-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "projects",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/projects-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/projects-dark-t.webp"
+        },
+        {
+          "page": "office",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/office-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/office-dark-t.webp"
+        },
+        {
+          "page": "ask",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/ask-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-spot-height/1.0.0/listing/ask-dark-t.webp"
+        }
       ]
     },
     {
@@ -791,6 +1605,68 @@
         "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/visit-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/visit-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/visit-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "kitchens",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/kitchens-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/kitchens-light-t.webp"
+        },
+        {
+          "page": "materials",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/materials-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/materials-light-t.webp"
+        },
+        {
+          "page": "visit",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/visit-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/visit-light-t.webp"
+        },
+        {
+          "page": "showroom",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/showroom-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/showroom-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "kitchens",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/kitchens-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/kitchens-dark-t.webp"
+        },
+        {
+          "page": "materials",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/materials-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/materials-dark-t.webp"
+        },
+        {
+          "page": "visit",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/visit-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/visit-dark-t.webp"
+        },
+        {
+          "page": "showroom",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/showroom-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-seven-till-eight/1.0.0/listing/showroom-dark-t.webp"
+        }
       ]
     },
     {
@@ -836,6 +1712,56 @@
         "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/works-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/works-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/works-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "works",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/works-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/works-light-t.webp"
+        },
+        {
+          "page": "shows",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/shows-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/shows-light-t.webp"
+        },
+        {
+          "page": "visit",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/visit-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/visit-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "works",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/works-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/works-dark-t.webp"
+        },
+        {
+          "page": "shows",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/shows-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/shows-dark-t.webp"
+        },
+        {
+          "page": "visit",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/visit-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-arms-length/1.0.0/listing/visit-dark-t.webp"
+        }
       ]
     },
     {
@@ -881,6 +1807,56 @@
         "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/teams-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/teams-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/teams-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "bottles",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/bottles-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/bottles-light-t.webp"
+        },
+        {
+          "page": "teams",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/teams-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/teams-light-t.webp"
+        },
+        {
+          "page": "care",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/care-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/care-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "bottles",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/bottles-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/bottles-dark-t.webp"
+        },
+        {
+          "page": "teams",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/teams-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/teams-dark-t.webp"
+        },
+        {
+          "page": "care",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/care-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-holdwarm/1.0.0/listing/care-dark-t.webp"
+        }
       ]
     },
     {
@@ -933,6 +1909,68 @@
         "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/shop-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/shop-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/shop-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/prices-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/prices-light-t.webp"
+        },
+        {
+          "page": "cloth",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/cloth-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/cloth-light-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/book-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/book-light-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/shop-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/shop-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "prices",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/prices-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/prices-dark-t.webp"
+        },
+        {
+          "page": "cloth",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/cloth-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/cloth-dark-t.webp"
+        },
+        {
+          "page": "book",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/book-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/book-dark-t.webp"
+        },
+        {
+          "page": "shop",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/shop-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-fifth-fitting/1.0.0/listing/shop-dark-t.webp"
+        }
       ]
     },
     {
@@ -978,6 +2016,56 @@
         "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/repair-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/repair-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/repair-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "range",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/range-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/range-light-t.webp"
+        },
+        {
+          "page": "parts",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/parts-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/parts-light-t.webp"
+        },
+        {
+          "page": "repair",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/repair-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/repair-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "range",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/range-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/range-dark-t.webp"
+        },
+        {
+          "page": "parts",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/parts-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/parts-dark-t.webp"
+        },
+        {
+          "page": "repair",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/repair-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-quiet-part/1.0.0/listing/repair-dark-t.webp"
+        }
       ]
     },
     {
@@ -1044,6 +2132,92 @@
         "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/raspberry-phone-light.png",
         "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/raspberry-tablet-dark.png",
         "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/raspberry-tablet-light.png"
+      ],
+      "listing": [
+        {
+          "page": "home",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/home-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/home-light-t.webp"
+        },
+        {
+          "page": "lemon",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/lemon-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/lemon-light-t.webp"
+        },
+        {
+          "page": "orange",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/orange-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/orange-light-t.webp"
+        },
+        {
+          "page": "cucumber",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/cucumber-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/cucumber-light-t.webp"
+        },
+        {
+          "page": "raspberry",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/raspberry-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/raspberry-light-t.webp"
+        },
+        {
+          "page": "press",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/press-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/press-light-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "light",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/order-light.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/order-light-t.webp"
+        },
+        {
+          "page": "home",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/home-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/home-dark-t.webp"
+        },
+        {
+          "page": "lemon",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/lemon-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/lemon-dark-t.webp"
+        },
+        {
+          "page": "orange",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/orange-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/orange-dark-t.webp"
+        },
+        {
+          "page": "cucumber",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/cucumber-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/cucumber-dark-t.webp"
+        },
+        {
+          "page": "raspberry",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/raspberry-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/raspberry-dark-t.webp"
+        },
+        {
+          "page": "press",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/press-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/press-dark-t.webp"
+        },
+        {
+          "page": "order",
+          "scheme": "dark",
+          "src": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/order-dark.webp",
+          "thumb": "https://skin-shots.adminium.dev/templates/template-pith-fizz/1.0.0/listing/order-dark-t.webp"
+        }
       ]
     }
   ]
