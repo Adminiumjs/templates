@@ -1,0 +1,93 @@
+{
+  "publicAccess": [
+    {
+      "table": "tests",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "date",
+        "time",
+        "reason",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "date",
+        "time"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "reservations",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "frame",
+        "date"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "frame",
+        "date"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name"
+        ]
+      }
+    },
+    {
+      "table": "prices",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "name",
+        "description",
+        "price"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "id.asc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ref": "bottom-row-reservations",
+  "template": "page-crud",
+  "title": {
+    "key": "bottom-row.reservations",
+    "fallback": "Reserved frames"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "reservations"
+  }
+}

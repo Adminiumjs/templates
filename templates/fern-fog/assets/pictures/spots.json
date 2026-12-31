@@ -1,0 +1,110 @@
+{
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "an old forest in fog",
+    "search": "foggy forest walkers",
+    "file": "hero-e3817470.webp",
+    "alt": "Tall old trees fading into fog, five walkers small on a narrow path",
+    "decorative": false
+  },
+  "fern": {
+    "label": "Fern",
+    "shape": "tall",
+    "shows": "a fern frond",
+    "search": "fern dew",
+    "file": "fern-e71c8ce9.webp",
+    "alt": "A fern frond with water drops, fog behind it",
+    "decorative": false
+  },
+  "mushroom": {
+    "label": "Mushroom",
+    "shape": "tall",
+    "shows": "a mushroom",
+    "search": "wild mushroom hands",
+    "file": "mushroom-7781ea2a.webp",
+    "alt": "Hands holding a wild mushroom and a small knife above moss",
+    "decorative": false
+  },
+  "bridge": {
+    "label": "Bridge",
+    "shape": "wide",
+    "shows": "a footbridge",
+    "search": "forest footbridge",
+    "file": "bridge-0b658a8c.webp",
+    "alt": "Walkers from behind on a wooden footbridge over a forest stream",
+    "decorative": false
+  },
+  "boots": {
+    "label": "Boots",
+    "shape": "tall",
+    "shows": "boots on roots",
+    "search": "hiking boots roots",
+    "file": "boots-f4fc5dfe.webp",
+    "alt": "Worn hiking boots on a path full of roots",
+    "decorative": false
+  },
+  "moss": {
+    "label": "Moss",
+    "shape": "wide",
+    "shows": "moss up close",
+    "search": "moss mushrooms macro",
+    "file": "moss-cc43c346.webp",
+    "alt": "A carpet of moss with tiny mushrooms, seen from the ground",
+    "decorative": false
+  },
+  "ridge": {
+    "label": "Ridge",
+    "shape": "wide",
+    "shows": "above the fog",
+    "search": "fog sea forest ridge",
+    "file": "ridge-60e0319e.webp",
+    "alt": "Two walkers on a ridge above a sea of fog, fir tops standing out",
+    "decorative": false
+  },
+  "tea": {
+    "label": "Tea",
+    "shape": "tall",
+    "shows": "a cup of tea",
+    "search": "enamel cup tea outdoors",
+    "file": "tea-f4a1207f.webp",
+    "alt": "A steaming enamel cup of tea in gloved hands",
+    "decorative": false
+  },
+  "bark": {
+    "label": "Bark",
+    "shape": "tall",
+    "shows": "old bark",
+    "search": "beech bark lichen",
+    "file": "bark-7366cbc6.webp",
+    "alt": "The bark of an old beech covered in lichen",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-6c3755cc.webp",
+    "alt": "The logo: a fern unrolling out of bands of fog, and the name Fern & Fog",
+    "decorative": false
+  },
+  "logo-dark": {
+    "label": "Logo-dark",
+    "shape": "wide",
+    "shows": "the logo for a dark page",
+    "search": "",
+    "file": "logo-dark-fedfc743.webp",
+    "alt": "The logo: a fern unrolling out of bands of fog, and the name Fern & Fog",
+    "decorative": false
+  },
+  "logo-white": {
+    "label": "Logo-white",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-white-2d0b250d.webp",
+    "alt": "The logo: a fern unrolling out of bands of fog, and the name Fern & Fog",
+    "decorative": false
+  }
+}

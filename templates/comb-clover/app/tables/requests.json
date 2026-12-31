@@ -1,0 +1,78 @@
+{
+  "ref": "requests",
+  "label": {
+    "en-US": "Appointment request"
+  },
+  "labelPlural": {
+    "en-US": "Appointment requests"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "default": "",
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "default": "",
+      "label": {
+        "en-US": "E-mail"
+      },
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      }
+    },
+    {
+      "ref": "date",
+      "type": "date",
+      "label": {
+        "en-US": "Day"
+      }
+    },
+    {
+      "ref": "time",
+      "type": "time",
+      "label": {
+        "en-US": "Time"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "What they would like"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

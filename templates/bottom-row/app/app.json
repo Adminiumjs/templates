@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "bottom-row",
+  "name": "Bottom Row",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "bottom-row.description",
+    "fallback": "An eyewear shop: its frames and prices, the eye tests people book, and the frames they reserve."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Bottom Row"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

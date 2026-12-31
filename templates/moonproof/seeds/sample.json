@@ -1,0 +1,27 @@
+{
+  "format": "adminium.sample/1",
+  "app": "moonproof",
+  "tables": [
+    {
+      "ref": "messages",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "email": "ada@example.com",
+          "message": "Two black ryes and six cardamom buns for Friday, please. I come at half past six."
+        },
+        {
+          "name": "Ben Sample",
+          "email": "ben@example.org",
+          "message": "A poppy seed cake for ten people on the 23rd. Is that enough notice?",
+          "handled": true
+        },
+        {
+          "name": "Dev Example",
+          "email": "dev@example.com",
+          "message": "We run a small café on Mill Lane. Could you bake twelve loaves a day for us?"
+        }
+      ]
+    }
+  ]
+}

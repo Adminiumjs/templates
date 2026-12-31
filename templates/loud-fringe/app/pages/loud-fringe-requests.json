@@ -1,0 +1,16 @@
+{
+  "ref": "loud-fringe-requests",
+  "template": "page-crud",
+  "title": {
+    "key": "loud-fringe.requests",
+    "fallback": "Appointment requests"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "requests"
+  }
+}

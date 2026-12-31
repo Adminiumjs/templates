@@ -1,0 +1,80 @@
+{
+  "publicAccess": [
+    {
+      "table": "trials",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "session",
+        "date",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "session",
+        "date"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "hours",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "rank",
+        "day",
+        "time",
+        "name",
+        "coach"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "rank.asc"
+      }
+    },
+    {
+      "table": "prices",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "name",
+        "description",
+        "price"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "id.asc"
+      }
+    }
+  ]
+}

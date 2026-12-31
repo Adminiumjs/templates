@@ -1,0 +1,16 @@
+{
+  "ref": "nine-stems-weddings",
+  "template": "page-crud",
+  "title": {
+    "key": "nine-stems.weddings",
+    "fallback": "Weddings"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "heart",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "weddings"
+  }
+}

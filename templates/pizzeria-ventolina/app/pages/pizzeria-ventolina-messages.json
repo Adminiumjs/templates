@@ -1,0 +1,16 @@
+{
+  "ref": "pizzeria-ventolina-messages",
+  "template": "page-crud",
+  "title": {
+    "key": "pizzeria-ventolina.messages",
+    "fallback": "Messages"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "messages"
+  }
+}

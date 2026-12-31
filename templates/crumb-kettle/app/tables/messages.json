@@ -1,0 +1,64 @@
+{
+  "ref": "messages",
+  "label": {
+    "en-US": "Message"
+  },
+  "labelPlural": {
+    "en-US": "Messages"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "default": "",
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "email",
+      "type": "text",
+      "maxLength": 254,
+      "default": "",
+      "label": {
+        "en-US": "E-mail"
+      },
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      }
+    },
+    {
+      "ref": "message",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Message"
+      }
+    },
+    {
+      "ref": "handled",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Handled"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

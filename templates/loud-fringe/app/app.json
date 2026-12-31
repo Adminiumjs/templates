@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "loud-fringe",
+  "name": "Loud Fringe",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "loud-fringe.description",
+    "fallback": "A cut and colour salon: its prices, and the people who ask for a chair."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Loud Fringe"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

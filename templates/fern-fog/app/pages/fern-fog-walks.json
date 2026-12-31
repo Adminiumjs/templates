@@ -1,0 +1,16 @@
+{
+  "ref": "fern-fog-walks",
+  "template": "page-crud",
+  "title": {
+    "key": "fern-fog.walks",
+    "fallback": "Walks"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "map",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "walks"
+  }
+}

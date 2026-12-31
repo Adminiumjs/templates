@@ -1,0 +1,16 @@
+{
+  "ref": "comb-clover-services",
+  "template": "page-crud",
+  "title": {
+    "key": "comb-clover.services",
+    "fallback": "Prices"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "tag",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "services"
+  }
+}

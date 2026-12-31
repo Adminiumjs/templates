@@ -1,0 +1,61 @@
+{
+  "ref": "walks",
+  "label": {
+    "en-US": "Walk",
+    "de-DE": "Wanderung"
+  },
+  "labelPlural": {
+    "en-US": "Walks",
+    "de-DE": "Wanderungen"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "default": "",
+      "label": {
+        "en-US": "Name",
+        "de-DE": "Name"
+      }
+    },
+    {
+      "ref": "description",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Description",
+        "de-DE": "Beschreibung"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price per person",
+        "de-DE": "Preis pro Person"
+      }
+    },
+    {
+      "ref": "kind",
+      "type": "enum",
+      "enum": [
+        "Morning",
+        "Whole day",
+        "After dark"
+      ],
+      "label": {
+        "en-US": "Kind",
+        "de-DE": "Art"
+      }
+    }
+  ]
+}

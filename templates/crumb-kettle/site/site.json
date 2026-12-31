@@ -1,0 +1,2328 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#f1f4fb",
+        "surface-2": "#dfe6f6",
+        "fg": "#1b1a24",
+        "fg-muted": "#565566",
+        "border": "#cfd5e4",
+        "accent": "#1c3fae",
+        "accent-fg": "#ffffff",
+        "accent-2": "#ffd84d",
+        "accent-2-fg": "#1b1a24"
+      },
+      "dark": {
+        "bg": "#12131c",
+        "surface": "#1b1d2a",
+        "surface-2": "#262938",
+        "fg": "#f4f4fa",
+        "fg-muted": "#b8b9ca",
+        "border": "#3a3d50",
+        "accent": "#9db4ff",
+        "accent-fg": "#12131c",
+        "accent-2": "#ffd84d",
+        "accent-2-fg": "#1b1a24"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Gabarito",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Gabarito",
+      "body": "Gabarito"
+    },
+    "radius": "l",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "background": "accent-2",
+      "color": "accent-2-fg"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "xl"
+        },
+        "phone": {
+          "textSize": "l"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "menu",
+          "order"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent-2",
+      "color": "accent-2-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "l",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-name",
+                "kind": "link",
+                "label": "site.name",
+                "link": {
+                  "kind": "page",
+                  "page": "home"
+                },
+                "logo": {
+                  "src": "logo"
+                },
+                "style": {
+                  "textSize": "4xl"
+                }
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line.b"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          },
+          {
+            "id": "footer-nav",
+            "kind": "nav",
+            "pages": [
+              "home",
+              "menu",
+              "order"
+            ]
+          }
+        ],
+        "phone": {
+          "columns": 1
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "hero-words",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "hero-more",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "l",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.lead",
+                      "style": {
+                        "textSize": "l",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "hero-buttons",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "m",
+                        "wrap": true,
+                        "justify": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "hero-menu",
+                          "kind": "button",
+                          "label": "hero.menu",
+                          "link": {
+                            "kind": "page",
+                            "page": "menu"
+                          }
+                        },
+                        {
+                          "id": "hero-order",
+                          "kind": "button",
+                          "label": "hero.order",
+                          "link": {
+                            "kind": "page",
+                            "page": "order"
+                          },
+                          "look": "secondary"
+                        }
+                      ],
+                      "phone": {
+                        "justify": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1
+                  }
+                },
+                {
+                  "id": "hero-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hero",
+                    "alt": "hero.alt"
+                  },
+                  "style": {
+                    "ratio": "panorama",
+                    "radius": "l"
+                  },
+                  "phone": {
+                    "ratio": "portrait"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "baked",
+          "kind": "section",
+          "name": "Baked here",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "baked-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "baked-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "scoring",
+                    "alt": "scoring.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "l"
+                  }
+                },
+                {
+                  "id": "baked-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "baked-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "baked.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "baked-bread",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "baked-bread-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "baked.bread.title",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "baked-bread-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "baked.bread.text",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "baked-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "baked-pastry",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "baked-pastry-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "baked.pastry.title",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "baked-pastry-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "baked.pastry.text",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "baked-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "baked-cake",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "baked-cake-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "baked.cake.title",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "baked-cake-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "baked.cake.text",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gone",
+          "kind": "section",
+          "name": "Until it is gone",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "gone-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "gone-words",
+                  "kind": "stack",
+                  "style": {
+                    "background": "accent",
+                    "color": "accent-fg",
+                    "padding": "2xl",
+                    "justify": "between",
+                    "align": "start",
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "gone-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "gone.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "gone-menu",
+                      "kind": "button",
+                      "label": "hero.menu",
+                      "link": {
+                        "kind": "page",
+                        "page": "menu"
+                      },
+                      "look": "secondary"
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "gone-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "croissants",
+                    "alt": "croissants.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "cakes",
+          "kind": "section",
+          "name": "Cakes to order",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "cakes-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "cakes-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "cakes-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "order.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "cakes-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "order.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "cakes-order",
+                      "kind": "button",
+                      "label": "hero.order",
+                      "link": {
+                        "kind": "page",
+                        "page": "order"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "cakes-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "cake",
+                    "alt": "cake.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "l"
+                  },
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop",
+          "kind": "section",
+          "name": "The shop",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "shop-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "shop",
+                "alt": "shop.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Visit us",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "visit-where",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "visit.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "visit-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "visit.where.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "visit-hours",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-hours-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "visit.hours.title",
+                      "style": {
+                        "textSize": "xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "visit-list",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "s",
+                        "textSize": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-list-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-1-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.1.day"
+                            },
+                            {
+                              "id": "visit-list-1-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.1.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-2-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.2.day"
+                            },
+                            {
+                              "id": "visit-list-2-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.2.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-3-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.3.day"
+                            },
+                            {
+                              "id": "visit-list-3-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.3.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r3",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-4",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-4-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.4.day"
+                            },
+                            {
+                              "id": "visit-list-4-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.4.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "address": "menu",
+      "title": "menu.title",
+      "description": "menu.description",
+      "sections": [
+        {
+          "id": "menu-top",
+          "kind": "section",
+          "name": "What we bake",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "menu-head",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "l",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "menu-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "menu.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "menu-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "menu.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "menu-groups",
+              "kind": "stack",
+              "style": {
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "menu-bread",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "2xl",
+                    "align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "menu-bread-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "loaf",
+                        "alt": "loaf.alt"
+                      },
+                      "style": {
+                        "ratio": "photo"
+                      },
+                      "phone": {
+                        "order": "first"
+                      }
+                    },
+                    {
+                      "id": "menu-bread-words",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "menu-bread-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "menu.bread.title",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "menu-bread-list",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s",
+                            "textSize": "l"
+                          },
+                          "children": [
+                            {
+                              "id": "menu-bread-list-1",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-bread-list-1-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.bread.1.a"
+                                },
+                                {
+                                  "id": "menu-bread-list-1-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.bread.1.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "menu-bread-list-r1",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "menu-bread-list-2",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-bread-list-2-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.bread.2.a"
+                                },
+                                {
+                                  "id": "menu-bread-list-2-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.bread.2.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "menu-bread-list-r2",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "menu-bread-list-3",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-bread-list-3-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.bread.3.a"
+                                },
+                                {
+                                  "id": "menu-bread-list-3-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.bread.3.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                },
+                {
+                  "id": "menu-pastry",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "2xl",
+                    "align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "menu-pastry-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "buns",
+                        "alt": "buns.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "order": "last"
+                      },
+                      "phone": {
+                        "order": "first"
+                      }
+                    },
+                    {
+                      "id": "menu-pastry-words",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "menu-pastry-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "menu.pastry.title",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "menu-pastry-list",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s",
+                            "textSize": "l"
+                          },
+                          "children": [
+                            {
+                              "id": "menu-pastry-list-1",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-pastry-list-1-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.pastry.1.a"
+                                },
+                                {
+                                  "id": "menu-pastry-list-1-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.pastry.1.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "menu-pastry-list-r1",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "menu-pastry-list-2",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-pastry-list-2-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.pastry.2.a"
+                                },
+                                {
+                                  "id": "menu-pastry-list-2-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.pastry.2.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "menu-pastry-list-r2",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "menu-pastry-list-3",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-pastry-list-3-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.pastry.3.a"
+                                },
+                                {
+                                  "id": "menu-pastry-list-3-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.pastry.3.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                },
+                {
+                  "id": "menu-drinks",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "2xl",
+                    "align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "menu-drinks-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "flatwhite",
+                        "alt": "flatwhite.alt"
+                      },
+                      "style": {
+                        "ratio": "photo"
+                      },
+                      "phone": {
+                        "order": "first"
+                      }
+                    },
+                    {
+                      "id": "menu-drinks-words",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "menu-drinks-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "menu.drinks.title",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "menu-drinks-list",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s",
+                            "textSize": "l"
+                          },
+                          "children": [
+                            {
+                              "id": "menu-drinks-list-1",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-drinks-list-1-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.drinks.1.a"
+                                },
+                                {
+                                  "id": "menu-drinks-list-1-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.drinks.1.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "menu-drinks-list-r1",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "menu-drinks-list-2",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-drinks-list-2-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.drinks.2.a"
+                                },
+                                {
+                                  "id": "menu-drinks-list-2-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.drinks.2.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "menu-drinks-list-r2",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "menu-drinks-list-3",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "menu-drinks-list-3-name",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.drinks.3.a"
+                                },
+                                {
+                                  "id": "menu-drinks-list-3-price",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "menu.drinks.3.b",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                },
+                {
+                  "id": "menu-note",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "menu.note",
+                  "style": {
+                    "color": "fg-muted"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "address": "cakes",
+      "title": "order.title",
+      "description": "order.description",
+      "sections": [
+        {
+          "id": "order",
+          "kind": "section",
+          "name": "Cakes to order",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "order-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "order-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "2xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "order-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "order.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "order-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "order.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "contact-form",
+                      "kind": "form",
+                      "entry": "messages",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "contact.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "email",
+                          "label": "contact.email",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "message",
+                          "label": "contact.message",
+                          "kind": "long",
+                          "required": true
+                        }
+                      ],
+                      "submit": "contact.send",
+                      "done": "contact.done"
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "order-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "cake",
+                    "alt": "cake.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Good to know",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "faq-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "tart",
+                    "alt": "tart.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "l"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "faq.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "faq-notice",
+                      "kind": "disclosure",
+                      "summary": "faq.notice.q",
+                      "children": [
+                        {
+                          "id": "faq-notice-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.notice.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-allergy",
+                      "kind": "disclosure",
+                      "summary": "faq.allergy.q",
+                      "children": [
+                        {
+                          "id": "faq-allergy-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.allergy.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-pickup",
+                      "kind": "disclosure",
+                      "summary": "faq.pickup.q",
+                      "children": [
+                        {
+                          "id": "faq-pickup-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.pickup.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "Home",
+      "home.description": "A neighbourhood bakery and café: bread from the oven at seven, coffee all day, cakes to order.",
+      "hero.title": "Bread from the oven at seven, coffee all day",
+      "hero.lead": "A small bakery and café on the corner. We bake sourdough, pastries and cakes by hand every morning, and the kettle is always on.",
+      "contact.name": "Your name",
+      "contact.email": "Your e-mail address",
+      "contact.message": "Your message",
+      "contact.send": "Send",
+      "contact.done": "Thank you. Your message is with us, and we will write back soon.",
+      "hero.menu": "See what we bake",
+      "hero.order": "Order a cake",
+      "hero.alt": "Sourdough loaves, croissants and cinnamon buns on an oak counter, beside a blue enamel kettle",
+      "baked.title": "Baked here, every morning",
+      "baked.bread.title": "Bread",
+      "baked.bread.text": "Sourdough, rye and baguettes, out of the oven from seven.",
+      "baked.pastry.title": "Pastries",
+      "baked.pastry.text": "Croissants, cinnamon buns and fruit tarts, folded and shaped by hand.",
+      "baked.cake.title": "Cakes",
+      "baked.cake.text": "A slice to stay for, or a whole cake to order for the days that matter.",
+      "visit.title": "Come and visit",
+      "visit.hours.title": "Opening hours",
+      "visit.where.text": "12 Market Street, Your Town. Two tables by the window and four in the garden.",
+      "menu.title": "What we bake",
+      "menu.description": "Our breads, pastries, coffee and tea, with this week’s prices.",
+      "menu.heading": "What we bake",
+      "menu.lead": "Everything is baked here in the morning, and when it’s gone, it’s gone. This week’s prices:",
+      "menu.bread.title": "Bread",
+      "menu.pastry.title": "Pastries",
+      "menu.drinks.title": "Coffee and tea",
+      "menu.note": "Ask us about allergens: we are glad to tell you what is in everything we bake.",
+      "order.title": "Cakes to order",
+      "order.description": "Birthday and celebration cakes, made to order with three days’ notice.",
+      "order.heading": "Cakes to order",
+      "order.lead": "Birthdays, weddings, or a Tuesday that needs a cake. Tell us the day, how many people and what you love, and we will write back with a price.",
+      "faq.title": "Good to know",
+      "faq.notice.q": "How much notice do you need?",
+      "faq.notice.a": "Three days for most cakes, and two weeks for a wedding cake.",
+      "faq.allergy.q": "Can you bake without gluten or nuts?",
+      "faq.allergy.a": "Often, yes. Tell us in your message, and we will say honestly what we can bake safely.",
+      "faq.pickup.q": "Do you deliver?",
+      "faq.pickup.a": "Cakes are picked up at the bakery, boxed for the journey home.",
+      "missing.title": "Not found",
+      "missing.description": "This page isn’t here.",
+      "missing.heading": "This page isn’t here",
+      "missing.text": "It may have moved, or the address may be mistyped. The bread is still warm on the home page.",
+      "missing.home": "Back to the home page",
+      "visit.hours.1.day": "Tuesday to Friday",
+      "visit.hours.1.time": "7:00–18:00",
+      "visit.hours.2.day": "Saturday",
+      "visit.hours.2.time": "7:00–18:00",
+      "visit.hours.3.day": "Sunday",
+      "visit.hours.3.time": "8:00–14:00",
+      "visit.hours.4.day": "Monday",
+      "visit.hours.4.time": "Closed",
+      "menu.bread.1.a": "Sourdough loaf",
+      "menu.bread.1.b": "5.50",
+      "menu.bread.2.a": "Rye with seeds",
+      "menu.bread.2.b": "4.80",
+      "menu.bread.3.a": "Baguette",
+      "menu.bread.3.b": "2.60",
+      "menu.pastry.1.a": "Butter croissant",
+      "menu.pastry.1.b": "2.40",
+      "menu.pastry.2.a": "Cinnamon bun",
+      "menu.pastry.2.b": "3.20",
+      "menu.pastry.3.a": "Fruit tart",
+      "menu.pastry.3.b": "4.50",
+      "menu.drinks.1.a": "Espresso",
+      "menu.drinks.1.b": "2.20",
+      "menu.drinks.2.a": "Flat white",
+      "menu.drinks.2.b": "3.40",
+      "menu.drinks.3.a": "Pot of tea",
+      "menu.drinks.3.b": "2.80",
+      "footer.line.b": "12 Market Street, Your Town",
+      "gone.title": "When it’s gone, it’s gone",
+      "footer.credits": "Photographs made with ChatGPT for this template.",
+      "scoring.alt": "A baker’s hands scoring a round of dough with a blade",
+      "croissants.alt": "A tray of butter croissants from the oven",
+      "cake.alt": "A layered cream cake with berries on a white stand",
+      "shop.alt": "The small shop: oak shelves of bread and two tables at the window",
+      "loaf.alt": "A sourdough loaf cut in half on a linen cloth",
+      "buns.alt": "Cinnamon buns on baking paper, from above",
+      "flatwhite.alt": "A flat white and a croissant on a small table by the window",
+      "tart.alt": "A fruit tart on a plate"
+    },
+    "de": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "Start",
+      "home.description": "Eine Bäckerei und ein Café im Viertel: Brot ab sieben aus dem Ofen, Kaffee den ganzen Tag, Torten auf Bestellung.",
+      "hero.title": "Brot ab sieben aus dem Ofen, Kaffee den ganzen Tag",
+      "hero.lead": "Eine kleine Bäckerei mit Café an der Ecke. Jeden Morgen backen wir Sauerteigbrot, Gebäck und Kuchen von Hand, und der Wasserkessel ist immer heiß.",
+      "hero.menu": "Unser Gebäck",
+      "hero.order": "Torte bestellen",
+      "hero.alt": "Sauerteigbrote, Croissants und Zimtschnecken auf einer Eichentheke, daneben ein blauer Emaillekessel",
+      "baked.title": "Hier gebacken, jeden Morgen",
+      "baked.bread.title": "Brot",
+      "baked.bread.text": "Sauerteig, Roggen und Baguettes, ab sieben frisch aus dem Ofen.",
+      "baked.pastry.title": "Gebäck",
+      "baked.pastry.text": "Croissants, Zimtschnecken und Obsttörtchen, von Hand gefaltet und geformt.",
+      "baked.cake.title": "Kuchen",
+      "baked.cake.text": "Ein Stück zum Hierbleiben oder eine ganze Torte auf Bestellung für besondere Tage.",
+      "visit.title": "Besuchen Sie uns",
+      "visit.hours.title": "Öffnungszeiten",
+      "visit.where.text": "Marktstraße 12, Ihre Stadt. Zwei Tische am Fenster und vier im Garten.",
+      "menu.title": "Unser Gebäck",
+      "menu.description": "Unsere Brote, unser Gebäck, Kaffee und Tee, mit den Preisen dieser Woche.",
+      "menu.heading": "Unser Gebäck",
+      "menu.lead": "Alles wird morgens hier gebacken, und wenn es weg ist, ist es weg. Die Preise dieser Woche:",
+      "menu.bread.title": "Brot",
+      "menu.pastry.title": "Gebäck",
+      "menu.drinks.title": "Kaffee und Tee",
+      "menu.note": "Fragen Sie uns nach Allergenen: Wir sagen Ihnen gern, was in allem steckt, was wir backen.",
+      "order.title": "Torten auf Bestellung",
+      "order.description": "Geburtstags- und Festtorten auf Bestellung, drei Tage im Voraus.",
+      "order.heading": "Torten auf Bestellung",
+      "order.lead": "Geburtstage, Hochzeiten oder ein Dienstag, der eine Torte braucht. Nennen Sie uns den Tag, wie viele Gäste kommen und was Sie mögen, und wir schreiben Ihnen mit einem Preis zurück.",
+      "faq.title": "Gut zu wissen",
+      "faq.notice.q": "Wie früh sollte ich bestellen?",
+      "faq.notice.a": "Drei Tage vorher für die meisten Torten, zwei Wochen für eine Hochzeitstorte.",
+      "faq.allergy.q": "Backen Sie auch ohne Gluten oder Nüsse?",
+      "faq.allergy.a": "Oft ja. Schreiben Sie es in Ihre Nachricht, und wir sagen Ihnen ehrlich, was wir sicher backen können.",
+      "faq.pickup.q": "Liefern Sie?",
+      "faq.pickup.a": "Torten werden in der Bäckerei abgeholt, gut verpackt für den Heimweg.",
+      "contact.name": "Ihr Name",
+      "contact.email": "Ihre E-Mail-Adresse",
+      "contact.message": "Ihre Nachricht",
+      "contact.send": "Senden",
+      "contact.done": "Danke. Ihre Nachricht ist bei uns, und wir antworten bald.",
+      "missing.title": "Nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Diese Seite gibt es nicht",
+      "missing.text": "Vielleicht ist sie umgezogen, oder die Adresse ist vertippt. Auf der Startseite ist das Brot noch warm.",
+      "missing.home": "Zur Startseite",
+      "visit.hours.1.day": "Dienstag bis Freitag",
+      "visit.hours.1.time": "7:00–18:00",
+      "visit.hours.2.day": "Samstag",
+      "visit.hours.2.time": "7:00–18:00",
+      "visit.hours.3.day": "Sonntag",
+      "visit.hours.3.time": "8:00–14:00",
+      "visit.hours.4.day": "Montag",
+      "visit.hours.4.time": "Geschlossen",
+      "menu.bread.1.a": "Sauerteigbrot",
+      "menu.bread.1.b": "5,50",
+      "menu.bread.2.a": "Roggenbrot mit Saaten",
+      "menu.bread.2.b": "4,80",
+      "menu.bread.3.a": "Baguette",
+      "menu.bread.3.b": "2,60",
+      "menu.pastry.1.a": "Buttercroissant",
+      "menu.pastry.1.b": "2,40",
+      "menu.pastry.2.a": "Zimtschnecke",
+      "menu.pastry.2.b": "3,20",
+      "menu.pastry.3.a": "Obsttörtchen",
+      "menu.pastry.3.b": "4,50",
+      "menu.drinks.1.a": "Espresso",
+      "menu.drinks.1.b": "2,20",
+      "menu.drinks.2.a": "Flat White",
+      "menu.drinks.2.b": "3,40",
+      "menu.drinks.3.a": "Kanne Tee",
+      "menu.drinks.3.b": "2,80",
+      "footer.line.b": "Marktstraße 12, Ihre Stadt",
+      "gone.title": "Was weg ist, ist weg",
+      "scoring.alt": "Hände ritzen einen runden Teigling mit einer Klinge ein",
+      "croissants.alt": "Ein Blech Buttercroissants aus dem Ofen",
+      "cake.alt": "Eine Sahnetorte mit Beeren auf einem weißen Ständer",
+      "shop.alt": "Der kleine Laden: Eichenregale voller Brot und zwei Tische am Fenster",
+      "loaf.alt": "Ein halbierter Laib Sauerteigbrot auf einem Leinentuch",
+      "buns.alt": "Zimtschnecken auf Backpapier, von oben",
+      "flatwhite.alt": "Ein Flat White und ein Croissant auf einem kleinen Tisch am Fenster",
+      "tart.alt": "Eine Obsttarte auf einem Teller",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt."
+    },
+    "fr": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "Accueil",
+      "home.description": "Une boulangerie-café de quartier : du pain sorti du four dès sept heures, du café toute la journée, des gâteaux sur commande.",
+      "hero.title": "Du pain dès sept heures, du café toute la journée",
+      "hero.lead": "Une petite boulangerie-café au coin de la rue. Chaque matin, nous faisons à la main pain au levain, viennoiseries et gâteaux, et la bouilloire est toujours chaude.",
+      "hero.menu": "Voir nos produits",
+      "hero.order": "Commander un gâteau",
+      "hero.alt": "Des pains au levain, des croissants et des roulés à la cannelle sur un comptoir en chêne, près d’une bouilloire émaillée bleue",
+      "baked.title": "Cuit ici, chaque matin",
+      "baked.bread.title": "Pain",
+      "baked.bread.text": "Levain, seigle et baguettes, sortis du four dès sept heures.",
+      "baked.pastry.title": "Viennoiseries",
+      "baked.pastry.text": "Croissants, roulés à la cannelle et tartelettes aux fruits, pliés et façonnés à la main.",
+      "baked.cake.title": "Gâteaux",
+      "baked.cake.text": "Une part à déguster sur place, ou un gâteau entier sur commande pour les grands jours.",
+      "visit.title": "Venez nous voir",
+      "visit.hours.title": "Horaires",
+      "visit.where.text": "12 rue du Marché, Votre Ville. Deux tables près de la fenêtre et quatre au jardin.",
+      "menu.title": "Nos produits",
+      "menu.description": "Nos pains, viennoiseries, cafés et thés, avec les prix de la semaine.",
+      "menu.heading": "Nos produits",
+      "menu.lead": "Tout est cuit ici le matin, et quand il n’y en a plus, il n’y en a plus. Les prix de la semaine :",
+      "menu.bread.title": "Pain",
+      "menu.pastry.title": "Viennoiseries",
+      "menu.drinks.title": "Café et thé",
+      "menu.note": "Demandez-nous pour les allergènes : nous vous dirons volontiers ce que contient tout ce que nous préparons.",
+      "order.title": "Gâteaux sur commande",
+      "order.description": "Gâteaux d’anniversaire et de fête, sur commande trois jours à l’avance.",
+      "order.heading": "Gâteaux sur commande",
+      "order.lead": "Anniversaires, mariages, ou un mardi qui mérite un gâteau. Dites-nous le jour, le nombre de personnes et ce que vous aimez, et nous vous répondrons avec un prix.",
+      "faq.title": "Bon à savoir",
+      "faq.notice.q": "Combien de temps à l’avance faut-il commander ?",
+      "faq.notice.a": "Trois jours pour la plupart des gâteaux, deux semaines pour une pièce de mariage.",
+      "faq.allergy.q": "Pouvez-vous faire sans gluten ou sans fruits à coque ?",
+      "faq.allergy.a": "Souvent, oui. Précisez-le dans votre message, et nous vous dirons franchement ce que nous pouvons préparer sans risque.",
+      "faq.pickup.q": "Livrez-vous ?",
+      "faq.pickup.a": "Les gâteaux sont à retirer à la boulangerie, emballés pour le trajet.",
+      "contact.name": "Votre nom",
+      "contact.email": "Votre adresse e-mail",
+      "contact.message": "Votre message",
+      "contact.send": "Envoyer",
+      "contact.done": "Merci. Votre message est bien arrivé, nous vous répondrons bientôt.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Cette page n’existe pas",
+      "missing.text": "Elle a peut-être changé d’adresse, ou l’adresse contient une faute. Le pain est encore chaud sur la page d’accueil.",
+      "missing.home": "Retour à l’accueil",
+      "visit.hours.1.day": "Du mardi au vendredi",
+      "visit.hours.1.time": "7 h – 18 h",
+      "visit.hours.2.day": "Samedi",
+      "visit.hours.2.time": "7 h – 18 h",
+      "visit.hours.3.day": "Dimanche",
+      "visit.hours.3.time": "8 h – 14 h",
+      "visit.hours.4.day": "Lundi",
+      "visit.hours.4.time": "Fermé",
+      "menu.bread.1.a": "Miche au levain",
+      "menu.bread.1.b": "5,50",
+      "menu.bread.2.a": "Pain de seigle aux graines",
+      "menu.bread.2.b": "4,80",
+      "menu.bread.3.a": "Baguette",
+      "menu.bread.3.b": "2,60",
+      "menu.pastry.1.a": "Croissant au beurre",
+      "menu.pastry.1.b": "2,40",
+      "menu.pastry.2.a": "Roulé à la cannelle",
+      "menu.pastry.2.b": "3,20",
+      "menu.pastry.3.a": "Tartelette aux fruits",
+      "menu.pastry.3.b": "4,50",
+      "menu.drinks.1.a": "Expresso",
+      "menu.drinks.1.b": "2,20",
+      "menu.drinks.2.a": "Flat white",
+      "menu.drinks.2.b": "3,40",
+      "menu.drinks.3.a": "Théière",
+      "menu.drinks.3.b": "2,80",
+      "footer.line.b": "12 rue du Marché, Votre Ville",
+      "gone.title": "Quand il n’y en a plus, il n’y en a plus",
+      "scoring.alt": "Des mains grignent une boule de pâte avec une lame",
+      "croissants.alt": "Une plaque de croissants au beurre sortie du four",
+      "cake.alt": "Un gâteau à la crème et aux fruits rouges sur un présentoir blanc",
+      "shop.alt": "La petite boutique : des étagères en chêne garnies de pain et deux tables près de la fenêtre",
+      "loaf.alt": "Un pain au levain coupé en deux sur un linge de lin",
+      "buns.alt": "Des roulés à la cannelle sur du papier cuisson, vus de dessus",
+      "flatwhite.alt": "Un flat white et un croissant sur une petite table près de la fenêtre",
+      "tart.alt": "Une tarte aux fruits sur une assiette",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle."
+    },
+    "cs": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "Úvod",
+      "home.description": "Pekárna a kavárna v sousedství: chléb z pece od sedmi, káva celý den, dorty na objednávku.",
+      "hero.title": "Chléb z pece od sedmi, káva celý den",
+      "hero.lead": "Malá pekárna s kavárnou na rohu. Každé ráno ručně pečeme kváskový chléb, pečivo a dorty a konvice je vždycky na plotně.",
+      "hero.menu": "Co pečeme",
+      "hero.order": "Objednat dort",
+      "hero.alt": "Kváskové bochníky, croissanty a skořicoví šneci na dubovém pultu vedle modré smaltované konvice",
+      "baked.title": "Pečeno tady, každé ráno",
+      "baked.bread.title": "Chléb",
+      "baked.bread.text": "Kváskový, žitný a bagety, z pece od sedmi hodin.",
+      "baked.pastry.title": "Sladké pečivo",
+      "baked.pastry.text": "Croissanty, skořicové šneky a ovocné košíčky, skládané a tvarované ručně.",
+      "baked.cake.title": "Dorty",
+      "baked.cake.text": "Kousek na posezení, nebo celý dort na objednávku pro dny, na kterých záleží.",
+      "visit.title": "Přijďte k nám",
+      "visit.hours.title": "Otevírací doba",
+      "visit.where.text": "Tržní 12, Vaše město. Dva stolky u okna a čtyři na zahradě.",
+      "menu.title": "Co pečeme",
+      "menu.description": "Naše chleby, pečivo, káva a čaj s cenami na tento týden.",
+      "menu.heading": "Co pečeme",
+      "menu.lead": "Všechno pečeme ráno tady, a když dojde, tak dojde. Ceny na tento týden:",
+      "menu.bread.title": "Chléb",
+      "menu.pastry.title": "Sladké pečivo",
+      "menu.drinks.title": "Káva a čaj",
+      "menu.note": "Zeptejte se nás na alergeny: rádi vám řekneme, co je ve všem, co pečeme.",
+      "order.title": "Dorty na objednávku",
+      "order.description": "Narozeninové a slavnostní dorty na objednávku, tři dny předem.",
+      "order.heading": "Dorty na objednávku",
+      "order.lead": "Narozeniny, svatby, nebo úterý, které si žádá dort. Napište nám den, počet lidí a co máte rádi, a my vám odpovíme s cenou.",
+      "faq.title": "Dobré vědět",
+      "faq.notice.q": "Jak dlouho předem je třeba objednat?",
+      "faq.notice.a": "U většiny dortů tři dny, u svatebního dortu dva týdny.",
+      "faq.allergy.q": "Upečete i bez lepku nebo ořechů?",
+      "faq.allergy.a": "Často ano. Napište nám to do zprávy a my vám upřímně řekneme, co dokážeme upéct bezpečně.",
+      "faq.pickup.q": "Rozvážíte?",
+      "faq.pickup.a": "Dorty si vyzvednete v pekárně, zabalené na cestu domů.",
+      "contact.name": "Vaše jméno",
+      "contact.email": "Vaše e-mailová adresa",
+      "contact.message": "Vaše zpráva",
+      "contact.send": "Odeslat",
+      "contact.done": "Děkujeme. Vaše zpráva dorazila a brzy vám odpovíme.",
+      "missing.title": "Nenalezeno",
+      "missing.description": "Tato stránka tu není.",
+      "missing.heading": "Tato stránka tu není",
+      "missing.text": "Možná se přestěhovala, nebo je v adrese překlep. Na úvodní stránce je chléb ještě teplý.",
+      "missing.home": "Zpět na úvod",
+      "visit.hours.1.day": "Úterý až pátek",
+      "visit.hours.1.time": "7:00–18:00",
+      "visit.hours.2.day": "Sobota",
+      "visit.hours.2.time": "7:00–18:00",
+      "visit.hours.3.day": "Neděle",
+      "visit.hours.3.time": "8:00–14:00",
+      "visit.hours.4.day": "Pondělí",
+      "visit.hours.4.time": "Zavřeno",
+      "menu.bread.1.a": "Kváskový bochník",
+      "menu.bread.1.b": "5,50",
+      "menu.bread.2.a": "Žitný se semínky",
+      "menu.bread.2.b": "4,80",
+      "menu.bread.3.a": "Bageta",
+      "menu.bread.3.b": "2,60",
+      "menu.pastry.1.a": "Máslový croissant",
+      "menu.pastry.1.b": "2,40",
+      "menu.pastry.2.a": "Skořicový šnek",
+      "menu.pastry.2.b": "3,20",
+      "menu.pastry.3.a": "Ovocný košíček",
+      "menu.pastry.3.b": "4,50",
+      "menu.drinks.1.a": "Espresso",
+      "menu.drinks.1.b": "2,20",
+      "menu.drinks.2.a": "Flat white",
+      "menu.drinks.2.b": "3,40",
+      "menu.drinks.3.a": "Konvička čaje",
+      "menu.drinks.3.b": "2,80",
+      "footer.line.b": "Tržní 12, Vaše město",
+      "gone.title": "Co je pryč, je pryč",
+      "scoring.alt": "Ruce nařezávají bochník těsta čepelí",
+      "croissants.alt": "Plech máslových croissantů z pece",
+      "cake.alt": "Krémový dort s ovocem na bílém stojanu",
+      "shop.alt": "Malý obchod: dubové police s chlebem a dva stolky u okna",
+      "loaf.alt": "Kváskový bochník rozkrojený napůl na lněné utěrce",
+      "buns.alt": "Skořicoví šneci na pečicím papíru, shora",
+      "flatwhite.alt": "Flat white a croissant na malém stolku u okna",
+      "tart.alt": "Ovocný koláček na talíři",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu."
+    },
+    "da": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "Forside",
+      "home.description": "Et bageri og en café i kvarteret: brød fra ovnen klokken syv, kaffe hele dagen og kager på bestilling.",
+      "hero.title": "Brød fra ovnen klokken syv, kaffe hele dagen",
+      "hero.lead": "Et lille bageri med café på hjørnet. Hver morgen bager vi surdejsbrød, wienerbrød og kager i hånden, og kedlen er altid varm.",
+      "hero.menu": "Se hvad vi bager",
+      "hero.order": "Bestil en kage",
+      "hero.alt": "Surdejsbrød, croissanter og kanelsnegle på en egetræsdisk ved siden af en blå emaljekedel",
+      "baked.title": "Bagt her, hver morgen",
+      "baked.bread.title": "Brød",
+      "baked.bread.text": "Surdej, rug og baguetter, ud af ovnen fra klokken syv.",
+      "baked.pastry.title": "Wienerbrød",
+      "baked.pastry.text": "Croissanter, kanelsnegle og frugttærter, foldet og formet i hånden.",
+      "baked.cake.title": "Kager",
+      "baked.cake.text": "Et stykke at blive siddende med, eller en hel kage på bestilling til de dage, der betyder noget.",
+      "visit.title": "Kom forbi",
+      "visit.hours.title": "Åbningstider",
+      "visit.where.text": "Torvegade 12, Din By. To borde ved vinduet og fire i haven.",
+      "menu.title": "Det bager vi",
+      "menu.description": "Vores brød, wienerbrød, kaffe og te med ugens priser.",
+      "menu.heading": "Det bager vi",
+      "menu.lead": "Alt bliver bagt her om morgenen, og når det er væk, er det væk. Ugens priser:",
+      "menu.bread.title": "Brød",
+      "menu.pastry.title": "Wienerbrød",
+      "menu.drinks.title": "Kaffe og te",
+      "menu.note": "Spørg os om allergener: vi fortæller gerne, hvad der er i alt, hvad vi bager.",
+      "order.title": "Kager på bestilling",
+      "order.description": "Fødselsdags- og festkager på bestilling med tre dages varsel.",
+      "order.heading": "Kager på bestilling",
+      "order.lead": "Fødselsdage, bryllupper eller en tirsdag, der trænger til kage. Fortæl os dagen, hvor mange I bliver, og hvad I kan lide, så skriver vi tilbage med en pris.",
+      "faq.title": "Godt at vide",
+      "faq.notice.q": "Hvor lang tid i forvejen skal jeg bestille?",
+      "faq.notice.a": "Tre dage for de fleste kager og to uger for en bryllupskage.",
+      "faq.allergy.q": "Kan I bage uden gluten eller nødder?",
+      "faq.allergy.a": "Ofte, ja. Skriv det i din besked, så siger vi ærligt, hvad vi kan bage sikkert.",
+      "faq.pickup.q": "Leverer I?",
+      "faq.pickup.a": "Kager hentes i bageriet, pakket til turen hjem.",
+      "contact.name": "Dit navn",
+      "contact.email": "Din e-mailadresse",
+      "contact.message": "Din besked",
+      "contact.send": "Send",
+      "contact.done": "Tak. Din besked er kommet frem, og vi svarer snart.",
+      "missing.title": "Ikke fundet",
+      "missing.description": "Siden findes ikke.",
+      "missing.heading": "Siden findes ikke",
+      "missing.text": "Den er måske flyttet, eller der er en tastefejl i adressen. Brødet er stadig varmt på forsiden.",
+      "missing.home": "Tilbage til forsiden",
+      "visit.hours.1.day": "Tirsdag til fredag",
+      "visit.hours.1.time": "7.00–18.00",
+      "visit.hours.2.day": "Lørdag",
+      "visit.hours.2.time": "7.00–18.00",
+      "visit.hours.3.day": "Søndag",
+      "visit.hours.3.time": "8.00–14.00",
+      "visit.hours.4.day": "Mandag",
+      "visit.hours.4.time": "Lukket",
+      "menu.bread.1.a": "Surdejsbrød",
+      "menu.bread.1.b": "5,50",
+      "menu.bread.2.a": "Rugbrød med kerner",
+      "menu.bread.2.b": "4,80",
+      "menu.bread.3.a": "Baguette",
+      "menu.bread.3.b": "2,60",
+      "menu.pastry.1.a": "Smørcroissant",
+      "menu.pastry.1.b": "2,40",
+      "menu.pastry.2.a": "Kanelsnegl",
+      "menu.pastry.2.b": "3,20",
+      "menu.pastry.3.a": "Frugttærte",
+      "menu.pastry.3.b": "4,50",
+      "menu.drinks.1.a": "Espresso",
+      "menu.drinks.1.b": "2,20",
+      "menu.drinks.2.a": "Flat white",
+      "menu.drinks.2.b": "3,40",
+      "menu.drinks.3.a": "Kande te",
+      "menu.drinks.3.b": "2,80",
+      "footer.line.b": "Torvegade 12, Din By",
+      "gone.title": "Når der er udsolgt, er der udsolgt",
+      "scoring.alt": "Hænder snitter et rundt brød med et blad",
+      "croissants.alt": "En plade smørcroissanter fra ovnen",
+      "cake.alt": "En lagkage med fløde og bær på et hvidt fad",
+      "shop.alt": "Den lille butik: egetræshylder med brød og to borde ved vinduet",
+      "loaf.alt": "Et surdejsbrød skåret over på et linnedklæde",
+      "buns.alt": "Kanelsnegle på bagepapir, set oppefra",
+      "flatwhite.alt": "En flat white og en croissant på et lille bord ved vinduet",
+      "tart.alt": "En frugttærte på en tallerken",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon."
+    },
+    "ar": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "الرئيسية",
+      "home.description": "مخبز ومقهى في الحي: خبز طازج من الفرن من السابعة، وقهوة طوال اليوم، وكعكات حسب الطلب.",
+      "hero.title": "خبز من الفرن من السابعة، وقهوة طوال اليوم",
+      "hero.lead": "مخبز صغير ومقهى على الناصية. نخبز كل صباح بأيدينا خبز العجين المخمّر والمعجنات والكعك، والإبريق دائمًا على النار.",
+      "hero.menu": "ما نخبزه",
+      "hero.order": "اطلب كعكة",
+      "hero.alt": "أرغفة العجين المخمر والكرواسون ولفائف القرفة على منضدة من البلوط بجانب إبريق أزرق مطلي بالمينا",
+      "baked.title": "نخبزه هنا كل صباح",
+      "baked.bread.title": "الخبز",
+      "baked.bread.text": "خبز العجين المخمّر وخبز الجاودار والباغيت، يخرج من الفرن من السابعة.",
+      "baked.pastry.title": "المعجنات",
+      "baked.pastry.text": "كرواسون ولفائف القرفة وتارت الفاكهة، نطويها ونشكّلها بأيدينا.",
+      "baked.cake.title": "الكعك",
+      "baked.cake.text": "قطعة تجلس معها، أو كعكة كاملة حسب الطلب للأيام المهمة.",
+      "visit.title": "زورونا",
+      "visit.hours.title": "مواعيد العمل",
+      "visit.where.text": "12 شارع السوق، مدينتك. طاولتان بجانب النافذة وأربع في الحديقة.",
+      "menu.title": "ما نخبزه",
+      "menu.description": "خبزنا ومعجناتنا وقهوتنا وشاينا، مع أسعار هذا الأسبوع.",
+      "menu.heading": "ما نخبزه",
+      "menu.lead": "كل شيء يُخبز هنا في الصباح، وما ينفد ينفد. أسعار هذا الأسبوع:",
+      "menu.bread.title": "الخبز",
+      "menu.pastry.title": "المعجنات",
+      "menu.drinks.title": "القهوة والشاي",
+      "menu.note": "اسألونا عن مسببات الحساسية: يسعدنا أن نخبركم بما يحتويه كل ما نخبزه.",
+      "order.title": "كعكات حسب الطلب",
+      "order.description": "كعكات أعياد الميلاد والمناسبات حسب الطلب، قبل ثلاثة أيام.",
+      "order.heading": "كعكات حسب الطلب",
+      "order.lead": "أعياد ميلاد أو أعراس أو يوم ثلاثاء يحتاج إلى كعكة. أخبرونا باليوم وعدد الأشخاص وما تحبونه، وسنرد عليكم بالسعر.",
+      "faq.title": "من المفيد أن تعرفوا",
+      "faq.notice.q": "كم من الوقت تحتاجون مسبقًا؟",
+      "faq.notice.a": "ثلاثة أيام لمعظم الكعكات، وأسبوعان لكعكة العرس.",
+      "faq.allergy.q": "هل تخبزون من دون غلوتين أو مكسرات؟",
+      "faq.allergy.a": "في أغلب الأحيان، نعم. اذكروا ذلك في رسالتكم، وسنقول لكم بصدق ما يمكننا خبزه بأمان.",
+      "faq.pickup.q": "هل توصلون الطلبات؟",
+      "faq.pickup.a": "تُستلم الكعكات من المخبز، مغلفة لطريق العودة.",
+      "contact.name": "اسمك",
+      "contact.email": "عنوان بريدك الإلكتروني",
+      "contact.message": "رسالتك",
+      "contact.send": "إرسال",
+      "contact.done": "شكرًا. وصلتنا رسالتك، وسنرد عليك قريبًا.",
+      "missing.title": "غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "هذه الصفحة غير موجودة",
+      "missing.text": "ربما انتقلت، أو في العنوان خطأ. الخبز ما زال دافئًا في الصفحة الرئيسية.",
+      "missing.home": "العودة إلى الصفحة الرئيسية",
+      "visit.hours.1.day": "من الثلاثاء إلى الجمعة",
+      "visit.hours.1.time": "7:00–18:00",
+      "visit.hours.2.day": "السبت",
+      "visit.hours.2.time": "7:00–18:00",
+      "visit.hours.3.day": "الأحد",
+      "visit.hours.3.time": "8:00–14:00",
+      "visit.hours.4.day": "الاثنين",
+      "visit.hours.4.time": "مغلق",
+      "menu.bread.1.a": "رغيف عجين مخمّر",
+      "menu.bread.1.b": "5.50",
+      "menu.bread.2.a": "خبز جاودار بالبذور",
+      "menu.bread.2.b": "4.80",
+      "menu.bread.3.a": "باغيت",
+      "menu.bread.3.b": "2.60",
+      "menu.pastry.1.a": "كرواسون بالزبدة",
+      "menu.pastry.1.b": "2.40",
+      "menu.pastry.2.a": "لفافة القرفة",
+      "menu.pastry.2.b": "3.20",
+      "menu.pastry.3.a": "تارت الفاكهة",
+      "menu.pastry.3.b": "4.50",
+      "menu.drinks.1.a": "إسبريسو",
+      "menu.drinks.1.b": "2.20",
+      "menu.drinks.2.a": "فلات وايت",
+      "menu.drinks.2.b": "3.40",
+      "menu.drinks.3.a": "إبريق شاي",
+      "menu.drinks.3.b": "2.80",
+      "footer.line.b": "12 شارع السوق، مدينتك",
+      "gone.title": "ما ينفد ينتهي",
+      "scoring.alt": "يدا خباز تشقان كرة عجين بشفرة",
+      "croissants.alt": "صينية كرواسون بالزبدة من الفرن",
+      "cake.alt": "كعكة بالكريمة والتوت على حامل أبيض",
+      "shop.alt": "المحل الصغير: رفوف بلوط مليئة بالخبز وطاولتان عند النافذة",
+      "loaf.alt": "رغيف عجين مخمر مقطوع نصفين على قماش كتان",
+      "buns.alt": "لفائف القرفة على ورق الخبز من الأعلى",
+      "flatwhite.alt": "فلات وايت وكرواسون على طاولة صغيرة عند النافذة",
+      "tart.alt": "تارت فواكه على طبق",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب."
+    },
+    "zh-CN": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "首页",
+      "home.description": "街坊的面包店和咖啡馆：七点面包出炉，咖啡全天供应，蛋糕可预订。",
+      "hero.title": "七点面包出炉，咖啡全天供应",
+      "hero.lead": "街角的一家小面包店兼咖啡馆。每天早上我们亲手烤制酸面包、酥皮点心和蛋糕，水壶总是热着。",
+      "hero.menu": "看看我们烤什么",
+      "hero.order": "预订蛋糕",
+      "hero.alt": "橡木柜台上的酸面包、可颂和肉桂卷，旁边是蓝色搪瓷水壶",
+      "baked.title": "每天早上，在这里烤制",
+      "baked.bread.title": "面包",
+      "baked.bread.text": "酸面包、黑麦面包和法棍，七点起陆续出炉。",
+      "baked.pastry.title": "酥皮点心",
+      "baked.pastry.text": "可颂、肉桂卷和水果挞，全部手工折叠、成形。",
+      "baked.cake.title": "蛋糕",
+      "baked.cake.text": "可以坐下来慢慢吃一块，也可以为重要的日子预订一整个。",
+      "visit.title": "欢迎光临",
+      "visit.hours.title": "营业时间",
+      "visit.where.text": "你的城市，市场街12号。窗边两张桌子，花园里四张。",
+      "menu.title": "我们烤什么",
+      "menu.description": "我们的面包、点心、咖啡和茶，以及本周价格。",
+      "menu.heading": "我们烤什么",
+      "menu.lead": "所有东西都是早上在这里烤的，卖完就没有了。本周价格：",
+      "menu.bread.title": "面包",
+      "menu.pastry.title": "酥皮点心",
+      "menu.drinks.title": "咖啡和茶",
+      "menu.note": "关于过敏原请问我们：我们很乐意告诉你每样东西里有什么。",
+      "order.title": "蛋糕预订",
+      "order.description": "生日和庆祝蛋糕，请提前三天预订。",
+      "order.heading": "蛋糕预订",
+      "order.lead": "生日、婚礼，或者一个需要蛋糕的星期二。告诉我们日期、人数和你喜欢的口味，我们会回信告诉你价格。",
+      "faq.title": "须知",
+      "faq.notice.q": "需要提前多久预订？",
+      "faq.notice.a": "大多数蛋糕提前三天，婚礼蛋糕提前两周。",
+      "faq.allergy.q": "可以做无麸质或无坚果的吗？",
+      "faq.allergy.a": "通常可以。请在留言中写明，我们会如实告诉你哪些能安全地做。",
+      "faq.pickup.q": "可以送货吗？",
+      "faq.pickup.a": "蛋糕请到店自取，我们会装盒方便你带回家。",
+      "contact.name": "你的名字",
+      "contact.email": "你的电子邮件地址",
+      "contact.message": "你的留言",
+      "contact.send": "发送",
+      "contact.done": "谢谢。我们已收到你的留言，很快会回复。",
+      "missing.title": "未找到",
+      "missing.description": "这个页面不存在。",
+      "missing.heading": "这个页面不存在",
+      "missing.text": "它可能已经搬走了，或者地址有误。首页的面包还是热的。",
+      "missing.home": "返回首页",
+      "visit.hours.1.day": "周二至周五",
+      "visit.hours.1.time": "7:00–18:00",
+      "visit.hours.2.day": "周六",
+      "visit.hours.2.time": "7:00–18:00",
+      "visit.hours.3.day": "周日",
+      "visit.hours.3.time": "8:00–14:00",
+      "visit.hours.4.day": "周一",
+      "visit.hours.4.time": "休息",
+      "menu.bread.1.a": "酸面包",
+      "menu.bread.1.b": "5.50",
+      "menu.bread.2.a": "籽粒黑麦面包",
+      "menu.bread.2.b": "4.80",
+      "menu.bread.3.a": "法棍",
+      "menu.bread.3.b": "2.60",
+      "menu.pastry.1.a": "黄油可颂",
+      "menu.pastry.1.b": "2.40",
+      "menu.pastry.2.a": "肉桂卷",
+      "menu.pastry.2.b": "3.20",
+      "menu.pastry.3.a": "水果挞",
+      "menu.pastry.3.b": "4.50",
+      "menu.drinks.1.a": "意式浓缩",
+      "menu.drinks.1.b": "2.20",
+      "menu.drinks.2.a": "馥芮白",
+      "menu.drinks.2.b": "3.40",
+      "menu.drinks.3.a": "一壶茶",
+      "menu.drinks.3.b": "2.80",
+      "footer.line.b": "你的城市，市场街12号",
+      "gone.title": "售完即止",
+      "scoring.alt": "面包师用刀片在圆面团上割口",
+      "croissants.alt": "一盘刚出炉的黄油可颂",
+      "cake.alt": "白色蛋糕架上的奶油莓果蛋糕",
+      "shop.alt": "小店：摆满面包的橡木架和窗边的两张桌子",
+      "loaf.alt": "亚麻布上切成两半的酸面包",
+      "buns.alt": "烘焙纸上的肉桂卷，俯视",
+      "flatwhite.alt": "窗边小桌上的馥芮白和可颂",
+      "tart.alt": "盘中的水果挞",
+      "footer.credits": "照片由 ChatGPT 为此模板制作。"
+    },
+    "zh-TW": {
+      "site.name": "Crumb & Kettle",
+      "home.title": "首頁",
+      "home.description": "街坊的麵包店兼咖啡館：七點麵包出爐，咖啡全天供應，蛋糕可預訂。",
+      "hero.title": "七點麵包出爐，咖啡全天供應",
+      "hero.lead": "街角的一家小麵包店兼咖啡館。每天早上我們親手烤製酸種麵包、酥皮點心和蛋糕，水壺總是熱著。",
+      "hero.menu": "看看我們烤什麼",
+      "hero.order": "預訂蛋糕",
+      "hero.alt": "橡木櫃檯上的酸種麵包、可頌和肉桂捲，旁邊是藍色琺瑯水壺",
+      "baked.title": "每天早上，在這裡烤製",
+      "baked.bread.title": "麵包",
+      "baked.bread.text": "酸種麵包、裸麥麵包和法棍，七點起陸續出爐。",
+      "baked.pastry.title": "酥皮點心",
+      "baked.pastry.text": "可頌、肉桂捲和水果塔，全部手工摺疊、成形。",
+      "baked.cake.title": "蛋糕",
+      "baked.cake.text": "可以坐下來慢慢吃一塊，也可以為重要的日子預訂一整個。",
+      "visit.title": "歡迎光臨",
+      "visit.hours.title": "營業時間",
+      "visit.where.text": "你的城市，市場街12號。窗邊兩張桌子，花園裡四張。",
+      "menu.title": "我們烤什麼",
+      "menu.description": "我們的麵包、點心、咖啡和茶，以及本週價格。",
+      "menu.heading": "我們烤什麼",
+      "menu.lead": "所有東西都是早上在這裡烤的，賣完就沒有了。本週價格：",
+      "menu.bread.title": "麵包",
+      "menu.pastry.title": "酥皮點心",
+      "menu.drinks.title": "咖啡和茶",
+      "menu.note": "關於過敏原請問我們：我們很樂意告訴你每樣東西裡有什麼。",
+      "order.title": "蛋糕預訂",
+      "order.description": "生日和慶祝蛋糕，請提前三天預訂。",
+      "order.heading": "蛋糕預訂",
+      "order.lead": "生日、婚禮，或者一個需要蛋糕的星期二。告訴我們日期、人數和你喜歡的口味，我們會回信告訴你價格。",
+      "faq.title": "須知",
+      "faq.notice.q": "需要提前多久預訂？",
+      "faq.notice.a": "大多數蛋糕提前三天，婚禮蛋糕提前兩週。",
+      "faq.allergy.q": "可以做無麩質或無堅果的嗎？",
+      "faq.allergy.a": "通常可以。請在留言中寫明，我們會如實告訴你哪些能安全地做。",
+      "faq.pickup.q": "可以外送嗎？",
+      "faq.pickup.a": "蛋糕請到店自取，我們會裝盒方便你帶回家。",
+      "contact.name": "你的名字",
+      "contact.email": "你的電子郵件地址",
+      "contact.message": "你的留言",
+      "contact.send": "送出",
+      "contact.done": "謝謝。我們已收到你的留言，很快會回覆。",
+      "missing.title": "找不到頁面",
+      "missing.description": "這個頁面不存在。",
+      "missing.heading": "這個頁面不存在",
+      "missing.text": "它可能已經搬走了，或者網址有誤。首頁的麵包還是熱的。",
+      "missing.home": "回到首頁",
+      "visit.hours.1.day": "週二至週五",
+      "visit.hours.1.time": "7:00–18:00",
+      "visit.hours.2.day": "週六",
+      "visit.hours.2.time": "7:00–18:00",
+      "visit.hours.3.day": "週日",
+      "visit.hours.3.time": "8:00–14:00",
+      "visit.hours.4.day": "週一",
+      "visit.hours.4.time": "公休",
+      "menu.bread.1.a": "酸種麵包",
+      "menu.bread.1.b": "5.50",
+      "menu.bread.2.a": "穀粒裸麥麵包",
+      "menu.bread.2.b": "4.80",
+      "menu.bread.3.a": "法棍",
+      "menu.bread.3.b": "2.60",
+      "menu.pastry.1.a": "奶油可頌",
+      "menu.pastry.1.b": "2.40",
+      "menu.pastry.2.a": "肉桂捲",
+      "menu.pastry.2.b": "3.20",
+      "menu.pastry.3.a": "水果塔",
+      "menu.pastry.3.b": "4.50",
+      "menu.drinks.1.a": "義式濃縮",
+      "menu.drinks.1.b": "2.20",
+      "menu.drinks.2.a": "馥列白",
+      "menu.drinks.2.b": "3.40",
+      "menu.drinks.3.a": "一壺茶",
+      "menu.drinks.3.b": "2.80",
+      "footer.line.b": "你的城市，市場街12號",
+      "gone.title": "售完即止",
+      "scoring.alt": "麵包師用刀片在圓麵團上割紋",
+      "croissants.alt": "一盤剛出爐的奶油可頌",
+      "cake.alt": "白色蛋糕架上的鮮奶油莓果蛋糕",
+      "shop.alt": "小店：擺滿麵包的橡木架和窗邊的兩張桌子",
+      "loaf.alt": "亞麻布上切成兩半的酸種麵包",
+      "buns.alt": "烘焙紙上的肉桂捲，俯視",
+      "flatwhite.alt": "窗邊小桌上的馥芮白和可頌",
+      "tart.alt": "盤中的水果塔",
+      "footer.credits": "照片由 ChatGPT 為此範本製作。"
+    }
+  }
+}

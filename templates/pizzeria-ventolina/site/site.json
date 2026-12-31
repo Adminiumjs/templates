@@ -1,0 +1,1899 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#f3f1ed",
+        "surface-2": "#e7e3dc",
+        "fg": "#191411",
+        "fg-muted": "#5b514a",
+        "border": "#d8d1c7",
+        "accent": "#c4261a",
+        "accent-fg": "#ffffff",
+        "accent-2": "#1c4636",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#14100e",
+        "surface": "#1e1916",
+        "surface-2": "#2a2420",
+        "fg": "#f7f2ec",
+        "fg-muted": "#c4b9af",
+        "border": "#443b35",
+        "accent": "#d8392b",
+        "accent-fg": "#ffffff",
+        "accent-2": "#1c4636",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Sofia Sans Extra Condensed",
+          "weights": [
+            700
+          ]
+        },
+        {
+          "family": "Figtree",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Sofia Sans Extra Condensed",
+      "body": "Figtree"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo",
+          "dark": "logo-dark"
+        },
+        "style": {
+          "textSize": "xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "menu",
+          "book"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-name",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo-white"
+        },
+        "style": {
+          "textSize": "6xl"
+        }
+      },
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "l",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "xs"
+            },
+            "children": [
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          },
+          {
+            "id": "footer-nav",
+            "kind": "nav",
+            "pages": [
+              "home",
+              "menu",
+              "book"
+            ]
+          }
+        ],
+        "phone": {
+          "columns": 1
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "height": "screen",
+            "content": "wide",
+            "shade": "start",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "focus": "end"
+              },
+              "phone": {
+                "layer": "flow",
+                "ratio": "square"
+              }
+            },
+            {
+              "id": "hero-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "justify": "end",
+                "height": "screen",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "welcome.title",
+                  "style": {
+                    "textSize": "7xl",
+                    "weight": "bold",
+                    "width": "medium",
+                    "self": "start"
+                  }
+                },
+                {
+                  "id": "hero-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "welcome.lead",
+                  "style": {
+                    "textSize": "l",
+                    "width": "narrow",
+                    "self": "start"
+                  }
+                },
+                {
+                  "id": "hero-buttons",
+                  "kind": "stack",
+                  "style": {
+                    "direction": "row",
+                    "gap": "m",
+                    "wrap": true
+                  },
+                  "children": [
+                    {
+                      "id": "hero-book",
+                      "kind": "button",
+                      "label": "welcome.book",
+                      "link": {
+                        "kind": "page",
+                        "page": "book"
+                      }
+                    },
+                    {
+                      "id": "hero-menu",
+                      "kind": "button",
+                      "label": "welcome.menu",
+                      "link": {
+                        "kind": "page",
+                        "page": "menu"
+                      },
+                      "look": "secondary"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "height": "auto",
+                "padding": "l"
+              }
+            }
+          ],
+          "phone": {
+            "shade": "none",
+            "height": "auto",
+            "padding": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          }
+        },
+        {
+          "id": "dough",
+          "kind": "section",
+          "name": "The dough",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "dough-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "dough-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hands",
+                    "alt": "dough.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "dough-words",
+                  "kind": "stack",
+                  "style": {
+                    "background": "accent",
+                    "color": "accent-fg",
+                    "padding": "2xl",
+                    "justify": "between",
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "dough-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "dough.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "dough-text",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "width": "narrow",
+                        "self": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "dough-p",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "about.dough.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "dough-oven",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "about.oven.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "food",
+          "kind": "section",
+          "name": "On the table",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "gap": "l"
+          },
+          "children": [
+            {
+              "id": "food-top",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "food-pizza",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "table",
+                    "alt": "table.alt"
+                  },
+                  "style": {
+                    "ratio": "photo"
+                  },
+                  "motion": {
+                    "hover": "tint"
+                  }
+                },
+                {
+                  "id": "food-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "food-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "food.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "food-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "food.text",
+                      "style": {
+                        "color": "fg-muted",
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "food-menu",
+                      "kind": "button",
+                      "label": "welcome.menu",
+                      "link": {
+                        "kind": "page",
+                        "page": "menu"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            },
+            {
+              "id": "food-row",
+              "kind": "grid",
+              "style": {
+                "columns": 4,
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "food-1",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "dough",
+                    "alt": "tray.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "food-2",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "tomatoes",
+                    "alt": "tomatoes.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "food-3",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bianca",
+                    "alt": "bianca.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "food-4",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "tiramisu",
+                    "alt": "tiramisu.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 2,
+                "gap": "s"
+              }
+            }
+          ]
+        },
+        {
+          "id": "room",
+          "kind": "section",
+          "name": "The room",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "room-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "room",
+                "alt": "room.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Visit us",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "visit-where",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "visit.address.text",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "visit-book",
+                      "kind": "button",
+                      "label": "welcome.book",
+                      "link": {
+                        "kind": "page",
+                        "page": "book"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "visit-hours",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-hours-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "visit.hours.title"
+                    },
+                    {
+                      "id": "visit-list",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "s",
+                        "textSize": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-list-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-1-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.tue_thu.day"
+                            },
+                            {
+                              "id": "visit-list-1-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.tue_thu.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-2-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.fri_sat.day"
+                            },
+                            {
+                              "id": "visit-list-2-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.fri_sat.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-3-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.sun.day"
+                            },
+                            {
+                              "id": "visit-list-3-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.sun.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r3",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-4",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-4-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.mon.day"
+                            },
+                            {
+                              "id": "visit-list-4-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.mon.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "address": "menu",
+      "title": "page.menu.title",
+      "description": "page.menu.description",
+      "sections": [
+        {
+          "id": "menu-top",
+          "kind": "section",
+          "name": "The menu",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "menu-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "menu-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "menu-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "menu.heading",
+                      "style": {
+                        "textSize": "7xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "menu-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "menu.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "menu-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "bianca",
+                        "alt": "bianca.alt"
+                      },
+                      "style": {
+                        "ratio": "square"
+                      },
+                      "phone": {
+                        "ratio": "photo"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "menu-prices",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "dishes",
+                    "name": "name",
+                    "price": "price",
+                    "group": "section",
+                    "description": "description",
+                    "currency": "EUR",
+                    "note": "menu.list.note"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu-end",
+          "kind": "section",
+          "name": "Book",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "shade": "medium",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "menu-end-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "table",
+                "alt": "table.alt"
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "menu-end-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "height": "half",
+                "justify": "center",
+                "align": "center",
+                "textAlign": "center"
+              },
+              "children": [
+                {
+                  "id": "menu-end-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "visit.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "menu-end-book",
+                  "kind": "button",
+                  "label": "welcome.book",
+                  "link": {
+                    "kind": "page",
+                    "page": "book"
+                  },
+                  "style": {
+                    "self": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "address": "book",
+      "title": "page.book.title",
+      "description": "page.book.description",
+      "sections": [
+        {
+          "id": "book",
+          "kind": "section",
+          "name": "Book a table",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "book-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "book-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "2xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "book-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "book.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "book-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "book.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "book-request",
+                      "kind": "part",
+                      "part": "booking-request",
+                      "settings": {
+                        "entry": "bookings",
+                        "date": "date",
+                        "time": "time",
+                        "name": "name",
+                        "contact": "contact",
+                        "people": "people",
+                        "note": "note",
+                        "submit": "book.form.submit",
+                        "done": "book.form.done"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "book-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "room",
+                    "alt": "room.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "contact",
+          "kind": "section",
+          "name": "Questions",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "contact-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "contact-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "contact-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "contact.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "contact-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "contact.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "contact-form",
+                  "kind": "form",
+                  "entry": "messages",
+                  "fields": [
+                    {
+                      "column": "name",
+                      "label": "contact.name",
+                      "kind": "text",
+                      "required": true
+                    },
+                    {
+                      "column": "email",
+                      "label": "contact.email",
+                      "kind": "email",
+                      "required": true
+                    },
+                    {
+                      "column": "message",
+                      "label": "contact.message",
+                      "kind": "long",
+                      "required": true
+                    }
+                  ],
+                  "submit": "contact.send",
+                  "done": "contact.done"
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "Home",
+      "home.description": "Pizzeria Ventolina is a small neighbourhood pizzeria with a wood-fired oven, dough that rests for 48 hours and vegetables from farms nearby.",
+      "contact.title": "Questions, or a group of more than eight?",
+      "contact.lead": "Leave your name, your e-mail address and a short message.",
+      "contact.name": "Your name",
+      "contact.email": "Your e-mail address",
+      "contact.message": "Your message",
+      "contact.send": "Send",
+      "contact.done": "Thank you. Your message is with us.",
+      "menu.heading": "The menu",
+      "menu.lead": "Antipasti, pizze rosse, pizze bianche, dolci and drinks. Our pizzas are made from dough that rests for 48 hours and baked in the wood-fired oven.",
+      "page.menu.title": "Menu",
+      "page.menu.description": "The menu of Pizzeria Ventolina: antipasti, pizze rosse, pizze bianche, dolci and drinks, with prices in euros.",
+      "book.heading": "Book a table",
+      "book.lead": "Tell us the day, the time and how many you are, and leave your e-mail address. We confirm every booking by e-mail within a day.",
+      "book.form.submit": "Send request",
+      "book.form.done": "Thank you. We have your request and will confirm it by e-mail within a day.",
+      "page.book.title": "Book a table",
+      "page.book.description": "Ask for a table at Pizzeria Ventolina. We confirm every booking by e-mail within a day.",
+      "welcome.title": "Pizza from the wood fire",
+      "welcome.lead": "Pizzeria Ventolina is a small neighbourhood pizzeria: dough that rests for 48 hours, vegetables from farms nearby, and a wood-fired oven.",
+      "welcome.menu": "See the menu",
+      "welcome.book": "Book a table",
+      "menu.list.note": "Prices are in euros.",
+      "about.oven.text": "Every pizza is baked over a wood fire.",
+      "about.dough.text": "We give our dough two full days before it goes anywhere near the oven.",
+      "visit.title": "Come and eat",
+      "visit.hours.title": "Opening hours",
+      "visit.address.text": "8 Oven Lane, Your Town",
+      "footer.line": "8 Oven Lane, Your Town",
+      "booking.name": "Your name",
+      "booking.contact": "Your e-mail address",
+      "booking.date": "Day",
+      "booking.time": "Time",
+      "booking.people": "How many people",
+      "booking.note": "Anything we should know? A high chair, an allergy…",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "This page does not exist",
+      "missing.text": "It may have moved, or the address has a typo. The oven is still hot on the home page.",
+      "missing.home": "Back to the home page",
+      "visit.hours.tue_thu.day": "Tuesday to Thursday",
+      "visit.hours.tue_thu.time": "17:00–22:00",
+      "visit.hours.fri_sat.day": "Friday and Saturday",
+      "visit.hours.fri_sat.time": "12:00–23:00",
+      "visit.hours.sun.day": "Sunday",
+      "visit.hours.sun.time": "12:00–21:00",
+      "visit.hours.mon.day": "Monday",
+      "visit.hours.mon.time": "Closed",
+      "dough.title": "48 hours for the dough",
+      "food.title": "Few things, done properly",
+      "food.text": "A short menu of red and white pizzas, with vegetables from farms nearby and tiramisu made in the morning.",
+      "footer.credits": "Photographs made with ChatGPT for this template.",
+      "hero.alt": "A pizza margherita on a metal peel at the mouth of a brick oven, flames behind it",
+      "dough.alt": "A cook’s floury hands stretching a round of dough on a green tiled counter",
+      "table.alt": "A pizza margherita from above, one slice pulled away, beside a glass of water",
+      "tray.alt": "Balls of pizza dough resting in a floured wooden tray",
+      "tomatoes.alt": "Ripe tomatoes and basil in a wooden crate",
+      "bianca.alt": "A white pizza with courgette and ricotta on a white plate",
+      "tiramisu.alt": "A glass dish of tiramisu with a spoon on a wooden table",
+      "room.alt": "The small dining room in the evening, the oven glowing at the back",
+      "rows.antipasti": "Antipasti",
+      "rows.pizze-rosse": "Pizze rosse",
+      "rows.pizze-bianche": "Pizze bianche",
+      "rows.dolci": "Dolci",
+      "rows.drinks": "Drinks",
+      "rows.bruschetta-al-pomodoro": "Bruschetta al pomodoro",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "Toasted bread with tomatoes, garlic and basil",
+      "rows.burrata": "Burrata",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "Burrata with roasted cherry tomatoes and olive oil",
+      "rows.margherita": "Margherita",
+      "rows.tomato-fior-di-latte-and-basil": "Tomato, fior di latte and basil",
+      "rows.marinara": "Marinara",
+      "rows.tomato-garlic-oregano-and-olive-oil": "Tomato, garlic, oregano and olive oil",
+      "rows.piccante": "Piccante",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "Tomato, fior di latte and roasted hot peppers",
+      "rows.ortolana": "Ortolana",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "Tomato, fior di latte and grilled vegetables from the farm",
+      "rows.quattro-formaggi": "Quattro formaggi",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "Fior di latte, gorgonzola, parmesan and pecorino",
+      "rows.patate-e-rosmarino": "Patate e rosmarino",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "Fior di latte, thin potato slices and rosemary",
+      "rows.tiramis": "Tiramisù",
+      "rows.made-here-every-morning": "Made here every morning",
+      "rows.panna-cotta": "Panna cotta",
+      "rows.with-a-sauce-of-red-berries": "With a sauce of red berries",
+      "rows.lemonade": "Lemonade",
+      "rows.made-here-with-lemons-and-mint": "Made here, with lemons and mint",
+      "rows.sparkling-water": "Sparkling water",
+      "rows.a-litre-bottle-for-the-table": "A litre bottle for the table"
+    },
+    "de": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "Start",
+      "home.description": "Pizzeria Ventolina ist eine kleine Pizzeria im Viertel, mit Holzofen, einem Teig, der 48 Stunden ruht, und Gemüse von Höfen aus der Nähe.",
+      "contact.title": "Fragen, oder seid ihr mehr als acht?",
+      "contact.lead": "Hinterlass deinen Namen, deine E-Mail-Adresse und eine kurze Nachricht.",
+      "contact.name": "Dein Name",
+      "contact.email": "Deine E-Mail-Adresse",
+      "contact.message": "Deine Nachricht",
+      "contact.send": "Senden",
+      "contact.done": "Danke. Deine Nachricht ist bei uns angekommen.",
+      "menu.heading": "Die Karte",
+      "menu.lead": "Antipasti, Pizze rosse, Pizze bianche, Dolci und Getränke. Unser Pizzateig ruht 48 Stunden und wird im Holzofen gebacken.",
+      "page.menu.title": "Speisekarte",
+      "page.menu.description": "Die Speisekarte der Pizzeria Ventolina: Antipasti, Pizze rosse, Pizze bianche, Dolci und Getränke, mit Preisen in Euro.",
+      "book.heading": "Tisch reservieren",
+      "book.lead": "Sag uns Tag, Uhrzeit und wie viele ihr seid, und hinterlass deine E-Mail-Adresse. Wir bestätigen jede Reservierung innerhalb eines Tages per E-Mail.",
+      "book.form.submit": "Anfrage senden",
+      "book.form.done": "Danke. Wir haben deine Anfrage und bestätigen sie innerhalb eines Tages per E-Mail.",
+      "page.book.title": "Tisch reservieren",
+      "page.book.description": "Einen Tisch in der Pizzeria Ventolina anfragen. Wir bestätigen jede Reservierung innerhalb eines Tages per E-Mail.",
+      "welcome.title": "Pizza aus dem Holzofen",
+      "welcome.lead": "Pizzeria Ventolina ist eine kleine Pizzeria im Viertel: ein Teig, der 48 Stunden ruht, Gemüse von Höfen aus der Nähe und ein Holzofen.",
+      "welcome.menu": "Zur Speisekarte",
+      "welcome.book": "Tisch reservieren",
+      "menu.list.note": "Preise in Euro.",
+      "about.oven.text": "Jede Pizza wird über Holzfeuer gebacken.",
+      "about.dough.text": "Unser Teig bekommt zwei volle Tage, bevor er in die Nähe des Ofens kommt.",
+      "visit.title": "Komm essen",
+      "visit.hours.title": "Öffnungszeiten",
+      "visit.address.text": "Ofengasse 8, Deine Stadt",
+      "footer.line": "8 Oven Lane, Ihre Stadt",
+      "booking.name": "Dein Name",
+      "booking.contact": "Deine E-Mail-Adresse",
+      "booking.date": "Tag",
+      "booking.time": "Uhrzeit",
+      "booking.people": "Wie viele Personen",
+      "booking.note": "Sollen wir etwas wissen? Ein Kinderstuhl, eine Allergie…",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Diese Seite gibt es nicht",
+      "missing.text": "Vielleicht ist sie umgezogen, oder in der Adresse steckt ein Tippfehler. Auf der Startseite ist der Ofen noch heiß.",
+      "missing.home": "Zurück zur Startseite",
+      "visit.hours.tue_thu.day": "Dienstag bis Donnerstag",
+      "visit.hours.tue_thu.time": "17:00–22:00",
+      "visit.hours.fri_sat.day": "Freitag und Samstag",
+      "visit.hours.fri_sat.time": "12:00–23:00",
+      "visit.hours.sun.day": "Sonntag",
+      "visit.hours.sun.time": "12:00–21:00",
+      "visit.hours.mon.day": "Montag",
+      "visit.hours.mon.time": "Geschlossen",
+      "dough.title": "48 Stunden für den Teig",
+      "food.title": "Wenig, aber richtig",
+      "food.text": "Eine kurze Karte mit roten und weißen Pizzen, Gemüse von Höfen in der Nähe und Tiramisu, das morgens gemacht wird.",
+      "hero.alt": "Eine Pizza Margherita auf einem Metallschieber vor der Öffnung eines Steinofens, dahinter Flammen",
+      "dough.alt": "Bemehlte Hände ziehen einen runden Teig auf einer grün gefliesten Arbeitsfläche",
+      "table.alt": "Eine Pizza Margherita von oben, ein Stück herausgezogen, daneben ein Glas Wasser",
+      "tray.alt": "Teigkugeln in einer bemehlten Holzkiste",
+      "tomatoes.alt": "Reife Tomaten und Basilikum in einer Holzkiste",
+      "bianca.alt": "Eine weiße Pizza mit Zucchini und Ricotta auf einem weißen Teller",
+      "tiramisu.alt": "Tiramisu in einem Glas mit einem Löffel auf einem Holztisch",
+      "room.alt": "Der kleine Gastraum am Abend, hinten glüht der Ofen",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt.",
+      "rows.antipasti": "Antipasti",
+      "rows.pizze-rosse": "Rote Pizzen",
+      "rows.pizze-bianche": "Weiße Pizzen",
+      "rows.dolci": "Nachspeisen",
+      "rows.drinks": "Getränke",
+      "rows.bruschetta-al-pomodoro": "Bruschetta al pomodoro",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "Geröstetes Brot mit Tomaten, Knoblauch und Basilikum",
+      "rows.burrata": "Burrata",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "Burrata mit gerösteten Kirschtomaten und Olivenöl",
+      "rows.margherita": "Margherita",
+      "rows.tomato-fior-di-latte-and-basil": "Tomate, Fior di Latte und Basilikum",
+      "rows.marinara": "Marinara",
+      "rows.tomato-garlic-oregano-and-olive-oil": "Tomate, Knoblauch, Oregano und Olivenöl",
+      "rows.piccante": "Piccante",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "Tomate, Fior di Latte und geröstete scharfe Paprika",
+      "rows.ortolana": "Ortolana",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "Tomate, Fior di Latte und gegrilltes Gemüse vom Hof",
+      "rows.quattro-formaggi": "Quattro formaggi",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "Fior di Latte, Gorgonzola, Parmesan und Pecorino",
+      "rows.patate-e-rosmarino": "Patate e rosmarino",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "Fior di Latte, dünne Kartoffelscheiben und Rosmarin",
+      "rows.tiramis": "Tiramisù",
+      "rows.made-here-every-morning": "Jeden Morgen hier gemacht",
+      "rows.panna-cotta": "Panna cotta",
+      "rows.with-a-sauce-of-red-berries": "Mit roter Beerensauce",
+      "rows.lemonade": "Limonade",
+      "rows.made-here-with-lemons-and-mint": "Hier gemacht, mit Zitronen und Minze",
+      "rows.sparkling-water": "Mineralwasser mit Kohlensäure",
+      "rows.a-litre-bottle-for-the-table": "Eine Literflasche für den Tisch"
+    },
+    "fr": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "Accueil",
+      "home.description": "Pizzeria Ventolina est une petite pizzeria de quartier, avec un four à bois, une pâte qui repose 48 heures et des légumes de fermes voisines.",
+      "contact.title": "Une question, ou un groupe de plus de huit ?",
+      "contact.lead": "Laissez votre nom, votre adresse e-mail et un court message.",
+      "contact.name": "Votre nom",
+      "contact.email": "Votre adresse e-mail",
+      "contact.message": "Votre message",
+      "contact.send": "Envoyer",
+      "contact.done": "Merci. Nous avons bien reçu votre message.",
+      "menu.heading": "La carte",
+      "menu.lead": "Antipasti, pizze rosse, pizze bianche, dolci et boissons. Notre pâte à pizza repose 48 heures et cuit au four à bois.",
+      "page.menu.title": "La carte",
+      "page.menu.description": "La carte de la Pizzeria Ventolina : antipasti, pizze rosse, pizze bianche, dolci et boissons, avec les prix en euros.",
+      "book.heading": "Réserver une table",
+      "book.lead": "Dites-nous le jour, l’heure et combien vous serez, et laissez votre adresse e-mail. Nous confirmons chaque réservation par e-mail sous un jour.",
+      "book.form.submit": "Envoyer la demande",
+      "book.form.done": "Merci. Nous avons votre demande et la confirmerons par e-mail sous un jour.",
+      "page.book.title": "Réserver une table",
+      "page.book.description": "Demander une table à la Pizzeria Ventolina. Nous confirmons chaque réservation par e-mail sous un jour.",
+      "welcome.title": "La pizza au feu de bois",
+      "welcome.lead": "Pizzeria Ventolina est une petite pizzeria de quartier : une pâte qui repose 48 heures, des légumes de fermes voisines et un four à bois.",
+      "welcome.menu": "Voir la carte",
+      "welcome.book": "Réserver une table",
+      "menu.list.note": "Prix en euros.",
+      "about.oven.text": "Chaque pizza cuit au feu de bois.",
+      "about.dough.text": "Nous laissons à notre pâte deux jours entiers avant qu’elle approche du four.",
+      "visit.title": "Venez manger",
+      "visit.hours.title": "Horaires",
+      "visit.address.text": "8 ruelle du Four, Votre Ville",
+      "footer.line": "8 Oven Lane, votre ville",
+      "booking.name": "Votre nom",
+      "booking.contact": "Votre adresse e-mail",
+      "booking.date": "Jour",
+      "booking.time": "Heure",
+      "booking.people": "Nombre de personnes",
+      "booking.note": "Quelque chose à nous dire ? Une chaise haute, une allergie…",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Cette page n’existe pas",
+      "missing.text": "Elle a peut-être déménagé, ou l’adresse contient une faute de frappe. Le four est toujours chaud sur la page d’accueil.",
+      "missing.home": "Retour à l’accueil",
+      "visit.hours.tue_thu.day": "Du mardi au jeudi",
+      "visit.hours.tue_thu.time": "17 h – 22 h",
+      "visit.hours.fri_sat.day": "Vendredi et samedi",
+      "visit.hours.fri_sat.time": "12 h – 23 h",
+      "visit.hours.sun.day": "Dimanche",
+      "visit.hours.sun.time": "12 h – 21 h",
+      "visit.hours.mon.day": "Lundi",
+      "visit.hours.mon.time": "Fermé",
+      "dough.title": "48 heures pour la pâte",
+      "food.title": "Peu de choses, bien faites",
+      "food.text": "Une courte carte de pizzas rouges et blanches, des légumes des fermes voisines et un tiramisu préparé le matin.",
+      "hero.alt": "Une pizza margherita sur une pelle en métal devant la bouche d’un four en briques, des flammes derrière",
+      "dough.alt": "Des mains farinées étirent un disque de pâte sur un plan carrelé de vert",
+      "table.alt": "Une pizza margherita vue de dessus, une part tirée, à côté d’un verre d’eau",
+      "tray.alt": "Des pâtons dans un bac en bois fariné",
+      "tomatoes.alt": "Des tomates mûres et du basilic dans une caisse en bois",
+      "bianca.alt": "Une pizza blanche aux courgettes et à la ricotta sur une assiette blanche",
+      "tiramisu.alt": "Un tiramisu dans une coupe en verre avec une cuillère, sur une table en bois",
+      "room.alt": "La petite salle le soir, le four rougeoyant au fond",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle.",
+      "rows.antipasti": "Antipasti",
+      "rows.pizze-rosse": "Pizzas rouges",
+      "rows.pizze-bianche": "Pizzas blanches",
+      "rows.dolci": "Desserts",
+      "rows.drinks": "Boissons",
+      "rows.bruschetta-al-pomodoro": "Bruschetta al pomodoro",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "Pain grillé, tomates, ail et basilic",
+      "rows.burrata": "Burrata",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "Burrata, tomates cerises rôties et huile d’olive",
+      "rows.margherita": "Margherita",
+      "rows.tomato-fior-di-latte-and-basil": "Tomate, fior di latte et basilic",
+      "rows.marinara": "Marinara",
+      "rows.tomato-garlic-oregano-and-olive-oil": "Tomate, ail, origan et huile d’olive",
+      "rows.piccante": "Piccante",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "Tomate, fior di latte et piments rôtis",
+      "rows.ortolana": "Ortolana",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "Tomate, fior di latte et légumes grillés de la ferme",
+      "rows.quattro-formaggi": "Quattro formaggi",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "Fior di latte, gorgonzola, parmesan et pecorino",
+      "rows.patate-e-rosmarino": "Patate e rosmarino",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "Fior di latte, fines tranches de pomme de terre et romarin",
+      "rows.tiramis": "Tiramisù",
+      "rows.made-here-every-morning": "Fait ici chaque matin",
+      "rows.panna-cotta": "Panna cotta",
+      "rows.with-a-sauce-of-red-berries": "Avec un coulis de fruits rouges",
+      "rows.lemonade": "Citronnade",
+      "rows.made-here-with-lemons-and-mint": "Faite ici, citron et menthe",
+      "rows.sparkling-water": "Eau gazeuse",
+      "rows.a-litre-bottle-for-the-table": "Une bouteille d’un litre pour la table"
+    },
+    "cs": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "Úvod",
+      "home.description": "Pizzeria Ventolina je malá sousedská pizzerie s pecí na dřevo, těstem, které zraje 48 hodin, a zeleninou z blízkých farem.",
+      "contact.title": "Máte dotaz, nebo vás je víc než osm?",
+      "contact.lead": "Napište nám své jméno, e-mail a krátkou zprávu.",
+      "contact.name": "Vaše jméno",
+      "contact.email": "Váš e-mail",
+      "contact.message": "Vaše zpráva",
+      "contact.send": "Odeslat",
+      "contact.done": "Děkujeme. Vaše zpráva k nám dorazila.",
+      "menu.heading": "Jídelní lístek",
+      "menu.lead": "Antipasti, pizze rosse, pizze bianche, dolci a nápoje. Těsto na pizzu u nás zraje 48 hodin a peče se v peci na dřevo.",
+      "page.menu.title": "Jídelní lístek",
+      "page.menu.description": "Jídelní lístek Pizzerie Ventolina: antipasti, pizze rosse, pizze bianche, dolci a nápoje, s cenami v eurech.",
+      "book.heading": "Rezervace stolu",
+      "book.lead": "Napište nám den, čas a kolik vás bude, a nechte nám svůj e-mail. Každou rezervaci potvrdíme e-mailem do druhého dne.",
+      "book.form.submit": "Odeslat žádost",
+      "book.form.done": "Děkujeme. Vaši žádost máme a do druhého dne ji potvrdíme e-mailem.",
+      "page.book.title": "Rezervace stolu",
+      "page.book.description": "Požádejte o stůl v Pizzerii Ventolina. Každou rezervaci potvrdíme e-mailem do druhého dne.",
+      "welcome.title": "Pizza z pece na dřevo",
+      "welcome.lead": "Pizzeria Ventolina je malá sousedská pizzerie: těsto, které zraje 48 hodin, zelenina z blízkých farem a pec na dřevo.",
+      "welcome.menu": "Jídelní lístek",
+      "welcome.book": "Rezervovat stůl",
+      "menu.list.note": "Ceny jsou v eurech.",
+      "about.oven.text": "Každou pizzu pečeme nad dřevěným ohněm.",
+      "about.dough.text": "Našemu těstu dáváme dva celé dny, než se vůbec přiblíží k peci.",
+      "visit.title": "Přijďte se najíst",
+      "visit.hours.title": "Otevírací doba",
+      "visit.address.text": "Ulička U Pece 8, Vaše Město",
+      "footer.line": "8 Oven Lane, vaše město",
+      "booking.name": "Vaše jméno",
+      "booking.contact": "Váš e-mail",
+      "booking.date": "Den",
+      "booking.time": "Čas",
+      "booking.people": "Počet osob",
+      "booking.note": "Máme něco vědět? Dětskou židličku, alergii…",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Tato stránka neexistuje",
+      "missing.text": "Možná se přestěhovala, nebo je v adrese překlep. Na úvodní stránce je pec pořád horká.",
+      "missing.home": "Zpět na úvod",
+      "visit.hours.tue_thu.day": "Úterý až čtvrtek",
+      "visit.hours.tue_thu.time": "17:00–22:00",
+      "visit.hours.fri_sat.day": "Pátek a sobota",
+      "visit.hours.fri_sat.time": "12:00–23:00",
+      "visit.hours.sun.day": "Neděle",
+      "visit.hours.sun.time": "12:00–21:00",
+      "visit.hours.mon.day": "Pondělí",
+      "visit.hours.mon.time": "Zavřeno",
+      "dough.title": "48 hodin pro těsto",
+      "food.title": "Málo věcí, ale poctivě",
+      "food.text": "Krátký lístek červených a bílých pizz, zelenina z blízkých farem a tiramisu připravené ráno.",
+      "hero.alt": "Pizza margherita na kovové lopatě u ústí cihlové pece, za ní plameny",
+      "dough.alt": "Moučné ruce roztahují těsto na zeleně obkládaném pultu",
+      "table.alt": "Pizza margherita shora, jeden dílek odsunutý, vedle sklenice vody",
+      "tray.alt": "Bochánky těsta v pomoučené dřevěné bedýnce",
+      "tomatoes.alt": "Zralá rajčata a bazalka v dřevěné bedýnce",
+      "bianca.alt": "Bílá pizza s cuketou a ricottou na bílém talíři",
+      "tiramisu.alt": "Tiramisu ve skle se lžičkou na dřevěném stole",
+      "room.alt": "Malý lokál večer, vzadu žhne pec",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu.",
+      "rows.antipasti": "Antipasti",
+      "rows.pizze-rosse": "Červené pizzy",
+      "rows.pizze-bianche": "Bílé pizzy",
+      "rows.dolci": "Dezerty",
+      "rows.drinks": "Nápoje",
+      "rows.bruschetta-al-pomodoro": "Bruschetta al pomodoro",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "Opečený chléb s rajčaty, česnekem a bazalkou",
+      "rows.burrata": "Burrata",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "Burrata s pečenými cherry rajčaty a olivovým olejem",
+      "rows.margherita": "Margherita",
+      "rows.tomato-fior-di-latte-and-basil": "Rajče, fior di latte a bazalka",
+      "rows.marinara": "Marinara",
+      "rows.tomato-garlic-oregano-and-olive-oil": "Rajče, česnek, oregano a olivový olej",
+      "rows.piccante": "Piccante",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "Rajče, fior di latte a pečené pálivé papriky",
+      "rows.ortolana": "Ortolana",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "Rajče, fior di latte a grilovaná zelenina z farmy",
+      "rows.quattro-formaggi": "Quattro formaggi",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "Fior di latte, gorgonzola, parmazán a pecorino",
+      "rows.patate-e-rosmarino": "Patate e rosmarino",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "Fior di latte, tenké plátky brambor a rozmarýn",
+      "rows.tiramis": "Tiramisù",
+      "rows.made-here-every-morning": "Děláme ho tu každé ráno",
+      "rows.panna-cotta": "Panna cotta",
+      "rows.with-a-sauce-of-red-berries": "S omáčkou z červeného ovoce",
+      "rows.lemonade": "Limonáda",
+      "rows.made-here-with-lemons-and-mint": "Domácí, s citrony a mátou",
+      "rows.sparkling-water": "Perlivá voda",
+      "rows.a-litre-bottle-for-the-table": "Litrová lahev na stůl"
+    },
+    "da": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "Forside",
+      "home.description": "Pizzeria Ventolina er et lille pizzeria i kvarteret med brændeovn, en dej der hviler i 48 timer og grøntsager fra gårde i nærheden.",
+      "contact.title": "Spørgsmål, eller er I flere end otte?",
+      "contact.lead": "Skriv dit navn, din e-mailadresse og en kort besked.",
+      "contact.name": "Dit navn",
+      "contact.email": "Din e-mailadresse",
+      "contact.message": "Din besked",
+      "contact.send": "Send",
+      "contact.done": "Tak. Vi har fået din besked.",
+      "menu.heading": "Menuen",
+      "menu.lead": "Antipasti, pizze rosse, pizze bianche, dolci og drikkevarer. Vores pizzadej hviler i 48 timer og bages i brændeovnen.",
+      "page.menu.title": "Menu",
+      "page.menu.description": "Menuen hos Pizzeria Ventolina: antipasti, pizze rosse, pizze bianche, dolci og drikkevarer, med priser i euro.",
+      "book.heading": "Bestil bord",
+      "book.lead": "Fortæl os dag, tidspunkt og hvor mange I er, og skriv din e-mailadresse. Vi bekræfter hver bestilling på e-mail inden for en dag.",
+      "book.form.submit": "Send forespørgslen",
+      "book.form.done": "Tak. Vi har fået din forespørgsel og bekræfter den på e-mail inden for en dag.",
+      "page.book.title": "Bestil bord",
+      "page.book.description": "Bed om et bord hos Pizzeria Ventolina. Vi bekræfter hver bestilling på e-mail inden for en dag.",
+      "welcome.title": "Pizza bagt over ild",
+      "welcome.lead": "Pizzeria Ventolina er et lille pizzeria i kvarteret: en dej der hviler i 48 timer, grøntsager fra gårde i nærheden og en brændeovn.",
+      "welcome.menu": "Se menuen",
+      "welcome.book": "Bestil bord",
+      "menu.list.note": "Priserne er i euro.",
+      "about.oven.text": "Hver pizza bages over brændefyr.",
+      "about.dough.text": "Vores dej får to hele døgn, før den kommer i nærheden af ovnen.",
+      "visit.title": "Kom og spis",
+      "visit.hours.title": "Åbningstider",
+      "visit.address.text": "Ovnstræde 8, Din By",
+      "footer.line": "8 Oven Lane, din by",
+      "booking.name": "Dit navn",
+      "booking.contact": "Din e-mailadresse",
+      "booking.date": "Dag",
+      "booking.time": "Tidspunkt",
+      "booking.people": "Antal personer",
+      "booking.note": "Noget vi skal vide? En høj stol, en allergi…",
+      "missing.title": "Siden findes ikke",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Denne side findes ikke",
+      "missing.text": "Den er måske flyttet, eller der er en tastefejl i adressen. Ovnen er stadig varm på forsiden.",
+      "missing.home": "Tilbage til forsiden",
+      "visit.hours.tue_thu.day": "Tirsdag til torsdag",
+      "visit.hours.tue_thu.time": "17.00–22.00",
+      "visit.hours.fri_sat.day": "Fredag og lørdag",
+      "visit.hours.fri_sat.time": "12.00–23.00",
+      "visit.hours.sun.day": "Søndag",
+      "visit.hours.sun.time": "12.00–21.00",
+      "visit.hours.mon.day": "Mandag",
+      "visit.hours.mon.time": "Lukket",
+      "dough.title": "48 timer til dejen",
+      "food.title": "Få ting, gjort ordentligt",
+      "food.text": "Et kort menukort med røde og hvide pizzaer, grøntsager fra gårde i nærheden og tiramisu lavet om morgenen.",
+      "hero.alt": "En pizza margherita på en metalspade ved mundingen af en murstensovn, med flammer bagved",
+      "dough.alt": "Melede hænder strækker en rund dej på et bord med grønne fliser",
+      "table.alt": "En pizza margherita set oppefra, med et stykke trukket ud, ved siden af et glas vand",
+      "tray.alt": "Dejkugler i en melet trækasse",
+      "tomatoes.alt": "Modne tomater og basilikum i en trækasse",
+      "bianca.alt": "En hvid pizza med squash og ricotta på en hvid tallerken",
+      "tiramisu.alt": "Tiramisu i et glas med en ske på et træbord",
+      "room.alt": "Den lille spisestue om aftenen, med ovnen glødende bagest",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon.",
+      "rows.antipasti": "Antipasti",
+      "rows.pizze-rosse": "Røde pizzaer",
+      "rows.pizze-bianche": "Hvide pizzaer",
+      "rows.dolci": "Desserter",
+      "rows.drinks": "Drikke",
+      "rows.bruschetta-al-pomodoro": "Bruschetta al pomodoro",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "Ristet brød med tomater, hvidløg og basilikum",
+      "rows.burrata": "Burrata",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "Burrata med bagte cherrytomater og olivenolie",
+      "rows.margherita": "Margherita",
+      "rows.tomato-fior-di-latte-and-basil": "Tomat, fior di latte og basilikum",
+      "rows.marinara": "Marinara",
+      "rows.tomato-garlic-oregano-and-olive-oil": "Tomat, hvidløg, oregano og olivenolie",
+      "rows.piccante": "Piccante",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "Tomat, fior di latte og ristede stærke pebre",
+      "rows.ortolana": "Ortolana",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "Tomat, fior di latte og grillede grøntsager fra gården",
+      "rows.quattro-formaggi": "Quattro formaggi",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "Fior di latte, gorgonzola, parmesan og pecorino",
+      "rows.patate-e-rosmarino": "Patate e rosmarino",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "Fior di latte, tynde kartoffelskiver og rosmarin",
+      "rows.tiramis": "Tiramisù",
+      "rows.made-here-every-morning": "Lavet her hver morgen",
+      "rows.panna-cotta": "Panna cotta",
+      "rows.with-a-sauce-of-red-berries": "Med sauce af røde bær",
+      "rows.lemonade": "Lemonade",
+      "rows.made-here-with-lemons-and-mint": "Lavet her, med citron og mynte",
+      "rows.sparkling-water": "Danskvand",
+      "rows.a-litre-bottle-for-the-table": "En literflaske til bordet"
+    },
+    "ar": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "الرئيسية",
+      "home.description": "Pizzeria Ventolina مطعم بيتزا صغير في الحي، بفرن حطب، وعجين يرتاح 48 ساعة، وخضار من مزارع قريبة.",
+      "contact.title": "لديك سؤال، أو مجموعتكم أكثر من ثمانية؟",
+      "contact.lead": "اترك اسمك وبريدك الإلكتروني ورسالة قصيرة.",
+      "contact.name": "اسمك",
+      "contact.email": "بريدك الإلكتروني",
+      "contact.message": "رسالتك",
+      "contact.send": "أرسل",
+      "contact.done": "شكرًا لك. وصلتنا رسالتك.",
+      "menu.heading": "قائمة الطعام",
+      "menu.lead": "مقبّلات، وبيتزا حمراء، وبيتزا بيضاء، وحلويات، ومشروبات. عجين البيتزا عندنا يرتاح 48 ساعة ويُخبز في فرن الحطب.",
+      "page.menu.title": "القائمة",
+      "page.menu.description": "قائمة طعام Pizzeria Ventolina: مقبّلات وبيتزا حمراء وبيتزا بيضاء وحلويات ومشروبات، والأسعار باليورو.",
+      "book.heading": "احجز طاولة",
+      "book.lead": "أخبرنا باليوم والوقت وعددكم، واترك بريدك الإلكتروني. نؤكّد كل حجز بالبريد الإلكتروني خلال يوم.",
+      "book.form.submit": "أرسل الطلب",
+      "book.form.done": "شكرًا لك. وصلنا طلبك وسنؤكّده بالبريد الإلكتروني خلال يوم.",
+      "page.book.title": "احجز طاولة",
+      "page.book.description": "اطلب طاولة في Pizzeria Ventolina. نؤكّد كل حجز بالبريد الإلكتروني خلال يوم.",
+      "welcome.title": "بيتزا من فرن الحطب",
+      "welcome.lead": "Pizzeria Ventolina مطعم بيتزا صغير في الحي: عجين يرتاح 48 ساعة، وخضار من مزارع قريبة، وفرن حطب.",
+      "welcome.menu": "اطّلع على القائمة",
+      "welcome.book": "احجز طاولة",
+      "menu.list.note": "الأسعار باليورو.",
+      "about.oven.text": "كل بيتزا تُخبز على نار الحطب.",
+      "about.dough.text": "نترك عجيننا يومين كاملين قبل أن يقترب من الفرن.",
+      "visit.title": "تعال وتناول الطعام",
+      "visit.hours.title": "ساعات العمل",
+      "visit.address.text": "8 زقاق الفرن، مدينتك",
+      "footer.line": "8 Oven Lane، مدينتك",
+      "booking.name": "اسمك",
+      "booking.contact": "بريدك الإلكتروني",
+      "booking.date": "اليوم",
+      "booking.time": "الوقت",
+      "booking.people": "عدد الأشخاص",
+      "booking.note": "هل نحتاج أن نعرف شيئًا؟ كرسي أطفال، حساسية…",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "هذه الصفحة غير موجودة",
+      "missing.text": "ربما نُقلت، أو في العنوان خطأ مطبعي. الفرن ما زال ساخنًا في الصفحة الرئيسية.",
+      "missing.home": "العودة إلى الصفحة الرئيسية",
+      "visit.hours.tue_thu.day": "من الثلاثاء إلى الخميس",
+      "visit.hours.tue_thu.time": "17:00–22:00",
+      "visit.hours.fri_sat.day": "الجمعة والسبت",
+      "visit.hours.fri_sat.time": "12:00–23:00",
+      "visit.hours.sun.day": "الأحد",
+      "visit.hours.sun.time": "12:00–21:00",
+      "visit.hours.mon.day": "الاثنين",
+      "visit.hours.mon.time": "مغلق",
+      "dough.title": "48 ساعة للعجين",
+      "food.title": "أشياء قليلة، متقنة",
+      "food.text": "قائمة قصيرة من البيتزا الحمراء والبيضاء، وخضار من مزارع قريبة، وتيراميسو يُحضَّر في الصباح.",
+      "hero.alt": "بيتزا مارغريتا على مجرفة معدنية عند فوهة فرن من الطوب، وخلفها اللهب",
+      "dough.alt": "يدان مغطاتان بالطحين تمدّان قرص عجين على سطح مبلط بالأخضر",
+      "table.alt": "بيتزا مارغريتا من الأعلى، قطعة منها مسحوبة، بجانب كوب من الماء",
+      "tray.alt": "كرات عجين في صندوق خشبي مرشوش بالطحين",
+      "tomatoes.alt": "طماطم ناضجة وريحان في صندوق خشبي",
+      "bianca.alt": "بيتزا بيضاء بالكوسا والريكوتا على طبق أبيض",
+      "tiramisu.alt": "تيراميسو في وعاء زجاجي مع ملعقة على طاولة خشبية",
+      "room.alt": "صالة الطعام الصغيرة في المساء، والفرن متوهج في الخلف",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب.",
+      "rows.antipasti": "مقبّلات",
+      "rows.pizze-rosse": "بيتزا حمراء",
+      "rows.pizze-bianche": "بيتزا بيضاء",
+      "rows.dolci": "حلويات",
+      "rows.drinks": "مشروبات",
+      "rows.bruschetta-al-pomodoro": "بروسكيتا بالطماطم",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "خبز محمّص مع طماطم وثوم وريحان",
+      "rows.burrata": "بوراتا",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "بوراتا مع طماطم كرزية مشوية وزيت زيتون",
+      "rows.margherita": "مارغريتا",
+      "rows.tomato-fior-di-latte-and-basil": "طماطم وفيور دي لاتيه وريحان",
+      "rows.marinara": "مارينارا",
+      "rows.tomato-garlic-oregano-and-olive-oil": "طماطم وثوم وأوريغانو وزيت زيتون",
+      "rows.piccante": "بيكانتي",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "طماطم وفيور دي لاتيه وفلفل حار مشوي",
+      "rows.ortolana": "أورتولانا",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "طماطم وفيور دي لاتيه وخضار مشوية من المزرعة",
+      "rows.quattro-formaggi": "أربعة أجبان",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "فيور دي لاتيه وغورغونزولا وبارميزان وبيكورينو",
+      "rows.patate-e-rosmarino": "بطاطا وإكليل الجبل",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "فيور دي لاتيه وشرائح بطاطا رقيقة وإكليل الجبل",
+      "rows.tiramis": "تيراميسو",
+      "rows.made-here-every-morning": "نحضّره هنا كل صباح",
+      "rows.panna-cotta": "بانا كوتا",
+      "rows.with-a-sauce-of-red-berries": "مع صلصة التوت الأحمر",
+      "rows.lemonade": "ليموناضة",
+      "rows.made-here-with-lemons-and-mint": "نحضّرها هنا بالليمون والنعناع",
+      "rows.sparkling-water": "ماء فوّار",
+      "rows.a-litre-bottle-for-the-table": "زجاجة لتر للطاولة"
+    },
+    "zh-CN": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "首页",
+      "home.description": "Pizzeria Ventolina 是一家街坊小披萨店：柴火烤炉、发酵 48 小时的面团，还有附近农场的蔬菜。",
+      "contact.title": "有问题，或者超过八位？",
+      "contact.lead": "留下你的名字、电子邮件地址和简短的留言。",
+      "contact.name": "你的名字",
+      "contact.email": "你的电子邮件地址",
+      "contact.message": "你的留言",
+      "contact.send": "发送",
+      "contact.done": "谢谢。我们已收到你的留言。",
+      "menu.heading": "菜单",
+      "menu.lead": "前菜、红酱披萨、白披萨、甜点和饮品。我们的披萨面团发酵 48 小时，在柴火烤炉里烤制。",
+      "page.menu.title": "菜单",
+      "page.menu.description": "Pizzeria Ventolina 的菜单：前菜、红酱披萨、白披萨、甜点和饮品，价格以欧元计。",
+      "book.heading": "预订餐桌",
+      "book.lead": "告诉我们日期、时间和人数，并留下你的电子邮件地址。每一份预订我们都会在一天内通过电子邮件确认。",
+      "book.form.submit": "发送请求",
+      "book.form.done": "谢谢。我们已收到你的请求，会在一天内通过电子邮件确认。",
+      "page.book.title": "预订餐桌",
+      "page.book.description": "在 Pizzeria Ventolina 预订餐桌。每一份预订我们都会在一天内通过电子邮件确认。",
+      "welcome.title": "柴火窑烤披萨",
+      "welcome.lead": "Pizzeria Ventolina 是一家街坊小披萨店：发酵 48 小时的面团、附近农场的蔬菜和一座柴火烤炉。",
+      "welcome.menu": "查看菜单",
+      "welcome.book": "预订餐桌",
+      "menu.list.note": "价格以欧元计。",
+      "about.oven.text": "每一张披萨都用柴火烤制。",
+      "about.dough.text": "我们的面团要静置整整两天，才会靠近烤炉。",
+      "visit.title": "来吃饭吧",
+      "visit.hours.title": "营业时间",
+      "visit.address.text": "你的城市，烤炉巷8号",
+      "footer.line": "您的城市，Oven Lane 8 号",
+      "booking.name": "你的名字",
+      "booking.contact": "你的电子邮件地址",
+      "booking.date": "日期",
+      "booking.time": "时间",
+      "booking.people": "人数",
+      "booking.note": "有什么需要我们知道的吗？儿童椅、过敏……",
+      "missing.title": "找不到页面",
+      "missing.description": "这个页面不存在。",
+      "missing.heading": "这个页面不存在",
+      "missing.text": "它可能已经搬走了，或者网址有误。首页的烤炉还是热的。",
+      "missing.home": "返回首页",
+      "visit.hours.tue_thu.day": "周二至周四",
+      "visit.hours.tue_thu.time": "17:00–22:00",
+      "visit.hours.fri_sat.day": "周五和周六",
+      "visit.hours.fri_sat.time": "12:00–23:00",
+      "visit.hours.sun.day": "周日",
+      "visit.hours.sun.time": "12:00–21:00",
+      "visit.hours.mon.day": "周一",
+      "visit.hours.mon.time": "休息",
+      "dough.title": "面团静置 48 小时",
+      "food.title": "少而用心",
+      "food.text": "精简的菜单：红酱与白酱披萨，附近农场的蔬菜，还有早上现做的提拉米苏。",
+      "hero.alt": "玛格丽特披萨放在金属铲上，在砖窑炉口，后面是火焰",
+      "dough.alt": "沾满面粉的双手在绿色瓷砖台面上拉开面饼",
+      "table.alt": "俯视的玛格丽特披萨，一片已拉开，旁边有一杯水",
+      "tray.alt": "撒了面粉的木盘中的面团",
+      "tomatoes.alt": "木箱里的熟番茄和罗勒",
+      "bianca.alt": "白盘上的西葫芦乳清干酪白披萨",
+      "tiramisu.alt": "木桌上的玻璃杯提拉米苏和小勺",
+      "room.alt": "傍晚的小餐室，窑炉在里面发着光",
+      "footer.credits": "照片由 ChatGPT 为此模板制作。",
+      "rows.antipasti": "前菜",
+      "rows.pizze-rosse": "红酱披萨",
+      "rows.pizze-bianche": "白酱披萨",
+      "rows.dolci": "甜点",
+      "rows.drinks": "饮品",
+      "rows.bruschetta-al-pomodoro": "番茄烤面包片",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "烤面包配番茄、大蒜和罗勒",
+      "rows.burrata": "布拉塔奶酪",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "布拉塔奶酪配烤樱桃番茄和橄榄油",
+      "rows.margherita": "玛格丽特",
+      "rows.tomato-fior-di-latte-and-basil": "番茄、鲜牛奶马苏里拉和罗勒",
+      "rows.marinara": "玛丽娜拉",
+      "rows.tomato-garlic-oregano-and-olive-oil": "番茄、大蒜、牛至和橄榄油",
+      "rows.piccante": "香辣彩椒",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "番茄、鲜牛奶马苏里拉和烤辣椒",
+      "rows.ortolana": "田园蔬菜",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "番茄、鲜牛奶马苏里拉和农场烤蔬菜",
+      "rows.quattro-formaggi": "四种奶酪",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "鲜牛奶马苏里拉、戈贡佐拉、帕尔马和佩科里诺奶酪",
+      "rows.patate-e-rosmarino": "土豆迷迭香",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "鲜牛奶马苏里拉、薄土豆片和迷迭香",
+      "rows.tiramis": "提拉米苏",
+      "rows.made-here-every-morning": "每天早上现做",
+      "rows.panna-cotta": "意式奶冻",
+      "rows.with-a-sauce-of-red-berries": "配红莓酱",
+      "rows.lemonade": "柠檬水",
+      "rows.made-here-with-lemons-and-mint": "店内自制，加柠檬和薄荷",
+      "rows.sparkling-water": "气泡水",
+      "rows.a-litre-bottle-for-the-table": "一升装，供全桌分享"
+    },
+    "zh-TW": {
+      "site.name": "Pizzeria Ventolina",
+      "home.title": "首頁",
+      "home.description": "Pizzeria Ventolina 是一家街坊小披薩店：柴火烤爐、發酵 48 小時的麵團，還有附近農場的蔬菜。",
+      "contact.title": "有問題，或者超過八位？",
+      "contact.lead": "留下你的名字、電子郵件地址和簡短的留言。",
+      "contact.name": "你的名字",
+      "contact.email": "你的電子郵件地址",
+      "contact.message": "你的留言",
+      "contact.send": "送出",
+      "contact.done": "謝謝。我們已收到你的留言。",
+      "menu.heading": "菜單",
+      "menu.lead": "前菜、紅醬披薩、白披薩、甜點和飲品。我們的披薩麵團發酵 48 小時，在柴火烤爐裡烤製。",
+      "page.menu.title": "菜單",
+      "page.menu.description": "Pizzeria Ventolina 的菜單：前菜、紅醬披薩、白披薩、甜點和飲品，價格以歐元計。",
+      "book.heading": "預訂餐桌",
+      "book.lead": "告訴我們日期、時間和人數，並留下你的電子郵件地址。每一份預訂我們都會在一天內以電子郵件確認。",
+      "book.form.submit": "送出請求",
+      "book.form.done": "謝謝。我們已收到你的請求，會在一天內以電子郵件確認。",
+      "page.book.title": "預訂餐桌",
+      "page.book.description": "在 Pizzeria Ventolina 預訂餐桌。每一份預訂我們都會在一天內以電子郵件確認。",
+      "welcome.title": "柴火窯烤披薩",
+      "welcome.lead": "Pizzeria Ventolina 是一家街坊小披薩店：發酵 48 小時的麵團、附近農場的蔬菜和一座柴火烤爐。",
+      "welcome.menu": "查看菜單",
+      "welcome.book": "預訂餐桌",
+      "menu.list.note": "價格以歐元計。",
+      "about.oven.text": "每一張披薩都用柴火烤製。",
+      "about.dough.text": "我們的麵團要靜置整整兩天，才會靠近烤爐。",
+      "visit.title": "來吃飯吧",
+      "visit.hours.title": "營業時間",
+      "visit.address.text": "你的城市，烤爐巷8號",
+      "footer.line": "您的城市，Oven Lane 8 號",
+      "booking.name": "你的名字",
+      "booking.contact": "你的電子郵件地址",
+      "booking.date": "日期",
+      "booking.time": "時間",
+      "booking.people": "人數",
+      "booking.note": "有什麼需要我們知道的嗎？兒童椅、過敏……",
+      "missing.title": "找不到頁面",
+      "missing.description": "這個頁面不存在。",
+      "missing.heading": "這個頁面不存在",
+      "missing.text": "它可能已經搬走了，或者網址有誤。首頁的烤爐還是熱的。",
+      "missing.home": "回到首頁",
+      "visit.hours.tue_thu.day": "週二至週四",
+      "visit.hours.tue_thu.time": "17:00–22:00",
+      "visit.hours.fri_sat.day": "週五和週六",
+      "visit.hours.fri_sat.time": "12:00–23:00",
+      "visit.hours.sun.day": "週日",
+      "visit.hours.sun.time": "12:00–21:00",
+      "visit.hours.mon.day": "週一",
+      "visit.hours.mon.time": "休息",
+      "dough.title": "麵團靜置 48 小時",
+      "food.title": "少而用心",
+      "food.text": "精簡的菜單：紅醬與白醬披薩，附近農場的蔬菜，還有早上現做的提拉米蘇。",
+      "hero.alt": "瑪格麗特披薩放在金屬鏟上，在磚窯爐口，後面是火焰",
+      "dough.alt": "沾滿麵粉的雙手在綠色瓷磚檯面上拉開麵餅",
+      "table.alt": "俯視的瑪格麗特披薩，一片已拉開，旁邊有一杯水",
+      "tray.alt": "撒了麵粉的木盤中的麵團",
+      "tomatoes.alt": "木箱裡的熟番茄和羅勒",
+      "bianca.alt": "白盤上的櫛瓜瑞可塔白披薩",
+      "tiramisu.alt": "木桌上的玻璃杯提拉米蘇和小匙",
+      "room.alt": "傍晚的小餐室，窯爐在裡面發著光",
+      "footer.credits": "照片由 ChatGPT 為此範本製作。",
+      "rows.antipasti": "前菜",
+      "rows.pizze-rosse": "紅醬披薩",
+      "rows.pizze-bianche": "白醬披薩",
+      "rows.dolci": "甜點",
+      "rows.drinks": "飲品",
+      "rows.bruschetta-al-pomodoro": "番茄烤麵包片",
+      "rows.toasted-bread-with-tomatoes-garlic-and-basil": "烤麵包配番茄、大蒜和羅勒",
+      "rows.burrata": "布拉塔起司",
+      "rows.burrata-with-roasted-cherry-tomatoes-and-olive-oil": "布拉塔起司配烤小番茄和橄欖油",
+      "rows.margherita": "瑪格麗特",
+      "rows.tomato-fior-di-latte-and-basil": "番茄、鮮乳莫札瑞拉和羅勒",
+      "rows.marinara": "瑪麗娜拉",
+      "rows.tomato-garlic-oregano-and-olive-oil": "番茄、大蒜、奧勒岡和橄欖油",
+      "rows.piccante": "香辣彩椒",
+      "rows.tomato-fior-di-latte-and-roasted-hot-peppers": "番茄、鮮乳莫札瑞拉和烤辣椒",
+      "rows.ortolana": "田園蔬菜",
+      "rows.tomato-fior-di-latte-and-grilled-vegetables-from": "番茄、鮮乳莫札瑞拉和農場烤蔬菜",
+      "rows.quattro-formaggi": "四種起司",
+      "rows.fior-di-latte-gorgonzola-parmesan-and-pecorino": "鮮乳莫札瑞拉、戈貢佐拉、帕瑪森和佩科里諾起司",
+      "rows.patate-e-rosmarino": "馬鈴薯迷迭香",
+      "rows.fior-di-latte-thin-potato-slices-and-rosemary": "鮮乳莫札瑞拉、薄馬鈴薯片和迷迭香",
+      "rows.tiramis": "提拉米蘇",
+      "rows.made-here-every-morning": "每天早上現做",
+      "rows.panna-cotta": "義式奶酪",
+      "rows.with-a-sauce-of-red-berries": "配紅莓醬",
+      "rows.lemonade": "檸檬水",
+      "rows.made-here-with-lemons-and-mint": "店內自製，加檸檬和薄荷",
+      "rows.sparkling-water": "氣泡水",
+      "rows.a-litre-bottle-for-the-table": "一公升裝，供全桌分享"
+    }
+  }
+}

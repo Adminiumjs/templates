@@ -1,0 +1,3 @@
+spectral-400.woff2 https://raw.githubusercontent.com/productiontype/Spectral/master/fonts/webfonts/Spectral-Regular.woff2
+public-sans-400.woff2 https://raw.githubusercontent.com/uswds/public-sans/develop/fonts/webfonts/PublicSans-Regular.woff2
+public-sans-700.woff2 https://raw.githubusercontent.com/uswds/public-sans/develop/fonts/webfonts/PublicSans-Bold.woff2

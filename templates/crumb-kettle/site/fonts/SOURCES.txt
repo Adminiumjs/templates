@@ -1,0 +1,2 @@
+gabarito-400.woff2 https://raw.githubusercontent.com/naipefoundry/gabarito/main/fonts/webfonts/Gabarito-Regular.woff2
+gabarito-700.woff2 https://raw.githubusercontent.com/naipefoundry/gabarito/main/fonts/webfonts/Gabarito-Bold.woff2

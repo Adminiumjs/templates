@@ -1,0 +1,2057 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#b6daea",
+        "surface-2": "#a0cde2",
+        "fg": "#141414",
+        "fg-muted": "#4c4c4c",
+        "border": "#141414",
+        "accent": "#141414",
+        "accent-fg": "#ffffff",
+        "accent-2": "#ea6710",
+        "accent-2-fg": "#141414"
+      },
+      "dark": {
+        "bg": "#141414",
+        "surface": "#1d3340",
+        "surface-2": "#27465a",
+        "fg": "#ffffff",
+        "fg-muted": "#c6c6c6",
+        "border": "#ffffff",
+        "accent": "#ffffff",
+        "accent-fg": "#141414",
+        "accent-2": "#ea6710",
+        "accent-2-fg": "#141414"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Bricolage Grotesque",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Bricolage Grotesque",
+      "body": "Bricolage Grotesque"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "background": "accent-2",
+      "color": "accent-2-fg"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "2xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "prices",
+          "book"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent-2",
+      "color": "accent-2-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-all",
+        "kind": "stack",
+        "style": {
+          "gap": "xl"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-wide"
+            },
+            "style": {
+              "textSize": "7xl"
+            }
+          },
+          {
+            "id": "footer-grid",
+            "kind": "stack",
+            "style": {
+              "direction": "row",
+              "justify": "between",
+              "wrap": true,
+              "gap": "l",
+              "align": "end"
+            },
+            "children": [
+              {
+                "id": "footer-where",
+                "kind": "stack",
+                "style": {
+                  "gap": "xs"
+                },
+                "children": [
+                  {
+                    "id": "footer-line",
+                    "kind": "text",
+                    "as": "paragraph",
+                    "text": "footer.line"
+                  },
+                  {
+                    "id": "footer-credits",
+                    "kind": "text",
+                    "as": "paragraph",
+                    "text": "footer.credits",
+                    "style": {
+                      "textSize": "s"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "prices",
+                  "book"
+                ]
+              }
+            ],
+            "phone": {
+              "columns": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "hero-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "hero-words",
+                  "kind": "stack",
+                  "style": {
+                    "height": "screen",
+                    "padding": "xl",
+                    "justify": "end",
+                    "gap": "xl",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "hero.title",
+                      "style": {
+                        "textSize": "7xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "hero-more",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "hero-lead",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hero.lead",
+                          "style": {
+                            "textSize": "xl",
+                            "width": "narrow",
+                            "self": "start"
+                          }
+                        },
+                        {
+                          "id": "hero-buttons",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "hero-book",
+                              "kind": "button",
+                              "label": "hero.book",
+                              "link": {
+                                "kind": "page",
+                                "page": "book"
+                              }
+                            },
+                            {
+                              "id": "hero-prices",
+                              "kind": "button",
+                              "label": "hero.prices",
+                              "link": {
+                                "kind": "page",
+                                "page": "prices"
+                              },
+                              "look": "secondary"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "height": "auto",
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "hero-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hero",
+                    "alt": "hero.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none",
+                    "focus": "top"
+                  },
+                  "phone": {
+                    "ratio": "portrait",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "heads",
+          "kind": "section",
+          "name": "Heads",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "heads-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 4,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "heads-1",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "platinum",
+                    "alt": "platinum.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "heads-2",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "quiff",
+                    "alt": "quiff.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "heads-3",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "afro",
+                    "alt": "afro.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "heads-4",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "undercut",
+                    "alt": "undercut.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "big",
+          "kind": "section",
+          "name": "Prices at a glance",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "big-list",
+              "kind": "stack",
+              "style": {
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "big-1",
+                  "kind": "grid",
+                  "style": {
+                    "split": "3-2",
+                    "gap": "l",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "big-1-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "big.1.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "big-1-side",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "big-1-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "big.1.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "big-1-price",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "big.1.price",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                },
+                {
+                  "id": "big-r1",
+                  "kind": "divider"
+                },
+                {
+                  "id": "big-2",
+                  "kind": "grid",
+                  "style": {
+                    "split": "3-2",
+                    "gap": "l",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "big-2-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "big.2.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "big-2-side",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "big-2-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "big.2.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "big-2-price",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "big.2.price",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                },
+                {
+                  "id": "big-r2",
+                  "kind": "divider"
+                },
+                {
+                  "id": "big-3",
+                  "kind": "grid",
+                  "style": {
+                    "split": "3-2",
+                    "gap": "l",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "big-3-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "big.3.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "big-3-side",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "big-3-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "big.3.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "big-3-price",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "big.3.price",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "kind": "section",
+          "name": "The house rule",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "rule-words",
+              "kind": "stack",
+              "style": {
+                "gap": "xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "rule-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "rule.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "rule-book",
+                  "kind": "button",
+                  "label": "rule.book",
+                  "link": {
+                    "kind": "page",
+                    "page": "book"
+                  },
+                  "look": "secondary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "colour",
+          "kind": "section",
+          "name": "Colour",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "colour-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "colour-foil",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "foil",
+                    "alt": "foil.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square"
+                  }
+                },
+                {
+                  "id": "colour-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "colour-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "colour.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      }
+                    },
+                    {
+                      "id": "colour-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "colour.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "colour-tubes",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "tubes",
+                    "alt": "tubes.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Visit us",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "visit-all",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "visit-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "salon",
+                    "alt": "salon.alt"
+                  },
+                  "style": {
+                    "ratio": "panorama",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  }
+                },
+                {
+                  "id": "visit-grid",
+                  "kind": "grid",
+                  "style": {
+                    "split": "3-2",
+                    "gap": "2xl",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-where",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "visit.title",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "visit-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "visit.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "visit-hours",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-hours-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "hours.title",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "visit-list",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-1",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-1-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.day"
+                                },
+                                {
+                                  "id": "visit-list-1-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "visit-list-r1",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "visit-list-2",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-2-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.day"
+                                },
+                                {
+                                  "id": "visit-list-2-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "visit-list-r2",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "visit-list-3",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-3-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.day"
+                                },
+                                {
+                                  "id": "visit-list-3-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "visit-list-r3",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "visit-list-4",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-4-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.4.day"
+                                },
+                                {
+                                  "id": "visit-list-4-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.4.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prices",
+      "address": "prices",
+      "title": "prices.title",
+      "description": "prices.description",
+      "sections": [
+        {
+          "id": "prices-top",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "prices-head",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "prices-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "prices.heading",
+                  "style": {
+                    "textSize": "7xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "prices-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "prices.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "prices-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "prices-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "prices-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "undercut",
+                    "alt": "undercut.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square"
+                  }
+                },
+                {
+                  "id": "price-list",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "services",
+                    "name": "name",
+                    "price": "price",
+                    "group": "section",
+                    "description": "description",
+                    "currency": "EUR",
+                    "note": "prices.note"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "prices-end",
+          "kind": "section",
+          "name": "Fringe",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "prices-end-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "fringe",
+                "alt": "fringe.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "address": "book",
+      "title": "book.title",
+      "description": "book.description",
+      "sections": [
+        {
+          "id": "book",
+          "kind": "section",
+          "name": "Book",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "book-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "book-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "book-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "book.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "book-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "book.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "booking",
+                      "kind": "part",
+                      "part": "booking-request",
+                      "settings": {
+                        "entry": "requests",
+                        "name": "name",
+                        "contact": "contact",
+                        "date": "date",
+                        "time": "time",
+                        "note": "note",
+                        "submit": "book.send",
+                        "done": "book.done"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "book-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "quiff",
+                    "alt": "quiff.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Before you sit down",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-first",
+                      "kind": "disclosure",
+                      "summary": "faq.first.q",
+                      "children": [
+                        {
+                          "id": "faq-first-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.first.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-bleach",
+                      "kind": "disclosure",
+                      "summary": "faq.bleach.q",
+                      "children": [
+                        {
+                          "id": "faq-bleach-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.bleach.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-late",
+                      "kind": "disclosure",
+                      "summary": "faq.late.q",
+                      "children": [
+                        {
+                          "id": "faq-late-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.late.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Loud Fringe",
+      "home.title": "Home",
+      "home.description": "Cuts, bleach and colour for people who want to be noticed. One price for every gender.",
+      "hero.title": "Hair that talks back",
+      "hero.lead": "Blunt fringes, bleach and colours with names. Three chairs, loud music, honest advice.",
+      "hero.book": "Grab a chair",
+      "hero.prices": "Prices",
+      "big.1.title": "Cut",
+      "big.1.text": "Forty-five minutes, any length",
+      "big.1.price": "48 €",
+      "big.2.title": "Bleach",
+      "big.2.text": "Roots to ends, in one sitting",
+      "big.2.price": "95 €",
+      "big.3.title": "Colour",
+      "big.3.text": "Copper, blue, or bring a picture",
+      "big.3.price": "70 €",
+      "rule.title": "One price. Every gender. No small talk unless you start it.",
+      "rule.book": "Grab a chair",
+      "colour.title": "We test it on a strand first",
+      "colour.text": "You see the colour on your own hair before we mix the bowl. If it is wrong, we mix again, and that costs nothing.",
+      "visit.title": "Come in, it’s loud",
+      "visit.text": "88 Station Road, Your Town. The orange door.",
+      "hours.title": "Hours",
+      "prices.title": "Prices",
+      "prices.description": "What a cut, bleach or colour costs at Loud Fringe.",
+      "prices.heading": "Prices",
+      "prices.lead": "Counted by the time in the chair, never by who sits in it.",
+      "prices.note": "Washing and drying are always included.",
+      "book.title": "Book",
+      "book.description": "Ask for a chair at Loud Fringe.",
+      "book.heading": "Grab a chair",
+      "book.lead": "Pick a day and tell us the plan. We answer the same day.",
+      "book.send": "Ask for this time",
+      "book.done": "Got it. We answer today.",
+      "booking.name": "Your name",
+      "booking.contact": "Your e-mail address",
+      "booking.date": "Day",
+      "booking.time": "Time",
+      "booking.note": "What is the plan?",
+      "faq.title": "Before you sit down",
+      "faq.first.q": "I have no idea what I want. Is that fine?",
+      "faq.first.a": "Yes. We talk for ten minutes first, and nobody touches scissors before you nod.",
+      "faq.bleach.q": "Will bleach ruin my hair?",
+      "faq.bleach.a": "It stresses it. We look at your hair first and say no when it would break.",
+      "faq.late.q": "Can I move my appointment?",
+      "faq.late.a": "Any time up to the evening before, by e-mail.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Cut off",
+      "missing.text": "This page is gone, or the address has a typo.",
+      "missing.home": "Back to the front",
+      "footer.line": "88 Station Road, Your Town",
+      "footer.credits": "Photographs and logo made with ChatGPT for this template.",
+      "hours.1.day": "Tuesday and Wednesday",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "Thursday and Friday",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "Saturday",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "Sunday and Monday",
+      "hours.4.time": "Closed",
+      "hero.alt": "A woman with a sharp copper-red bob and a very short blunt fringe, in front of orange",
+      "platinum.alt": "A man with cropped platinum hair in front of pale blue",
+      "quiff.alt": "A laughing woman with a silver quiff in front of orange",
+      "afro.alt": "A rounded afro with deep blue tips in front of pale blue",
+      "undercut.alt": "The back of a head with a clean undercut and copper hair on top",
+      "foil.alt": "Gloved hands painting colour onto a strand of hair on foil",
+      "tubes.alt": "Bowls and tubes of bright hair colour on a white table from above",
+      "salon.alt": "The salon: three chrome chairs, wide mirrors and an orange wall",
+      "fringe.alt": "A fringe being cut, scissors and comb close to closed eyes",
+      "rows.cut": "Cut",
+      "rows.colour": "Colour",
+      "rows.both": "Both",
+      "rows.wash-cut-dry-forty-five-minutes": "Wash, cut, dry. Forty-five minutes",
+      "rows.fringe-only": "Fringe only",
+      "rows.ten-minutes-no-wash": "Ten minutes, no wash",
+      "rows.clippers": "Clippers",
+      "rows.one-or-two-lengths-twenty-minutes": "One or two lengths, twenty minutes",
+      "rows.colour-one-shade": "Colour, one shade",
+      "rows.ninety-minutes-with-a-strand-test": "Ninety minutes with a strand test",
+      "rows.bleach-full-head": "Bleach, full head",
+      "rows.two-and-a-half-hours": "Two and a half hours",
+      "rows.roots": "Roots",
+      "rows.for-colour-we-did-one-hour": "For colour we did, one hour",
+      "rows.bleach-and-colour": "Bleach and colour",
+      "rows.half-a-day-with-lunch-from-next-door": "Half a day, with lunch from next door",
+      "rows.cut-and-colour": "Cut and colour",
+      "rows.two-hours-and-a-half": "Two hours and a half"
+    },
+    "de": {
+      "site.name": "Loud Fringe",
+      "home.title": "Startseite",
+      "home.description": "Schnitte, Blondierung und Farbe für alle, die auffallen wollen. Ein Preis für jedes Geschlecht.",
+      "hero.title": "Haare mit großer Klappe",
+      "hero.lead": "Gerade Ponys, Blondierung und Farben mit Namen. Drei Stühle, laute Musik, ehrlicher Rat.",
+      "hero.book": "Stuhl sichern",
+      "hero.prices": "Preise",
+      "big.1.title": "Schnitt",
+      "big.1.text": "45 Minuten, jede Länge",
+      "big.1.price": "48 €",
+      "big.2.title": "Blond",
+      "big.2.text": "Vom Ansatz bis in die Spitzen, in einer Sitzung",
+      "big.2.price": "95 €",
+      "big.3.title": "Farbe",
+      "big.3.text": "Kupfer, Blau, oder bring ein Bild mit",
+      "big.3.price": "70 €",
+      "rule.title": "Ein Preis für alle. Small Talk nur, wenn du anfängst.",
+      "rule.book": "Stuhl sichern",
+      "colour.title": "Erst eine Strähne, dann der Kopf",
+      "colour.text": "Du siehst die Farbe am eigenen Haar, bevor wir die Schale anrühren. Stimmt sie nicht, mischen wir neu, und das kostet nichts.",
+      "visit.title": "Komm rein, es ist laut",
+      "visit.text": "88 Station Road, deine Stadt. Die orange Tür.",
+      "hours.title": "Öffnungszeiten",
+      "prices.title": "Preise",
+      "prices.description": "Was Schnitt, Blondierung oder Farbe bei Loud Fringe kosten.",
+      "prices.heading": "Preise",
+      "prices.lead": "Es zählt die Zeit im Stuhl, nie, wer darin sitzt.",
+      "prices.note": "Waschen und Föhnen sind immer dabei.",
+      "book.title": "Termin",
+      "book.description": "Einen Stuhl bei Loud Fringe anfragen.",
+      "book.heading": "Stuhl sichern",
+      "book.lead": "Such dir einen Tag aus und erzähl uns, was du vorhast. Wir antworten am selben Tag.",
+      "book.send": "Diese Zeit anfragen",
+      "book.done": "Ist angekommen. Wir antworten heute.",
+      "booking.name": "Dein Name",
+      "booking.contact": "Deine E-Mail-Adresse",
+      "booking.date": "Tag",
+      "booking.time": "Uhrzeit",
+      "booking.note": "Was hast du vor?",
+      "faq.title": "Bevor du dich setzt",
+      "faq.first.q": "Ich habe keine Ahnung, was ich will. Ist das okay?",
+      "faq.first.a": "Ja. Wir reden erst zehn Minuten, und niemand greift zur Schere, bevor du nickst.",
+      "faq.bleach.q": "Macht Blondieren meine Haare kaputt?",
+      "faq.bleach.a": "Es strapaziert sie. Wir schauen uns dein Haar vorher an und sagen Nein, wenn es brechen würde.",
+      "faq.late.q": "Kann ich meinen Termin verschieben?",
+      "faq.late.a": "Jederzeit bis zum Vorabend, per E-Mail.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Ab ist ab",
+      "missing.text": "Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler.",
+      "missing.home": "Zurück nach vorn",
+      "footer.line": "88 Station Road, deine Stadt",
+      "footer.credits": "Fotos und Logo: mit ChatGPT für diese Vorlage erstellt.",
+      "hours.1.day": "Dienstag und Mittwoch",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "Donnerstag und Freitag",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "Samstag",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "Sonntag und Montag",
+      "hours.4.time": "Geschlossen",
+      "hero.alt": "Eine Frau mit kupferrotem Bob und sehr kurzem, geradem Pony vor Orange",
+      "platinum.alt": "Ein Mann mit kurzem platinblondem Haar vor Hellblau",
+      "quiff.alt": "Eine lachende Frau mit silberner Tolle vor Orange",
+      "afro.alt": "Ein runder Afro mit tiefblauen Spitzen vor Hellblau",
+      "undercut.alt": "Ein Hinterkopf mit sauberem Undercut und kupferrotem Deckhaar",
+      "foil.alt": "Hände in Handschuhen streichen Farbe auf eine Strähne auf Folie",
+      "tubes.alt": "Schalen und Tuben mit kräftiger Haarfarbe auf einem weißen Tisch von oben",
+      "salon.alt": "Der Salon: drei Chromstühle, breite Spiegel und eine orange Wand",
+      "fringe.alt": "Ein Pony wird geschnitten, Schere und Kamm dicht vor geschlossenen Augen",
+      "rows.cut": "Schnitt",
+      "rows.colour": "Farbe",
+      "rows.both": "Beides",
+      "rows.wash-cut-dry-forty-five-minutes": "Waschen, schneiden, föhnen. 45 Minuten",
+      "rows.fringe-only": "Nur der Pony",
+      "rows.ten-minutes-no-wash": "Zehn Minuten, ohne Waschen",
+      "rows.clippers": "Maschine",
+      "rows.one-or-two-lengths-twenty-minutes": "Eine oder zwei Längen, zwanzig Minuten",
+      "rows.colour-one-shade": "Farbe, ein Ton",
+      "rows.ninety-minutes-with-a-strand-test": "Neunzig Minuten mit Probesträhne",
+      "rows.bleach-full-head": "Blondierung, ganzer Kopf",
+      "rows.two-and-a-half-hours": "Zweieinhalb Stunden",
+      "rows.roots": "Ansatz",
+      "rows.for-colour-we-did-one-hour": "Für Farbe von uns, eine Stunde",
+      "rows.bleach-and-colour": "Blondierung und Farbe",
+      "rows.half-a-day-with-lunch-from-next-door": "Ein halber Tag, mit Mittagessen von nebenan",
+      "rows.cut-and-colour": "Schnitt und Farbe",
+      "rows.two-hours-and-a-half": "Zweieinhalb Stunden"
+    },
+    "fr": {
+      "site.name": "Loud Fringe",
+      "home.title": "Accueil",
+      "home.description": "Coupes, décolorations et couleurs pour qui veut se faire remarquer. Un seul prix pour tous les genres.",
+      "hero.title": "Des cheveux qui osent",
+      "hero.lead": "Franges droites, décolorations et couleurs qui ont un nom. Trois fauteuils, musique forte, conseils francs.",
+      "hero.book": "Réserver un fauteuil",
+      "hero.prices": "Tarifs",
+      "big.1.title": "Coupe",
+      "big.1.text": "45 minutes, toutes longueurs",
+      "big.1.price": "48 €",
+      "big.2.title": "Blond",
+      "big.2.text": "Des racines aux pointes, en une séance",
+      "big.2.price": "95 €",
+      "big.3.title": "Couleur",
+      "big.3.text": "Cuivre, bleu, ou apportez une photo",
+      "big.3.price": "70 €",
+      "rule.title": "Un prix pour tous. On papote si vous voulez.",
+      "rule.book": "Réserver un fauteuil",
+      "colour.title": "D’abord une mèche, ensuite la tête",
+      "colour.text": "Vous voyez la couleur sur vos cheveux avant que nous préparions le bol. Si elle ne va pas, nous recommençons, et c’est gratuit.",
+      "visit.title": "Entrez, c’est bruyant",
+      "visit.text": "88 Station Road, votre ville. La porte orange.",
+      "hours.title": "Horaires",
+      "prices.title": "Tarifs",
+      "prices.description": "Le prix d’une coupe, d’une décoloration ou d’une couleur chez Loud Fringe.",
+      "prices.heading": "Tarifs",
+      "prices.lead": "On compte le temps passé au fauteuil, jamais qui s’y assoit.",
+      "prices.note": "Le shampooing et le séchage sont toujours compris.",
+      "book.title": "Rendez-vous",
+      "book.description": "Demandez un fauteuil chez Loud Fringe.",
+      "book.heading": "Réserver un fauteuil",
+      "book.lead": "Choisissez un jour et dites-nous l’idée. Nous répondons le jour même.",
+      "book.send": "Demander ce créneau",
+      "book.done": "C’est noté. Nous répondons aujourd’hui.",
+      "booking.name": "Votre nom",
+      "booking.contact": "Votre adresse e-mail",
+      "booking.date": "Jour",
+      "booking.time": "Heure",
+      "booking.note": "Quelle est l’idée ?",
+      "faq.title": "Avant de vous asseoir",
+      "faq.first.q": "Je n’ai aucune idée de ce que je veux. C’est grave ?",
+      "faq.first.a": "Pas du tout. On parle d’abord dix minutes, et personne ne touche aux ciseaux avant votre accord.",
+      "faq.bleach.q": "La décoloration abîme-t-elle les cheveux ?",
+      "faq.bleach.a": "Elle les fatigue. Nous regardons d’abord vos cheveux et disons non s’ils risquent de casser.",
+      "faq.late.q": "Puis-je déplacer mon rendez-vous ?",
+      "faq.late.a": "Oui, jusqu’à la veille au soir, par e-mail.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Coupé trop court",
+      "missing.text": "La page a changé d’adresse, ou l’adresse contient une faute de frappe.",
+      "missing.home": "Retour à l’accueil",
+      "footer.line": "88 Station Road, votre ville",
+      "footer.credits": "Photographies et logo créés avec ChatGPT pour ce modèle.",
+      "hours.1.day": "Mardi et mercredi",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "Jeudi et vendredi",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "Samedi",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "Dimanche et lundi",
+      "hours.4.time": "Fermé",
+      "hero.alt": "Une femme au carré roux cuivré et à la frange droite très courte, devant un fond orange",
+      "platinum.alt": "Un homme aux cheveux courts blond platine, devant un fond bleu pâle",
+      "quiff.alt": "Une femme qui rit, houppe argentée, devant un fond orange",
+      "afro.alt": "Une coupe afro ronde aux pointes bleu profond, devant un fond bleu pâle",
+      "undercut.alt": "Une nuque rasée nette sous des cheveux cuivrés",
+      "foil.alt": "Des mains gantées posent la couleur sur une mèche, sur du papier d’aluminium",
+      "tubes.alt": "Des bols et des tubes de couleur vive sur une table blanche, vus de dessus",
+      "salon.alt": "Le salon : trois fauteuils chromés, de larges miroirs et un mur orange",
+      "fringe.alt": "Une frange que l’on coupe, ciseaux et peigne près des yeux fermés",
+      "rows.cut": "Coupe",
+      "rows.colour": "Couleur",
+      "rows.both": "Les deux",
+      "rows.wash-cut-dry-forty-five-minutes": "Shampooing, coupe, séchage. 45 minutes",
+      "rows.fringe-only": "Frange seule",
+      "rows.ten-minutes-no-wash": "Dix minutes, sans shampooing",
+      "rows.clippers": "Tondeuse",
+      "rows.one-or-two-lengths-twenty-minutes": "Une ou deux longueurs, vingt minutes",
+      "rows.colour-one-shade": "Couleur, une nuance",
+      "rows.ninety-minutes-with-a-strand-test": "Quatre-vingt-dix minutes, avec essai sur mèche",
+      "rows.bleach-full-head": "Décoloration, tête entière",
+      "rows.two-and-a-half-hours": "Deux heures et demie",
+      "rows.roots": "Racines",
+      "rows.for-colour-we-did-one-hour": "Pour une couleur faite chez nous, une heure",
+      "rows.bleach-and-colour": "Décoloration et couleur",
+      "rows.half-a-day-with-lunch-from-next-door": "Une demi-journée, avec le déjeuner du voisin",
+      "rows.cut-and-colour": "Coupe et couleur",
+      "rows.two-hours-and-a-half": "Deux heures et demie"
+    },
+    "cs": {
+      "site.name": "Loud Fringe",
+      "home.title": "Domů",
+      "home.description": "Střihy, odbarvení a barvy pro ty, kdo chtějí být vidět. Jedna cena pro každého.",
+      "hero.title": "Vlasy s názorem",
+      "hero.lead": "Rovné ofiny, odbarvení a barvy, které mají jméno. Tři křesla, hlasitá hudba, upřímné rady.",
+      "hero.book": "Zabrat si křeslo",
+      "hero.prices": "Ceny",
+      "big.1.title": "Střih",
+      "big.1.text": "45 minut, jakákoli délka",
+      "big.1.price": "48 €",
+      "big.2.title": "Blond",
+      "big.2.text": "Od kořínků ke konečkům na jedno posezení",
+      "big.2.price": "95 €",
+      "big.3.title": "Barva",
+      "big.3.text": "Měděná, modrá, nebo přineste obrázek",
+      "big.3.price": "70 €",
+      "rule.title": "Jedna cena pro všechny. O počasí jen, když začnete vy.",
+      "rule.book": "Zabrat si křeslo",
+      "colour.title": "Nejdřív pramen, potom hlava",
+      "colour.text": "Barvu uvidíte na vlastních vlasech, než namícháme misku. Když nesedí, mícháme znovu, a to nic nestojí.",
+      "visit.title": "Pojďte dál, je tu hlučno",
+      "visit.text": "88 Station Road, vaše město. Oranžové dveře.",
+      "hours.title": "Otevírací doba",
+      "prices.title": "Ceny",
+      "prices.description": "Kolik stojí střih, odbarvení nebo barva v Loud Fringe.",
+      "prices.heading": "Ceny",
+      "prices.lead": "Počítá se čas v křesle, nikdy to, kdo v něm sedí.",
+      "prices.note": "Mytí a foukání je vždy v ceně.",
+      "book.title": "Objednat se",
+      "book.description": "Řekněte si o křeslo v Loud Fringe.",
+      "book.heading": "Zabrat si křeslo",
+      "book.lead": "Vyberte si den a řekněte nám, co chystáte. Odpovíme ještě týž den.",
+      "book.send": "Požádat o tento čas",
+      "book.done": "Máme to. Odpovíme dnes.",
+      "booking.name": "Vaše jméno",
+      "booking.contact": "Vaše e-mailová adresa",
+      "booking.date": "Den",
+      "booking.time": "Čas",
+      "booking.note": "Jaký je plán?",
+      "faq.title": "Než si sednete",
+      "faq.first.q": "Vůbec nevím, co chci. Vadí to?",
+      "faq.first.a": "Nevadí. Nejdřív si deset minut povídáme a nikdo nesáhne na nůžky, dokud nekývnete.",
+      "faq.bleach.q": "Zničí mi odbarvení vlasy?",
+      "faq.bleach.a": "Zatíží je. Nejdřív se na vlasy podíváme, a kdyby se měly lámat, řekneme ne.",
+      "faq.late.q": "Můžu termín přesunout?",
+      "faq.late.a": "Kdykoli do večera předchozího dne, e-mailem.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Ustřiženo",
+      "missing.text": "Stránka se přestěhovala, nebo je v adrese překlep.",
+      "missing.home": "Zpátky dopředu",
+      "footer.line": "88 Station Road, vaše město",
+      "footer.credits": "Fotografie a logo vytvořené pomocí ChatGPT pro tuto šablonu.",
+      "hours.1.day": "Úterý a středa",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "Čtvrtek a pátek",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "Sobota",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "Neděle a pondělí",
+      "hours.4.time": "Zavřeno",
+      "hero.alt": "Žena s měděně rudým mikádem a velmi krátkou rovnou ofinou před oranžovou",
+      "platinum.alt": "Muž s krátkými platinovými vlasy před světle modrou",
+      "quiff.alt": "Smějící se žena se stříbrnou patkou před oranžovou",
+      "afro.alt": "Kulaté afro s tmavě modrými konečky před světle modrou",
+      "undercut.alt": "Zadní strana hlavy s čistým undercutem a měděnými vlasy nahoře",
+      "foil.alt": "Ruce v rukavicích nanášejí barvu na pramen vlasů na fólii",
+      "tubes.alt": "Misky a tuby s výraznými barvami na vlasy na bílém stole shora",
+      "salon.alt": "Salon: tři chromovaná křesla, široká zrcadla a oranžová stěna",
+      "fringe.alt": "Stříhání ofiny, nůžky a hřeben těsně u zavřených očí",
+      "rows.cut": "Střih",
+      "rows.colour": "Barva",
+      "rows.both": "Obojí",
+      "rows.wash-cut-dry-forty-five-minutes": "Mytí, střih, foukání. 45 minut",
+      "rows.fringe-only": "Jen ofina",
+      "rows.ten-minutes-no-wash": "Deset minut, bez mytí",
+      "rows.clippers": "Strojek",
+      "rows.one-or-two-lengths-twenty-minutes": "Jedna nebo dvě délky, dvacet minut",
+      "rows.colour-one-shade": "Barva, jeden odstín",
+      "rows.ninety-minutes-with-a-strand-test": "Devadesát minut se zkouškou na prameni",
+      "rows.bleach-full-head": "Odbarvení, celá hlava",
+      "rows.two-and-a-half-hours": "Dvě a půl hodiny",
+      "rows.roots": "Odrosty",
+      "rows.for-colour-we-did-one-hour": "Na barvu od nás, jedna hodina",
+      "rows.bleach-and-colour": "Odbarvení a barva",
+      "rows.half-a-day-with-lunch-from-next-door": "Půl dne, s obědem od sousedů",
+      "rows.cut-and-colour": "Střih a barva",
+      "rows.two-hours-and-a-half": "Dvě a půl hodiny"
+    },
+    "da": {
+      "site.name": "Loud Fringe",
+      "home.title": "Forside",
+      "home.description": "Klip, blegning og farve til dem, der vil ses. Én pris uanset køn.",
+      "hero.title": "Hår, der svarer igen",
+      "hero.lead": "Lige pandehår, blegning og farver med navne. Tre stole, høj musik, ærlige råd.",
+      "hero.book": "Snup en stol",
+      "hero.prices": "Priser",
+      "big.1.title": "Klip",
+      "big.1.text": "45 minutter, alle længder",
+      "big.1.price": "48 €",
+      "big.2.title": "Blond",
+      "big.2.text": "Fra rod til spids på én gang",
+      "big.2.price": "95 €",
+      "big.3.title": "Farve",
+      "big.3.text": "Kobber, blå, eller tag et billede med",
+      "big.3.price": "70 €",
+      "rule.title": "Én pris til alle. Smalltalk kun, hvis du begynder.",
+      "rule.book": "Snup en stol",
+      "colour.title": "Først en lok, så hele hovedet",
+      "colour.text": "Du ser farven på dit eget hår, før vi blander skålen. Er den forkert, blander vi igen, og det koster ikke noget.",
+      "visit.title": "Kom ind, her er larm",
+      "visit.text": "88 Station Road, din by. Den orange dør.",
+      "hours.title": "Åbningstider",
+      "prices.title": "Priser",
+      "prices.description": "Hvad klip, blegning og farve koster hos Loud Fringe.",
+      "prices.heading": "Priser",
+      "prices.lead": "Vi regner efter tiden i stolen, aldrig efter hvem der sidder i den.",
+      "prices.note": "Vask og føn er altid med.",
+      "book.title": "Book",
+      "book.description": "Spørg efter en stol hos Loud Fringe.",
+      "book.heading": "Snup en stol",
+      "book.lead": "Vælg en dag, og fortæl os planen. Vi svarer samme dag.",
+      "book.send": "Spørg efter tiden",
+      "book.done": "Modtaget. Vi svarer i dag.",
+      "booking.name": "Dit navn",
+      "booking.contact": "Din e-mailadresse",
+      "booking.date": "Dag",
+      "booking.time": "Tidspunkt",
+      "booking.note": "Hvad er planen?",
+      "faq.title": "Før du sætter dig",
+      "faq.first.q": "Jeg aner ikke, hvad jeg vil have. Er det okay?",
+      "faq.first.a": "Ja. Vi snakker i ti minutter først, og ingen rører saksen, før du nikker.",
+      "faq.bleach.q": "Ødelægger blegning mit hår?",
+      "faq.bleach.a": "Det slider på det. Vi ser på dit hår først og siger nej, hvis det ville knække.",
+      "faq.late.q": "Kan jeg flytte min tid?",
+      "faq.late.a": "Ja, indtil aftenen før, på e-mail.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Klippet af",
+      "missing.text": "Siden er flyttet, eller der er en slåfejl i adressen.",
+      "missing.home": "Tilbage til forsiden",
+      "footer.line": "88 Station Road, din by",
+      "footer.credits": "Fotografier og logo lavet med ChatGPT til denne skabelon.",
+      "hours.1.day": "Tirsdag og onsdag",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "Torsdag og fredag",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "Lørdag",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "Søndag og mandag",
+      "hours.4.time": "Lukket",
+      "hero.alt": "En kvinde med kobberrød bob og meget kort, lige pandehår foran orange",
+      "platinum.alt": "En mand med kort platinblondt hår foran lyseblå",
+      "quiff.alt": "En leende kvinde med sølvfarvet, opsat pandehår foran orange",
+      "afro.alt": "En rund afro med dybblå spidser foran lyseblå",
+      "undercut.alt": "Et baghoved med skarp undercut og kobberrødt hår øverst",
+      "foil.alt": "Hænder i handsker pensler farve på en hårlok på folie",
+      "tubes.alt": "Skåle og tuber med kraftig hårfarve på et hvidt bord set oppefra",
+      "salon.alt": "Salonen: tre kromstole, brede spejle og en orange væg",
+      "fringe.alt": "Pandehår bliver klippet, saks og kam tæt på lukkede øjne",
+      "rows.cut": "Klip",
+      "rows.colour": "Farve",
+      "rows.both": "Begge dele",
+      "rows.wash-cut-dry-forty-five-minutes": "Vask, klip, føn. 45 minutter",
+      "rows.fringe-only": "Kun pandehår",
+      "rows.ten-minutes-no-wash": "Ti minutter, uden vask",
+      "rows.clippers": "Maskine",
+      "rows.one-or-two-lengths-twenty-minutes": "En eller to længder, tyve minutter",
+      "rows.colour-one-shade": "Farve, én nuance",
+      "rows.ninety-minutes-with-a-strand-test": "Halvfems minutter med prøvelok",
+      "rows.bleach-full-head": "Blegning, hele hovedet",
+      "rows.two-and-a-half-hours": "To en halv time",
+      "rows.roots": "Udgroning",
+      "rows.for-colour-we-did-one-hour": "Til farve, vi har lavet, en time",
+      "rows.bleach-and-colour": "Blegning og farve",
+      "rows.half-a-day-with-lunch-from-next-door": "En halv dag, med frokost fra naboen",
+      "rows.cut-and-colour": "Klip og farve",
+      "rows.two-hours-and-a-half": "To en halv time"
+    },
+    "ar": {
+      "site.name": "Loud Fringe",
+      "home.title": "الرئيسية",
+      "home.description": "قصّات وتفتيح وألوان لمن يريد أن يلفت الأنظار. سعر واحد للجميع.",
+      "hero.title": "شعر يردّ عليك",
+      "hero.lead": "غرّات مستقيمة وتفتيح وألوان لها أسماء. ثلاثة كراسٍ وموسيقى عالية ونصيحة صادقة.",
+      "hero.book": "احجز كرسيًا",
+      "hero.prices": "الأسعار",
+      "big.1.title": "قص",
+      "big.1.text": "45 دقيقة لأي طول",
+      "big.1.price": "48 €",
+      "big.2.title": "تفتيح",
+      "big.2.text": "من الجذور إلى الأطراف في جلسة واحدة",
+      "big.2.price": "95 €",
+      "big.3.title": "لون",
+      "big.3.text": "نحاسي أو أزرق أو أحضر صورة",
+      "big.3.price": "70 €",
+      "rule.title": "سعر واحد للجميع. ولا أحاديث جانبية إلا إن بدأتها أنت.",
+      "rule.book": "احجز كرسيًا",
+      "colour.title": "نجرّب على خصلة أولًا",
+      "colour.text": "ترى اللون على شعرك قبل أن نخلط الوعاء. إن لم يناسبك خلطنا من جديد بلا أي تكلفة.",
+      "visit.title": "ادخل، المكان صاخب",
+      "visit.text": "88 Station Road، مدينتك. الباب البرتقالي.",
+      "hours.title": "ساعات العمل",
+      "prices.title": "الأسعار",
+      "prices.description": "كم يكلّف القص أو التفتيح أو اللون في Loud Fringe.",
+      "prices.heading": "الأسعار",
+      "prices.lead": "نحسب الوقت على الكرسي، لا من يجلس عليه.",
+      "prices.note": "الغسل والتجفيف مشمولان دائمًا.",
+      "book.title": "الحجز",
+      "book.description": "اطلب كرسيًا في Loud Fringe.",
+      "book.heading": "احجز كرسيًا",
+      "book.lead": "اختر يومًا وأخبرنا بما تفكر فيه. نرد في اليوم نفسه.",
+      "book.send": "اطلب هذا الموعد",
+      "book.done": "وصلنا طلبك. نرد اليوم.",
+      "booking.name": "اسمك",
+      "booking.contact": "بريدك الإلكتروني",
+      "booking.date": "اليوم",
+      "booking.time": "الوقت",
+      "booking.note": "ما الخطة؟",
+      "faq.title": "قبل أن تجلس",
+      "faq.first.q": "لا أعرف ماذا أريد. هل في ذلك مشكلة؟",
+      "faq.first.a": "لا مشكلة. نتحدث عشر دقائق أولًا، ولا يمسك أحد المقص قبل أن توافق.",
+      "faq.bleach.q": "هل يتلف التفتيح شعري؟",
+      "faq.bleach.a": "يُجهده. نفحص شعرك أولًا ونرفض إن كان سيتكسّر.",
+      "faq.late.q": "هل يمكنني تغيير موعدي؟",
+      "faq.late.a": "في أي وقت حتى مساء اليوم السابق، بالبريد الإلكتروني.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "مقصوص",
+      "missing.text": "انتقلت الصفحة أو أن في العنوان خطأً مطبعيًا.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "88 Station Road، مدينتك",
+      "footer.credits": "الصور والشعار مصنوعة باستخدام ChatGPT لهذا القالب.",
+      "hours.1.day": "الثلاثاء والأربعاء",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "الخميس والجمعة",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "السبت",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "الأحد والاثنين",
+      "hours.4.time": "مغلق",
+      "hero.alt": "امرأة بقصة بوب نحاسية وغرّة قصيرة مستقيمة أمام خلفية برتقالية",
+      "platinum.alt": "رجل بشعر بلاتيني قصير أمام خلفية زرقاء فاتحة",
+      "quiff.alt": "امرأة ضاحكة بشعر فضي مرفوع أمام خلفية برتقالية",
+      "afro.alt": "شعر أفرو مستدير بأطراف زرقاء داكنة أمام خلفية زرقاء فاتحة",
+      "undercut.alt": "مؤخرة رأس بحلاقة سفلية نظيفة وشعر نحاسي في الأعلى",
+      "foil.alt": "يدان بقفازات تضعان اللون على خصلة فوق ورق القصدير",
+      "tubes.alt": "أوعية وأنابيب صبغة شعر زاهية على طاولة بيضاء من الأعلى",
+      "salon.alt": "الصالون: ثلاثة كراسٍ من الكروم ومرايا عريضة وجدار برتقالي",
+      "fringe.alt": "غرّة تُقصّ والمقص والمشط قرب عينين مغمضتين",
+      "rows.cut": "قص",
+      "rows.colour": "لون",
+      "rows.both": "الاثنان معًا",
+      "rows.wash-cut-dry-forty-five-minutes": "غسل وقص وتجفيف. 45 دقيقة",
+      "rows.fringe-only": "الغرّة فقط",
+      "rows.ten-minutes-no-wash": "عشر دقائق بلا غسل",
+      "rows.clippers": "ماكينة",
+      "rows.one-or-two-lengths-twenty-minutes": "طول أو طولان، عشرون دقيقة",
+      "rows.colour-one-shade": "لون، درجة واحدة",
+      "rows.ninety-minutes-with-a-strand-test": "تسعون دقيقة مع تجربة على خصلة",
+      "rows.bleach-full-head": "تفتيح كامل الرأس",
+      "rows.two-and-a-half-hours": "ساعتان ونصف",
+      "rows.roots": "الجذور",
+      "rows.for-colour-we-did-one-hour": "للون نفّذناه نحن، ساعة واحدة",
+      "rows.bleach-and-colour": "تفتيح ولون",
+      "rows.half-a-day-with-lunch-from-next-door": "نصف يوم مع غداء من الجيران",
+      "rows.cut-and-colour": "قص ولون",
+      "rows.two-hours-and-a-half": "ساعتان ونصف"
+    },
+    "zh-CN": {
+      "site.name": "Loud Fringe",
+      "home.title": "首页",
+      "home.description": "剪发、漂发、染发，给想要出众的人。不分性别，一个价。",
+      "hero.title": "会顶嘴的头发",
+      "hero.lead": "齐刘海、漂发、有名字的颜色。三把椅子，音乐很响，意见很实在。",
+      "hero.book": "占个座",
+      "hero.prices": "价格",
+      "big.1.title": "剪",
+      "big.1.text": "45 分钟，长短不限",
+      "big.1.price": "48 €",
+      "big.2.title": "漂",
+      "big.2.text": "从发根到发梢，一次完成",
+      "big.2.price": "95 €",
+      "big.3.title": "染",
+      "big.3.text": "铜色、蓝色，或者带张图来",
+      "big.3.price": "70 €",
+      "rule.title": "人人一个价。您不开口，我们不闲聊。",
+      "rule.book": "占个座",
+      "colour.title": "先试一缕",
+      "colour.text": "正式调色前，您先在自己的头发上看到效果。不对就重调，不另收费。",
+      "visit.title": "进来吧，里面很吵",
+      "visit.text": "您的城市，Station Road 88 号，橙色的门。",
+      "hours.title": "营业时间",
+      "prices.title": "价格",
+      "prices.description": "Loud Fringe 剪发、漂发和染发的价格。",
+      "prices.heading": "价格",
+      "prices.lead": "按坐在椅子上的时间算，不看坐的是谁。",
+      "prices.note": "洗发和吹干始终包含在内。",
+      "book.title": "预约",
+      "book.description": "在 Loud Fringe 预约一个座位。",
+      "book.heading": "占个座",
+      "book.lead": "选个日子，说说您的想法。我们当天回复。",
+      "book.send": "申请这个时间",
+      "book.done": "收到。我们今天回复。",
+      "booking.name": "您的姓名",
+      "booking.contact": "您的邮箱地址",
+      "booking.date": "日期",
+      "booking.time": "时间",
+      "booking.note": "想怎么弄？",
+      "faq.title": "坐下之前",
+      "faq.first.q": "我完全不知道想要什么，可以吗？",
+      "faq.first.a": "可以。我们先聊十分钟，您点头之前谁也不动剪刀。",
+      "faq.bleach.q": "漂发会伤头发吗？",
+      "faq.bleach.a": "会有负担。我们先看发质，如果会断发，就不做。",
+      "faq.late.q": "可以改时间吗？",
+      "faq.late.a": "前一天晚上之前随时可以，发邮件即可。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "剪没了",
+      "missing.text": "页面已移走，或者地址有拼写错误。",
+      "missing.home": "回到首页",
+      "footer.line": "您的城市，Station Road 88 号",
+      "footer.credits": "照片和标志由 ChatGPT 为此模板制作。",
+      "hours.1.day": "周二和周三",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "周四和周五",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "周六",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "周日和周一",
+      "hours.4.time": "休息",
+      "hero.alt": "橙色背景前，一位铜红色波波头、齐短刘海的女士",
+      "platinum.alt": "浅蓝背景前，一位铂金色短发的男士",
+      "quiff.alt": "橙色背景前，一位银发上梳、开怀大笑的女士",
+      "afro.alt": "浅蓝背景前，圆形爆炸头，发梢深蓝",
+      "undercut.alt": "后脑勺，下方推剪利落，上方是铜色头发",
+      "foil.alt": "戴手套的手在锡纸上给一缕头发上色",
+      "tubes.alt": "俯视白色桌面，碗和软管里是鲜艳的染发膏",
+      "salon.alt": "店内：三把镀铬椅、宽大的镜子和一面橙色墙",
+      "fringe.alt": "正在剪刘海，剪刀和梳子贴近闭着的眼睛",
+      "rows.cut": "剪发",
+      "rows.colour": "染发",
+      "rows.both": "剪染一起",
+      "rows.wash-cut-dry-forty-five-minutes": "洗、剪、吹，45 分钟",
+      "rows.fringe-only": "只剪刘海",
+      "rows.ten-minutes-no-wash": "十分钟，不洗发",
+      "rows.clippers": "推剪",
+      "rows.one-or-two-lengths-twenty-minutes": "一种或两种长度，二十分钟",
+      "rows.colour-one-shade": "单色染发",
+      "rows.ninety-minutes-with-a-strand-test": "九十分钟，含发束测试",
+      "rows.bleach-full-head": "全头漂发",
+      "rows.two-and-a-half-hours": "两个半小时",
+      "rows.roots": "补染发根",
+      "rows.for-colour-we-did-one-hour": "限本店染的颜色，一小时",
+      "rows.bleach-and-colour": "漂发加染发",
+      "rows.half-a-day-with-lunch-from-next-door": "半天，含隔壁的午餐",
+      "rows.cut-and-colour": "剪发加染发",
+      "rows.two-hours-and-a-half": "两个半小时"
+    },
+    "zh-TW": {
+      "site.name": "Loud Fringe",
+      "home.title": "首頁",
+      "home.description": "剪髮、漂髮、染髮，給想要出眾的人。不分性別，一個價。",
+      "hero.title": "會頂嘴的頭髮",
+      "hero.lead": "齊瀏海、漂髮、有名字的顏色。三張椅子，音樂很響，意見很實在。",
+      "hero.book": "佔個位",
+      "hero.prices": "價格",
+      "big.1.title": "剪",
+      "big.1.text": "45 分鐘，長短不限",
+      "big.1.price": "48 €",
+      "big.2.title": "漂",
+      "big.2.text": "從髮根到髮尾，一次完成",
+      "big.2.price": "95 €",
+      "big.3.title": "染",
+      "big.3.text": "銅色、藍色，或者帶張圖來",
+      "big.3.price": "70 €",
+      "rule.title": "人人一個價。您不開口，我們不閒聊。",
+      "rule.book": "佔個位",
+      "colour.title": "先試一縷",
+      "colour.text": "正式調色前，您先在自己的頭髮上看到效果。不對就重調，不另收費。",
+      "visit.title": "進來吧，裡面很吵",
+      "visit.text": "您的城市，Station Road 88 號，橘色的門。",
+      "hours.title": "營業時間",
+      "prices.title": "價格",
+      "prices.description": "Loud Fringe 剪髮、漂髮和染髮的價格。",
+      "prices.heading": "價格",
+      "prices.lead": "按坐在椅子上的時間算，不看坐的是誰。",
+      "prices.note": "洗髮和吹乾始終包含在內。",
+      "book.title": "預約",
+      "book.description": "在 Loud Fringe 預約一個座位。",
+      "book.heading": "佔個位",
+      "book.lead": "選個日子，說說您的想法。我們當天回覆。",
+      "book.send": "申請這個時間",
+      "book.done": "收到。我們今天回覆。",
+      "booking.name": "您的姓名",
+      "booking.contact": "您的電子郵件地址",
+      "booking.date": "日期",
+      "booking.time": "時間",
+      "booking.note": "想怎麼弄？",
+      "faq.title": "坐下之前",
+      "faq.first.q": "我完全不知道想要什麼，可以嗎？",
+      "faq.first.a": "可以。我們先聊十分鐘，您點頭之前誰也不動剪刀。",
+      "faq.bleach.q": "漂髮會傷頭髮嗎？",
+      "faq.bleach.a": "會有負擔。我們先看髮質，如果會斷髮，就不做。",
+      "faq.late.q": "可以改時間嗎？",
+      "faq.late.a": "前一天晚上之前隨時可以，寄電子郵件即可。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "剪掉了",
+      "missing.text": "頁面已移走，或者網址有錯字。",
+      "missing.home": "回到首頁",
+      "footer.line": "您的城市，Station Road 88 號",
+      "footer.credits": "照片和標誌由 ChatGPT 為此範本製作。",
+      "hours.1.day": "週二和週三",
+      "hours.1.time": "10:00–19:00",
+      "hours.2.day": "週四和週五",
+      "hours.2.time": "12:00–21:00",
+      "hours.3.day": "週六",
+      "hours.3.time": "10:00–17:00",
+      "hours.4.day": "週日和週一",
+      "hours.4.time": "休息",
+      "hero.alt": "橘色背景前，一位銅紅色鮑伯頭、齊短瀏海的女士",
+      "platinum.alt": "淺藍背景前，一位鉑金色短髮的男士",
+      "quiff.alt": "橘色背景前，一位銀髮上梳、開懷大笑的女士",
+      "afro.alt": "淺藍背景前，圓形爆炸頭，髮尾深藍",
+      "undercut.alt": "後腦勺，下方推剪俐落，上方是銅色頭髮",
+      "foil.alt": "戴手套的手在鋁箔紙上為一縷頭髮上色",
+      "tubes.alt": "俯視白色桌面，碗和軟管裡是鮮豔的染髮膏",
+      "salon.alt": "店內：三張鍍鉻椅、寬大的鏡子和一面橘色牆",
+      "fringe.alt": "正在剪瀏海，剪刀和梳子貼近閉著的眼睛",
+      "rows.cut": "剪髮",
+      "rows.colour": "染髮",
+      "rows.both": "剪染一起",
+      "rows.wash-cut-dry-forty-five-minutes": "洗、剪、吹，45 分鐘",
+      "rows.fringe-only": "只剪瀏海",
+      "rows.ten-minutes-no-wash": "十分鐘，不洗髮",
+      "rows.clippers": "推剪",
+      "rows.one-or-two-lengths-twenty-minutes": "一種或兩種長度，二十分鐘",
+      "rows.colour-one-shade": "單色染髮",
+      "rows.ninety-minutes-with-a-strand-test": "九十分鐘，含髮束測試",
+      "rows.bleach-full-head": "全頭漂髮",
+      "rows.two-and-a-half-hours": "兩個半小時",
+      "rows.roots": "補染髮根",
+      "rows.for-colour-we-did-one-hour": "限本店染的顏色，一小時",
+      "rows.bleach-and-colour": "漂髮加染髮",
+      "rows.half-a-day-with-lunch-from-next-door": "半天，含隔壁的午餐",
+      "rows.cut-and-colour": "剪髮加染髮",
+      "rows.two-hours-and-a-half": "兩個半小時"
+    }
+  }
+}

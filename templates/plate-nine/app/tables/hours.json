@@ -1,0 +1,67 @@
+{
+  "ref": "hours",
+  "label": {
+    "en-US": "Hour"
+  },
+  "labelPlural": {
+    "en-US": "The week"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "enum",
+      "enum": [
+        "First Bar",
+        "Heavy",
+        "Engine",
+        "Sixty Plus"
+      ],
+      "label": {
+        "en-US": "Session"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "enum",
+      "enum": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "label": {
+        "en-US": "Day"
+      }
+    },
+    {
+      "ref": "time",
+      "type": "text",
+      "maxLength": 20,
+      "label": {
+        "en-US": "Time"
+      }
+    },
+    {
+      "ref": "coach",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Coach"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

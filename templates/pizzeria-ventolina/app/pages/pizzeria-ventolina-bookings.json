@@ -1,0 +1,16 @@
+{
+  "ref": "pizzeria-ventolina-bookings",
+  "template": "page-crud",
+  "title": {
+    "key": "pizzeria-ventolina.bookings",
+    "fallback": "Bookings"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "bookings"
+  }
+}

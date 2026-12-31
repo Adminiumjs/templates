@@ -1,0 +1,207 @@
+{
+  "format": "adminium.sample/1",
+  "app": "plate-nine",
+  "tables": [
+    {
+      "ref": "trials",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "session": "First Bar",
+          "date": "2027-02-15",
+          "note": "I have never lifted anything but children."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "session": "Sixty Plus",
+          "date": "2027-02-16",
+          "note": "New hip since last spring."
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "session": "Heavy",
+          "date": "2027-02-18",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "ref": "hours",
+      "rows": [
+        {
+          "name": "Heavy",
+          "day": "Monday",
+          "time": "6:30",
+          "coach": "Marek",
+          "rank": 110
+        },
+        {
+          "name": "First Bar",
+          "day": "Monday",
+          "time": "12:15",
+          "coach": "Ife",
+          "rank": 120
+        },
+        {
+          "name": "Engine",
+          "day": "Monday",
+          "time": "18:00",
+          "coach": "Colm",
+          "rank": 130
+        },
+        {
+          "name": "Heavy",
+          "day": "Monday",
+          "time": "19:15",
+          "coach": "Asha",
+          "rank": 140
+        },
+        {
+          "name": "Engine",
+          "day": "Tuesday",
+          "time": "6:30",
+          "coach": "Colm",
+          "rank": 210
+        },
+        {
+          "name": "Sixty Plus",
+          "day": "Tuesday",
+          "time": "10:00",
+          "coach": "Asha",
+          "rank": 220
+        },
+        {
+          "name": "First Bar",
+          "day": "Tuesday",
+          "time": "17:30",
+          "coach": "Ife",
+          "rank": 230
+        },
+        {
+          "name": "Heavy",
+          "day": "Tuesday",
+          "time": "19:15",
+          "coach": "Marek",
+          "rank": 240
+        },
+        {
+          "name": "Heavy",
+          "day": "Wednesday",
+          "time": "6:30",
+          "coach": "Marek",
+          "rank": 310
+        },
+        {
+          "name": "Engine",
+          "day": "Wednesday",
+          "time": "12:15",
+          "coach": "Ife",
+          "rank": 320
+        },
+        {
+          "name": "First Bar",
+          "day": "Wednesday",
+          "time": "18:00",
+          "coach": "Asha",
+          "rank": 330
+        },
+        {
+          "name": "Heavy",
+          "day": "Wednesday",
+          "time": "19:15",
+          "coach": "Colm",
+          "rank": 340
+        },
+        {
+          "name": "Engine",
+          "day": "Thursday",
+          "time": "6:30",
+          "coach": "Colm",
+          "rank": 410
+        },
+        {
+          "name": "Sixty Plus",
+          "day": "Thursday",
+          "time": "10:00",
+          "coach": "Asha",
+          "rank": 420
+        },
+        {
+          "name": "First Bar",
+          "day": "Thursday",
+          "time": "17:30",
+          "coach": "Marek",
+          "rank": 430
+        },
+        {
+          "name": "Heavy",
+          "day": "Thursday",
+          "time": "19:15",
+          "coach": "Ife",
+          "rank": 440
+        },
+        {
+          "name": "Heavy",
+          "day": "Friday",
+          "time": "6:30",
+          "coach": "Asha",
+          "rank": 510
+        },
+        {
+          "name": "First Bar",
+          "day": "Friday",
+          "time": "12:15",
+          "coach": "Ife",
+          "rank": 520
+        },
+        {
+          "name": "Heavy",
+          "day": "Friday",
+          "time": "17:00",
+          "coach": "Marek",
+          "rank": 530
+        },
+        {
+          "name": "Engine",
+          "day": "Friday",
+          "time": "18:15",
+          "coach": "Colm",
+          "rank": 540
+        }
+      ]
+    },
+    {
+      "ref": "prices",
+      "rows": [
+        {
+          "name": "Trial hour",
+          "description": "Once, with the coach",
+          "price": 0
+        },
+        {
+          "name": "Single hour",
+          "description": "Pay when you come",
+          "price": 16
+        },
+        {
+          "name": "Ten hours",
+          "description": "Good for half a year",
+          "price": 140
+        },
+        {
+          "name": "A month",
+          "description": "As many hours as you like",
+          "price": 89
+        },
+        {
+          "name": "A month, Sixty Plus",
+          "description": "Tuesday and Thursday",
+          "price": 49
+        }
+      ]
+    }
+  ]
+}

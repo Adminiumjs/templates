@@ -1,0 +1,75 @@
+{
+  "ref": "reservations",
+  "label": {
+    "en-US": "Reserved frame"
+  },
+  "labelPlural": {
+    "en-US": "Reserved frames"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "frame",
+      "type": "enum",
+      "enum": [
+        "E",
+        "F P",
+        "T O Z",
+        "L P E D",
+        "P E C F D",
+        "E D F C Z P"
+      ],
+      "label": {
+        "en-US": "Frame"
+      }
+    },
+    {
+      "ref": "date",
+      "type": "date",
+      "label": {
+        "en-US": "Day"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

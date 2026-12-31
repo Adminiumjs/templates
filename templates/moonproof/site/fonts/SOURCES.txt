@@ -1,0 +1,3 @@
+young-serif-400.woff2 https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-Regular.woff2
+instrument-sans-400.woff2 https://raw.githubusercontent.com/Instrument/instrument-sans/master/fonts/webfonts/InstrumentSans-Regular.woff2
+instrument-sans-700.woff2 https://raw.githubusercontent.com/Instrument/instrument-sans/master/fonts/webfonts/InstrumentSans-Bold.woff2

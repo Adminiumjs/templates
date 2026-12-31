@@ -1,0 +1,2505 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#111a2c",
+        "surface": "#192439",
+        "surface-2": "#24314a",
+        "fg": "#f2efe8",
+        "fg-muted": "#b7bfce",
+        "border": "#3c4a63",
+        "accent": "#f5c67f",
+        "accent-fg": "#111a2c",
+        "accent-2": "#ece9e1",
+        "accent-2-fg": "#111a2c"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Young Serif",
+          "weights": [
+            400
+          ]
+        },
+        {
+          "family": "Instrument Sans",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Young Serif",
+      "body": "Instrument Sans"
+    },
+    "radius": "s",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "bread",
+          "order"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "surface",
+      "content": "wide",
+      "padding": "2xl"
+    },
+    "children": [
+      {
+        "id": "footer-middle",
+        "kind": "stack",
+        "style": {
+          "gap": "l",
+          "align": "center",
+          "textAlign": "center"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-tall"
+            },
+            "style": {
+              "textSize": "7xl"
+            }
+          },
+          {
+            "id": "footer-line",
+            "kind": "text",
+            "as": "paragraph",
+            "text": "footer.line",
+            "style": {
+              "textSize": "l"
+            }
+          },
+          {
+            "id": "footer-nav",
+            "kind": "nav",
+            "pages": [
+              "home",
+              "bread",
+              "order"
+            ]
+          },
+          {
+            "id": "footer-credits",
+            "kind": "text",
+            "as": "paragraph",
+            "text": "footer.credits",
+            "style": {
+              "textSize": "s",
+              "color": "fg-muted"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "height": "screen",
+            "content": "wide",
+            "padding": "xl",
+            "shade": "bottom"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "focus": "center"
+              }
+            },
+            {
+              "id": "hero-words",
+              "kind": "stack",
+              "style": {
+                "height": "screen",
+                "justify": "end",
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "7xl"
+                  }
+                },
+                {
+                  "id": "hero-more",
+                  "kind": "grid",
+                  "style": {
+                    "split": "3-2",
+                    "gap": "l",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.lead",
+                      "style": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "hero-buttons",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "m",
+                        "wrap": true,
+                        "justify": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "hero-bread",
+                          "kind": "button",
+                          "label": "hero.bread",
+                          "link": {
+                            "kind": "page",
+                            "page": "bread"
+                          }
+                        },
+                        {
+                          "id": "hero-order",
+                          "kind": "button",
+                          "label": "hero.order",
+                          "link": {
+                            "kind": "page",
+                            "page": "order"
+                          },
+                          "look": "secondary"
+                        }
+                      ],
+                      "phone": {
+                        "justify": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "night",
+          "kind": "section",
+          "name": "One night",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "night-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "night-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "night-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "night.title",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "night-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "oven",
+                        "alt": "oven.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "night-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "night-1",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "night-1-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "night.1.time",
+                          "style": {
+                            "font": "heading",
+                            "textSize": "4xl",
+                            "color": "accent"
+                          },
+                          "tablet": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "night-1-words",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "night-1-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "night.1.title",
+                              "style": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "night-1-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "night.1.text",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "night-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "night-2",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "night-2-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "night.2.time",
+                          "style": {
+                            "font": "heading",
+                            "textSize": "4xl",
+                            "color": "accent"
+                          },
+                          "tablet": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "night-2-words",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "night-2-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "night.2.title",
+                              "style": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "night-2-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "night.2.text",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "night-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "night-3",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "night-3-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "night.3.time",
+                          "style": {
+                            "font": "heading",
+                            "textSize": "4xl",
+                            "color": "accent"
+                          },
+                          "tablet": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "night-3-words",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "night-3-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "night.3.title",
+                              "style": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "night-3-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "night.3.text",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "night-r3",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "night-4",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "night-4-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "night.4.time",
+                          "style": {
+                            "font": "heading",
+                            "textSize": "4xl",
+                            "color": "accent"
+                          },
+                          "tablet": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "night-4-words",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "night-4-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "night.4.title",
+                              "style": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "night-4-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "night.4.text",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "xs"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hands",
+          "kind": "section",
+          "name": "Shaping",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "hands-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hands",
+                "alt": "hands.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dark",
+          "kind": "section",
+          "name": "Dark crust",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "dark-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "l",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "dark-rack",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "rack",
+                    "alt": "rack.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "dark-crumb",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "crumb",
+                    "alt": "crumb.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "dark-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "dark-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "dark.title",
+                      "style": {
+                        "textSize": "4xl"
+                      }
+                    },
+                    {
+                      "id": "dark-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "dark.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "dark-bread",
+                      "kind": "button",
+                      "label": "hero.bread",
+                      "link": {
+                        "kind": "page",
+                        "page": "bread"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Visit us",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "visit-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "2xl",
+                    "gap": "xl",
+                    "justify": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-where",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "visit.title",
+                          "style": {
+                            "textSize": "5xl"
+                          }
+                        },
+                        {
+                          "id": "visit-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "visit.text",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "visit-hours",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-hours-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "hours.title",
+                          "style": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "visit-list",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s",
+                            "textSize": "l"
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-1",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-1-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.day"
+                                },
+                                {
+                                  "id": "visit-list-1-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "visit-list-r1",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "visit-list-2",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-2-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.day"
+                                },
+                                {
+                                  "id": "visit-list-2-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "visit-list-r2",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "visit-list-3",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-3-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.day"
+                                },
+                                {
+                                  "id": "visit-list-3-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "visit-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "dawn",
+                    "alt": "dawn.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "address": "bread",
+      "title": "bread.title",
+      "description": "bread.description",
+      "sections": [
+        {
+          "id": "bread-top",
+          "kind": "section",
+          "name": "Bread",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "bread-head",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "bread-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "bread.heading",
+                  "style": {
+                    "textSize": "6xl"
+                  }
+                },
+                {
+                  "id": "bread-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "bread.lead",
+                  "style": {
+                    "textSize": "l",
+                    "color": "fg-muted"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bread-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "bread-all",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "bread-lists",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 3,
+                    "gap": "2xl",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "loaves",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "loaves-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "loaves.title",
+                          "style": {
+                            "textSize": "3xl"
+                          }
+                        },
+                        {
+                          "id": "loaves-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "loaves-1-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.1.a"
+                            },
+                            {
+                              "id": "loaves-1-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.1.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "loaves-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "loaves-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "loaves-2-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.2.a"
+                            },
+                            {
+                              "id": "loaves-2-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.2.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "loaves-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "loaves-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "loaves-3-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.3.a"
+                            },
+                            {
+                              "id": "loaves-3-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.3.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "loaves-r3",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "loaves-4",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "loaves-4-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.4.a"
+                            },
+                            {
+                              "id": "loaves-4-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "loaves.4.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "buns",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "buns-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "buns.title",
+                          "style": {
+                            "textSize": "3xl"
+                          }
+                        },
+                        {
+                          "id": "buns-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "buns-1-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.1.a"
+                            },
+                            {
+                              "id": "buns-1-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.1.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "buns-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "buns-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "buns-2-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.2.a"
+                            },
+                            {
+                              "id": "buns-2-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.2.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "buns-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "buns-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "buns-3-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.3.a"
+                            },
+                            {
+                              "id": "buns-3-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.3.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "buns-r3",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "buns-4",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "buns-4-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.4.a"
+                            },
+                            {
+                              "id": "buns-4-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "buns.4.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "drinks",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "drinks-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "drinks.title",
+                          "style": {
+                            "textSize": "3xl"
+                          }
+                        },
+                        {
+                          "id": "drinks-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "drinks-1-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.1.a"
+                            },
+                            {
+                              "id": "drinks-1-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.1.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "drinks-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "drinks-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "drinks-2-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.2.a"
+                            },
+                            {
+                              "id": "drinks-2-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.2.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "drinks-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "drinks-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "drinks-3-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.3.a"
+                            },
+                            {
+                              "id": "drinks-3-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.3.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "drinks-r3",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "drinks-4",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "drinks-4-name",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.4.a"
+                            },
+                            {
+                              "id": "drinks-4-price",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "drinks.4.b",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "xl"
+                  }
+                },
+                {
+                  "id": "bread-note",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "bread.note",
+                  "style": {
+                    "width": "narrow",
+                    "self": "start"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bread-pictures",
+          "kind": "section",
+          "name": "Bread and buns",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "bread-row",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "bread-1",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "rack",
+                    "alt": "rack.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "bread-2",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bun",
+                    "alt": "bun.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "bread-3",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "baskets",
+                    "alt": "baskets.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "address": "order",
+      "title": "order.title",
+      "description": "order.description",
+      "sections": [
+        {
+          "id": "order",
+          "kind": "section",
+          "name": "Order",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "order-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "order-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "order-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "order.heading",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "order-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "order.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "contact-form",
+                      "kind": "form",
+                      "entry": "messages",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "contact.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "email",
+                          "label": "contact.email",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "message",
+                          "label": "contact.message",
+                          "kind": "long",
+                          "required": true
+                        }
+                      ],
+                      "submit": "contact.send",
+                      "done": "contact.done"
+                    }
+                  ]
+                },
+                {
+                  "id": "order-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "order-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "cake",
+                        "alt": "cake.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait"
+                      },
+                      "phone": {
+                        "ratio": "square"
+                      }
+                    },
+                    {
+                      "id": "order-cake",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "order.cake",
+                      "style": {
+                        "font": "heading",
+                        "textSize": "xl"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Good to know",
+          "style": {
+            "content": "page",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-list",
+              "kind": "stack",
+              "style": {
+                "gap": "none",
+                "textSize": "l"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "faq-pay",
+                  "kind": "disclosure",
+                  "summary": "faq.pay.q",
+                  "children": [
+                    {
+                      "id": "faq-pay-a",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "faq.pay.a"
+                    }
+                  ]
+                },
+                {
+                  "id": "faq-late",
+                  "kind": "disclosure",
+                  "summary": "faq.late.q",
+                  "children": [
+                    {
+                      "id": "faq-late-a",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "faq.late.a"
+                    }
+                  ]
+                },
+                {
+                  "id": "faq-many",
+                  "kind": "disclosure",
+                  "summary": "faq.many.q",
+                  "children": [
+                    {
+                      "id": "faq-many-a",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "faq.many.a"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Moonproof",
+      "home.title": "Home",
+      "home.description": "A night bakery: rye, wheat and buns baked from midnight, on sale from five in the morning.",
+      "hero.title": "We bake while you sleep",
+      "hero.lead": "Rye, wheat and buns from the oven at midnight. The door opens at five.",
+      "hero.bread": "See the bread",
+      "hero.order": "Order for the morning",
+      "night.title": "One night at the bakery",
+      "night.1.time": "00:00",
+      "night.1.title": "The dough comes out of its baskets",
+      "night.1.text": "It has been rising since yesterday noon, under linen, in a cool room.",
+      "night.2.time": "01:30",
+      "night.2.title": "Rye goes in first",
+      "night.2.text": "The oven is at its hottest, and rye likes it that way.",
+      "night.3.time": "03:45",
+      "night.3.title": "Buns, one tray after another",
+      "night.3.text": "Cardamom, butter, sugar. The whole street smells of it.",
+      "night.4.time": "05:00",
+      "night.4.title": "We unlock the door",
+      "night.4.text": "Bus drivers, nurses and people who never went to bed come first.",
+      "dark.title": "Dark crust, slow dough",
+      "dark.text": "Our loaves bake longer than most. The crust turns nearly black, tastes of malt, and keeps the bread fresh for five days.",
+      "bread.title": "Bread",
+      "bread.description": "Every loaf and bun at Moonproof with its price.",
+      "bread.heading": "What comes out of the oven",
+      "bread.lead": "Baked every night but Sunday. By ten in the morning most of it is gone.",
+      "loaves.title": "Loaves",
+      "buns.title": "Buns",
+      "drinks.title": "To drink",
+      "bread.note": "We tell you gladly what is in everything we bake. Nuts, sesame and milk are always in the room.",
+      "order.title": "Order",
+      "order.description": "Order bread or a cake at Moonproof and pick it up in the morning.",
+      "order.heading": "Order tonight, pick up in the morning",
+      "order.lead": "Write to us before six in the evening: what you would like, how many, and when you will come. We answer the same evening.",
+      "order.cake": "A cake needs three days",
+      "contact.name": "Your name",
+      "contact.email": "Your e-mail address",
+      "contact.message": "Your order",
+      "contact.send": "Send the order",
+      "contact.done": "Thank you. We answer this evening.",
+      "faq.title": "Good to know",
+      "faq.pay.q": "When do I pay?",
+      "faq.pay.a": "When you pick it up, in cash or by card.",
+      "faq.late.q": "What if I come late?",
+      "faq.late.a": "We keep your bread until noon. After that it goes to the night shelter.",
+      "faq.many.q": "Do you bake for cafés?",
+      "faq.many.a": "Yes, for a few on our street. Write to us and we see if the oven has room.",
+      "visit.title": "The only light on the street",
+      "visit.text": "21 Mill Lane, Your Town. Knock if you are early: we are awake.",
+      "hours.title": "The door is open",
+      "missing.title": "Not found",
+      "missing.description": "This page isn’t here.",
+      "missing.heading": "It is dark in here",
+      "missing.text": "This page has moved, or the address has a typo.",
+      "missing.home": "Back to the light",
+      "footer.line": "21 Mill Lane, Your Town",
+      "footer.credits": "Photographs and logo made with ChatGPT for this template.",
+      "hours.1.day": "Monday to Friday",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "Saturday",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "Sunday",
+      "hours.3.time": "Closed",
+      "loaves.1.a": "Black rye, one kilo",
+      "loaves.1.b": "7.20",
+      "loaves.2.a": "Rye with seeds",
+      "loaves.2.b": "6.40",
+      "loaves.3.a": "Wheat, long rise",
+      "loaves.3.b": "5.80",
+      "loaves.4.a": "Spelt tin loaf",
+      "loaves.4.b": "6.10",
+      "buns.1.a": "Cardamom bun",
+      "buns.1.b": "3.20",
+      "buns.2.a": "Poppy seed snail",
+      "buns.2.b": "3.00",
+      "buns.3.a": "Salt roll",
+      "buns.3.b": "1.20",
+      "buns.4.a": "Butter croissant",
+      "buns.4.b": "2.60",
+      "drinks.1.a": "Filter coffee",
+      "drinks.1.b": "2.40",
+      "drinks.2.a": "Coffee with milk",
+      "drinks.2.b": "3.20",
+      "drinks.3.a": "Hot chocolate",
+      "drinks.3.b": "3.60",
+      "drinks.4.a": "Black tea",
+      "drinks.4.b": "2.20",
+      "hero.alt": "The bakery from across an empty wet street before dawn, its window the only light",
+      "oven.alt": "A baker from behind, sliding loaves into the oven on a wooden peel",
+      "hands.alt": "Hands shaping dough on a floury table under one lamp",
+      "rack.alt": "Dark round rye loaves on a rack under one lamp",
+      "crumb.alt": "A rye loaf cut open on linen, its crumb dense with seeds",
+      "dawn.alt": "A first customer in a winter coat takes a paper bag at the counter at dawn",
+      "bun.alt": "A cardamom bun with sugar on a small dark plate",
+      "baskets.alt": "Dough rising in cane baskets under linen in blue light",
+      "cake.alt": "A layered poppy seed cake with pale icing against a dark blue wall"
+    },
+    "de": {
+      "site.name": "Moonproof",
+      "home.title": "Startseite",
+      "home.description": "Eine Nachtbäckerei: Roggen, Weizen und süßes Gebäck, ab Mitternacht gebacken, ab fünf Uhr morgens im Verkauf.",
+      "hero.title": "Wir backen, während Sie schlafen",
+      "hero.lead": "Roggen, Weizen und süßes Gebäck, ab Mitternacht im Ofen. Die Tür öffnet um fünf.",
+      "hero.bread": "Zum Brot",
+      "hero.order": "Für morgen früh bestellen",
+      "night.title": "Eine Nacht in der Bäckerei",
+      "night.1.time": "00:00",
+      "night.1.title": "Der Teig kommt aus den Körben",
+      "night.1.text": "Er geht seit gestern Mittag unter Leinen in einem kühlen Raum.",
+      "night.2.time": "01:30",
+      "night.2.title": "Der Roggen kommt zuerst",
+      "night.2.text": "Jetzt ist der Ofen am heißesten, und das mag Roggen.",
+      "night.3.time": "03:45",
+      "night.3.title": "Süßes Gebäck, Blech um Blech",
+      "night.3.text": "Kardamom, Butter, Zucker. Die ganze Straße duftet danach.",
+      "night.4.time": "05:00",
+      "night.4.title": "Wir schließen die Tür auf",
+      "night.4.text": "Zuerst kommen Busfahrerinnen, Pfleger und alle, die gar nicht im Bett waren.",
+      "dark.title": "Dunkle Kruste, langsamer Teig",
+      "dark.text": "Unsere Laibe backen länger als die meisten. Die Kruste wird fast schwarz, schmeckt nach Malz und hält das Brot fünf Tage frisch.",
+      "bread.title": "Brot",
+      "bread.description": "Alle Brote und süßen Teile bei Moonproof mit ihrem Preis.",
+      "bread.heading": "Was aus dem Ofen kommt",
+      "bread.lead": "Jede Nacht gebacken, nur nicht am Sonntag. Um zehn Uhr morgens ist das meiste weg.",
+      "loaves.title": "Brote",
+      "buns.title": "Süßes und Kleines",
+      "drinks.title": "Zum Trinken",
+      "bread.note": "Wir sagen Ihnen gern, was in unserem Gebäck steckt. Nüsse, Sesam und Milch sind immer im Raum.",
+      "order.title": "Bestellen",
+      "order.description": "Brot oder eine Torte bei Moonproof bestellen und morgens abholen.",
+      "order.heading": "Heute Abend bestellen, morgen früh abholen",
+      "order.lead": "Schreiben Sie uns bis sechs Uhr abends, was Sie möchten, wie viel davon und wann Sie kommen. Wir antworten am selben Abend.",
+      "order.cake": "Eine Torte braucht drei Tage",
+      "contact.name": "Ihr Name",
+      "contact.email": "Ihre E-Mail-Adresse",
+      "contact.message": "Ihre Bestellung",
+      "contact.send": "Bestellung senden",
+      "contact.done": "Danke. Wir antworten heute Abend.",
+      "faq.title": "Gut zu wissen",
+      "faq.pay.q": "Wann bezahle ich?",
+      "faq.pay.a": "Beim Abholen, bar oder mit Karte.",
+      "faq.late.q": "Und wenn ich spät komme?",
+      "faq.late.a": "Wir heben Ihr Brot bis mittags auf. Danach geht es an die Notunterkunft.",
+      "faq.many.q": "Backen Sie auch für Cafés?",
+      "faq.many.a": "Ja, für einige in unserer Straße. Schreiben Sie uns, und wir sehen nach, ob im Ofen noch Platz ist.",
+      "visit.title": "Das einzige Licht in der Straße",
+      "visit.text": "21 Mill Lane, Ihre Stadt. Klopfen Sie, wenn Sie zu früh sind: Wir sind wach.",
+      "hours.title": "Die Tür ist offen",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Hier ist es dunkel",
+      "missing.text": "Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler.",
+      "missing.home": "Zurück ans Licht",
+      "footer.line": "21 Mill Lane, Ihre Stadt",
+      "footer.credits": "Fotos und Logo: mit ChatGPT für diese Vorlage erstellt.",
+      "hours.1.day": "Montag bis Freitag",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "Samstag",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "Sonntag",
+      "hours.3.time": "Geschlossen",
+      "loaves.1.a": "Dunkles Roggenbrot, ein Kilo",
+      "loaves.1.b": "7,20",
+      "loaves.2.a": "Roggen mit Saaten",
+      "loaves.2.b": "6,40",
+      "loaves.3.a": "Weizen, lange Gare",
+      "loaves.3.b": "5,80",
+      "loaves.4.a": "Dinkelkastenbrot",
+      "loaves.4.b": "6,10",
+      "buns.1.a": "Kardamomknoten",
+      "buns.1.b": "3,20",
+      "buns.2.a": "Mohnschnecke",
+      "buns.2.b": "3,00",
+      "buns.3.a": "Salzbrötchen",
+      "buns.3.b": "1,20",
+      "buns.4.a": "Buttercroissant",
+      "buns.4.b": "2,60",
+      "drinks.1.a": "Filterkaffee",
+      "drinks.1.b": "2,40",
+      "drinks.2.a": "Kaffee mit Milch",
+      "drinks.2.b": "3,20",
+      "drinks.3.a": "Heiße Schokolade",
+      "drinks.3.b": "3,60",
+      "drinks.4.a": "Schwarzer Tee",
+      "drinks.4.b": "2,20",
+      "hero.alt": "Die Bäckerei von der anderen Seite einer leeren, nassen Straße vor Tagesanbruch, ihr Fenster ist das einzige Licht",
+      "oven.alt": "Ein Bäcker von hinten schiebt Laibe mit einem Holzschieber in den Ofen",
+      "hands.alt": "Hände formen Teig auf einem bemehlten Tisch unter einer Lampe",
+      "rack.alt": "Dunkle runde Roggenbrote auf einem Gitter unter einer Lampe",
+      "crumb.alt": "Ein angeschnittenes Roggenbrot auf Leinen, die Krume dicht mit Saaten",
+      "dawn.alt": "Die erste Kundin im Wintermantel nimmt in der Morgendämmerung eine Papiertüte entgegen",
+      "bun.alt": "Ein Kardamomknoten mit Zucker auf einem kleinen dunklen Teller",
+      "baskets.alt": "Teig geht in Körben unter Leinen in blauem Licht",
+      "cake.alt": "Eine Mohntorte in Schichten mit heller Glasur vor einer dunkelblauen Wand"
+    },
+    "fr": {
+      "site.name": "Moonproof",
+      "home.title": "Accueil",
+      "home.description": "Une boulangerie de nuit : seigle, blé et brioches cuits dès minuit, en vente à partir de cinq heures.",
+      "hero.title": "Nous cuisons pendant que vous dormez",
+      "hero.lead": "Seigle, blé et brioches au four dès minuit. La porte ouvre à cinq heures.",
+      "hero.bread": "Voir les pains",
+      "hero.order": "Commander pour demain matin",
+      "night.title": "Une nuit à la boulangerie",
+      "night.1.time": "00:00",
+      "night.1.title": "La pâte sort de ses paniers",
+      "night.1.text": "Elle lève depuis hier midi, sous un linge, dans une pièce fraîche.",
+      "night.2.time": "01:30",
+      "night.2.title": "Le seigle passe en premier",
+      "night.2.text": "Le four est au plus chaud, et le seigle aime ça.",
+      "night.3.time": "03:45",
+      "night.3.title": "Les brioches, plaque après plaque",
+      "night.3.text": "Cardamome, beurre, sucre. Toute la rue en est parfumée.",
+      "night.4.time": "05:00",
+      "night.4.title": "Nous ouvrons la porte",
+      "night.4.text": "Les premiers : chauffeurs de bus, infirmières et ceux qui ne se sont pas couchés.",
+      "dark.title": "Croûte sombre, pâte lente",
+      "dark.text": "Nos pains cuisent plus longtemps que la plupart. La croûte devient presque noire, prend un goût de malt et garde le pain frais cinq jours.",
+      "bread.title": "Pains",
+      "bread.description": "Tous les pains et brioches de Moonproof avec leur prix.",
+      "bread.heading": "Ce qui sort du four",
+      "bread.lead": "Cuit chaque nuit, sauf le dimanche. À dix heures du matin, presque tout est parti.",
+      "loaves.title": "Pains",
+      "buns.title": "Brioches et petits pains",
+      "drinks.title": "À boire",
+      "bread.note": "Nous vous disons volontiers ce que contient chaque produit. Noix, sésame et lait sont toujours présents dans l’atelier.",
+      "order.title": "Commander",
+      "order.description": "Commandez un pain ou un gâteau chez Moonproof et passez le prendre le matin.",
+      "order.heading": "Commandez ce soir, passez demain matin",
+      "order.lead": "Écrivez-nous avant 18 heures : ce que vous voulez, combien, et quand vous passerez. Nous répondons le soir même.",
+      "order.cake": "Un gâteau demande trois jours",
+      "contact.name": "Votre nom",
+      "contact.email": "Votre adresse e-mail",
+      "contact.message": "Votre commande",
+      "contact.send": "Envoyer la commande",
+      "contact.done": "Merci. Nous répondons ce soir.",
+      "faq.title": "Bon à savoir",
+      "faq.pay.q": "Quand dois-je payer ?",
+      "faq.pay.a": "Au retrait, en espèces ou par carte.",
+      "faq.late.q": "Et si j’arrive tard ?",
+      "faq.late.a": "Nous gardons votre pain jusqu’à midi. Ensuite, il part au foyer de nuit.",
+      "faq.many.q": "Travaillez-vous pour des cafés ?",
+      "faq.many.a": "Oui, pour quelques-uns de notre rue. Écrivez-nous et nous verrons s’il reste de la place au four.",
+      "visit.title": "La seule lumière de la rue",
+      "visit.text": "21 Mill Lane, votre ville. Frappez si vous êtes en avance : nous sommes réveillés.",
+      "hours.title": "La porte est ouverte",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Il fait noir ici",
+      "missing.text": "La page a changé d’adresse, ou l’adresse contient une faute de frappe.",
+      "missing.home": "Retour à la lumière",
+      "footer.line": "21 Mill Lane, votre ville",
+      "footer.credits": "Photographies et logo créés avec ChatGPT pour ce modèle.",
+      "hours.1.day": "Du lundi au vendredi",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "Samedi",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "Dimanche",
+      "hours.3.time": "Fermé",
+      "loaves.1.a": "Seigle noir, un kilo",
+      "loaves.1.b": "7,20",
+      "loaves.2.a": "Seigle aux graines",
+      "loaves.2.b": "6,40",
+      "loaves.3.a": "Blé, longue fermentation",
+      "loaves.3.b": "5,80",
+      "loaves.4.a": "Épeautre en moule",
+      "loaves.4.b": "6,10",
+      "buns.1.a": "Brioche à la cardamome",
+      "buns.1.b": "3,20",
+      "buns.2.a": "Escargot au pavot",
+      "buns.2.b": "3,00",
+      "buns.3.a": "Petit pain au sel",
+      "buns.3.b": "1,20",
+      "buns.4.a": "Croissant au beurre",
+      "buns.4.b": "2,60",
+      "drinks.1.a": "Café filtre",
+      "drinks.1.b": "2,40",
+      "drinks.2.a": "Café au lait",
+      "drinks.2.b": "3,20",
+      "drinks.3.a": "Chocolat chaud",
+      "drinks.3.b": "3,60",
+      "drinks.4.a": "Thé noir",
+      "drinks.4.b": "2,20",
+      "hero.alt": "La boulangerie vue de l’autre côté d’une rue vide et mouillée avant l’aube, sa vitrine est la seule lumière",
+      "oven.alt": "Un boulanger de dos enfourne des pains avec une pelle en bois",
+      "hands.alt": "Des mains façonnent la pâte sur une table farinée, sous une lampe",
+      "rack.alt": "Des miches de seigle sombres sur une grille, sous une lampe",
+      "crumb.alt": "Un pain de seigle entamé sur du lin, la mie pleine de graines",
+      "dawn.alt": "Une première cliente en manteau d’hiver prend un sac en papier au comptoir, à l’aube",
+      "bun.alt": "Une brioche à la cardamome et au sucre sur une petite assiette sombre",
+      "baskets.alt": "La pâte lève dans des paniers sous un linge, dans une lumière bleue",
+      "cake.alt": "Un gâteau au pavot à étages, au glaçage clair, devant un mur bleu nuit"
+    },
+    "cs": {
+      "site.name": "Moonproof",
+      "home.title": "Domů",
+      "home.description": "Noční pekárna: žitný a pšeničný chléb a buchty, pečené od půlnoci, v prodeji od pěti ráno.",
+      "hero.title": "Pečeme, zatímco spíte",
+      "hero.lead": "Žitný a pšeničný chléb a buchty z pece od půlnoci. Otevíráme v pět.",
+      "hero.bread": "Prohlédnout pečivo",
+      "hero.order": "Objednat na ráno",
+      "night.title": "Jedna noc v pekárně",
+      "night.1.time": "00:00",
+      "night.1.title": "Těsto jde z ošatek ven",
+      "night.1.text": "Kyne od včerejšího poledne pod plátnem v chladné místnosti.",
+      "night.2.time": "01:30",
+      "night.2.title": "Žito jde první",
+      "night.2.text": "Pec je nejžhavější a žitu to svědčí.",
+      "night.3.time": "03:45",
+      "night.3.title": "Buchty, plech za plechem",
+      "night.3.text": "Kardamom, máslo, cukr. Voní tím celá ulice.",
+      "night.4.time": "05:00",
+      "night.4.title": "Odemykáme",
+      "night.4.text": "První chodí řidiči autobusů, zdravotní sestry a ti, kdo vůbec nešli spát.",
+      "dark.title": "Tmavá kůrka, pomalé těsto",
+      "dark.text": "Naše bochníky se pečou déle než většina jiných. Kůrka skoro zčerná, chutná po sladu a chléb zůstane pět dní čerstvý.",
+      "bread.title": "Pečivo",
+      "bread.description": "Všechny bochníky a buchty v Moonproof s cenou.",
+      "bread.heading": "Co vychází z pece",
+      "bread.lead": "Pečeme každou noc kromě neděle. V deset dopoledne je většina pryč.",
+      "loaves.title": "Bochníky",
+      "buns.title": "Buchty a rohlíky",
+      "drinks.title": "K pití",
+      "bread.note": "Rádi vám řekneme, co v čem je. Ořechy, sezam a mléko máme v pekárně vždy.",
+      "order.title": "Objednávka",
+      "order.description": "Objednejte si v Moonproof chléb nebo dort a ráno si je vyzvedněte.",
+      "order.heading": "Večer objednat, ráno vyzvednout",
+      "order.lead": "Napište nám do šesti večer, co chcete, kolik a kdy přijdete. Odpovíme ještě ten večer.",
+      "order.cake": "Dort potřebuje tři dny",
+      "contact.name": "Vaše jméno",
+      "contact.email": "Vaše e-mailová adresa",
+      "contact.message": "Vaše objednávka",
+      "contact.send": "Odeslat objednávku",
+      "contact.done": "Děkujeme. Odpovíme dnes večer.",
+      "faq.title": "Dobré vědět",
+      "faq.pay.q": "Kdy zaplatím?",
+      "faq.pay.a": "Při vyzvednutí, hotově nebo kartou.",
+      "faq.late.q": "Co když přijdu pozdě?",
+      "faq.late.a": "Chléb vám schováme do poledne. Potom putuje do noclehárny.",
+      "faq.many.q": "Pečete i pro kavárny?",
+      "faq.many.a": "Ano, pro pár v naší ulici. Napište nám a uvidíme, jestli je v peci místo.",
+      "visit.title": "Jediné světlo v ulici",
+      "visit.text": "21 Mill Lane, vaše město. Přijdete-li dřív, zaklepejte: jsme vzhůru.",
+      "hours.title": "Máme otevřeno",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Tady je tma",
+      "missing.text": "Stránka se přestěhovala, nebo je v adrese překlep.",
+      "missing.home": "Zpátky na světlo",
+      "footer.line": "21 Mill Lane, vaše město",
+      "footer.credits": "Fotografie a logo vytvořené pomocí ChatGPT pro tuto šablonu.",
+      "hours.1.day": "Pondělí až pátek",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "Sobota",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "Neděle",
+      "hours.3.time": "Zavřeno",
+      "loaves.1.a": "Tmavý žitný, jedno kilo",
+      "loaves.1.b": "7,20",
+      "loaves.2.a": "Žitný se semínky",
+      "loaves.2.b": "6,40",
+      "loaves.3.a": "Pšeničný, dlouhé kynutí",
+      "loaves.3.b": "5,80",
+      "loaves.4.a": "Špaldový ve formě",
+      "loaves.4.b": "6,10",
+      "buns.1.a": "Kardamomový uzel",
+      "buns.1.b": "3,20",
+      "buns.2.a": "Makový šnek",
+      "buns.2.b": "3,00",
+      "buns.3.a": "Slaný rohlík",
+      "buns.3.b": "1,20",
+      "buns.4.a": "Máslový croissant",
+      "buns.4.b": "2,60",
+      "drinks.1.a": "Filtrovaná káva",
+      "drinks.1.b": "2,40",
+      "drinks.2.a": "Káva s mlékem",
+      "drinks.2.b": "3,20",
+      "drinks.3.a": "Horká čokoláda",
+      "drinks.3.b": "3,60",
+      "drinks.4.a": "Černý čaj",
+      "drinks.4.b": "2,20",
+      "hero.alt": "Pekárna přes prázdnou mokrou ulici před úsvitem, její okno je jediné světlo",
+      "oven.alt": "Pekař zezadu sází bochníky do pece dřevěnou lopatou",
+      "hands.alt": "Ruce tvarují těsto na pomoučeném stole pod jednou lampou",
+      "rack.alt": "Tmavé kulaté žitné bochníky na mřížce pod jednou lampou",
+      "crumb.alt": "Rozkrojený žitný chléb na plátně, střídka plná semínek",
+      "dawn.alt": "První zákaznice v zimním kabátě si za úsvitu bere u pultu papírový sáček",
+      "bun.alt": "Kardamomový uzel s cukrem na malém tmavém talíři",
+      "baskets.alt": "Těsto kyne v ošatkách pod plátnem v modrém světle",
+      "cake.alt": "Vrstvený makový dort se světlou polevou před tmavě modrou stěnou"
+    },
+    "da": {
+      "site.name": "Moonproof",
+      "home.title": "Forside",
+      "home.description": "Et natbageri: rug, hvede og boller, bagt fra midnat og til salg fra klokken fem om morgenen.",
+      "hero.title": "Vi bager, mens du sover",
+      "hero.lead": "Rug, hvede og boller i ovnen fra midnat. Døren åbner klokken fem.",
+      "hero.bread": "Se brødet",
+      "hero.order": "Bestil til i morgen",
+      "night.title": "En nat i bageriet",
+      "night.1.time": "00:00",
+      "night.1.title": "Dejen kommer op af kurvene",
+      "night.1.text": "Den har hævet siden i går middag, under hørklæde i et køligt rum.",
+      "night.2.time": "01:30",
+      "night.2.title": "Rugen skal først i",
+      "night.2.text": "Ovnen er varmest nu, og sådan kan rug lide det.",
+      "night.3.time": "03:45",
+      "night.3.title": "Boller, plade efter plade",
+      "night.3.text": "Kardemomme, smør, sukker. Hele gaden dufter af det.",
+      "night.4.time": "05:00",
+      "night.4.title": "Vi låser døren op",
+      "night.4.text": "Først kommer buschauffører, sygeplejersker og dem, der aldrig kom i seng.",
+      "dark.title": "Mørk skorpe, langsom dej",
+      "dark.text": "Vores brød bager længere end de fleste. Skorpen bliver næsten sort, smager af malt og holder brødet friskt i fem dage.",
+      "bread.title": "Brød",
+      "bread.description": "Alle brød og boller hos Moonproof med pris.",
+      "bread.heading": "Det kommer ud af ovnen",
+      "bread.lead": "Bagt hver nat undtagen søndag. Klokken ti om formiddagen er det meste væk.",
+      "loaves.title": "Brød",
+      "buns.title": "Boller",
+      "drinks.title": "Drikke",
+      "bread.note": "Vi fortæller gerne, hvad der er i det, vi bager. Der er altid nødder, sesam og mælk i lokalet.",
+      "order.title": "Bestil",
+      "order.description": "Bestil brød eller en kage hos Moonproof, og hent det om morgenen.",
+      "order.heading": "Bestil i aften, hent i morgen tidlig",
+      "order.lead": "Skriv til os inden klokken seks om aftenen: hvad du vil have, hvor mange, og hvornår du kommer. Vi svarer samme aften.",
+      "order.cake": "En kage tager tre dage",
+      "contact.name": "Dit navn",
+      "contact.email": "Din e-mailadresse",
+      "contact.message": "Din bestilling",
+      "contact.send": "Send bestillingen",
+      "contact.done": "Tak. Vi svarer i aften.",
+      "faq.title": "Godt at vide",
+      "faq.pay.q": "Hvornår betaler jeg?",
+      "faq.pay.a": "Når du henter, kontant eller med kort.",
+      "faq.late.q": "Hvad hvis jeg kommer for sent?",
+      "faq.late.a": "Vi gemmer dit brød til middag. Derefter går det til natherberget.",
+      "faq.many.q": "Bager I til caféer?",
+      "faq.many.a": "Ja, til et par stykker i vores gade. Skriv til os, så ser vi, om der er plads i ovnen.",
+      "visit.title": "Det eneste lys i gaden",
+      "visit.text": "21 Mill Lane, din by. Bank på, hvis du kommer for tidligt: vi er vågne.",
+      "hours.title": "Døren er åben",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Her er mørkt",
+      "missing.text": "Siden er flyttet, eller der er en slåfejl i adressen.",
+      "missing.home": "Tilbage til lyset",
+      "footer.line": "21 Mill Lane, din by",
+      "footer.credits": "Fotografier og logo lavet med ChatGPT til denne skabelon.",
+      "hours.1.day": "Mandag til fredag",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "Lørdag",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "Søndag",
+      "hours.3.time": "Lukket",
+      "loaves.1.a": "Mørkt rugbrød, et kilo",
+      "loaves.1.b": "7,20",
+      "loaves.2.a": "Rug med kerner",
+      "loaves.2.b": "6,40",
+      "loaves.3.a": "Hvede, lang hævning",
+      "loaves.3.b": "5,80",
+      "loaves.4.a": "Speltbrød i form",
+      "loaves.4.b": "6,10",
+      "buns.1.a": "Kardemommebolle",
+      "buns.1.b": "3,20",
+      "buns.2.a": "Birkessnegl",
+      "buns.2.b": "3,00",
+      "buns.3.a": "Saltbolle",
+      "buns.3.b": "1,20",
+      "buns.4.a": "Smørcroissant",
+      "buns.4.b": "2,60",
+      "drinks.1.a": "Filterkaffe",
+      "drinks.1.b": "2,40",
+      "drinks.2.a": "Kaffe med mælk",
+      "drinks.2.b": "3,20",
+      "drinks.3.a": "Varm chokolade",
+      "drinks.3.b": "3,60",
+      "drinks.4.a": "Sort te",
+      "drinks.4.b": "2,20",
+      "hero.alt": "Bageriet set over en tom, våd gade før daggry, dets vindue er det eneste lys",
+      "oven.alt": "En bager set bagfra skyder brød ind i ovnen med en træspade",
+      "hands.alt": "Hænder former dej på et melet bord under en lampe",
+      "rack.alt": "Mørke runde rugbrød på en rist under en lampe",
+      "crumb.alt": "Et opskåret rugbrød på hør, krummen er tæt med kerner",
+      "dawn.alt": "Den første kunde i vinterfrakke tager imod en papirpose ved disken ved daggry",
+      "bun.alt": "En kardemommebolle med sukker på en lille mørk tallerken",
+      "baskets.alt": "Dej hæver i kurve under hørklæde i blåt lys",
+      "cake.alt": "En birkeskage i lag med lys glasur foran en mørkeblå væg"
+    },
+    "ar": {
+      "site.name": "Moonproof",
+      "home.title": "الرئيسية",
+      "home.description": "مخبز ليلي: خبز الجاودار والقمح والكعك، يُخبز من منتصف الليل ويُباع من الخامسة صباحًا.",
+      "hero.title": "نخبز وأنت نائم",
+      "hero.lead": "خبز الجاودار والقمح والكعك في الفرن من منتصف الليل. نفتح الباب في الخامسة.",
+      "hero.bread": "شاهد الخبز",
+      "hero.order": "اطلب للصباح",
+      "night.title": "ليلة في المخبز",
+      "night.1.time": "00:00",
+      "night.1.title": "يخرج العجين من سلاله",
+      "night.1.text": "يختمر منذ ظهر أمس تحت الكتان في غرفة باردة.",
+      "night.2.time": "01:30",
+      "night.2.title": "الجاودار أولًا",
+      "night.2.text": "يكون الفرن في أشد حرارته، وهذا ما يحبه الجاودار.",
+      "night.3.time": "03:45",
+      "night.3.title": "الكعك، صينية بعد صينية",
+      "night.3.text": "هيل وزبدة وسكر. تفوح الرائحة في الشارع كله.",
+      "night.4.time": "05:00",
+      "night.4.title": "نفتح الباب",
+      "night.4.text": "أول القادمين سائقو الحافلات والممرضات ومن لم يناموا أصلًا.",
+      "dark.title": "قشرة داكنة وعجين متمهّل",
+      "dark.text": "تبقى أرغفتنا في الفرن أطول من غيرها. تكاد القشرة تسودّ، وطعمها كالشعير المحمّص، وتحفظ الخبز طازجًا خمسة أيام.",
+      "bread.title": "الخبز",
+      "bread.description": "كل خبز وكعك في Moonproof مع سعره.",
+      "bread.heading": "ما يخرج من الفرن",
+      "bread.lead": "نخبز كل ليلة ما عدا الأحد. وعند العاشرة صباحًا يكون معظمه قد نفد.",
+      "loaves.title": "الأرغفة",
+      "buns.title": "الكعك",
+      "drinks.title": "المشروبات",
+      "bread.note": "نخبرك بكل سرور بمكونات ما نخبزه. المكسرات والسمسم والحليب موجودة دائمًا في المكان.",
+      "order.title": "الطلب",
+      "order.description": "اطلب خبزًا أو كعكة من Moonproof واستلمها في الصباح.",
+      "order.heading": "اطلب الليلة واستلم في الصباح",
+      "order.lead": "اكتب لنا قبل السادسة مساءً: ماذا تريد وكم ومتى ستأتي. نرد في المساء نفسه.",
+      "order.cake": "الكعكة تحتاج إلى ثلاثة أيام",
+      "contact.name": "اسمك",
+      "contact.email": "بريدك الإلكتروني",
+      "contact.message": "طلبك",
+      "contact.send": "أرسل الطلب",
+      "contact.done": "شكرًا. نرد هذا المساء.",
+      "faq.title": "من المفيد أن تعرف",
+      "faq.pay.q": "متى أدفع؟",
+      "faq.pay.a": "عند الاستلام، نقدًا أو بالبطاقة.",
+      "faq.late.q": "ماذا لو تأخرت؟",
+      "faq.late.a": "نحتفظ بخبزك حتى الظهر. بعدها نقدّمه لمأوى الليل.",
+      "faq.many.q": "هل تخبزون للمقاهي؟",
+      "faq.many.a": "نعم، لبعض المقاهي في شارعنا. اكتب لنا وسنرى إن كان في الفرن متسع.",
+      "visit.title": "الضوء الوحيد في الشارع",
+      "visit.text": "21 Mill Lane، مدينتك. اطرق الباب إن جئت مبكرًا: نحن مستيقظون.",
+      "hours.title": "الباب مفتوح",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "المكان مظلم هنا",
+      "missing.text": "انتقلت الصفحة أو أن في العنوان خطأً مطبعيًا.",
+      "missing.home": "العودة إلى الضوء",
+      "footer.line": "21 Mill Lane، مدينتك",
+      "footer.credits": "الصور والشعار مصنوعة باستخدام ChatGPT لهذا القالب.",
+      "hours.1.day": "من الاثنين إلى الجمعة",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "السبت",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "الأحد",
+      "hours.3.time": "مغلق",
+      "loaves.1.a": "جاودار داكن، كيلوغرام",
+      "loaves.1.b": "7.20",
+      "loaves.2.a": "جاودار بالبذور",
+      "loaves.2.b": "6.40",
+      "loaves.3.a": "قمح طويل التخمير",
+      "loaves.3.b": "5.80",
+      "loaves.4.a": "خبز الحنطة في قالب",
+      "loaves.4.b": "6.10",
+      "buns.1.a": "كعكة الهيل",
+      "buns.1.b": "3.20",
+      "buns.2.a": "لفافة بذور الخشخاش",
+      "buns.2.b": "3.00",
+      "buns.3.a": "خبزة بالملح",
+      "buns.3.b": "1.20",
+      "buns.4.a": "كرواسون بالزبدة",
+      "buns.4.b": "2.60",
+      "drinks.1.a": "قهوة مرشّحة",
+      "drinks.1.b": "2.40",
+      "drinks.2.a": "قهوة بالحليب",
+      "drinks.2.b": "3.20",
+      "drinks.3.a": "شوكولاتة ساخنة",
+      "drinks.3.b": "3.60",
+      "drinks.4.a": "شاي أسود",
+      "drinks.4.b": "2.20",
+      "hero.alt": "المخبز من الجهة المقابلة لشارع خالٍ ومبلل قبل الفجر، ونافذته هي الضوء الوحيد",
+      "oven.alt": "خباز من الخلف يُدخل الأرغفة إلى الفرن بمجرفة خشبية",
+      "hands.alt": "يدان تشكّلان العجين على طاولة مغطاة بالطحين تحت مصباح",
+      "rack.alt": "أرغفة جاودار مستديرة داكنة على شبكة تحت مصباح",
+      "crumb.alt": "رغيف جاودار مقطوع على الكتان ولبّه مليء بالبذور",
+      "dawn.alt": "أول زبونة بمعطف شتوي تأخذ كيسًا ورقيًا عند الفجر",
+      "bun.alt": "كعكة هيل بالسكر على طبق صغير داكن",
+      "baskets.alt": "عجين يختمر في سلال تحت الكتان في ضوء أزرق",
+      "cake.alt": "كعكة خشخاش بطبقات وتزيين فاتح أمام جدار أزرق داكن"
+    },
+    "zh-CN": {
+      "site.name": "Moonproof",
+      "home.title": "首页",
+      "home.description": "夜间面包房：黑麦、小麦面包和甜面包，午夜开烤，清晨五点开卖。",
+      "hero.title": "您睡觉，我们烤面包",
+      "hero.lead": "黑麦、小麦面包和甜面包，午夜入炉。清晨五点开门。",
+      "hero.bread": "看看面包",
+      "hero.order": "预订明早取",
+      "night.title": "面包房的一夜",
+      "night.1.time": "00:00",
+      "night.1.title": "面团出篮",
+      "night.1.text": "从昨天中午起，它就盖着亚麻布在阴凉的房间里发酵。",
+      "night.2.time": "01:30",
+      "night.2.title": "黑麦先进炉",
+      "night.2.text": "这时炉温最高，黑麦就喜欢这样。",
+      "night.3.time": "03:45",
+      "night.3.title": "甜面包，一盘接一盘",
+      "night.3.text": "小豆蔻、黄油、糖。整条街都闻得到。",
+      "night.4.time": "05:00",
+      "night.4.title": "我们打开门",
+      "night.4.text": "最先来的是公交司机、护士，还有一夜没睡的人。",
+      "dark.title": "深色外壳，慢发面团",
+      "dark.text": "我们的面包比大多数烤得更久。外壳近乎黑色，带着麦芽香，能让面包保鲜五天。",
+      "bread.title": "面包",
+      "bread.description": "Moonproof 的所有面包和价格。",
+      "bread.heading": "今晚出炉的",
+      "bread.lead": "除周日外每晚都烤。到上午十点，大多已经卖完。",
+      "loaves.title": "大面包",
+      "buns.title": "小面包",
+      "drinks.title": "饮品",
+      "bread.note": "我们很乐意告诉您每样面包的配料。店里始终有坚果、芝麻和牛奶。",
+      "order.title": "预订",
+      "order.description": "在 Moonproof 预订面包或蛋糕，早上来取。",
+      "order.heading": "今晚预订，明早来取",
+      "order.lead": "请在傍晚六点前写信告诉我们：要什么、要多少、什么时候来。我们当晚回复。",
+      "order.cake": "蛋糕需提前三天",
+      "contact.name": "您的姓名",
+      "contact.email": "您的邮箱地址",
+      "contact.message": "您的订单",
+      "contact.send": "提交订单",
+      "contact.done": "谢谢。我们今晚回复。",
+      "faq.title": "须知",
+      "faq.pay.q": "什么时候付款？",
+      "faq.pay.a": "取货时付款，现金或刷卡均可。",
+      "faq.late.q": "来晚了怎么办？",
+      "faq.late.a": "我们为您保留到中午。之后会送给夜间收容所。",
+      "faq.many.q": "你们给咖啡馆供货吗？",
+      "faq.many.a": "有，供给我们这条街上的几家。写信给我们，看看炉子还有没有位置。",
+      "visit.title": "整条街唯一的灯光",
+      "visit.text": "您的城市，Mill Lane 21 号。来早了就敲敲门：我们醒着。",
+      "hours.title": "开门时间",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "这里黑漆漆的",
+      "missing.text": "页面已移走，或者地址有拼写错误。",
+      "missing.home": "回到有光的地方",
+      "footer.line": "您的城市，Mill Lane 21 号",
+      "footer.credits": "照片和标志由 ChatGPT 为此模板制作。",
+      "hours.1.day": "周一至周五",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "周六",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "周日",
+      "hours.3.time": "休息",
+      "loaves.1.a": "黑麦面包，一公斤",
+      "loaves.1.b": "7.20",
+      "loaves.2.a": "杂粮黑麦",
+      "loaves.2.b": "6.40",
+      "loaves.3.a": "慢发酵小麦面包",
+      "loaves.3.b": "5.80",
+      "loaves.4.a": "斯佩尔特吐司",
+      "loaves.4.b": "6.10",
+      "buns.1.a": "小豆蔻面包",
+      "buns.1.b": "3.20",
+      "buns.2.a": "罂粟籽卷",
+      "buns.2.b": "3.00",
+      "buns.3.a": "盐面包",
+      "buns.3.b": "1.20",
+      "buns.4.a": "黄油可颂",
+      "buns.4.b": "2.60",
+      "drinks.1.a": "手冲咖啡",
+      "drinks.1.b": "2.40",
+      "drinks.2.a": "牛奶咖啡",
+      "drinks.2.b": "3.20",
+      "drinks.3.a": "热巧克力",
+      "drinks.3.b": "3.60",
+      "drinks.4.a": "红茶",
+      "drinks.4.b": "2.20",
+      "hero.alt": "黎明前，隔着空荡湿润的街道看面包房，橱窗是唯一的光",
+      "oven.alt": "面包师的背影，正用木铲把面包送进烤炉",
+      "hands.alt": "一盏灯下，双手在撒了面粉的桌上整形面团",
+      "rack.alt": "灯下的架子上摆着深色圆黑麦面包",
+      "crumb.alt": "亚麻布上切开的黑麦面包，内部满是种子",
+      "dawn.alt": "黎明时分，第一位穿冬衣的顾客在柜台接过纸袋",
+      "bun.alt": "深色小盘上撒着糖粒的小豆蔻面包",
+      "baskets.alt": "蓝色微光中，面团在藤篮里盖着亚麻布发酵",
+      "cake.alt": "深蓝墙前的罂粟籽夹层蛋糕，抹着浅色糖霜"
+    },
+    "zh-TW": {
+      "site.name": "Moonproof",
+      "home.title": "首頁",
+      "home.description": "夜間麵包房：裸麥、小麥麵包和甜麵包，午夜開烤，清晨五點開賣。",
+      "hero.title": "您睡覺，我們烤麵包",
+      "hero.lead": "裸麥、小麥麵包和甜麵包，午夜入爐。清晨五點開門。",
+      "hero.bread": "看看麵包",
+      "hero.order": "預訂明早取",
+      "night.title": "麵包房的一夜",
+      "night.1.time": "00:00",
+      "night.1.title": "麵團出籃",
+      "night.1.text": "從昨天中午起，它就蓋著亞麻布在陰涼的房間裡發酵。",
+      "night.2.time": "01:30",
+      "night.2.title": "裸麥先進爐",
+      "night.2.text": "這時爐溫最高，裸麥就喜歡這樣。",
+      "night.3.time": "03:45",
+      "night.3.title": "甜麵包，一盤接一盤",
+      "night.3.text": "小豆蔻、奶油、糖。整條街都聞得到。",
+      "night.4.time": "05:00",
+      "night.4.title": "我們打開門",
+      "night.4.text": "最先來的是公車司機、護理師，還有一夜沒睡的人。",
+      "dark.title": "深色外殼，慢發麵團",
+      "dark.text": "我們的麵包比大多數烤得更久。外殼近乎黑色，帶著麥芽香，能讓麵包保鮮五天。",
+      "bread.title": "麵包",
+      "bread.description": "Moonproof 的所有麵包和價格。",
+      "bread.heading": "今晚出爐的",
+      "bread.lead": "除週日外每晚都烤。到上午十點，大多已經賣完。",
+      "loaves.title": "大麵包",
+      "buns.title": "小麵包",
+      "drinks.title": "飲品",
+      "bread.note": "我們很樂意告訴您每樣麵包的配料。店裡始終有堅果、芝麻和牛奶。",
+      "order.title": "預訂",
+      "order.description": "在 Moonproof 預訂麵包或蛋糕，早上來取。",
+      "order.heading": "今晚預訂，明早來取",
+      "order.lead": "請在傍晚六點前寫信告訴我們：要什麼、要多少、什麼時候來。我們當晚回覆。",
+      "order.cake": "蛋糕需提前三天",
+      "contact.name": "您的姓名",
+      "contact.email": "您的電子郵件地址",
+      "contact.message": "您的訂單",
+      "contact.send": "送出訂單",
+      "contact.done": "謝謝。我們今晚回覆。",
+      "faq.title": "須知",
+      "faq.pay.q": "什麼時候付款？",
+      "faq.pay.a": "取貨時付款，現金或刷卡均可。",
+      "faq.late.q": "來晚了怎麼辦？",
+      "faq.late.a": "我們為您保留到中午。之後會送給夜間收容所。",
+      "faq.many.q": "你們供貨給咖啡館嗎？",
+      "faq.many.a": "有，供應我們這條街上的幾家。寫信給我們，看看爐子還有沒有位置。",
+      "visit.title": "整條街唯一的燈光",
+      "visit.text": "您的城市，Mill Lane 21 號。來早了就敲敲門：我們醒著。",
+      "hours.title": "開門時間",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "這裡黑漆漆的",
+      "missing.text": "頁面已移走，或者網址有錯字。",
+      "missing.home": "回到有光的地方",
+      "footer.line": "您的城市，Mill Lane 21 號",
+      "footer.credits": "照片和標誌由 ChatGPT 為此範本製作。",
+      "hours.1.day": "週一至週五",
+      "hours.1.time": "5:00–13:00",
+      "hours.2.day": "週六",
+      "hours.2.time": "5:00–12:00",
+      "hours.3.day": "週日",
+      "hours.3.time": "休息",
+      "loaves.1.a": "黑裸麥麵包，一公斤",
+      "loaves.1.b": "7.20",
+      "loaves.2.a": "雜糧裸麥",
+      "loaves.2.b": "6.40",
+      "loaves.3.a": "慢發酵小麥麵包",
+      "loaves.3.b": "5.80",
+      "loaves.4.a": "斯佩爾特吐司",
+      "loaves.4.b": "6.10",
+      "buns.1.a": "小豆蔻麵包",
+      "buns.1.b": "3.20",
+      "buns.2.a": "罌粟籽捲",
+      "buns.2.b": "3.00",
+      "buns.3.a": "鹽麵包",
+      "buns.3.b": "1.20",
+      "buns.4.a": "奶油可頌",
+      "buns.4.b": "2.60",
+      "drinks.1.a": "手沖咖啡",
+      "drinks.1.b": "2.40",
+      "drinks.2.a": "牛奶咖啡",
+      "drinks.2.b": "3.20",
+      "drinks.3.a": "熱巧克力",
+      "drinks.3.b": "3.60",
+      "drinks.4.a": "紅茶",
+      "drinks.4.b": "2.20",
+      "hero.alt": "黎明前，隔著空蕩濕潤的街道看麵包房，櫥窗是唯一的光",
+      "oven.alt": "麵包師的背影，正用木鏟把麵包送進烤爐",
+      "hands.alt": "一盞燈下，雙手在撒了麵粉的桌上整形麵團",
+      "rack.alt": "燈下的架子上擺著深色圓裸麥麵包",
+      "crumb.alt": "亞麻布上切開的裸麥麵包，內部滿是種子",
+      "dawn.alt": "黎明時分，第一位穿冬衣的顧客在櫃檯接過紙袋",
+      "bun.alt": "深色小盤上撒著糖粒的小豆蔻麵包",
+      "baskets.alt": "藍色微光中，麵團在藤籃裡蓋著亞麻布發酵",
+      "cake.alt": "深藍牆前的罌粟籽夾層蛋糕，抹著淺色糖霜"
+    }
+  }
+}

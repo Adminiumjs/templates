@@ -1,0 +1,16 @@
+{
+  "ref": "plate-nine-trials",
+  "template": "page-crud",
+  "title": {
+    "key": "plate-nine.trials",
+    "fallback": "Trial hours"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "trials"
+  }
+}

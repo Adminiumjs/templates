@@ -1,0 +1,16 @@
+{
+  "ref": "bottom-row-tests",
+  "template": "page-crud",
+  "title": {
+    "key": "bottom-row.tests",
+    "fallback": "Eye tests"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "tests"
+  }
+}

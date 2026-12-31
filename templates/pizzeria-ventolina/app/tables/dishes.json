@@ -1,0 +1,56 @@
+{
+  "ref": "dishes",
+  "label": {
+    "en-US": "Dish"
+  },
+  "labelPlural": {
+    "en-US": "Dishes"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "description",
+      "type": "text",
+      "maxLength": 300,
+      "default": "",
+      "label": {
+        "en-US": "Description"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price"
+      }
+    },
+    {
+      "ref": "section",
+      "type": "enum",
+      "enum": [
+        "Antipasti",
+        "Pizze rosse",
+        "Pizze bianche",
+        "Dolci",
+        "Drinks"
+      ],
+      "label": {
+        "en-US": "Section"
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "format": "adminium.sample/1",
+  "app": "fern-fog",
+  "tables": [
+    {
+      "ref": "walks",
+      "rows": [
+        {
+          "name": "First fog",
+          "description": "Two hours along the stream, starting at seven",
+          "price": 19,
+          "kind": "Morning"
+        },
+        {
+          "name": "Moss and small things",
+          "description": "On our knees with a magnifying glass, two hours",
+          "price": 17,
+          "kind": "Morning"
+        },
+        {
+          "name": "Mushrooms",
+          "description": "Basket, knife and a good book, five hours with soup",
+          "price": 48,
+          "kind": "Whole day"
+        },
+        {
+          "name": "The long ridge",
+          "description": "Fourteen kilometres above the fog, seven hours",
+          "price": 55,
+          "kind": "Whole day"
+        },
+        {
+          "name": "Owls",
+          "description": "We listen more than we walk, two hours",
+          "price": 22,
+          "kind": "After dark"
+        },
+        {
+          "name": "Without a torch",
+          "description": "Your eyes need twenty minutes, then they manage",
+          "price": 22,
+          "kind": "After dark"
+        }
+      ]
+    },
+    {
+      "ref": "places",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "email": "ada@example.com",
+          "walk": "Mushrooms",
+          "day": "2027-10-09",
+          "people": 2,
+          "note": "We have never picked any.",
+          "confirmed": true
+        },
+        {
+          "name": "Ben Sample",
+          "email": "ben@example.org",
+          "walk": "Owls",
+          "day": "2027-01-22",
+          "people": 4,
+          "note": "Two of us are twelve years old.",
+          "confirmed": false
+        },
+        {
+          "name": "Eva Example",
+          "email": "eva@example.com",
+          "walk": "The long ridge",
+          "day": "2027-03-13",
+          "people": 1,
+          "note": "",
+          "confirmed": false
+        }
+      ]
+    }
+  ]
+}

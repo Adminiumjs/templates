@@ -1,0 +1,61 @@
+{
+  "publicAccess": [
+    {
+      "table": "services",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "name",
+        "description",
+        "price",
+        "section"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "id.asc"
+      }
+    },
+    {
+      "table": "requests",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "date",
+        "time",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "date",
+        "time"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    }
+  ]
+}

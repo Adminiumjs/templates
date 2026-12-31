@@ -1,0 +1,2751 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#cbe2c0",
+        "surface-2": "#b9d8ac",
+        "fg": "#0f3323",
+        "fg-muted": "#3f5a4b",
+        "border": "#0f3323",
+        "accent": "#0f3323",
+        "accent-fg": "#ffffff",
+        "accent-2": "#d1075f",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#cbe2c0",
+        "surface-2": "#b9d8ac",
+        "fg": "#0f3323",
+        "fg-muted": "#3f5a4b",
+        "border": "#0f3323",
+        "accent": "#0f3323",
+        "accent-fg": "#ffffff",
+        "accent-2": "#d1075f",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Red Rose",
+          "weights": [
+            400,
+            700
+          ]
+        },
+        {
+          "family": "Familjen Grotesk",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Red Rose",
+      "body": "Familjen Grotesk"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "background": "surface"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "2xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "flowers",
+          "weddings",
+          "order"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "6xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "flowers",
+                  "weddings",
+                  "order"
+                ]
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          }
+        ],
+        "phone": {
+          "direction": "column",
+          "align": "start"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "l",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "hero-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "hero-side",
+                  "kind": "stack",
+                  "style": {
+                    "direction": "row",
+                    "justify": "between",
+                    "align": "center",
+                    "gap": "l",
+                    "wrap": true
+                  },
+                  "children": [
+                    {
+                      "id": "hero-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.lead",
+                      "style": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "hero-buttons",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "hero-order",
+                          "kind": "button",
+                          "label": "hero.order",
+                          "link": {
+                            "kind": "page",
+                            "page": "order"
+                          }
+                        },
+                        {
+                          "id": "hero-flowers",
+                          "kind": "button",
+                          "label": "hero.flowers",
+                          "link": {
+                            "kind": "page",
+                            "page": "flowers"
+                          },
+                          "look": "secondary"
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "direction": "column",
+                    "align": "start"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero-row",
+          "kind": "section",
+          "name": "Nine flowers",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo",
+                "focus": "start"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sizes",
+          "kind": "section",
+          "name": "Sizes",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "sizes-pictures",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "size-9",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "stems-9",
+                    "alt": "stems-9.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "size-15",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "stems-15",
+                    "alt": "stems-15.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "size-25",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "stems-25",
+                    "alt": "stems-25.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "sizes-list",
+          "kind": "section",
+          "name": "What they cost",
+          "style": {
+            "content": "full",
+            "paddingBlock": "m",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "sizes-rows",
+              "kind": "rows",
+              "entry": "sizes",
+              "style": {
+                "columns": 3,
+                "gap": "none"
+              },
+              "phone": {
+                "columns": 1,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "size-line",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xs",
+                    "padding": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "size-head",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "align": "end",
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "size-name",
+                          "kind": "field",
+                          "column": "name",
+                          "style": {
+                            "textSize": "3xl",
+                            "font": "heading"
+                          }
+                        },
+                        {
+                          "id": "size-price",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "xl"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "direction": "column",
+                        "align": "start",
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "align": "end"
+                      }
+                    },
+                    {
+                      "id": "size-text",
+                      "kind": "field",
+                      "column": "description",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "how",
+          "kind": "section",
+          "name": "From the market",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "how-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "how-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "market",
+                    "alt": "market.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  }
+                },
+                {
+                  "id": "how-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end",
+                    "height": "screen",
+                    "background": "accent",
+                    "color": "accent-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "how-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "how.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "how-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "how.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "height": "auto",
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "week",
+          "kind": "section",
+          "name": "Nine days",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "week-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "week-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "days",
+                    "alt": "days.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "week-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "week-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "week.title",
+                      "style": {
+                        "textSize": "7xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "week-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "week.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bike",
+          "kind": "section",
+          "name": "By bike",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "bike-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "bike-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "center",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "bike-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "bike.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "bike-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "bike.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "bike-order",
+                      "kind": "button",
+                      "label": "bike.order",
+                      "link": {
+                        "kind": "page",
+                        "page": "order"
+                      },
+                      "look": "secondary"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "bike-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bike",
+                    "alt": "bike.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "wed",
+          "kind": "section",
+          "name": "Weddings",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "wed-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "2xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "wed-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "wed-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "wed.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "wed-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "wed.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "wed-link",
+                      "kind": "button",
+                      "label": "wed.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "weddings"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "wed-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "wedding",
+                    "alt": "wedding.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop",
+          "kind": "section",
+          "name": "The shop",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "shop-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "shop",
+                "alt": "shop.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Visit us",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "visit-where",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "visit.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "visit-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "visit.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "visit-hours",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-hours-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "hours.title",
+                      "style": {
+                        "textSize": "xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "visit-list",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-list-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-1-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.day"
+                            },
+                            {
+                              "id": "visit-list-1-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-2-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.day"
+                            },
+                            {
+                              "id": "visit-list-2-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-3-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.day"
+                            },
+                            {
+                              "id": "visit-list-3-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flowers",
+      "address": "flowers",
+      "title": "flowers.title",
+      "description": "flowers.description",
+      "sections": [
+        {
+          "id": "flowers-top",
+          "kind": "section",
+          "name": "Flowers",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "flowers-head",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "flowers-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "flowers-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "flowers.heading",
+                      "style": {
+                        "textSize": "7xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "flowers-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "flowers.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "flowers-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "peony",
+                    "alt": "peony.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "flowers-sizes",
+          "kind": "section",
+          "name": "Bouquets",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl"
+          },
+          "children": [
+            {
+              "id": "flowers-rows",
+              "kind": "rows",
+              "entry": "sizes",
+              "style": {
+                "columns": 3,
+                "gap": "xl"
+              },
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "fsize-line",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xs"
+                  },
+                  "children": [
+                    {
+                      "id": "fsize-head",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "align": "end",
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "fsize-name",
+                          "kind": "field",
+                          "column": "name",
+                          "style": {
+                            "textSize": "3xl",
+                            "font": "heading"
+                          }
+                        },
+                        {
+                          "id": "fsize-price",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "xl"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "direction": "column",
+                        "align": "start",
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "align": "end"
+                      }
+                    },
+                    {
+                      "id": "fsize-text",
+                      "kind": "field",
+                      "column": "description",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flowers-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "flowers-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "flowers-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "flowers-hands",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "hands",
+                        "alt": "hands.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "flowers-order",
+                      "kind": "button",
+                      "label": "flowers.order",
+                      "link": {
+                        "kind": "page",
+                        "page": "order"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "stem-list",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "stems",
+                    "name": "name",
+                    "price": "price",
+                    "group": "section",
+                    "description": "description",
+                    "currency": "EUR",
+                    "note": "flowers.note"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "address": "order",
+      "title": "order.title",
+      "description": "order.description",
+      "sections": [
+        {
+          "id": "order",
+          "kind": "section",
+          "name": "Order",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "order-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "order-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "walk",
+                    "alt": "walk.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square"
+                  }
+                },
+                {
+                  "id": "order-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "order-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "order.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "order-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "order.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "bouquet",
+                      "kind": "form",
+                      "entry": "orders",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "bouquet.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "bouquet.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "date",
+                          "label": "bouquet.date",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "size",
+                          "label": "bouquet.size",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "colours",
+                          "label": "bouquet.colours",
+                          "kind": "choice"
+                        },
+                        {
+                          "column": "handover",
+                          "label": "bouquet.handover",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "card",
+                          "label": "bouquet.card",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "order.send",
+                      "done": "order.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Before you order",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "2xl"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-same",
+                      "kind": "disclosure",
+                      "summary": "faq.same.q",
+                      "children": [
+                        {
+                          "id": "faq-same-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.same.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-know",
+                      "kind": "disclosure",
+                      "summary": "faq.know.q",
+                      "children": [
+                        {
+                          "id": "faq-know-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.know.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-out",
+                      "kind": "disclosure",
+                      "summary": "faq.out.q",
+                      "children": [
+                        {
+                          "id": "faq-out-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.out.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weddings",
+      "address": "weddings",
+      "title": "weddings.title",
+      "description": "weddings.description",
+      "sections": [
+        {
+          "id": "weddings-top",
+          "kind": "section",
+          "name": "Weddings",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "weddings-head",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "weddings-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "wedding",
+                    "alt": "wedding.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "weddings-words",
+                  "kind": "stack",
+                  "style": {
+                    "height": "screen",
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "weddings-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "weddings.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "weddings-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "weddings.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "height": "auto",
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "kind": "section",
+          "name": "How it goes",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "steps-list",
+              "kind": "stack",
+              "style": {
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "steps-1",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "step.1",
+                  "style": {
+                    "textSize": "3xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "xl"
+                  }
+                },
+                {
+                  "id": "steps-r2",
+                  "kind": "divider"
+                },
+                {
+                  "id": "steps-2",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "step.2",
+                  "style": {
+                    "textSize": "3xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "xl"
+                  }
+                },
+                {
+                  "id": "steps-r3",
+                  "kind": "divider"
+                },
+                {
+                  "id": "steps-3",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "step.3",
+                  "style": {
+                    "textSize": "3xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "xl"
+                  }
+                },
+                {
+                  "id": "steps-r4",
+                  "kind": "divider"
+                },
+                {
+                  "id": "steps-4",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "step.4",
+                  "style": {
+                    "textSize": "3xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "xl"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ask",
+          "kind": "section",
+          "name": "Ask",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "ask-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "wedding",
+                  "kind": "form",
+                  "entry": "weddings",
+                  "fields": [
+                    {
+                      "column": "name",
+                      "label": "wedding.name",
+                      "kind": "text",
+                      "required": true
+                    },
+                    {
+                      "column": "contact",
+                      "label": "wedding.contact",
+                      "kind": "email",
+                      "required": true
+                    },
+                    {
+                      "column": "date",
+                      "label": "wedding.date",
+                      "kind": "date",
+                      "required": true
+                    },
+                    {
+                      "column": "guests",
+                      "label": "wedding.guests",
+                      "kind": "number"
+                    },
+                    {
+                      "column": "note",
+                      "label": "wedding.note",
+                      "kind": "long"
+                    }
+                  ],
+                  "submit": "wedding.send",
+                  "done": "wedding.done"
+                },
+                {
+                  "id": "ask-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "table",
+                    "alt": "table.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Nine Stems",
+      "home.title": "Home",
+      "home.description": "A flower shop that sells by the stem: bouquets of nine, fifteen or twenty-five, tied the same morning.",
+      "hero.title": "You choose the number. We choose the flowers.",
+      "hero.lead": "Bouquets of nine, fifteen or twenty-five stems, tied this morning.",
+      "hero.order": "Order a bouquet",
+      "hero.flowers": "Prices",
+      "how.title": "What came in this morning goes out today",
+      "how.text": "We are at the market at five and buy only what is open, scented and in season. By eight it is in the buckets, by nine in your bouquet.",
+      "week.title": "Good for nine days",
+      "week.text": "Cut two centimetres off the stems, change the water every second day and keep the vase away from the fruit bowl. If a bouquet gives up sooner, tell us and we tie another one.",
+      "bike.title": "Three kilometres by bike",
+      "bike.text": "Ordered by noon, there the same day. Further away, you pick it up and we keep it in water for you.",
+      "bike.order": "Order a bouquet",
+      "wed.title": "Weddings, without the binder",
+      "wed.text": "Tell us the day, the number of guests and one colour. We answer with a price.",
+      "wed.link": "Ask about a wedding",
+      "visit.title": "The green door on Mill Street",
+      "visit.text": "Mill Street, Old Town. The buckets stand outside when we are open.",
+      "hours.title": "Open",
+      "flowers.title": "Flowers",
+      "flowers.description": "What a bouquet, a single stem or a vase costs at Nine Stems.",
+      "flowers.heading": "By the stem",
+      "flowers.lead": "The list changes with the market. This is what is in the buckets this week.",
+      "flowers.note": "Water and paper are on the house.",
+      "flowers.order": "Order a bouquet",
+      "order.title": "Order",
+      "order.description": "Order a bouquet of nine, fifteen or twenty-five stems for a day you choose.",
+      "order.heading": "For which day?",
+      "order.lead": "We write back within an hour while the shop is open. You pay when you get the flowers.",
+      "order.send": "Order this bouquet",
+      "order.done": "Thank you. We write to you within the hour while the shop is open.",
+      "bouquet.name": "Your name",
+      "bouquet.contact": "Your e-mail address",
+      "bouquet.date": "Day",
+      "bouquet.size": "How many stems",
+      "bouquet.colours": "Colours",
+      "bouquet.handover": "How it gets there",
+      "bouquet.card": "Words for the card. If we bring it: street and number",
+      "faq.title": "Before you order",
+      "faq.same.q": "Can I have it today?",
+      "faq.same.a": "Yes, when you order before noon and the shop is open.",
+      "faq.know.q": "Can I say which flowers I want?",
+      "faq.know.a": "Say it in the card field and we try. What is not at the market that morning, we replace with something close.",
+      "faq.out.q": "What if nobody is at home?",
+      "faq.out.a": "We leave it in water with a neighbour and tell you with whom.",
+      "weddings.title": "Weddings",
+      "weddings.description": "Flowers for a wedding: tell Nine Stems the day, the guests and one colour.",
+      "weddings.heading": "One day, one colour, every table",
+      "weddings.lead": "We do two weddings a month, so that the person who talks to you also ties your flowers.",
+      "wedding.send": "Ask about this day",
+      "wedding.done": "Thank you. You have an answer with a price within two days.",
+      "wedding.name": "Your names",
+      "wedding.contact": "Your e-mail address",
+      "wedding.date": "Day of the wedding",
+      "wedding.guests": "Guests",
+      "wedding.note": "What do you have in mind?",
+      "step.1": "We talk for half an hour, in the shop or by phone.",
+      "step.2": "You get one page: which flowers, how many, what they cost.",
+      "step.3": "We tie a sample table bowl, and you change what you like.",
+      "step.4": "On the day we set it all up, and later take the vases back.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Nothing in this bucket",
+      "missing.text": "The page is gone, or the address has a typo.",
+      "missing.home": "Back to the shop",
+      "footer.line": "Mill Street, Old Town",
+      "footer.credits": "Photographs made with ChatGPT for this template.",
+      "hours.1.day": "Tuesday to Friday",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "Saturday",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "Sunday and Monday",
+      "hours.3.time": "Closed",
+      "hero.alt": "Nine different flowers in a row, each in its own small glass bottle, on pistachio green",
+      "stems-9.alt": "A small bouquet of nine stems in a glass vase",
+      "stems-15.alt": "A bouquet of fifteen stems, white and coral with a lot of green, on fuchsia",
+      "stems-25.alt": "A large bouquet of twenty-five stems on deep green",
+      "market.alt": "Crates of tulips and ranunculus stacked high at the flower market, early in the morning",
+      "days.alt": "A bouquet on a window sill after nine days, still full, with a few fallen petals",
+      "bike.alt": "A bicycle with a front crate full of wrapped bouquets at a white tiled wall",
+      "wedding.alt": "A long white table with low bowls of fuchsia, coral and white flowers along the middle",
+      "shop.alt": "The shop: white tiles and a long wall of zinc buckets full of flowers, from white to red",
+      "peony.alt": "The petals of a fuchsia peony with drops of water, very close",
+      "hands.alt": "A florist strips the leaves from a rose stem over a white table",
+      "walk.alt": "Someone in a green coat carries a huge bouquet in white paper that hides their face",
+      "table.alt": "A bouquet half wrapped in white paper, with green string and scissors, from above",
+      "rows.9-stems": "9 stems",
+      "rows.15-stems": "15 stems",
+      "rows.25-stems": "25 stems",
+      "rows.for-a-kitchen-table-a-thank-you-a": "For a kitchen table, a thank you, a Tuesday",
+      "rows.for-a-birthday-or-a-dinner-you-are": "For a birthday, or a dinner you are invited to",
+      "rows.for-the-day-it-has-to-be-a": "For the day it has to be a lot",
+      "rows.fuchsia-and-red": "Fuchsia and red",
+      "rows.white-and-green": "White and green",
+      "rows.coral-and-yellow": "Coral and yellow",
+      "rows.you-choose": "You choose",
+      "rows.i-pick-it-up": "I pick it up",
+      "rows.bring-it-by-bike": "Bring it by bike",
+      "rows.single-stems": "Single stems",
+      "rows.greens": "Greens",
+      "rows.vases-and-extras": "Vases and extras",
+      "rows.peony": "Peony",
+      "rows.fuchsia-or-white-opens-in-two-days": "Fuchsia or white, opens in two days",
+      "rows.ranunculus": "Ranunculus",
+      "rows.coral-tight-and-round": "Coral, tight and round",
+      "rows.anemone": "Anemone",
+      "rows.white-with-a-black-centre": "White with a black centre",
+      "rows.garden-rose": "Garden rose",
+      "rows.scented-from-a-grower-nearby": "Scented, from a grower nearby",
+      "rows.sweet-pea": "Sweet pea",
+      "rows.ten-stems-one-evening-of-scent": "Ten stems, one evening of scent",
+      "rows.eucalyptus": "Eucalyptus",
+      "rows.a-branch-that-dries-well": "A branch that dries well",
+      "rows.fern": "Fern",
+      "rows.three-fronds": "Three fronds",
+      "rows.pistachio-branch": "Pistachio branch",
+      "rows.the-green-in-most-of-our-bouquets": "The green in most of our bouquets",
+      "rows.glass-vase-small": "Glass vase, small",
+      "rows.right-for-nine-stems": "Right for nine stems",
+      "rows.glass-vase-large": "Glass vase, large",
+      "rows.right-for-twenty-five": "Right for twenty-five",
+      "rows.card-with-your-words": "Card with your words",
+      "rows.written-by-hand": "Written by hand"
+    },
+    "de": {
+      "site.name": "Nine Stems",
+      "home.title": "Startseite",
+      "home.description": "Ein Blumenladen, der nach Stielen verkauft: Sträuße mit neun, fünfzehn oder fünfundzwanzig, am selben Morgen gebunden.",
+      "hero.title": "Sie wählen die Zahl. Wir wählen die Blumen.",
+      "hero.lead": "Sträuße mit neun, fünfzehn oder fünfundzwanzig Stielen, heute Morgen gebunden.",
+      "hero.order": "Strauß bestellen",
+      "hero.flowers": "Preise",
+      "how.title": "Was heute Morgen kam, geht heute hinaus",
+      "how.text": "Um fünf sind wir auf dem Großmarkt und kaufen nur, was offen ist, duftet und Saison hat. Um acht steht es in den Eimern, um neun ist es in Ihrem Strauß.",
+      "week.title": "Neun Tage schön",
+      "week.text": "Schneiden Sie die Stiele zwei Zentimeter ab, wechseln Sie jeden zweiten Tag das Wasser und stellen Sie die Vase nicht neben die Obstschale. Gibt ein Strauß früher auf, sagen Sie es uns, und wir binden einen neuen.",
+      "bike.title": "Drei Kilometer mit dem Rad",
+      "bike.text": "Bis zwölf Uhr bestellt, am selben Tag da. Wer weiter weg wohnt, holt ab, und wir halten den Strauß im Wasser bereit.",
+      "bike.order": "Strauß bestellen",
+      "wed.title": "Hochzeiten, ohne Aktenordner",
+      "wed.text": "Sagen Sie uns den Tag, die Zahl der Gäste und eine Farbe. Wir antworten mit einem Preis.",
+      "wed.link": "Hochzeit anfragen",
+      "visit.title": "Die grüne Tür in der Mill Street",
+      "visit.text": "Mill Street, Altstadt. Wenn offen ist, stehen die Eimer vor der Tür.",
+      "hours.title": "Geöffnet",
+      "flowers.title": "Blumen",
+      "flowers.description": "Was ein Strauß, ein einzelner Stiel oder eine Vase bei Nine Stems kostet.",
+      "flowers.heading": "Nach Stielen",
+      "flowers.lead": "Die Liste ändert sich mit dem Markt. Das steht diese Woche in den Eimern.",
+      "flowers.note": "Wasser und Papier gehen aufs Haus.",
+      "flowers.order": "Strauß bestellen",
+      "order.title": "Bestellen",
+      "order.description": "Bestellen Sie einen Strauß mit neun, fünfzehn oder fünfundzwanzig Stielen für einen Tag Ihrer Wahl.",
+      "order.heading": "Für welchen Tag?",
+      "order.lead": "Solange der Laden offen ist, antworten wir innerhalb einer Stunde. Sie zahlen, wenn Sie die Blumen bekommen.",
+      "order.send": "Diesen Strauß bestellen",
+      "order.done": "Danke. Solange der Laden offen ist, schreiben wir Ihnen innerhalb einer Stunde.",
+      "bouquet.name": "Ihr Name",
+      "bouquet.contact": "Ihre E-Mail-Adresse",
+      "bouquet.date": "Tag",
+      "bouquet.size": "Wie viele Stiele",
+      "bouquet.colours": "Farben",
+      "bouquet.handover": "Wie er zu Ihnen kommt",
+      "bouquet.card": "Text für die Karte. Wenn wir liefern: Straße und Hausnummer",
+      "faq.title": "Vor der Bestellung",
+      "faq.same.q": "Geht es noch heute?",
+      "faq.same.a": "Ja, wenn Sie bis zwölf Uhr bestellen und der Laden offen ist.",
+      "faq.know.q": "Kann ich sagen, welche Blumen ich möchte?",
+      "faq.know.a": "Schreiben Sie es ins Kartenfeld, und wir versuchen es. Was es an dem Morgen auf dem Markt nicht gibt, ersetzen wir durch etwas Ähnliches.",
+      "faq.out.q": "Was, wenn niemand zu Hause ist?",
+      "faq.out.a": "Dann steht der Strauß im Wasser bei den Nachbarn, und wir sagen Ihnen, bei wem.",
+      "weddings.title": "Hochzeiten",
+      "weddings.description": "Blumen für eine Hochzeit: Sagen Sie Nine Stems den Tag, die Gäste und eine Farbe.",
+      "weddings.heading": "Ein Tag, eine Farbe, jeder Tisch",
+      "weddings.lead": "Wir machen zwei Hochzeiten im Monat, damit die Person, die mit Ihnen spricht, auch Ihre Blumen bindet.",
+      "wedding.send": "Diesen Tag anfragen",
+      "wedding.done": "Danke. Innerhalb von zwei Tagen haben Sie eine Antwort mit einem Preis.",
+      "wedding.name": "Ihre Namen",
+      "wedding.contact": "Ihre E-Mail-Adresse",
+      "wedding.date": "Tag der Hochzeit",
+      "wedding.guests": "Gäste",
+      "wedding.note": "Was haben Sie im Sinn?",
+      "step.1": "Wir sprechen eine halbe Stunde, im Laden oder am Telefon.",
+      "step.2": "Sie bekommen eine Seite: welche Blumen, wie viele, was sie kosten.",
+      "step.3": "Wir binden eine Schale zur Probe, und Sie ändern, was Sie möchten.",
+      "step.4": "Am Tag selbst bauen wir alles auf und holen später die Vasen ab.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "In diesem Eimer ist nichts",
+      "missing.text": "Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler.",
+      "missing.home": "Zurück zum Laden",
+      "footer.line": "Mill Street, Altstadt",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt.",
+      "hours.1.day": "Dienstag bis Freitag",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "Samstag",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "Sonntag und Montag",
+      "hours.3.time": "Geschlossen",
+      "hero.alt": "Neun verschiedene Blumen in einer Reihe, jede in ihrer eigenen kleinen Glasflasche, vor Pistaziengrün",
+      "stems-9.alt": "Ein kleiner Strauß mit neun Stielen in einer Glasvase",
+      "stems-15.alt": "Ein Strauß mit fünfzehn Stielen, weiß und koralle mit viel Grün, vor Fuchsia",
+      "stems-25.alt": "Ein großer Strauß mit fünfundzwanzig Stielen vor tiefem Grün",
+      "market.alt": "Kisten voller Tulpen und Ranunkeln, hoch gestapelt, früh am Morgen auf dem Blumengroßmarkt",
+      "days.alt": "Ein Strauß nach neun Tagen auf einer Fensterbank, noch voll, mit ein paar abgefallenen Blütenblättern",
+      "bike.alt": "Ein Fahrrad mit einer Kiste voller verpackter Sträuße an einer weiß gefliesten Wand",
+      "wedding.alt": "Ein langer weißer Tisch mit niedrigen Schalen voller Blumen in Fuchsia, Koralle und Weiß in der Mitte",
+      "shop.alt": "Der Laden: weiße Fliesen und eine lange Wand aus Zinkeimern voller Blumen, von Weiß bis Rot",
+      "peony.alt": "Die Blütenblätter einer fuchsiafarbenen Pfingstrose mit Wassertropfen, ganz nah",
+      "hands.alt": "Hände entblättern über einem weißen Tisch den Stiel einer Rose",
+      "walk.alt": "Jemand im grünen Mantel trägt einen riesigen Strauß in weißem Papier, der das Gesicht verdeckt",
+      "table.alt": "Ein Strauß, halb in weißes Papier gewickelt, mit grüner Schnur und Schere, von oben",
+      "rows.9-stems": "9 Stiele",
+      "rows.15-stems": "15 Stiele",
+      "rows.25-stems": "25 Stiele",
+      "rows.for-a-kitchen-table-a-thank-you-a": "Für den Küchentisch, ein Dankeschön, einen Dienstag",
+      "rows.for-a-birthday-or-a-dinner-you-are": "Für einen Geburtstag oder eine Einladung zum Essen",
+      "rows.for-the-day-it-has-to-be-a": "Für den Tag, an dem es viel sein muss",
+      "rows.fuchsia-and-red": "Fuchsia und Rot",
+      "rows.white-and-green": "Weiß und Grün",
+      "rows.coral-and-yellow": "Koralle und Gelb",
+      "rows.you-choose": "Sie wählen für mich",
+      "rows.i-pick-it-up": "Ich hole ihn ab",
+      "rows.bring-it-by-bike": "Bringen Sie ihn mit dem Rad",
+      "rows.single-stems": "Einzelne Stiele",
+      "rows.greens": "Grün",
+      "rows.vases-and-extras": "Vasen und Extras",
+      "rows.peony": "Pfingstrose",
+      "rows.fuchsia-or-white-opens-in-two-days": "Fuchsia oder weiß, öffnet sich in zwei Tagen",
+      "rows.ranunculus": "Ranunkel",
+      "rows.coral-tight-and-round": "Koralle, dicht und rund",
+      "rows.anemone": "Anemone",
+      "rows.white-with-a-black-centre": "Weiß mit schwarzer Mitte",
+      "rows.garden-rose": "Gartenrose",
+      "rows.scented-from-a-grower-nearby": "Duftet, von einer Gärtnerei in der Nähe",
+      "rows.sweet-pea": "Duftwicke",
+      "rows.ten-stems-one-evening-of-scent": "Zehn Stiele, ein Abend voller Duft",
+      "rows.eucalyptus": "Eukalyptus",
+      "rows.a-branch-that-dries-well": "Ein Zweig, der schön trocknet",
+      "rows.fern": "Farn",
+      "rows.three-fronds": "Drei Wedel",
+      "rows.pistachio-branch": "Pistazienzweig",
+      "rows.the-green-in-most-of-our-bouquets": "Das Grün in den meisten unserer Sträuße",
+      "rows.glass-vase-small": "Glasvase, klein",
+      "rows.right-for-nine-stems": "Passt für neun Stiele",
+      "rows.glass-vase-large": "Glasvase, groß",
+      "rows.right-for-twenty-five": "Passt für fünfundzwanzig",
+      "rows.card-with-your-words": "Karte mit Ihren Worten",
+      "rows.written-by-hand": "Von Hand geschrieben"
+    },
+    "fr": {
+      "site.name": "Nine Stems",
+      "home.title": "Accueil",
+      "home.description": "Un fleuriste qui vend à la tige : des bouquets de neuf, quinze ou vingt-cinq, liés le matin même.",
+      "hero.title": "Vous choisissez le nombre. Nous choisissons les fleurs.",
+      "hero.lead": "Des bouquets de neuf, quinze ou vingt-cinq tiges, liés ce matin.",
+      "hero.order": "Commander un bouquet",
+      "hero.flowers": "Prix",
+      "how.title": "Arrivé ce matin, parti aujourd’hui",
+      "how.text": "À cinq heures, nous sommes au marché et n’achetons que ce qui est ouvert, parfumé et de saison. À huit heures, c’est dans les seaux ; à neuf, dans votre bouquet.",
+      "week.title": "Beau pendant neuf jours",
+      "week.text": "Coupez les tiges de deux centimètres, changez l’eau tous les deux jours et éloignez le vase de la corbeille de fruits. Si un bouquet fane plus tôt, dites-le-nous et nous en lions un autre.",
+      "bike.title": "Trois kilomètres à vélo",
+      "bike.text": "Commandé avant midi, livré le jour même. Si vous êtes plus loin, vous passez le prendre et nous le gardons dans l’eau.",
+      "bike.order": "Commander un bouquet",
+      "wed.title": "Les mariages, sans le classeur",
+      "wed.text": "Dites-nous le jour, le nombre d’invités et une couleur. Nous répondons avec un prix.",
+      "wed.link": "Demander pour un mariage",
+      "visit.title": "La porte verte de Mill Street",
+      "visit.text": "Mill Street, vieille ville. Quand c’est ouvert, les seaux sont dehors.",
+      "hours.title": "Ouvert",
+      "flowers.title": "Fleurs",
+      "flowers.description": "Le prix d’un bouquet, d’une tige ou d’un vase chez Nine Stems.",
+      "flowers.heading": "À la tige",
+      "flowers.lead": "La liste change avec le marché. Voici ce qu’il y a dans les seaux cette semaine.",
+      "flowers.note": "L’eau et le papier sont offerts.",
+      "flowers.order": "Commander un bouquet",
+      "order.title": "Commander",
+      "order.description": "Commandez un bouquet de neuf, quinze ou vingt-cinq tiges pour le jour de votre choix.",
+      "order.heading": "Pour quel jour ?",
+      "order.lead": "Quand la boutique est ouverte, nous répondons dans l’heure. Vous payez quand vous recevez les fleurs.",
+      "order.send": "Commander ce bouquet",
+      "order.done": "Merci. Quand la boutique est ouverte, nous vous écrivons dans l’heure.",
+      "bouquet.name": "Votre nom",
+      "bouquet.contact": "Votre adresse e-mail",
+      "bouquet.date": "Jour",
+      "bouquet.size": "Combien de tiges",
+      "bouquet.colours": "Couleurs",
+      "bouquet.handover": "Comment il vous parvient",
+      "bouquet.card": "Le texte de la carte. Si nous livrons : rue et numéro",
+      "faq.title": "Avant de commander",
+      "faq.same.q": "Est-ce possible aujourd’hui ?",
+      "faq.same.a": "Oui, si vous commandez avant midi et que la boutique est ouverte.",
+      "faq.know.q": "Puis-je dire quelles fleurs je veux ?",
+      "faq.know.a": "Écrivez-le dans le champ de la carte et nous essayons. Ce qui manque au marché ce matin-là, nous le remplaçons par une fleur proche.",
+      "faq.out.q": "Et s’il n’y a personne ?",
+      "faq.out.a": "Nous le laissons dans l’eau chez quelqu’un du voisinage et vous disons chez qui.",
+      "weddings.title": "Mariages",
+      "weddings.description": "Des fleurs pour un mariage : dites à Nine Stems le jour, les invités et une couleur.",
+      "weddings.heading": "Un jour, une couleur, chaque table",
+      "weddings.lead": "Nous faisons deux mariages par mois, pour que la personne qui vous parle lie aussi vos fleurs.",
+      "wedding.send": "Demander pour ce jour",
+      "wedding.done": "Merci. Vous aurez une réponse avec un prix sous deux jours.",
+      "wedding.name": "Vos noms",
+      "wedding.contact": "Votre adresse e-mail",
+      "wedding.date": "Jour du mariage",
+      "wedding.guests": "Invités",
+      "wedding.note": "Qu’avez-vous en tête ?",
+      "step.1": "Nous parlons une demi-heure, à la boutique ou au téléphone.",
+      "step.2": "Vous recevez une page : quelles fleurs, combien, à quel prix.",
+      "step.3": "Nous composons une coupe d’essai, et vous changez ce que vous voulez.",
+      "step.4": "Le jour même, nous installons tout, puis nous reprenons les vases.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Rien dans ce seau",
+      "missing.text": "La page a changé d’adresse, ou l’adresse contient une faute de frappe.",
+      "missing.home": "Retour à la boutique",
+      "footer.line": "Mill Street, vieille ville",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle.",
+      "hours.1.day": "Du mardi au vendredi",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "Samedi",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "Dimanche et lundi",
+      "hours.3.time": "Fermé",
+      "hero.alt": "Neuf fleurs différentes alignées, chacune dans sa petite bouteille en verre, sur fond vert pistache",
+      "stems-9.alt": "Un petit bouquet de neuf tiges dans un vase en verre",
+      "stems-15.alt": "Un bouquet de quinze tiges, blanc et corail avec beaucoup de vert, sur fond fuchsia",
+      "stems-25.alt": "Un grand bouquet de vingt-cinq tiges sur fond vert profond",
+      "market.alt": "Des caisses de tulipes et de renoncules empilées au marché aux fleurs, tôt le matin",
+      "days.alt": "Un bouquet après neuf jours sur un rebord de fenêtre, encore plein, avec quelques pétales tombés",
+      "bike.alt": "Un vélo avec une caisse pleine de bouquets emballés, contre un mur de carreaux blancs",
+      "wedding.alt": "Une longue table blanche avec, au milieu, des coupes basses de fleurs fuchsia, corail et blanches",
+      "shop.alt": "La boutique : carreaux blancs et un long mur de seaux en zinc pleins de fleurs, du blanc au rouge",
+      "peony.alt": "Les pétales d’une pivoine fuchsia avec des gouttes d’eau, de très près",
+      "hands.alt": "Des mains effeuillent une tige de rose au-dessus d’une table blanche",
+      "walk.alt": "Quelqu’un en manteau vert porte un énorme bouquet dans du papier blanc qui cache son visage",
+      "table.alt": "Un bouquet à moitié emballé dans du papier blanc, avec ficelle verte et ciseaux, vu de dessus",
+      "rows.9-stems": "9 tiges",
+      "rows.15-stems": "15 tiges",
+      "rows.25-stems": "25 tiges",
+      "rows.for-a-kitchen-table-a-thank-you-a": "Pour la table de la cuisine, un merci, un mardi",
+      "rows.for-a-birthday-or-a-dinner-you-are": "Pour un anniversaire ou une invitation à dîner",
+      "rows.for-the-day-it-has-to-be-a": "Pour le jour où il en faut beaucoup",
+      "rows.fuchsia-and-red": "Fuchsia et rouge",
+      "rows.white-and-green": "Blanc et vert",
+      "rows.coral-and-yellow": "Corail et jaune",
+      "rows.you-choose": "À vous de choisir",
+      "rows.i-pick-it-up": "Je passe le prendre",
+      "rows.bring-it-by-bike": "Livrez-le à vélo",
+      "rows.single-stems": "À la tige",
+      "rows.greens": "Feuillages",
+      "rows.vases-and-extras": "Vases et extras",
+      "rows.peony": "Pivoine",
+      "rows.fuchsia-or-white-opens-in-two-days": "Fuchsia ou blanche, s’ouvre en deux jours",
+      "rows.ranunculus": "Renoncule",
+      "rows.coral-tight-and-round": "Corail, serrée et ronde",
+      "rows.anemone": "Anémone",
+      "rows.white-with-a-black-centre": "Blanche au cœur noir",
+      "rows.garden-rose": "Rose de jardin",
+      "rows.scented-from-a-grower-nearby": "Parfumée, d’une exploitation voisine",
+      "rows.sweet-pea": "Pois de senteur",
+      "rows.ten-stems-one-evening-of-scent": "Dix tiges, une soirée de parfum",
+      "rows.eucalyptus": "Eucalyptus",
+      "rows.a-branch-that-dries-well": "Une branche qui sèche bien",
+      "rows.fern": "Fougère",
+      "rows.three-fronds": "Trois frondes",
+      "rows.pistachio-branch": "Branche de pistachier",
+      "rows.the-green-in-most-of-our-bouquets": "Le vert de presque tous nos bouquets",
+      "rows.glass-vase-small": "Vase en verre, petit",
+      "rows.right-for-nine-stems": "Pour neuf tiges",
+      "rows.glass-vase-large": "Vase en verre, grand",
+      "rows.right-for-twenty-five": "Pour vingt-cinq tiges",
+      "rows.card-with-your-words": "Carte avec vos mots",
+      "rows.written-by-hand": "Écrite à la main"
+    },
+    "cs": {
+      "site.name": "Nine Stems",
+      "home.title": "Domů",
+      "home.description": "Květinářství, které prodává na stonky: kytice z devíti, patnácti nebo pětadvaceti, uvázané téhož rána.",
+      "hero.title": "Vy zvolíte počet. My vybereme květiny.",
+      "hero.lead": "Kytice z devíti, patnácti nebo pětadvaceti stonků, uvázané dnes ráno.",
+      "hero.order": "Objednat kytici",
+      "hero.flowers": "Ceny",
+      "how.title": "Co přišlo ráno, odchází ještě dnes",
+      "how.text": "V pět jsme na velkotrhu a kupujeme jen to, co je rozkvetlé, voní a má sezonu. V osm to stojí v kbelících, v devět je to ve vaší kytici.",
+      "week.title": "Vydrží devět dní",
+      "week.text": "Zkraťte stonky o dva centimetry, každý druhý den vyměňte vodu a nestavte vázu vedle mísy s ovocem. Když kytice skončí dřív, řekněte nám a uvážeme jinou.",
+      "bike.title": "Tři kilometry na kole",
+      "bike.text": "Objednáte do poledne, přivezeme týž den. Dál už si ji vyzvednete a my ji pro vás necháme ve vodě.",
+      "bike.order": "Objednat kytici",
+      "wed.title": "Svatby bez šanonu",
+      "wed.text": "Řekněte nám den, počet hostů a jednu barvu. Odpovíme cenou.",
+      "wed.link": "Zeptat se na svatbu",
+      "visit.title": "Zelené dveře v Mill Street",
+      "visit.text": "Mill Street, Staré Město. Když máme otevřeno, stojí kbelíky venku.",
+      "hours.title": "Otevřeno",
+      "flowers.title": "Květiny",
+      "flowers.description": "Kolik u Nine Stems stojí kytice, jeden stonek nebo váza.",
+      "flowers.heading": "Na stonky",
+      "flowers.lead": "Nabídka se mění podle trhu. Tohle máme v kbelících tento týden.",
+      "flowers.note": "Voda a papír jsou na nás.",
+      "flowers.order": "Objednat kytici",
+      "order.title": "Objednat",
+      "order.description": "Objednejte si kytici z devíti, patnácti nebo pětadvaceti stonků na den, který si vyberete.",
+      "order.heading": "Na který den?",
+      "order.lead": "Když máme otevřeno, odepíšeme do hodiny. Platíte, až květiny dostanete.",
+      "order.send": "Objednat tuto kytici",
+      "order.done": "Děkujeme. Když máme otevřeno, napíšeme vám do hodiny.",
+      "bouquet.name": "Vaše jméno",
+      "bouquet.contact": "Vaše e-mailová adresa",
+      "bouquet.date": "Den",
+      "bouquet.size": "Kolik stonků",
+      "bouquet.colours": "Barvy",
+      "bouquet.handover": "Jak se k vám dostane",
+      "bouquet.card": "Text na kartičku. Pokud vezeme: ulice a číslo domu",
+      "faq.title": "Než si objednáte",
+      "faq.same.q": "Může to být ještě dnes?",
+      "faq.same.a": "Ano, když objednáte do poledne a máme otevřeno.",
+      "faq.know.q": "Můžu říct, které květiny chci?",
+      "faq.know.a": "Napište to do pole pro kartičku a pokusíme se. Co ráno na trhu není, nahradíme něčím podobným.",
+      "faq.out.q": "Co když nikdo nebude doma?",
+      "faq.out.a": "Necháme ji ve vodě u sousedů a řekneme vám u koho.",
+      "weddings.title": "Svatby",
+      "weddings.description": "Květiny na svatbu: řekněte Nine Stems den, počet hostů a jednu barvu.",
+      "weddings.heading": "Jeden den, jedna barva, každý stůl",
+      "weddings.lead": "Děláme dvě svatby měsíčně, aby vaše květiny vázal ten, kdo s vámi mluví.",
+      "wedding.send": "Zeptat se na tento den",
+      "wedding.done": "Děkujeme. Do dvou dnů máte odpověď i s cenou.",
+      "wedding.name": "Vaše jména",
+      "wedding.contact": "Vaše e-mailová adresa",
+      "wedding.date": "Den svatby",
+      "wedding.guests": "Hosté",
+      "wedding.note": "Jak si to představujete?",
+      "step.1": "Půl hodiny si popovídáme, v obchodě nebo po telefonu.",
+      "step.2": "Dostanete jednu stránku: jaké květiny, kolik a za kolik.",
+      "step.3": "Uvážeme jednu mísu na zkoušku a vy změníte, co chcete.",
+      "step.4": "V den svatby vše připravíme a vázy si pak odvezeme.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "V tomhle kbelíku nic není",
+      "missing.text": "Stránka se přestěhovala, nebo je v adrese překlep.",
+      "missing.home": "Zpět do obchodu",
+      "footer.line": "Mill Street, Staré Město",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu.",
+      "hours.1.day": "Úterý až pátek",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "Sobota",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "Neděle a pondělí",
+      "hours.3.time": "Zavřeno",
+      "hero.alt": "Devět různých květin v řadě, každá ve své skleněné lahvičce, na pistáciově zeleném pozadí",
+      "stems-9.alt": "Malá kytice z devíti stonků ve skleněné váze",
+      "stems-15.alt": "Kytice z patnácti stonků, bílá a korálová se spoustou zeleně, na fuchsiovém pozadí",
+      "stems-25.alt": "Velká kytice z pětadvaceti stonků na tmavě zeleném pozadí",
+      "market.alt": "Přepravky tulipánů a pryskyřníků naskládané do výšky na květinovém trhu brzy ráno",
+      "days.alt": "Kytice po devíti dnech na okenním parapetu, stále plná, s několika opadanými lístky",
+      "bike.alt": "Kolo s přední bednou plnou zabalených kytic u bíle obkládané zdi",
+      "wedding.alt": "Dlouhý bílý stůl, uprostřed nízké mísy s fuchsiovými, korálovými a bílými květinami",
+      "shop.alt": "Obchod: bílé obklady a dlouhá stěna zinkových kbelíků plných květin, od bílé po červenou",
+      "peony.alt": "Okvětní lístky fuchsiové pivoňky s kapkami vody, zcela zblízka",
+      "hands.alt": "Ruce otrhávají listy ze stonku růže nad bílým stolem",
+      "walk.alt": "Někdo v zeleném kabátě nese obrovskou kytici v bílém papíru, která zakrývá obličej",
+      "table.alt": "Kytice napůl zabalená do bílého papíru, se zeleným provázkem a nůžkami, shora",
+      "rows.9-stems": "9 stonků",
+      "rows.15-stems": "15 stonků",
+      "rows.25-stems": "25 stonků",
+      "rows.for-a-kitchen-table-a-thank-you-a": "Na kuchyňský stůl, jako poděkování, na úterý",
+      "rows.for-a-birthday-or-a-dinner-you-are": "Na narozeniny nebo na večeři, kam jste zvaní",
+      "rows.for-the-day-it-has-to-be-a": "Na den, kdy toho musí být hodně",
+      "rows.fuchsia-and-red": "Fuchsiová a červená",
+      "rows.white-and-green": "Bílá a zelená",
+      "rows.coral-and-yellow": "Korálová a žlutá",
+      "rows.you-choose": "Vyberte vy",
+      "rows.i-pick-it-up": "Vyzvednu si ji",
+      "rows.bring-it-by-bike": "Přivezte ji na kole",
+      "rows.single-stems": "Jednotlivé stonky",
+      "rows.greens": "Zeleň",
+      "rows.vases-and-extras": "Vázy a doplňky",
+      "rows.peony": "Pivoňka",
+      "rows.fuchsia-or-white-opens-in-two-days": "Fuchsiová nebo bílá, rozkvete do dvou dnů",
+      "rows.ranunculus": "Pryskyřník",
+      "rows.coral-tight-and-round": "Korálový, hustý a kulatý",
+      "rows.anemone": "Sasanka",
+      "rows.white-with-a-black-centre": "Bílá s černým středem",
+      "rows.garden-rose": "Zahradní růže",
+      "rows.scented-from-a-grower-nearby": "Voňavá, od pěstitele z okolí",
+      "rows.sweet-pea": "Hrachor vonný",
+      "rows.ten-stems-one-evening-of-scent": "Deset stonků, jeden voňavý večer",
+      "rows.eucalyptus": "Eukalyptus",
+      "rows.a-branch-that-dries-well": "Větev, která pěkně uschne",
+      "rows.fern": "Kapradina",
+      "rows.three-fronds": "Tři listy",
+      "rows.pistachio-branch": "Pistáciová větev",
+      "rows.the-green-in-most-of-our-bouquets": "Zeleň ve většině našich kytic",
+      "rows.glass-vase-small": "Skleněná váza, malá",
+      "rows.right-for-nine-stems": "Akorát na devět stonků",
+      "rows.glass-vase-large": "Skleněná váza, velká",
+      "rows.right-for-twenty-five": "Akorát na pětadvacet",
+      "rows.card-with-your-words": "Kartička s vašimi slovy",
+      "rows.written-by-hand": "Psaná rukou"
+    },
+    "da": {
+      "site.name": "Nine Stems",
+      "home.title": "Forside",
+      "home.description": "En blomsterbutik, der sælger efter stilke: buketter med ni, femten eller femogtyve, bundet samme morgen.",
+      "hero.title": "Du vælger antallet. Vi vælger blomsterne.",
+      "hero.lead": "Buketter med ni, femten eller femogtyve stilke, bundet i morges.",
+      "hero.order": "Bestil en buket",
+      "hero.flowers": "Priser",
+      "how.title": "Det, der kom i morges, går ud i dag",
+      "how.text": "Klokken fem er vi på torvet og køber kun det, der er sprunget ud, dufter og er i sæson. Klokken otte står det i spandene, klokken ni er det i din buket.",
+      "week.title": "Holder i ni dage",
+      "week.text": "Skær to centimeter af stilkene, skift vand hver anden dag, og hold vasen væk fra frugtskålen. Giver en buket op før tid, så sig til, og vi binder en ny.",
+      "bike.title": "Tre kilometer på cykel",
+      "bike.text": "Bestilt inden klokken tolv, leveret samme dag. Bor du længere væk, henter du den selv, og vi holder den i vand til dig.",
+      "bike.order": "Bestil en buket",
+      "wed.title": "Bryllupper uden ringbind",
+      "wed.text": "Fortæl os dagen, antallet af gæster og én farve. Vi svarer med en pris.",
+      "wed.link": "Spørg om et bryllup",
+      "visit.title": "Den grønne dør i Mill Street",
+      "visit.text": "Mill Street, den gamle by. Når vi har åbent, står spandene udenfor.",
+      "hours.title": "Åbent",
+      "flowers.title": "Blomster",
+      "flowers.description": "Hvad en buket, en enkelt stilk eller en vase koster hos Nine Stems.",
+      "flowers.heading": "Pr. stilk",
+      "flowers.lead": "Listen skifter med torvet. Det her står i spandene i denne uge.",
+      "flowers.note": "Vand og papir er på husets regning.",
+      "flowers.order": "Bestil en buket",
+      "order.title": "Bestil",
+      "order.description": "Bestil en buket med ni, femten eller femogtyve stilke til en dag, du vælger.",
+      "order.heading": "Til hvilken dag?",
+      "order.lead": "Når butikken har åbent, skriver vi tilbage inden for en time. Du betaler, når du får blomsterne.",
+      "order.send": "Bestil denne buket",
+      "order.done": "Tak. Når butikken har åbent, skriver vi til dig inden for en time.",
+      "bouquet.name": "Dit navn",
+      "bouquet.contact": "Din e-mailadresse",
+      "bouquet.date": "Dag",
+      "bouquet.size": "Hvor mange stilke",
+      "bouquet.colours": "Farver",
+      "bouquet.handover": "Hvordan den når frem",
+      "bouquet.card": "Tekst til kortet. Hvis vi leverer: vej og husnummer",
+      "faq.title": "Før du bestiller",
+      "faq.same.q": "Kan jeg få den i dag?",
+      "faq.same.a": "Ja, hvis du bestiller inden klokken tolv, og butikken har åbent.",
+      "faq.know.q": "Kan jeg sige, hvilke blomster jeg vil have?",
+      "faq.know.a": "Skriv det i kortfeltet, så prøver vi. Det, der ikke er på torvet den morgen, bytter vi med noget, der ligner.",
+      "faq.out.q": "Hvad hvis ingen er hjemme?",
+      "faq.out.a": "Vi stiller den i vand hos en nabo og fortæller dig hvem.",
+      "weddings.title": "Bryllupper",
+      "weddings.description": "Blomster til et bryllup: fortæl Nine Stems dagen, antallet af gæster og én farve.",
+      "weddings.heading": "Én dag, én farve, hvert bord",
+      "weddings.lead": "Vi tager to bryllupper om måneden, så den, der taler med dig, også binder dine blomster.",
+      "wedding.send": "Spørg om denne dag",
+      "wedding.done": "Tak. Du får svar med en pris inden for to dage.",
+      "wedding.name": "Jeres navne",
+      "wedding.contact": "Din e-mailadresse",
+      "wedding.date": "Bryllupsdag",
+      "wedding.guests": "Gæster",
+      "wedding.note": "Hvad har I i tankerne?",
+      "step.1": "Vi taler sammen en halv time, i butikken eller i telefonen.",
+      "step.2": "I får én side: hvilke blomster, hvor mange, hvad de koster.",
+      "step.3": "Vi laver en prøveskål, og I ændrer, hvad I vil.",
+      "step.4": "På dagen stiller vi det hele op og henter vaserne bagefter.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Der er intet i denne spand",
+      "missing.text": "Siden er flyttet, eller der er en slåfejl i adressen.",
+      "missing.home": "Tilbage til butikken",
+      "footer.line": "Mill Street, den gamle by",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon.",
+      "hours.1.day": "Tirsdag til fredag",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "Lørdag",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "Søndag og mandag",
+      "hours.3.time": "Lukket",
+      "hero.alt": "Ni forskellige blomster på række, hver i sin lille glasflaske, på pistaciegrønt",
+      "stems-9.alt": "En lille buket med ni stilke i en glasvase",
+      "stems-15.alt": "En buket med femten stilke, hvid og koral med masser af grønt, på fuchsia",
+      "stems-25.alt": "En stor buket med femogtyve stilke på dybgrønt",
+      "market.alt": "Kasser med tulipaner og ranunkler stablet højt på blomstertorvet tidligt om morgenen",
+      "days.alt": "En buket i en vindueskarm efter ni dage, stadig fyldig, med et par faldne kronblade",
+      "bike.alt": "En cykel med en kasse fuld af indpakkede buketter ved en væg med hvide fliser",
+      "wedding.alt": "Et langt hvidt bord med lave skåle med blomster i fuchsia, koral og hvid ned ad midten",
+      "shop.alt": "Butikken: hvide fliser og en lang væg af zinkspande fulde af blomster, fra hvid til rød",
+      "peony.alt": "Kronbladene på en fuchsiafarvet pæon med vanddråber, helt tæt på",
+      "hands.alt": "Hænder fjerner bladene fra en rosenstilk over et hvidt bord",
+      "walk.alt": "En person i grøn frakke bærer en kæmpe buket i hvidt papir, der skjuler ansigtet",
+      "table.alt": "En buket halvt pakket ind i hvidt papir, med grøn snor og saks, set oppefra",
+      "rows.9-stems": "9 stilke",
+      "rows.15-stems": "15 stilke",
+      "rows.25-stems": "25 stilke",
+      "rows.for-a-kitchen-table-a-thank-you-a": "Til køkkenbordet, et tak, en tirsdag",
+      "rows.for-a-birthday-or-a-dinner-you-are": "Til en fødselsdag eller en middag, du er inviteret til",
+      "rows.for-the-day-it-has-to-be-a": "Til dagen, hvor det skal være meget",
+      "rows.fuchsia-and-red": "Fuchsia og rød",
+      "rows.white-and-green": "Hvid og grøn",
+      "rows.coral-and-yellow": "Koral og gul",
+      "rows.you-choose": "I vælger",
+      "rows.i-pick-it-up": "Jeg henter den",
+      "rows.bring-it-by-bike": "Bring den på cykel",
+      "rows.single-stems": "Enkelte stilke",
+      "rows.greens": "Grønt",
+      "rows.vases-and-extras": "Vaser og ekstra",
+      "rows.peony": "Pæon",
+      "rows.fuchsia-or-white-opens-in-two-days": "Fuchsia eller hvid, springer ud på to dage",
+      "rows.ranunculus": "Ranunkel",
+      "rows.coral-tight-and-round": "Koral, tæt og rund",
+      "rows.anemone": "Anemone",
+      "rows.white-with-a-black-centre": "Hvid med sort midte",
+      "rows.garden-rose": "Haverose",
+      "rows.scented-from-a-grower-nearby": "Dufter, fra et gartneri i nærheden",
+      "rows.sweet-pea": "Lathyrus",
+      "rows.ten-stems-one-evening-of-scent": "Ti stilke, en aften med duft",
+      "rows.eucalyptus": "Eukalyptus",
+      "rows.a-branch-that-dries-well": "En gren, der tørrer pænt",
+      "rows.fern": "Bregne",
+      "rows.three-fronds": "Tre blade",
+      "rows.pistachio-branch": "Pistaciegren",
+      "rows.the-green-in-most-of-our-bouquets": "Det grønne i de fleste af vores buketter",
+      "rows.glass-vase-small": "Glasvase, lille",
+      "rows.right-for-nine-stems": "Passer til ni stilke",
+      "rows.glass-vase-large": "Glasvase, stor",
+      "rows.right-for-twenty-five": "Passer til femogtyve",
+      "rows.card-with-your-words": "Kort med dine ord",
+      "rows.written-by-hand": "Skrevet i hånden"
+    },
+    "ar": {
+      "site.name": "Nine Stems",
+      "home.title": "الرئيسية",
+      "home.description": "متجر زهور يبيع بعدد السيقان: باقات من تسع أو خمس عشرة أو خمس وعشرين ساقًا، تُربط في الصباح نفسه.",
+      "hero.title": "أنت تختار العدد. ونحن نختار الزهور.",
+      "hero.lead": "باقات من تسع أو خمس عشرة أو خمس وعشرين ساقًا، رُبطت هذا الصباح.",
+      "hero.order": "اطلب باقة",
+      "hero.flowers": "الأسعار",
+      "how.title": "ما وصل هذا الصباح يخرج اليوم",
+      "how.text": "نكون في سوق الجملة عند الخامسة، ولا نشتري إلا ما تفتّح وفاح عطره وكان في موسمه. عند الثامنة يكون في الدلاء، وعند التاسعة في باقتك.",
+      "week.title": "تدوم تسعة أيام",
+      "week.text": "قصّ سنتيمترين من السيقان، وغيّر الماء كل يومين، وأبعد المزهرية عن سلة الفاكهة. وإن ذبلت باقة قبل ذلك فأخبرنا ونربط لك غيرها.",
+      "bike.title": "ثلاثة كيلومترات بالدراجة",
+      "bike.text": "اطلب قبل الظهر تصلك في اليوم نفسه. وإن كنت أبعد من ذلك فاستلمها من المتجر، وسنبقيها لك في الماء.",
+      "bike.order": "اطلب باقة",
+      "wed.title": "أعراس بلا ملفات سميكة",
+      "wed.text": "أخبرنا باليوم وعدد الضيوف ولون واحد، ونجيبك بسعر.",
+      "wed.link": "اسأل عن عرس",
+      "visit.title": "الباب الأخضر في شارع ميل",
+      "visit.text": "شارع ميل، المدينة القديمة. حين نفتح تكون الدلاء أمام الباب.",
+      "hours.title": "أوقات العمل",
+      "flowers.title": "الزهور",
+      "flowers.description": "كم تكلف الباقة أو الساق الواحدة أو المزهرية لدى Nine Stems.",
+      "flowers.heading": "بالساق",
+      "flowers.lead": "تتغير القائمة مع السوق. هذا ما في الدلاء هذا الأسبوع.",
+      "flowers.note": "الماء والورق علينا.",
+      "flowers.order": "اطلب باقة",
+      "order.title": "الطلب",
+      "order.description": "اطلب باقة من تسع أو خمس عشرة أو خمس وعشرين ساقًا في اليوم الذي تختاره.",
+      "order.heading": "لأي يوم؟",
+      "order.lead": "نرد خلال ساعة ما دام المتجر مفتوحًا. وتدفع عند استلام الزهور.",
+      "order.send": "اطلب هذه الباقة",
+      "order.done": "شكرًا لك. نكتب إليك خلال ساعة ما دام المتجر مفتوحًا.",
+      "bouquet.name": "اسمك",
+      "bouquet.contact": "بريدك الإلكتروني",
+      "bouquet.date": "اليوم",
+      "bouquet.size": "عدد السيقان",
+      "bouquet.colours": "الألوان",
+      "bouquet.handover": "طريقة التسليم",
+      "bouquet.card": "كلمات البطاقة. وإن كنا سنوصلها: الشارع ورقم المنزل",
+      "faq.title": "قبل أن تطلب",
+      "faq.same.q": "هل يمكن أن أستلمها اليوم؟",
+      "faq.same.a": "نعم، إذا طلبت قبل الظهر وكان المتجر مفتوحًا.",
+      "faq.know.q": "هل أستطيع أن أحدد الزهور التي أريدها؟",
+      "faq.know.a": "اكتبها في خانة البطاقة وسنحاول. وما لا نجده في السوق ذلك الصباح نستبدل به ما يشبهه.",
+      "faq.out.q": "ماذا لو لم يكن أحد في المنزل؟",
+      "faq.out.a": "نتركها في الماء عند أحد الجيران ونخبرك عند من.",
+      "weddings.title": "الأعراس",
+      "weddings.description": "زهور للعرس: أخبر Nine Stems باليوم وعدد الضيوف ولون واحد.",
+      "weddings.heading": "يوم واحد، لون واحد، كل الطاولات",
+      "weddings.lead": "نقبل عرسين في الشهر، ليكون من يتحدث معك هو نفسه من يربط زهورك.",
+      "wedding.send": "اسأل عن هذا اليوم",
+      "wedding.done": "شكرًا لكما. يصلكما الرد مع السعر خلال يومين.",
+      "wedding.name": "اسماكما",
+      "wedding.contact": "بريدك الإلكتروني",
+      "wedding.date": "يوم العرس",
+      "wedding.guests": "الضيوف",
+      "wedding.note": "ما الذي يدور في بالكما؟",
+      "step.1": "نتحدث نصف ساعة، في المتجر أو بالهاتف.",
+      "step.2": "تصلكما صفحة واحدة: أي زهور، وكم عددها، وكم تكلف.",
+      "step.3": "ننسّق وعاءً تجريبيًا للطاولة، وتغيّران ما تشاءان.",
+      "step.4": "في يوم العرس نرتب كل شيء، ثم نعود لأخذ المزهريات.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "لا شيء في هذا الدلو",
+      "missing.text": "انتقلت الصفحة أو أن في العنوان خطأً مطبعيًا.",
+      "missing.home": "العودة إلى المتجر",
+      "footer.line": "شارع ميل، المدينة القديمة",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب.",
+      "hours.1.day": "من الثلاثاء إلى الجمعة",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "السبت",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "الأحد والاثنين",
+      "hours.3.time": "مغلق",
+      "hero.alt": "تسع زهور مختلفة في صف، كل واحدة في زجاجة صغيرة، على خلفية بلون الفستق",
+      "stems-9.alt": "باقة صغيرة من تسع سيقان في مزهرية زجاجية",
+      "stems-15.alt": "باقة من خمس عشرة ساقًا، بيضاء ومرجانية مع كثير من الأخضر، على خلفية فوشيا",
+      "stems-25.alt": "باقة كبيرة من خمس وعشرين ساقًا على خلفية خضراء داكنة",
+      "market.alt": "صناديق من التوليب والحوذان مكدسة عاليًا في سوق الزهور في الصباح الباكر",
+      "days.alt": "باقة على حافة نافذة بعد تسعة أيام، ما زالت ممتلئة، وقد سقطت منها بضع بتلات",
+      "bike.alt": "دراجة في مقدمتها صندوق مليء بباقات ملفوفة، أمام جدار من البلاط الأبيض",
+      "wedding.alt": "طاولة بيضاء طويلة تتوسطها أوعية منخفضة من زهور فوشيا ومرجانية وبيضاء",
+      "shop.alt": "المتجر: بلاط أبيض وصف طويل من دلاء الزنك المليئة بالزهور، من الأبيض إلى الأحمر",
+      "peony.alt": "بتلات فاوانيا بلون الفوشيا عليها قطرات ماء، عن قرب شديد",
+      "hands.alt": "يدان تنزعان الأوراق عن ساق وردة فوق طاولة بيضاء",
+      "walk.alt": "شخص بمعطف أخضر يحمل باقة ضخمة في ورق أبيض تخفي وجهه",
+      "table.alt": "باقة نصف ملفوفة بورق أبيض مع خيط أخضر ومقص، من الأعلى",
+      "rows.9-stems": "9 سيقان",
+      "rows.15-stems": "15 ساقًا",
+      "rows.25-stems": "25 ساقًا",
+      "rows.for-a-kitchen-table-a-thank-you-a": "لطاولة المطبخ، لكلمة شكر، ليوم ثلاثاء عادي",
+      "rows.for-a-birthday-or-a-dinner-you-are": "لعيد ميلاد، أو لعشاء دُعيت إليه",
+      "rows.for-the-day-it-has-to-be-a": "لليوم الذي لا يكفيه القليل",
+      "rows.fuchsia-and-red": "فوشيا وأحمر",
+      "rows.white-and-green": "أبيض وأخضر",
+      "rows.coral-and-yellow": "مرجاني وأصفر",
+      "rows.you-choose": "اختاروا أنتم",
+      "rows.i-pick-it-up": "سأستلمها بنفسي",
+      "rows.bring-it-by-bike": "أوصلوها بالدراجة",
+      "rows.single-stems": "سيقان مفردة",
+      "rows.greens": "خضرة",
+      "rows.vases-and-extras": "مزهريات وإضافات",
+      "rows.peony": "فاوانيا",
+      "rows.fuchsia-or-white-opens-in-two-days": "فوشيا أو بيضاء، تتفتح خلال يومين",
+      "rows.ranunculus": "حوذان",
+      "rows.coral-tight-and-round": "مرجاني، كثيف ومستدير",
+      "rows.anemone": "شقائق النعمان",
+      "rows.white-with-a-black-centre": "بيضاء بقلب أسود",
+      "rows.garden-rose": "وردة الحديقة",
+      "rows.scented-from-a-grower-nearby": "عطرة، من مزرعة قريبة",
+      "rows.sweet-pea": "بازلاء عطرية",
+      "rows.ten-stems-one-evening-of-scent": "عشر سيقان، ومساء كامل من العطر",
+      "rows.eucalyptus": "أوكالبتوس",
+      "rows.a-branch-that-dries-well": "غصن يجف بشكل جميل",
+      "rows.fern": "سرخس",
+      "rows.three-fronds": "ثلاث سعفات",
+      "rows.pistachio-branch": "غصن فستق",
+      "rows.the-green-in-most-of-our-bouquets": "الخضرة في معظم باقاتنا",
+      "rows.glass-vase-small": "مزهرية زجاجية صغيرة",
+      "rows.right-for-nine-stems": "تناسب تسع سيقان",
+      "rows.glass-vase-large": "مزهرية زجاجية كبيرة",
+      "rows.right-for-twenty-five": "تناسب خمسًا وعشرين",
+      "rows.card-with-your-words": "بطاقة بكلماتك",
+      "rows.written-by-hand": "مكتوبة بخط اليد"
+    },
+    "zh-CN": {
+      "site.name": "Nine Stems",
+      "home.title": "首页",
+      "home.description": "按枝卖花的花店：九枝、十五枝或二十五枝的花束，当天早上扎好。",
+      "hero.title": "您定枝数，我们选花。",
+      "hero.lead": "九枝、十五枝或二十五枝的花束，今早刚扎好。",
+      "hero.order": "订花束",
+      "hero.flowers": "价格",
+      "how.title": "今早到的花，今天就送出去",
+      "how.text": "五点我们已在花市，只买开得正好、有香气、当季的花。八点进桶，九点就在您的花束里。",
+      "week.title": "能开九天",
+      "week.text": "把花茎剪去两厘米，隔天换水，花瓶别放在果盘旁边。要是花束提前谢了，告诉我们，我们再扎一束。",
+      "bike.title": "三公里内，骑车送到",
+      "bike.text": "中午前下单，当天送到。更远的地方请到店自取，我们会把花养在水里等您。",
+      "bike.order": "订花束",
+      "wed.title": "婚礼，不用厚厚的文件夹",
+      "wed.text": "告诉我们日子、宾客人数和一种颜色，我们给您报价。",
+      "wed.link": "咨询婚礼",
+      "visit.title": "Mill Street 上的绿色大门",
+      "visit.text": "老城 Mill Street。门口摆着花桶，就是开着。",
+      "hours.title": "营业时间",
+      "flowers.title": "鲜花",
+      "flowers.description": "Nine Stems 的花束、单枝和花瓶价格。",
+      "flowers.heading": "按枝卖",
+      "flowers.lead": "花单随花市变化。这是本周桶里有的。",
+      "flowers.note": "水和包装纸免费。",
+      "flowers.order": "订花束",
+      "order.title": "订花",
+      "order.description": "订一束九枝、十五枝或二十五枝的花，日子由您定。",
+      "order.heading": "哪一天要？",
+      "order.lead": "营业时间内我们一小时内回复。收到花时再付款。",
+      "order.send": "订这束花",
+      "order.done": "谢谢。营业时间内我们一小时内给您写信。",
+      "bouquet.name": "您的姓名",
+      "bouquet.contact": "您的邮箱地址",
+      "bouquet.date": "日期",
+      "bouquet.size": "多少枝",
+      "bouquet.colours": "颜色",
+      "bouquet.handover": "怎么拿到花",
+      "bouquet.card": "卡片上的话。如需送货：街道和门牌号",
+      "faq.title": "下单之前",
+      "faq.same.q": "今天能拿到吗？",
+      "faq.same.a": "可以，只要中午前下单且当天营业。",
+      "faq.know.q": "我能指定花吗？",
+      "faq.know.a": "写在卡片那一栏，我们尽量。当天早上花市没有的，会换成相近的花。",
+      "faq.out.q": "家里没人怎么办？",
+      "faq.out.a": "我们会把花养在水里，放在邻居那儿，并告诉您是哪一家。",
+      "weddings.title": "婚礼",
+      "weddings.description": "婚礼用花：告诉 Nine Stems 日子、宾客人数和一种颜色。",
+      "weddings.heading": "一天，一种颜色，每一桌",
+      "weddings.lead": "我们每月只接两场婚礼，和您谈的人，就是为您扎花的人。",
+      "wedding.send": "咨询这一天",
+      "wedding.done": "谢谢。两天内您会收到带报价的回复。",
+      "wedding.name": "二位的姓名",
+      "wedding.contact": "您的邮箱地址",
+      "wedding.date": "婚礼日期",
+      "wedding.guests": "宾客人数",
+      "wedding.note": "您有什么想法？",
+      "step.1": "我们聊半小时，在店里或打电话。",
+      "step.2": "您会收到一页纸：什么花、多少枝、多少钱。",
+      "step.3": "我们先做一份桌花样品，您想改哪里就改哪里。",
+      "step.4": "当天我们全部布置好，之后再把花瓶收走。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "这只桶是空的",
+      "missing.text": "页面已移走，或者地址有拼写错误。",
+      "missing.home": "回到花店",
+      "footer.line": "老城 Mill Street",
+      "footer.credits": "照片由 ChatGPT 为此模板制作。",
+      "hours.1.day": "周二至周五",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "周六",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "周日和周一",
+      "hours.3.time": "休息",
+      "hero.alt": "九朵不同的花排成一排，各插在一只小玻璃瓶里，背景是开心果绿",
+      "stems-9.alt": "玻璃花瓶里的九枝小花束",
+      "stems-15.alt": "十五枝花束，白色与珊瑚色配大量绿叶，背景是玫红色",
+      "stems-25.alt": "深绿背景前的二十五枝大花束",
+      "market.alt": "清晨的花市，郁金香和花毛茛一箱箱高高堆起",
+      "days.alt": "窗台上放了九天的花束，依然饱满，只落了几片花瓣",
+      "bike.alt": "白瓷砖墙边的自行车，前筐装满包好的花束",
+      "wedding.alt": "白色长桌，中间一排低矮花碗，玫红、珊瑚和白色",
+      "shop.alt": "花店内：白瓷砖，长长一面墙的锌桶插满鲜花，由白到红",
+      "peony.alt": "玫红色芍药花瓣的特写，带着水珠",
+      "hands.alt": "白色工作台上，一双手正在给玫瑰花枝去叶",
+      "walk.alt": "一个穿绿大衣的人抱着一大束白纸包的花，花遮住了脸",
+      "table.alt": "俯视：半包在白纸里的花束，旁边是绿绳和剪刀",
+      "rows.9-stems": "9 枝",
+      "rows.15-stems": "15 枝",
+      "rows.25-stems": "25 枝",
+      "rows.for-a-kitchen-table-a-thank-you-a": "放在餐桌上、道声谢、一个平常的周二",
+      "rows.for-a-birthday-or-a-dinner-you-are": "送生日，或带去赴晚餐之约",
+      "rows.for-the-day-it-has-to-be-a": "给那个一定要隆重的日子",
+      "rows.fuchsia-and-red": "玫红和红色",
+      "rows.white-and-green": "白色和绿色",
+      "rows.coral-and-yellow": "珊瑚色和黄色",
+      "rows.you-choose": "由你们选",
+      "rows.i-pick-it-up": "我自己来取",
+      "rows.bring-it-by-bike": "骑车送来",
+      "rows.single-stems": "单枝",
+      "rows.greens": "绿叶",
+      "rows.vases-and-extras": "花瓶和其他",
+      "rows.peony": "芍药",
+      "rows.fuchsia-or-white-opens-in-two-days": "玫红或白色，两天开放",
+      "rows.ranunculus": "花毛茛",
+      "rows.coral-tight-and-round": "珊瑚色，紧密圆润",
+      "rows.anemone": "银莲花",
+      "rows.white-with-a-black-centre": "白色，黑色花心",
+      "rows.garden-rose": "花园玫瑰",
+      "rows.scented-from-a-grower-nearby": "有香气，来自附近的花圃",
+      "rows.sweet-pea": "香豌豆",
+      "rows.ten-stems-one-evening-of-scent": "十枝，一整晚的香气",
+      "rows.eucalyptus": "尤加利",
+      "rows.a-branch-that-dries-well": "风干后依然好看的一枝",
+      "rows.fern": "蕨叶",
+      "rows.three-fronds": "三片",
+      "rows.pistachio-branch": "黄连木枝",
+      "rows.the-green-in-most-of-our-bouquets": "我们多数花束里的绿叶",
+      "rows.glass-vase-small": "玻璃花瓶，小号",
+      "rows.right-for-nine-stems": "适合九枝",
+      "rows.glass-vase-large": "玻璃花瓶，大号",
+      "rows.right-for-twenty-five": "适合二十五枝",
+      "rows.card-with-your-words": "写上您的话的卡片",
+      "rows.written-by-hand": "手写"
+    },
+    "zh-TW": {
+      "site.name": "Nine Stems",
+      "home.title": "首頁",
+      "home.description": "按枝賣花的花店：九枝、十五枝或二十五枝的花束，當天早上紮好。",
+      "hero.title": "您定枝數，我們選花。",
+      "hero.lead": "九枝、十五枝或二十五枝的花束，今早剛紮好。",
+      "hero.order": "訂花束",
+      "hero.flowers": "價格",
+      "how.title": "今早到的花，今天就送出去",
+      "how.text": "五點我們已在花市，只買開得正好、有香氣、當季的花。八點進桶，九點就在您的花束裡。",
+      "week.title": "能開九天",
+      "week.text": "把花莖剪去兩公分，隔天換水，花瓶別放在水果盤旁邊。要是花束提前謝了，告訴我們，我們再紮一束。",
+      "bike.title": "三公里內，騎車送到",
+      "bike.text": "中午前下單，當天送到。更遠的地方請到店自取，我們會把花養在水裡等您。",
+      "bike.order": "訂花束",
+      "wed.title": "婚禮，不用厚厚的文件夾",
+      "wed.text": "告訴我們日子、賓客人數和一種顏色，我們給您報價。",
+      "wed.link": "洽詢婚禮",
+      "visit.title": "Mill Street 上的綠色大門",
+      "visit.text": "老城 Mill Street。門口擺著花桶，就是開著。",
+      "hours.title": "營業時間",
+      "flowers.title": "鮮花",
+      "flowers.description": "Nine Stems 的花束、單枝和花瓶價格。",
+      "flowers.heading": "按枝賣",
+      "flowers.lead": "花單隨花市變化。這是本週桶裡有的。",
+      "flowers.note": "水和包裝紙免費。",
+      "flowers.order": "訂花束",
+      "order.title": "訂花",
+      "order.description": "訂一束九枝、十五枝或二十五枝的花，日子由您定。",
+      "order.heading": "哪一天要？",
+      "order.lead": "營業時間內我們一小時內回覆。收到花時再付款。",
+      "order.send": "訂這束花",
+      "order.done": "謝謝。營業時間內我們一小時內寫信給您。",
+      "bouquet.name": "您的姓名",
+      "bouquet.contact": "您的電子郵件地址",
+      "bouquet.date": "日期",
+      "bouquet.size": "多少枝",
+      "bouquet.colours": "顏色",
+      "bouquet.handover": "怎麼拿到花",
+      "bouquet.card": "卡片上的話。如需送貨：街道和門牌號碼",
+      "faq.title": "下單之前",
+      "faq.same.q": "今天能拿到嗎？",
+      "faq.same.a": "可以，只要中午前下單且當天營業。",
+      "faq.know.q": "我能指定花嗎？",
+      "faq.know.a": "寫在卡片那一欄，我們盡量。當天早上花市沒有的，會換成相近的花。",
+      "faq.out.q": "家裡沒人怎麼辦？",
+      "faq.out.a": "我們會把花養在水裡，放在鄰居那兒，並告訴您是哪一家。",
+      "weddings.title": "婚禮",
+      "weddings.description": "婚禮用花：告訴 Nine Stems 日子、賓客人數和一種顏色。",
+      "weddings.heading": "一天，一種顏色，每一桌",
+      "weddings.lead": "我們每月只接兩場婚禮，和您談的人，就是為您紮花的人。",
+      "wedding.send": "洽詢這一天",
+      "wedding.done": "謝謝。兩天內您會收到附報價的回覆。",
+      "wedding.name": "二位的姓名",
+      "wedding.contact": "您的電子郵件地址",
+      "wedding.date": "婚禮日期",
+      "wedding.guests": "賓客人數",
+      "wedding.note": "您有什麼想法？",
+      "step.1": "我們聊半小時，在店裡或打電話。",
+      "step.2": "您會收到一頁紙：什麼花、多少枝、多少錢。",
+      "step.3": "我們先做一份桌花樣品，您想改哪裡就改哪裡。",
+      "step.4": "當天我們全部布置好，之後再把花瓶收走。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "這只桶是空的",
+      "missing.text": "頁面已移走，或者網址有錯字。",
+      "missing.home": "回到花店",
+      "footer.line": "老城 Mill Street",
+      "footer.credits": "照片由 ChatGPT 為此範本製作。",
+      "hours.1.day": "週二至週五",
+      "hours.1.time": "9:00–18:30",
+      "hours.2.day": "週六",
+      "hours.2.time": "8:00–16:00",
+      "hours.3.day": "週日和週一",
+      "hours.3.time": "休息",
+      "hero.alt": "九朵不同的花排成一排，各插在一只小玻璃瓶裡，背景是開心果綠",
+      "stems-9.alt": "玻璃花瓶裡的九枝小花束",
+      "stems-15.alt": "十五枝花束，白色與珊瑚色配大量綠葉，背景是桃紅色",
+      "stems-25.alt": "深綠背景前的二十五枝大花束",
+      "market.alt": "清晨的花市，鬱金香和陸蓮花一箱箱高高堆起",
+      "days.alt": "窗台上放了九天的花束，依然飽滿，只落了幾片花瓣",
+      "bike.alt": "白瓷磚牆邊的腳踏車，前籃裝滿包好的花束",
+      "wedding.alt": "白色長桌，中間一排低矮花碗，桃紅、珊瑚和白色",
+      "shop.alt": "花店內：白瓷磚，長長一面牆的鋅桶插滿鮮花，由白到紅",
+      "peony.alt": "桃紅色芍藥花瓣的特寫，帶著水珠",
+      "hands.alt": "白色工作檯上，一雙手正在給玫瑰花枝去葉",
+      "walk.alt": "一個穿綠大衣的人抱著一大束白紙包的花，花遮住了臉",
+      "table.alt": "俯視：半包在白紙裡的花束，旁邊是綠繩和剪刀",
+      "rows.9-stems": "9 枝",
+      "rows.15-stems": "15 枝",
+      "rows.25-stems": "25 枝",
+      "rows.for-a-kitchen-table-a-thank-you-a": "放在餐桌上、道聲謝、一個平常的週二",
+      "rows.for-a-birthday-or-a-dinner-you-are": "送生日，或帶去赴晚餐之約",
+      "rows.for-the-day-it-has-to-be-a": "給那個一定要隆重的日子",
+      "rows.fuchsia-and-red": "桃紅和紅色",
+      "rows.white-and-green": "白色和綠色",
+      "rows.coral-and-yellow": "珊瑚色和黃色",
+      "rows.you-choose": "由你們選",
+      "rows.i-pick-it-up": "我自己來取",
+      "rows.bring-it-by-bike": "騎車送來",
+      "rows.single-stems": "單枝",
+      "rows.greens": "綠葉",
+      "rows.vases-and-extras": "花瓶和其他",
+      "rows.peony": "芍藥",
+      "rows.fuchsia-or-white-opens-in-two-days": "桃紅或白色，兩天開放",
+      "rows.ranunculus": "陸蓮花",
+      "rows.coral-tight-and-round": "珊瑚色，緊密圓潤",
+      "rows.anemone": "銀蓮花",
+      "rows.white-with-a-black-centre": "白色，黑色花心",
+      "rows.garden-rose": "庭園玫瑰",
+      "rows.scented-from-a-grower-nearby": "有香氣，來自附近的花圃",
+      "rows.sweet-pea": "香豌豆",
+      "rows.ten-stems-one-evening-of-scent": "十枝，一整晚的香氣",
+      "rows.eucalyptus": "尤加利",
+      "rows.a-branch-that-dries-well": "風乾後依然好看的一枝",
+      "rows.fern": "蕨葉",
+      "rows.three-fronds": "三片",
+      "rows.pistachio-branch": "黃連木枝",
+      "rows.the-green-in-most-of-our-bouquets": "我們多數花束裡的綠葉",
+      "rows.glass-vase-small": "玻璃花瓶，小",
+      "rows.right-for-nine-stems": "適合九枝",
+      "rows.glass-vase-large": "玻璃花瓶，大",
+      "rows.right-for-twenty-five": "適合二十五枝",
+      "rows.card-with-your-words": "寫上您的話的卡片",
+      "rows.written-by-hand": "手寫"
+    }
+  }
+}

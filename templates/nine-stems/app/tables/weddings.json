@@ -1,0 +1,77 @@
+{
+  "ref": "weddings",
+  "label": {
+    "en-US": "Wedding"
+  },
+  "labelPlural": {
+    "en-US": "Weddings"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Names"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "date",
+      "type": "date",
+      "label": {
+        "en-US": "Day of the wedding"
+      }
+    },
+    {
+      "ref": "guests",
+      "type": "int",
+      "default": 40,
+      "label": {
+        "en-US": "Guests"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "What they have in mind"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

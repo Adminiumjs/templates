@@ -1,0 +1,92 @@
+{
+  "format": "adminium.sample/1",
+  "app": "comb-clover",
+  "tables": [
+    {
+      "ref": "services",
+      "rows": [
+        {
+          "name": "Cut and blow-dry",
+          "description": "A wash, a cut and a blow-dry, about 45 minutes",
+          "price": 42,
+          "section": "Cuts"
+        },
+        {
+          "name": "Short cut",
+          "description": "For short hair and clipper cuts, about 30 minutes",
+          "price": 28,
+          "section": "Cuts"
+        },
+        {
+          "name": "Child’s cut",
+          "description": "Under twelve, about 20 minutes",
+          "price": 18,
+          "section": "Cuts"
+        },
+        {
+          "name": "Fringe trim",
+          "description": "Between cuts, about 10 minutes",
+          "price": 8,
+          "section": "Cuts"
+        },
+        {
+          "name": "Full colour",
+          "description": "One colour from the roots to the ends",
+          "price": 65,
+          "section": "Colour"
+        },
+        {
+          "name": "Highlights",
+          "description": "Half a head of fine highlights",
+          "price": 85,
+          "section": "Colour"
+        },
+        {
+          "name": "Toner",
+          "description": "To freshen a colour between visits",
+          "price": 30,
+          "section": "Colour"
+        },
+        {
+          "name": "Deep treatment",
+          "description": "For dry or tired hair, with a scalp massage",
+          "price": 25,
+          "section": "Care"
+        },
+        {
+          "name": "Blow-dry and style",
+          "description": "For an evening out, about 30 minutes",
+          "price": 30,
+          "section": "Care"
+        }
+      ]
+    },
+    {
+      "ref": "requests",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "date": "2026-12-17",
+          "time": "10:00",
+          "note": "A cut and blow-dry, please.",
+          "confirmed": true
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "date": "2026-12-18",
+          "time": "16:30",
+          "note": "A short cut for me and a child’s cut for my son."
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "date": "2026-12-19",
+          "time": "09:30",
+          "note": "Highlights, if there is time."
+        }
+      ]
+    }
+  ]
+}

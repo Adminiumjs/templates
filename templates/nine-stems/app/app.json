@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "nine-stems",
+  "name": "Nine Stems",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "nine-stems.description",
+    "fallback": "A flower shop: its bouquets and prices, the bouquets people order, and the weddings they ask about."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Nine Stems"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

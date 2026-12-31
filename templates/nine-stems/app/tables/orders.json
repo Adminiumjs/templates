@@ -1,0 +1,106 @@
+{
+  "ref": "orders",
+  "label": {
+    "en-US": "Order"
+  },
+  "labelPlural": {
+    "en-US": "Orders"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "date",
+      "type": "date",
+      "label": {
+        "en-US": "Day"
+      }
+    },
+    {
+      "ref": "size",
+      "type": "enum",
+      "enum": [
+        "9 stems",
+        "15 stems",
+        "25 stems"
+      ],
+      "label": {
+        "en-US": "Size"
+      }
+    },
+    {
+      "ref": "colours",
+      "type": "enum",
+      "enum": [
+        "Fuchsia and red",
+        "White and green",
+        "Coral and yellow",
+        "You choose"
+      ],
+      "default": "You choose",
+      "label": {
+        "en-US": "Colours"
+      }
+    },
+    {
+      "ref": "handover",
+      "type": "enum",
+      "enum": [
+        "I pick it up",
+        "Bring it by bike"
+      ],
+      "label": {
+        "en-US": "How it gets there"
+      }
+    },
+    {
+      "ref": "card",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Words for the card, or the address"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

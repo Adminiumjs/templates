@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "moonproof",
+  "name": "Moonproof",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "moonproof.description",
+    "fallback": "A night bakery’s site, and the messages people send it."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Moonproof"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

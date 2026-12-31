@@ -1,0 +1,88 @@
+{
+  "format": "adminium.sample/1",
+  "app": "loud-fringe",
+  "tables": [
+    {
+      "ref": "services",
+      "rows": [
+        {
+          "name": "Cut",
+          "description": "Wash, cut, dry. Forty-five minutes",
+          "price": 48,
+          "section": "Cut"
+        },
+        {
+          "name": "Fringe only",
+          "description": "Ten minutes, no wash",
+          "price": 12,
+          "section": "Cut"
+        },
+        {
+          "name": "Clippers",
+          "description": "One or two lengths, twenty minutes",
+          "price": 26,
+          "section": "Cut"
+        },
+        {
+          "name": "Colour, one shade",
+          "description": "Ninety minutes with a strand test",
+          "price": 70,
+          "section": "Colour"
+        },
+        {
+          "name": "Bleach, full head",
+          "description": "Two and a half hours",
+          "price": 95,
+          "section": "Colour"
+        },
+        {
+          "name": "Roots",
+          "description": "For colour we did, one hour",
+          "price": 52,
+          "section": "Colour"
+        },
+        {
+          "name": "Bleach and colour",
+          "description": "Half a day, with lunch from next door",
+          "price": 150,
+          "section": "Both"
+        },
+        {
+          "name": "Cut and colour",
+          "description": "Two hours and a half",
+          "price": 110,
+          "section": "Both"
+        }
+      ]
+    },
+    {
+      "ref": "requests",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "date": "2027-01-14",
+          "time": "13:00",
+          "note": "Short copper fringe, like the picture on your wall.",
+          "confirmed": true
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "date": "2027-01-15",
+          "time": "18:30",
+          "note": "Bleach, full head. First time.",
+          "confirmed": false
+        },
+        {
+          "name": "Dev Example",
+          "contact": "dev@example.com",
+          "date": "2027-01-16",
+          "time": "10:00",
+          "note": "Roots, same blue as last time.",
+          "confirmed": false
+        }
+      ]
+    }
+  ]
+}

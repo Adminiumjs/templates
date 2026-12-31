@@ -1,0 +1,92 @@
+{
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-ff574c5d.webp",
+    "alt": "The logo: a kettle whose steam becomes wheat, and the name Crumb & Kettle",
+    "decorative": false
+  },
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "the counter in the morning",
+    "search": "bakery counter bread",
+    "file": "hero-c23ec55f.webp",
+    "alt": "Sourdough loaves, croissants and cinnamon buns on an oak counter, beside a blue enamel kettle",
+    "decorative": false
+  },
+  "scoring": {
+    "label": "Scoring",
+    "shape": "tall",
+    "shows": "dough being scored",
+    "search": "baker scoring dough",
+    "file": "scoring-a4edba51.webp",
+    "alt": "A baker’s hands scoring a round of dough with a blade",
+    "decorative": false
+  },
+  "loaf": {
+    "label": "Loaf",
+    "shape": "tall",
+    "shows": "a cut loaf",
+    "search": "sourdough loaf",
+    "file": "loaf-cb4fd9f4.webp",
+    "alt": "A sourdough loaf cut in half on a linen cloth",
+    "decorative": false
+  },
+  "croissants": {
+    "label": "Croissants",
+    "shape": "tall",
+    "shows": "croissants",
+    "search": "croissants tray",
+    "file": "croissants-54e55fec.webp",
+    "alt": "A tray of butter croissants from the oven",
+    "decorative": false
+  },
+  "buns": {
+    "label": "Buns",
+    "shape": "tall",
+    "shows": "cinnamon buns",
+    "search": "cinnamon buns",
+    "file": "buns-dc76ea95.webp",
+    "alt": "Cinnamon buns on baking paper, from above",
+    "decorative": false
+  },
+  "flatwhite": {
+    "label": "Flatwhite",
+    "shape": "wide",
+    "shows": "coffee at the window",
+    "search": "flat white croissant",
+    "file": "flatwhite-08f52bc6.webp",
+    "alt": "A flat white and a croissant on a small table by the window",
+    "decorative": false
+  },
+  "cake": {
+    "label": "Cake",
+    "shape": "square",
+    "shows": "a cake",
+    "search": "berry cream cake",
+    "file": "cake-7b1f23d2.webp",
+    "alt": "A layered cream cake with berries on a white stand",
+    "decorative": false
+  },
+  "shop": {
+    "label": "Shop",
+    "shape": "wide",
+    "shows": "the shop",
+    "search": "bakery interior",
+    "file": "shop-0f4893d7.webp",
+    "alt": "The small shop: oak shelves of bread and two tables at the window",
+    "decorative": false
+  },
+  "tart": {
+    "label": "Tart",
+    "shape": "square",
+    "shows": "a tart",
+    "search": "fruit tart",
+    "file": "tart-00b6c42b.webp",
+    "alt": "A fruit tart on a plate",
+    "decorative": false
+  }
+}

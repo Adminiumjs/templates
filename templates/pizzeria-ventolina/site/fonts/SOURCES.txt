@@ -1,0 +1,3 @@
+sofia-sans-extra-condensed-700.woff2 https://raw.githubusercontent.com/lettersoup/Sofia-Sans/master/fonts/webfonts/Extra-Condensed/SofiaSansExtraCondensed-Bold.woff2
+figtree-400.woff2 https://raw.githubusercontent.com/erikdkennedy/figtree/master/fonts/webfonts/Figtree-Regular.woff2
+figtree-700.woff2 https://raw.githubusercontent.com/erikdkennedy/figtree/master/fonts/webfonts/Figtree-Bold.woff2

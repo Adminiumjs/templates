@@ -1,0 +1,16 @@
+{
+  "ref": "nine-stems-sizes",
+  "template": "page-crud",
+  "title": {
+    "key": "nine-stems.sizes",
+    "fallback": "Bouquet sizes"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "tag",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "sizes"
+  }
+}

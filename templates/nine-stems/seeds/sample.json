@@ -1,0 +1,153 @@
+{
+  "format": "adminium.sample/1",
+  "app": "nine-stems",
+  "tables": [
+    {
+      "ref": "orders",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "date": "2027-02-12",
+          "size": "15 stems",
+          "colours": "You choose",
+          "handover": "I pick it up",
+          "card": "For the best neighbour on the third floor.",
+          "confirmed": true
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "date": "2027-02-13",
+          "size": "25 stems",
+          "colours": "Fuchsia and red",
+          "handover": "Bring it by bike",
+          "card": "Happy birthday, Mum. Harbour Lane, blue house.",
+          "confirmed": false
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "date": "2027-02-13",
+          "size": "9 stems",
+          "colours": "White and green",
+          "handover": "I pick it up",
+          "card": "",
+          "confirmed": false
+        }
+      ]
+    },
+    {
+      "ref": "weddings",
+      "rows": [
+        {
+          "name": "Dev and Mira Example",
+          "contact": "dev@example.com",
+          "date": "2027-06-19",
+          "guests": 60,
+          "note": "A long table outside, everything in coral. No arch.",
+          "confirmed": true
+        },
+        {
+          "name": "Lena and Tom Sample",
+          "contact": "lena@example.org",
+          "date": "2027-09-04",
+          "guests": 24,
+          "note": "Town hall, then dinner. White flowers, a lot of green.",
+          "confirmed": false
+        }
+      ]
+    },
+    {
+      "ref": "sizes",
+      "rows": [
+        {
+          "name": "9 stems",
+          "description": "For a kitchen table, a thank you, a Tuesday",
+          "price": 26
+        },
+        {
+          "name": "15 stems",
+          "description": "For a birthday, or a dinner you are invited to",
+          "price": 42
+        },
+        {
+          "name": "25 stems",
+          "description": "For the day it has to be a lot",
+          "price": 68
+        }
+      ]
+    },
+    {
+      "ref": "stems",
+      "rows": [
+        {
+          "name": "Peony",
+          "description": "Fuchsia or white, opens in two days",
+          "price": 4.8,
+          "section": "Single stems"
+        },
+        {
+          "name": "Ranunculus",
+          "description": "Coral, tight and round",
+          "price": 2.6,
+          "section": "Single stems"
+        },
+        {
+          "name": "Anemone",
+          "description": "White with a black centre",
+          "price": 2.4,
+          "section": "Single stems"
+        },
+        {
+          "name": "Garden rose",
+          "description": "Scented, from a grower nearby",
+          "price": 5.2,
+          "section": "Single stems"
+        },
+        {
+          "name": "Sweet pea",
+          "description": "Ten stems, one evening of scent",
+          "price": 6.5,
+          "section": "Single stems"
+        },
+        {
+          "name": "Eucalyptus",
+          "description": "A branch that dries well",
+          "price": 2.2,
+          "section": "Greens"
+        },
+        {
+          "name": "Fern",
+          "description": "Three fronds",
+          "price": 1.8,
+          "section": "Greens"
+        },
+        {
+          "name": "Pistachio branch",
+          "description": "The green in most of our bouquets",
+          "price": 2.4,
+          "section": "Greens"
+        },
+        {
+          "name": "Glass vase, small",
+          "description": "Right for nine stems",
+          "price": 14,
+          "section": "Vases and extras"
+        },
+        {
+          "name": "Glass vase, large",
+          "description": "Right for twenty-five",
+          "price": 29,
+          "section": "Vases and extras"
+        },
+        {
+          "name": "Card with your words",
+          "description": "Written by hand",
+          "price": 2,
+          "section": "Vases and extras"
+        }
+      ]
+    }
+  ]
+}

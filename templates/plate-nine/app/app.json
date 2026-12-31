@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "plate-nine",
+  "name": "Plate Nine",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "plate-nine.description",
+    "fallback": "A small strength gym: its week, its prices, and the trial hours people ask for."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Plate Nine"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

@@ -1,0 +1,164 @@
+{
+  "face-1": {
+    "label": "Face-1",
+    "shape": "wide",
+    "shows": "a face, close",
+    "search": "eyes with black glasses",
+    "file": "face-1-bd1e112f.webp",
+    "alt": "A woman of about sixty-five with short white hair looks through thick square black glasses, her face filling the picture",
+    "decorative": false
+  },
+  "face-2": {
+    "label": "Face-2",
+    "shape": "wide",
+    "shows": "a face, close",
+    "search": "eyes with round glasses",
+    "file": "face-2-6f9a1dde.webp",
+    "alt": "A man of about forty in thin round steel glasses looks to the side",
+    "decorative": false
+  },
+  "face-3": {
+    "label": "Face-3",
+    "shape": "wide",
+    "shows": "a face, close",
+    "search": "eyes with yellow glasses",
+    "file": "face-3-8345bde8.webp",
+    "alt": "A freckled woman of about thirty looks through clear yellow glasses",
+    "decorative": false
+  },
+  "face-4": {
+    "label": "Face-4",
+    "shape": "wide",
+    "shows": "a face, close",
+    "search": "eyes with thin glasses",
+    "file": "face-4-85866a31.webp",
+    "alt": "A man of about fifty-five with grey temples looks down through slim titanium glasses",
+    "decorative": false
+  },
+  "frame-1": {
+    "label": "Frame-1",
+    "shape": "square",
+    "shows": "a frame, from the front",
+    "search": "black glasses",
+    "file": "frame-1-eb1b2520.webp",
+    "alt": "Thick square black glasses",
+    "decorative": false
+  },
+  "frame-2": {
+    "label": "Frame-2",
+    "shape": "square",
+    "shows": "a frame, from the front",
+    "search": "round steel glasses",
+    "file": "frame-2-a19304f9.webp",
+    "alt": "Thin round steel glasses",
+    "decorative": false
+  },
+  "frame-3": {
+    "label": "Frame-3",
+    "shape": "square",
+    "shows": "a frame, from the front",
+    "search": "clear yellow glasses",
+    "file": "frame-3-3e7516cb.webp",
+    "alt": "Clear yellow glasses",
+    "decorative": false
+  },
+  "frame-4": {
+    "label": "Frame-4",
+    "shape": "square",
+    "shows": "a frame, from the front",
+    "search": "green glasses",
+    "file": "frame-4-dd16b98e.webp",
+    "alt": "Bottle green glasses",
+    "decorative": false
+  },
+  "frame-5": {
+    "label": "Frame-5",
+    "shape": "square",
+    "shows": "a frame, from the front",
+    "search": "titanium glasses",
+    "file": "frame-5-774491f3.webp",
+    "alt": "Slim matt titanium glasses",
+    "decorative": false
+  },
+  "frame-6": {
+    "label": "Frame-6",
+    "shape": "square",
+    "shows": "a frame, from the front",
+    "search": "two-tone glasses",
+    "file": "frame-6-e46fd846.webp",
+    "alt": "Glasses in black above and clear below",
+    "decorative": false
+  },
+  "phoropter": {
+    "label": "Phoropter",
+    "shape": "tall",
+    "shows": "the eye test",
+    "search": "phoropter eye exam",
+    "file": "phoropter-fe577818.webp",
+    "alt": "One eye seen through the lens of a black eye test instrument in a dark room",
+    "decorative": false
+  },
+  "hands": {
+    "label": "Hands",
+    "shape": "tall",
+    "shows": "the workshop",
+    "search": "optician workshop",
+    "file": "hands-7bc88c13.webp",
+    "alt": "Two hands fit a clear lens into a black frame over a white workbench",
+    "decorative": false
+  },
+  "lenses": {
+    "label": "Lenses",
+    "shape": "square",
+    "shows": "trial lenses",
+    "search": "trial lens set",
+    "file": "lenses-ed82b1e1.webp",
+    "alt": "Rows of round trial lenses with thin metal rims, seen from above",
+    "decorative": false
+  },
+  "mirror": {
+    "label": "Mirror",
+    "shape": "tall",
+    "shows": "somebody trying a frame",
+    "search": "trying on glasses",
+    "file": "mirror-405b1e84.webp",
+    "alt": "A laughing man with dark curls tries on clear yellow glasses at a round mirror",
+    "decorative": false
+  },
+  "shop": {
+    "label": "Shop",
+    "shape": "wide",
+    "shows": "the shop",
+    "search": "modern optician interior",
+    "file": "shop-799cb69b.webp",
+    "alt": "The shop: steel shelves with single pairs of glasses and a bright yellow counter",
+    "decorative": false
+  },
+  "many": {
+    "label": "Many",
+    "shape": "wide",
+    "shows": "many frames",
+    "search": "glasses from above",
+    "file": "many-6f70f812.webp",
+    "alt": "Fourteen pairs of glasses in two rows on yellow, seen from above",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-e41424f3.webp",
+    "alt": "The logo: bottom row in one line, its two middle o's a pair of glasses",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-6d2a3fe3.webp",
+    "alt": "The logo: bottom row in one line, its two middle o's a pair of glasses",
+    "decorative": false
+  }
+}

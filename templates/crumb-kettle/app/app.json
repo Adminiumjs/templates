@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "crumb-kettle",
+  "name": "Crumb & Kettle",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "crumb-kettle.description",
+    "fallback": "Crumb & Kettle, made with Adminium."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Crumb & Kettle"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

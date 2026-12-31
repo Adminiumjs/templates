@@ -1,0 +1,16 @@
+{
+  "ref": "loud-fringe-services",
+  "template": "page-crud",
+  "title": {
+    "key": "loud-fringe.services",
+    "fallback": "Prices"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "tag",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "services"
+  }
+}

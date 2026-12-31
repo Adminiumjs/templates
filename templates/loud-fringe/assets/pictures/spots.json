@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "label": "Hero",
+    "shape": "tall",
+    "shows": "a copper fringe",
+    "search": "copper bob fringe",
+    "file": "hero-b6b6913b.webp",
+    "alt": "A woman with a sharp copper-red bob and a very short blunt fringe, in front of orange",
+    "decorative": false
+  },
+  "platinum": {
+    "label": "Platinum",
+    "shape": "tall",
+    "shows": "platinum crop",
+    "search": "platinum hair man",
+    "file": "platinum-586ea214.webp",
+    "alt": "A man with cropped platinum hair in front of pale blue",
+    "decorative": false
+  },
+  "quiff": {
+    "label": "Quiff",
+    "shape": "tall",
+    "shows": "a silver quiff",
+    "search": "silver short hair woman",
+    "file": "quiff-f6eacf1a.webp",
+    "alt": "A laughing woman with a silver quiff in front of orange",
+    "decorative": false
+  },
+  "afro": {
+    "label": "Afro",
+    "shape": "tall",
+    "shows": "blue tips",
+    "search": "afro blue tips",
+    "file": "afro-8fc87bb2.webp",
+    "alt": "A rounded afro with deep blue tips in front of pale blue",
+    "decorative": false
+  },
+  "undercut": {
+    "label": "Undercut",
+    "shape": "tall",
+    "shows": "a copper undercut",
+    "search": "undercut copper",
+    "file": "undercut-c2c8b026.webp",
+    "alt": "The back of a head with a clean undercut and copper hair on top",
+    "decorative": false
+  },
+  "salon": {
+    "label": "Salon",
+    "shape": "wide",
+    "shows": "the salon",
+    "search": "modern hair salon",
+    "file": "salon-bd6c2e48.webp",
+    "alt": "The salon: three chrome chairs, wide mirrors and an orange wall",
+    "decorative": false
+  },
+  "foil": {
+    "label": "Foil",
+    "shape": "tall",
+    "shows": "painting colour",
+    "search": "hair colour foil",
+    "file": "foil-be8adce1.webp",
+    "alt": "Gloved hands painting colour onto a strand of hair on foil",
+    "decorative": false
+  },
+  "fringe": {
+    "label": "Fringe",
+    "shape": "wide",
+    "shows": "cutting a fringe",
+    "search": "cutting fringe",
+    "file": "fringe-a2a85147.webp",
+    "alt": "A fringe being cut, scissors and comb close to closed eyes",
+    "decorative": false
+  },
+  "tubes": {
+    "label": "Tubes",
+    "shape": "square",
+    "shows": "bowls of colour",
+    "search": "hair dye bowls",
+    "file": "tubes-87fd463f.webp",
+    "alt": "Bowls and tubes of bright hair colour on a white table from above",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-0013f1b2.webp",
+    "alt": "The logo: a shouting face under a long blunt fringe, and the name Loud Fringe",
+    "decorative": false
+  },
+  "logo-wide": {
+    "label": "Logo-wide",
+    "shape": "wide",
+    "shows": "the logo on one line",
+    "search": "",
+    "file": "logo-wide-878fff18.webp",
+    "alt": "The logo: a shouting face under a long blunt fringe, and the name Loud Fringe",
+    "decorative": false
+  }
+}

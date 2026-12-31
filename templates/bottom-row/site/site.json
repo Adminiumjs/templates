@@ -1,0 +1,4361 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#dfe3e6",
+        "surface-2": "#eef0f2",
+        "fg": "#0b0c0e",
+        "fg-muted": "#4b5258",
+        "border": "#0b0c0e",
+        "accent": "#0b0c0e",
+        "accent-fg": "#ffffff",
+        "accent-2": "#ffd60a",
+        "accent-2-fg": "#0b0c0e"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#dfe3e6",
+        "surface-2": "#eef0f2",
+        "fg": "#0b0c0e",
+        "fg-muted": "#4b5258",
+        "border": "#0b0c0e",
+        "accent": "#0b0c0e",
+        "accent-fg": "#ffffff",
+        "accent-2": "#ffd60a",
+        "accent-2-fg": "#0b0c0e"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Funnel Display",
+          "weights": [
+            500
+          ]
+        },
+        {
+          "family": "Funnel Sans",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Funnel Display",
+      "body": "Funnel Sans"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "background": "accent-2",
+      "color": "accent-2-fg"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "2xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "frames",
+          "test",
+          "shop"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "4xl"
+            },
+            "phone": {
+              "textSize": "3xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "frames",
+                  "test",
+                  "shop"
+                ]
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          }
+        ],
+        "phone": {
+          "direction": "column",
+          "align": "start"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "The chart",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "l",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "chart",
+              "kind": "stack",
+              "style": {
+                "gap": "s",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "7xl",
+                    "weight": "medium",
+                    "textAlign": "center"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "hero-2",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "hero.2",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading",
+                    "weight": "medium",
+                    "textAlign": "center"
+                  },
+                  "phone": {
+                    "textSize": "2xl"
+                  }
+                },
+                {
+                  "id": "hero-3",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "hero.3",
+                  "style": {
+                    "textSize": "2xl",
+                    "font": "heading",
+                    "weight": "medium",
+                    "textAlign": "center"
+                  },
+                  "phone": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "hero-4",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "hero.4",
+                  "style": {
+                    "textSize": "m",
+                    "textAlign": "center"
+                  },
+                  "phone": {
+                    "textSize": "s"
+                  }
+                },
+                {
+                  "id": "hero-buttons",
+                  "kind": "stack",
+                  "style": {
+                    "direction": "row",
+                    "gap": "m",
+                    "wrap": true,
+                    "justify": "center",
+                    "paddingBlock": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-book",
+                      "kind": "button",
+                      "label": "hero.book",
+                      "link": {
+                        "kind": "page",
+                        "page": "test"
+                      }
+                    },
+                    {
+                      "id": "hero-frames",
+                      "kind": "button",
+                      "label": "hero.frames",
+                      "link": {
+                        "kind": "page",
+                        "page": "frames"
+                      },
+                      "look": "secondary"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero-face",
+          "kind": "section",
+          "name": "The first face",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "face-1",
+                "alt": "face-1.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo",
+                "focus": "center"
+              }
+            }
+          ]
+        },
+        {
+          "id": "frames6",
+          "kind": "section",
+          "name": "Six frames",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "frames6-head",
+              "kind": "stack",
+              "style": {
+                "direction": "row",
+                "justify": "between",
+                "align": "end",
+                "gap": "l",
+                "wrap": true,
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "frames6-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "frames6.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "medium"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "frames6-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "frames6.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "direction": "column",
+                "align": "start",
+                "gap": "s",
+                "padding": "l"
+              }
+            },
+            {
+              "id": "frames6-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "f-1",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "f-1-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-1",
+                        "alt": "frame.1.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "f-1-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "f-1-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "f-1-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.1.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "f-1-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.1.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "f-1-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.1.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "f-2",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "f-2-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-2",
+                        "alt": "frame.2.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "f-2-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "f-2-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "f-2-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.2.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "f-2-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.2.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "f-2-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.2.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "f-3",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "f-3-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-3",
+                        "alt": "frame.3.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "f-3-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "f-3-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "f-3-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.3.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "f-3-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.3.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "f-3-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.3.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "f-4",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "f-4-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-4",
+                        "alt": "frame.4.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "f-4-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "f-4-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "f-4-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.4.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "f-4-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.4.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "f-4-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.4.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "f-5",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "f-5-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-5",
+                        "alt": "frame.5.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "f-5-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "f-5-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "f-5-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.5.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "f-5-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.5.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "f-5-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.5.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "f-6",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "f-6-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-6",
+                        "alt": "frame.6.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "f-6-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "f-6-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "f-6-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.6.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "f-6-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.6.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "f-6-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.6.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 2,
+                "gap": "none"
+              }
+            }
+          ]
+        },
+        {
+          "id": "exam",
+          "kind": "section",
+          "name": "The eye test",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "exam-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "exam-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "exam-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "exam.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "medium"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      }
+                    },
+                    {
+                      "id": "exam-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "exam.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "medium",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "exam-book",
+                      "kind": "button",
+                      "label": "exam.book",
+                      "link": {
+                        "kind": "page",
+                        "page": "test"
+                      },
+                      "look": "secondary"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "exam-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "phoropter",
+                    "alt": "phoropter.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "steel",
+          "kind": "section",
+          "name": "The second face",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "steel-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "face-2",
+                "alt": "face-2.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo",
+                "focus": "center"
+              }
+            },
+            {
+              "id": "steel-words",
+              "kind": "stack",
+              "style": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "l",
+                "wrap": true,
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "steel-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "steel.title",
+                  "style": {
+                    "textSize": "3xl",
+                    "weight": "medium"
+                  },
+                  "phone": {
+                    "textSize": "2xl"
+                  }
+                },
+                {
+                  "id": "steel-link",
+                  "kind": "button",
+                  "label": "steel.link",
+                  "link": {
+                    "kind": "page",
+                    "page": "frames"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "direction": "column",
+                "align": "start"
+              }
+            }
+          ]
+        },
+        {
+          "id": "work",
+          "kind": "section",
+          "name": "The workshop",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "work-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "work-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hands",
+                    "alt": "hands.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "work-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "work-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "work.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      }
+                    },
+                    {
+                      "id": "work-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "work.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "medium",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "work-link",
+                      "kind": "button",
+                      "label": "work.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "frames"
+                      },
+                      "look": "secondary"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "yellow",
+          "kind": "section",
+          "name": "Two frames for a week",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "yellow-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "face-3",
+                "alt": "face-3.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo",
+                "focus": "center"
+              }
+            },
+            {
+              "id": "yellow-words",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end",
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "yellow-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "yellow.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "yellow-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "yellow-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "yellow.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "yellow-link",
+                      "kind": "button",
+                      "label": "yellow.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "frames"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "padding": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frames",
+      "address": "frames",
+      "title": "frames.title",
+      "description": "frames.description",
+      "sections": [
+        {
+          "id": "frames-top",
+          "kind": "section",
+          "name": "Frames",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "frames-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "frames-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "frames.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "frames-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "frames.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "frames-all",
+          "kind": "section",
+          "name": "Six frames",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "frames-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "g-1",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "g-1-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-1",
+                        "alt": "frame.1.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "g-1-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "g-1-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "g-1-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.1.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "g-1-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.1.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "g-1-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.1.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "g-2",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "g-2-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-2",
+                        "alt": "frame.2.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "g-2-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "g-2-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "g-2-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.2.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "g-2-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.2.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "g-2-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.2.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "g-3",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "g-3-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-3",
+                        "alt": "frame.3.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "g-3-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "g-3-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "g-3-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.3.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "g-3-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.3.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "g-3-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.3.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "g-4",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "g-4-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-4",
+                        "alt": "frame.4.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "g-4-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "g-4-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "g-4-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.4.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "g-4-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.4.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "g-4-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.4.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "g-5",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "g-5-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-5",
+                        "alt": "frame.5.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "g-5-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "g-5-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "g-5-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.5.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "g-5-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.5.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "g-5-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.5.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "g-6",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "g-6-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "frame-6",
+                        "alt": "frame.6.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "g-6-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "g-6-l",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "align": "end",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "g-6-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "frame.6.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "g-6-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "frame.6.price",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "tablet": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          },
+                          "phone": {
+                            "direction": "column",
+                            "align": "start",
+                            "gap": "none"
+                          }
+                        },
+                        {
+                          "id": "g-6-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "frame.6.text",
+                          "style": {
+                            "color": "fg-muted"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "s"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prices",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "prices-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "prices-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "prices.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "prices-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "prices-rows",
+                      "kind": "rows",
+                      "entry": "prices",
+                      "style": {
+                        "columns": 1,
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "price-line",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "price-head",
+                              "kind": "grid",
+                              "style": {
+                                "split": "2-1",
+                                "align": "end",
+                                "gap": "m"
+                              },
+                              "children": [
+                                {
+                                  "id": "price-name",
+                                  "kind": "field",
+                                  "column": "name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  },
+                                  "phone": {
+                                    "textSize": "xl"
+                                  }
+                                },
+                                {
+                                  "id": "price-price",
+                                  "kind": "field",
+                                  "column": "price",
+                                  "as": "money",
+                                  "style": {
+                                    "textSize": "xl",
+                                    "textAlign": "end"
+                                  },
+                                  "phone": {
+                                    "textSize": "m"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "price-text",
+                              "kind": "field",
+                              "column": "description",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            },
+                            {
+                              "id": "price-rule",
+                              "kind": "divider"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "prices-note",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "prices.note",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "tablet": {
+                "columns": 1,
+                "gap": "l"
+              },
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "kind": "section",
+          "name": "Reserve",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "reserve-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "reserve-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "mirror",
+                    "alt": "mirror.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "reserve-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "reserve-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "reserve.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "medium"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "reserve-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "reserve.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "keep",
+                      "kind": "form",
+                      "entry": "reservations",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "keep.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "keep.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "frame",
+                          "label": "keep.frame",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "date",
+                          "label": "keep.date",
+                          "kind": "date",
+                          "required": true
+                        }
+                      ],
+                      "submit": "reserve.send",
+                      "done": "reserve.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "address": "eye-test",
+      "title": "test.title",
+      "description": "test.description",
+      "sections": [
+        {
+          "id": "test",
+          "kind": "section",
+          "name": "Eye test",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "test-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "test-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "test-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "test.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "medium"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "test-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "test.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "visit",
+                      "kind": "form",
+                      "entry": "tests",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "visit.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "visit.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "date",
+                          "label": "visit.date",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "time",
+                          "label": "visit.time",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "reason",
+                          "label": "visit.reason",
+                          "kind": "choice"
+                        },
+                        {
+                          "column": "note",
+                          "label": "visit.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "exam.send",
+                      "done": "exam.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "test-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "phoropter",
+                    "alt": "phoropter.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "kind": "section",
+          "name": "What happens",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "steps-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "steps-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "steps-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "steps.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "steps-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "lenses",
+                        "alt": "lenses.alt"
+                      },
+                      "style": {
+                        "ratio": "square",
+                        "radius": "none"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "steps-all",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "s-1",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "align": "start",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-1-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "s-1-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "step.1.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "s-1-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.1.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "s-1-m",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "step.1.time",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "direction": "column",
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "s-2-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "s-2",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "align": "start",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-2-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "s-2-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "step.2.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "s-2-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.2.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "s-2-m",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "step.2.time",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "direction": "column",
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "s-3-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "s-3",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "align": "start",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-3-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "s-3-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "step.3.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "s-3-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.3.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "s-3-m",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "step.3.time",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "direction": "column",
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "s-4-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "s-4",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "align": "start",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-4-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "xs"
+                          },
+                          "children": [
+                            {
+                              "id": "s-4-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "step.4.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "s-4-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.4.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "s-4-m",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "step.4.time",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "direction": "column",
+                        "gap": "xs"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "2xl"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-kids",
+                      "kind": "disclosure",
+                      "summary": "faq.kids.q",
+                      "children": [
+                        {
+                          "id": "faq-kids-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.kids.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-own",
+                      "kind": "disclosure",
+                      "summary": "faq.own.q",
+                      "children": [
+                        {
+                          "id": "faq-own-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.own.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-wrong",
+                      "kind": "disclosure",
+                      "summary": "faq.wrong.q",
+                      "children": [
+                        {
+                          "id": "faq-wrong-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.wrong.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "address": "shop",
+      "title": "shop.title",
+      "description": "shop.description",
+      "sections": [
+        {
+          "id": "shop-pic",
+          "kind": "section",
+          "name": "The shop",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "shop-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "shop",
+                "alt": "shop.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-where",
+          "kind": "section",
+          "name": "Where and when",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "where-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "where-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "shop-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "shop.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "medium"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "shop-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "shop.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "open",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "open-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "open.title",
+                      "style": {
+                        "textSize": "xl",
+                        "weight": "medium"
+                      }
+                    },
+                    {
+                      "id": "open-list",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-1-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.day"
+                            },
+                            {
+                              "id": "open-list-1-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "open-list-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "open-list-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-2-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.day"
+                            },
+                            {
+                              "id": "open-list-2-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "open-list-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "open-list-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-3-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.day"
+                            },
+                            {
+                              "id": "open-list-3-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-reader",
+          "kind": "section",
+          "name": "The third face",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "reader-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "face-4",
+                "alt": "face-4.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo",
+                "focus": "center"
+              }
+            }
+          ]
+        },
+        {
+          "id": "people",
+          "kind": "section",
+          "name": "Who we are",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "people-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "2xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "people-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "people.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "medium"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "people-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "people.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-many",
+          "kind": "section",
+          "name": "Fourteen pairs",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "many-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "many",
+                "alt": "many.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "wide",
+                "focus": "start"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium",
+                    "textAlign": "center"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l",
+                    "textAlign": "center"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Bottom Row",
+      "home.title": "Home",
+      "home.description": "An eyewear shop with its own eye test room and workshop. Book a test, or reserve a frame.",
+      "hero.title": "Can you read",
+      "hero.2": "the bottom row?",
+      "hero.3": "An eye test takes 25 minutes and costs €38.",
+      "hero.4": "If this line is easy, you may not need us yet.",
+      "hero.book": "Book an eye test",
+      "hero.frames": "See the frames",
+      "frames6.title": "Six frames, named after the chart",
+      "frames6.text": "The first row is the easiest to see. So is the frame.",
+      "frame.1.name": "E",
+      "frame.1.price": "€240",
+      "frame.1.text": "Black acetate, 8 mm thick",
+      "frame.2.name": "F P",
+      "frame.2.price": "€260",
+      "frame.2.text": "Round, polished steel",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "€240",
+      "frame.3.text": "Clear yellow acetate",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "€240",
+      "frame.4.text": "Bottle green acetate",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "€320",
+      "frame.5.text": "Matt titanium, 11 grams",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "€260",
+      "frame.6.text": "Black above, clear below",
+      "exam.title": "25 minutes in the dark",
+      "exam.text": "One person tests your eyes from the first row to the last, explains every number, and prints it for you. Take it to any optician you like.",
+      "exam.book": "Book an eye test",
+      "steel.title": "F P weighs 16 grams. You forget it by lunch.",
+      "steel.link": "Reserve a frame",
+      "work.title": "Your lenses are cut in the next room",
+      "work.text": "We grind and fit them here, so most glasses are ready in three days. A bent frame we straighten while you wait.",
+      "work.link": "What it costs",
+      "yellow.title": "Try them on for a week",
+      "yellow.text": "Take two frames home with plain lenses. Ask the people who have to look at you.",
+      "yellow.link": "Reserve a frame",
+      "frames.title": "Frames",
+      "frames.description": "Six frames and what they cost, with the lenses, at Bottom Row.",
+      "frames.heading": "From E to E D F C Z P",
+      "frames.lead": "Every frame comes in two widths. Lenses are extra, and the list below says how much.",
+      "prices.title": "Tests, lenses, repairs",
+      "prices.note": "All prices with tax.",
+      "reserve.title": "Reserve a frame",
+      "reserve.text": "We keep it for you until the evening of that day. Nothing to pay.",
+      "keep.name": "Your name",
+      "keep.contact": "Your e-mail address",
+      "keep.frame": "Frame",
+      "keep.date": "Day",
+      "reserve.send": "Reserve this frame",
+      "reserve.done": "Thank you. The frame has your name on it until that evening.",
+      "test.title": "Eye test",
+      "test.description": "Book an eye test at Bottom Row: 25 minutes, €38, with every number explained.",
+      "test.heading": "Book an eye test",
+      "test.lead": "25 minutes, €38. Bring the glasses you wear now, even the bad ones.",
+      "visit.name": "Your name",
+      "visit.contact": "Your e-mail address",
+      "visit.date": "Day",
+      "visit.time": "Time",
+      "visit.reason": "Why are you coming?",
+      "visit.note": "Anything we should know?",
+      "exam.send": "Book this time",
+      "exam.done": "Thank you. We confirm your time by e-mail today.",
+      "step.1.name": "Your old glasses",
+      "step.1.text": "We measure what you wear now, and ask what annoys you about it.",
+      "step.1.time": "5 min",
+      "step.2.name": "The chart",
+      "step.2.text": "Each eye alone, then both. Which is better, one or two? There is no wrong answer.",
+      "step.2.time": "12 min",
+      "step.3.name": "The back of the eye",
+      "step.3.text": "One photo, no drops. If we see something a doctor should look at, we say so.",
+      "step.3.time": "5 min",
+      "step.4.name": "Your numbers",
+      "step.4.text": "Printed and explained. They are yours, whether you buy from us or not.",
+      "step.4.time": "3 min",
+      "steps.title": "What happens in there",
+      "faq.title": "Often asked",
+      "faq.kids.q": "Do you test children?",
+      "faq.kids.a": "From six years on. Younger children should see an eye doctor.",
+      "faq.own.q": "Can you put lenses into my old frame?",
+      "faq.own.a": "Usually. Bring it, and we tell you before we start whether it will hold.",
+      "faq.wrong.q": "What if I cannot get used to the glasses?",
+      "faq.wrong.a": "Come back within six weeks. We measure again and cut new lenses, for nothing.",
+      "shop.title": "Shop",
+      "shop.description": "Where Bottom Row is, when it is open, and who tests your eyes.",
+      "shop.heading": "Lens Street, on the corner",
+      "shop.lead": "Station Quarter. The yellow counter is easy to find, even without glasses.",
+      "open.title": "Open",
+      "people.title": "Four of us, one of them always in the workshop",
+      "people.text": "Two opticians, one lens grinder and one person who tells you honestly when a frame does not suit you.",
+      "hours.1.day": "Tuesday to Friday",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "Saturday",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "Sunday and Monday",
+      "hours.3.time": "Closed",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "This row is empty",
+      "missing.text": "It is not your eyes. There is no page at this address.",
+      "missing.home": "Back to the shop",
+      "footer.line": "Lens Street, Station Quarter",
+      "footer.credits": "Photographs made with ChatGPT for this template. The people are invented.",
+      "face-1.alt": "A woman of about sixty-five with short white hair looks through thick square black glasses, her face filling the picture",
+      "frame.1.alt": "Thick square black glasses",
+      "frame.2.alt": "Thin round steel glasses",
+      "frame.3.alt": "Clear yellow glasses",
+      "frame.4.alt": "Bottle green glasses",
+      "frame.5.alt": "Slim matt titanium glasses",
+      "frame.6.alt": "Glasses in black above and clear below",
+      "phoropter.alt": "One eye seen through the lens of a black eye test instrument in a dark room",
+      "face-2.alt": "A man of about forty in thin round steel glasses looks to the side",
+      "hands.alt": "Two hands fit a clear lens into a black frame over a white workbench",
+      "face-3.alt": "A freckled woman of about thirty looks through clear yellow glasses",
+      "mirror.alt": "A laughing man with dark curls tries on clear yellow glasses at a round mirror",
+      "lenses.alt": "Rows of round trial lenses with thin metal rims, seen from above",
+      "shop.alt": "The shop: steel shelves with single pairs of glasses and a bright yellow counter",
+      "face-4.alt": "A man of about fifty-five with grey temples looks down through slim titanium glasses",
+      "many.alt": "Fourteen pairs of glasses in two rows on yellow, seen from above",
+      "rows.eye-test": "Eye test",
+      "rows.25-minutes-your-numbers-printed": "25 minutes, your numbers printed",
+      "rows.contact-lens-fitting": "Contact lens fitting",
+      "rows.with-a-trial-pair-for-a-week": "With a trial pair for a week",
+      "rows.single-vision-lenses": "Single vision lenses",
+      "rows.the-pair-thin-and-hardened": "The pair, thin and hardened",
+      "rows.progressive-lenses": "Progressive lenses",
+      "rows.the-pair-near-and-far-in-one-lens": "The pair, near and far in one lens",
+      "rows.sun-lenses": "Sun lenses",
+      "rows.the-pair-in-your-strength": "The pair, in your strength",
+      "rows.bent-frame": "Bent frame",
+      "rows.straightened-while-you-wait": "Straightened while you wait",
+      "rows.new-glasses": "New glasses",
+      "rows.contact-lenses": "Contact lenses",
+      "rows.headaches-or-tired-eyes": "Headaches or tired eyes",
+      "rows.just-a-check": "Just a check",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    },
+    "de": {
+      "site.name": "Bottom Row",
+      "home.title": "Startseite",
+      "home.description": "Ein Brillenladen mit eigenem Raum für Sehtests und eigener Werkstatt. Sehtest buchen oder eine Fassung zurücklegen lassen.",
+      "hero.title": "Können Sie",
+      "hero.2": "die unterste Zeile lesen?",
+      "hero.3": "Ein Sehtest dauert 25 Minuten und kostet 38 €.",
+      "hero.4": "Wenn diese Zeile leicht ist, brauchen Sie uns vielleicht noch nicht.",
+      "hero.book": "Sehtest buchen",
+      "hero.frames": "Fassungen ansehen",
+      "frames6.title": "Sechs Fassungen, benannt nach der Sehtafel",
+      "frames6.text": "Die erste Zeile sieht man am besten. Die Fassung auch.",
+      "frame.1.name": "E",
+      "frame.1.price": "240 €",
+      "frame.1.text": "Schwarzes Acetat, 8 mm dick",
+      "frame.2.name": "F P",
+      "frame.2.price": "260 €",
+      "frame.2.text": "Rund, polierter Stahl",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "240 €",
+      "frame.3.text": "Durchsichtiges gelbes Acetat",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "240 €",
+      "frame.4.text": "Flaschengrünes Acetat",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "320 €",
+      "frame.5.text": "Mattes Titan, 11 Gramm",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "260 €",
+      "frame.6.text": "Oben schwarz, unten klar",
+      "exam.title": "25 Minuten im Dunkeln",
+      "exam.text": "Eine Person prüft Ihre Augen von der ersten bis zur letzten Zeile, erklärt jeden Wert und druckt ihn für Sie aus. Damit können Sie zu jedem Optiker gehen.",
+      "exam.book": "Sehtest buchen",
+      "steel.title": "F P wiegt 16 Gramm. Bis Mittag haben Sie sie vergessen.",
+      "steel.link": "Fassung reservieren",
+      "work.title": "Ihre Gläser schleifen wir nebenan",
+      "work.text": "Wir schleifen und setzen sie hier ein, deshalb sind die meisten Brillen in drei Tagen fertig. Eine verbogene Fassung richten wir, während Sie warten.",
+      "work.link": "Was es kostet",
+      "yellow.title": "Eine Woche zur Probe",
+      "yellow.text": "Nehmen Sie zwei Fassungen mit einfachen Gläsern mit nach Hause. Fragen Sie die Leute, die Sie ansehen müssen.",
+      "yellow.link": "Fassung reservieren",
+      "frames.title": "Fassungen",
+      "frames.description": "Sechs Fassungen und was sie bei Bottom Row kosten, mit den Gläsern.",
+      "frames.heading": "Von E bis E D F C Z P",
+      "frames.lead": "Jede Fassung gibt es in zwei Breiten. Die Gläser kommen dazu, die Liste unten sagt, was sie kosten.",
+      "prices.title": "Tests, Gläser, Service",
+      "prices.note": "Alle Preise mit Steuer.",
+      "reserve.title": "Fassung reservieren",
+      "reserve.text": "Wir legen sie bis zum Abend dieses Tages für Sie zurück. Sie zahlen nichts.",
+      "keep.name": "Ihr Name",
+      "keep.contact": "Ihre E-Mail-Adresse",
+      "keep.frame": "Fassung",
+      "keep.date": "Tag",
+      "reserve.send": "Diese Fassung reservieren",
+      "reserve.done": "Danke. Bis zum Abend steht Ihr Name an der Fassung.",
+      "test.title": "Sehtest",
+      "test.description": "Sehtest bei Bottom Row buchen: 25 Minuten, 38 €, jeder Wert erklärt.",
+      "test.heading": "Sehtest buchen",
+      "test.lead": "25 Minuten, 38 €. Bringen Sie die Brille mit, die Sie jetzt tragen, auch die schlechte.",
+      "visit.name": "Ihr Name",
+      "visit.contact": "Ihre E-Mail-Adresse",
+      "visit.date": "Tag",
+      "visit.time": "Uhrzeit",
+      "visit.reason": "Warum kommen Sie?",
+      "visit.note": "Sollten wir etwas wissen?",
+      "exam.send": "Diese Zeit buchen",
+      "exam.done": "Danke. Wir bestätigen Ihre Zeit heute per E-Mail.",
+      "step.1.name": "Ihre alte Brille",
+      "step.1.text": "Wir messen, was Sie jetzt tragen, und fragen, was Sie daran stört.",
+      "step.1.time": "5 min",
+      "step.2.name": "Die Sehtafel",
+      "step.2.text": "Erst jedes Auge allein, dann beide. Was ist besser, eins oder zwei? Eine falsche Antwort gibt es nicht.",
+      "step.2.time": "12 min",
+      "step.3.name": "Die Netzhaut",
+      "step.3.text": "Ein Foto, keine Tropfen. Sehen wir etwas, das ärztlich geprüft werden sollte, sagen wir es.",
+      "step.3.time": "5 min",
+      "step.4.name": "Ihre Werte",
+      "step.4.text": "Gedruckt und erklärt. Sie gehören Ihnen, ob Sie bei uns kaufen oder nicht.",
+      "step.4.time": "3 min",
+      "steps.title": "Was dort passiert",
+      "faq.title": "Oft gefragt",
+      "faq.kids.q": "Testen Sie auch Kinder?",
+      "faq.kids.a": "Ab sechs Jahren. Jüngere Kinder gehören in eine Augenarztpraxis.",
+      "faq.own.q": "Können Sie Gläser in meine alte Fassung setzen?",
+      "faq.own.a": "Meistens. Bringen Sie sie mit, und wir sagen Ihnen vorher, ob sie hält.",
+      "faq.wrong.q": "Und wenn ich mich nicht an die Brille gewöhne?",
+      "faq.wrong.a": "Kommen Sie innerhalb von sechs Wochen wieder. Wir messen neu und schleifen neue Gläser, ohne Kosten.",
+      "shop.title": "Laden",
+      "shop.description": "Wo Bottom Row ist, wann offen ist und wer Ihre Augen prüft.",
+      "shop.heading": "Lens Street, an der Ecke",
+      "shop.lead": "Bahnhofsviertel. Den gelben Tresen findet man leicht, auch ohne Brille.",
+      "open.title": "Geöffnet",
+      "people.title": "Wir sind zu viert, eine Person ist immer in der Werkstatt",
+      "people.text": "Zwei prüfen Augen, eine Person schleift Gläser, und eine sagt Ihnen ehrlich, wenn eine Fassung nicht zu Ihnen passt.",
+      "hours.1.day": "Dienstag bis Freitag",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "Samstag",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "Sonntag und Montag",
+      "hours.3.time": "Geschlossen",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Diese Zeile ist leer",
+      "missing.text": "Es liegt nicht an Ihren Augen. Unter dieser Adresse gibt es keine Seite.",
+      "missing.home": "Zurück zum Laden",
+      "footer.line": "Lens Street, Bahnhofsviertel",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt. Die Menschen sind erfunden.",
+      "face-1.alt": "Eine Frau um die fünfundsechzig mit kurzem weißem Haar blickt durch eine dicke eckige schwarze Brille, ihr Gesicht füllt das Bild",
+      "frame.1.alt": "Dicke eckige schwarze Brille",
+      "frame.2.alt": "Dünne runde Stahlbrille",
+      "frame.3.alt": "Durchsichtige gelbe Brille",
+      "frame.4.alt": "Flaschengrüne Brille",
+      "frame.5.alt": "Schmale Brille aus mattem Titan",
+      "frame.6.alt": "Brille, oben schwarz und unten klar",
+      "phoropter.alt": "Ein Auge hinter der Linse eines schwarzen Sehtestgeräts in einem dunklen Raum",
+      "face-2.alt": "Ein Mann um die vierzig mit dünner runder Stahlbrille blickt zur Seite",
+      "hands.alt": "Zwei Hände setzen über einer weißen Werkbank ein klares Glas in eine schwarze Fassung",
+      "face-3.alt": "Eine Frau um die dreißig mit Sommersprossen blickt durch eine durchsichtige gelbe Brille",
+      "mirror.alt": "Ein lachender Mann mit dunklen Locken probiert an einem runden Spiegel eine gelbe Brille an",
+      "lenses.alt": "Reihen runder Probiergläser mit dünnen Metallrändern, von oben",
+      "shop.alt": "Der Laden: Stahlregale mit einzelnen Brillen und ein leuchtend gelber Tresen",
+      "face-4.alt": "Ein Mann um die fünfundfünfzig mit grauen Schläfen blickt durch eine schmale Titanbrille nach unten",
+      "many.alt": "Vierzehn Brillen in zwei Reihen auf Gelb, von oben",
+      "rows.eye-test": "Sehtest",
+      "rows.25-minutes-your-numbers-printed": "25 Minuten, Ihre Werte gedruckt",
+      "rows.contact-lens-fitting": "Kontaktlinsen anpassen",
+      "rows.with-a-trial-pair-for-a-week": "Mit einem Probepaar für eine Woche",
+      "rows.single-vision-lenses": "Einstärkengläser",
+      "rows.the-pair-thin-and-hardened": "Das Paar, dünn und gehärtet",
+      "rows.progressive-lenses": "Gleitsichtgläser",
+      "rows.the-pair-near-and-far-in-one-lens": "Das Paar, nah und fern in einem Glas",
+      "rows.sun-lenses": "Sonnengläser",
+      "rows.the-pair-in-your-strength": "Das Paar, in Ihrer Stärke",
+      "rows.bent-frame": "Verbogene Fassung",
+      "rows.straightened-while-you-wait": "Gerichtet, während Sie warten",
+      "rows.new-glasses": "Neue Brille",
+      "rows.contact-lenses": "Kontaktlinsen",
+      "rows.headaches-or-tired-eyes": "Kopfschmerzen oder müde Augen",
+      "rows.just-a-check": "Nur zur Kontrolle",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    },
+    "fr": {
+      "site.name": "Bottom Row",
+      "home.title": "Accueil",
+      "home.description": "Un magasin de lunettes avec sa salle d’examen de vue et son atelier. Réservez un examen ou une monture.",
+      "hero.title": "Lisez-vous",
+      "hero.2": "la dernière ligne ?",
+      "hero.3": "Un examen de vue dure 25 minutes et coûte 38 €.",
+      "hero.4": "Si cette ligne est facile, vous n’avez peut-être pas encore besoin de nous.",
+      "hero.book": "Réserver un examen",
+      "hero.frames": "Voir les montures",
+      "frames6.title": "Six montures qui portent le nom des lignes du tableau",
+      "frames6.text": "La première ligne est la plus facile à voir. La monture aussi.",
+      "frame.1.name": "E",
+      "frame.1.price": "240 €",
+      "frame.1.text": "Acétate noir, 8 mm d’épaisseur",
+      "frame.2.name": "F P",
+      "frame.2.price": "260 €",
+      "frame.2.text": "Ronde, acier poli",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "240 €",
+      "frame.3.text": "Acétate jaune transparent",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "240 €",
+      "frame.4.text": "Acétate vert bouteille",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "320 €",
+      "frame.5.text": "Titane mat, 11 grammes",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "260 €",
+      "frame.6.text": "Noire en haut, transparente en bas",
+      "exam.title": "25 minutes dans le noir",
+      "exam.text": "Une seule personne examine vos yeux de la première à la dernière ligne, explique chaque valeur et vous l’imprime. Portez-la chez l’opticien de votre choix.",
+      "exam.book": "Réserver un examen",
+      "steel.title": "F P pèse 16 grammes. À midi, vous l’avez oubliée.",
+      "steel.link": "Réserver une monture",
+      "work.title": "Vos verres sont taillés dans la pièce d’à côté",
+      "work.text": "Nous les taillons et les montons ici : la plupart des lunettes sont prêtes en trois jours. Une monture tordue, nous la redressons pendant que vous attendez.",
+      "work.link": "Les prix",
+      "yellow.title": "Une semaine à l’essai",
+      "yellow.text": "Emportez deux montures avec des verres neutres. Demandez leur avis à ceux qui doivent vous regarder.",
+      "yellow.link": "Réserver une monture",
+      "frames.title": "Montures",
+      "frames.description": "Six montures et leurs prix chez Bottom Row, avec les verres.",
+      "frames.heading": "De E à E D F C Z P",
+      "frames.lead": "Chaque monture existe en deux largeurs. Les verres sont en plus, la liste ci-dessous donne les prix.",
+      "prices.title": "Examens, verres, atelier",
+      "prices.note": "Tous les prix sont TTC.",
+      "reserve.title": "Réserver une monture",
+      "reserve.text": "Nous vous la gardons jusqu’au soir de ce jour. Rien à payer.",
+      "keep.name": "Votre nom",
+      "keep.contact": "Votre adresse e-mail",
+      "keep.frame": "Monture",
+      "keep.date": "Jour",
+      "reserve.send": "Réserver cette monture",
+      "reserve.done": "Merci. La monture porte votre nom jusqu’au soir.",
+      "test.title": "Examen de vue",
+      "test.description": "Réservez un examen de vue chez Bottom Row : 25 minutes, 38 €, chaque valeur expliquée.",
+      "test.heading": "Réserver un examen de vue",
+      "test.lead": "25 minutes, 38 €. Apportez les lunettes que vous portez, même les mauvaises.",
+      "visit.name": "Votre nom",
+      "visit.contact": "Votre adresse e-mail",
+      "visit.date": "Jour",
+      "visit.time": "Heure",
+      "visit.reason": "Pourquoi venez-vous ?",
+      "visit.note": "Quelque chose à nous dire ?",
+      "exam.send": "Réserver cette heure",
+      "exam.done": "Merci. Nous confirmons votre heure par e-mail aujourd’hui.",
+      "step.1.name": "Vos anciennes lunettes",
+      "step.1.text": "Nous mesurons ce que vous portez et demandons ce qui vous gêne.",
+      "step.1.time": "5 min",
+      "step.2.name": "Le tableau",
+      "step.2.text": "Chaque œil seul, puis les deux. Lequel est mieux, un ou deux ? Il n’y a pas de mauvaise réponse.",
+      "step.2.time": "12 min",
+      "step.3.name": "Le fond de l’œil",
+      "step.3.text": "Une photo, sans gouttes. Si quelque chose doit être vu par un médecin, nous vous le disons.",
+      "step.3.time": "5 min",
+      "step.4.name": "Vos valeurs",
+      "step.4.text": "Imprimées et expliquées. Elles sont à vous, que vous achetiez chez nous ou non.",
+      "step.4.time": "3 min",
+      "steps.title": "Comment ça se passe",
+      "faq.title": "Vos questions",
+      "faq.kids.q": "Examinez-vous les enfants ?",
+      "faq.kids.a": "À partir de six ans. Plus jeunes, ils doivent voir un ophtalmologue.",
+      "faq.own.q": "Pouvez-vous mettre des verres dans mon ancienne monture ?",
+      "faq.own.a": "En général, oui. Apportez-la, et nous vous disons avant de commencer si elle tiendra.",
+      "faq.wrong.q": "Et si je ne m’habitue pas aux lunettes ?",
+      "faq.wrong.a": "Revenez dans les six semaines. Nous mesurons à nouveau et taillons d’autres verres, sans frais.",
+      "shop.title": "Magasin",
+      "shop.description": "Où se trouve Bottom Row, quand c’est ouvert et qui examine vos yeux.",
+      "shop.heading": "Lens Street, à l’angle",
+      "shop.lead": "Quartier de la gare. Le comptoir jaune se trouve facilement, même sans lunettes.",
+      "open.title": "Ouvert",
+      "people.title": "Nous sommes quatre, dont toujours une personne à l’atelier",
+      "people.text": "Deux examinent les yeux, une personne taille les verres et une autre vous dit franchement quand une monture ne vous va pas.",
+      "hours.1.day": "Du mardi au vendredi",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "Samedi",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "Dimanche et lundi",
+      "hours.3.time": "Fermé",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Cette ligne est vide",
+      "missing.text": "Ce ne sont pas vos yeux. Il n’y a pas de page à cette adresse.",
+      "missing.home": "Retour au magasin",
+      "footer.line": "Lens Street, quartier de la gare",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle. Les personnes sont inventées.",
+      "face-1.alt": "Une femme d’environ soixante-cinq ans aux cheveux blancs courts regarde à travers d’épaisses lunettes noires carrées, son visage remplit l’image",
+      "frame.1.alt": "Épaisses lunettes noires carrées",
+      "frame.2.alt": "Fines lunettes rondes en acier",
+      "frame.3.alt": "Lunettes jaunes transparentes",
+      "frame.4.alt": "Lunettes vert bouteille",
+      "frame.5.alt": "Fines lunettes en titane mat",
+      "frame.6.alt": "Lunettes noires en haut et transparentes en bas",
+      "phoropter.alt": "Un œil derrière la lentille d’un appareil d’examen noir dans une pièce sombre",
+      "face-2.alt": "Un homme d’une quarantaine d’années aux fines lunettes rondes en acier regarde de côté",
+      "hands.alt": "Deux mains posent un verre dans une monture noire au-dessus d’un établi blanc",
+      "face-3.alt": "Une femme d’une trentaine d’années à taches de rousseur regarde à travers des lunettes jaunes transparentes",
+      "mirror.alt": "Un homme aux boucles brunes essaie en riant des lunettes jaunes devant un miroir rond",
+      "lenses.alt": "Des rangées de verres d’essai ronds cerclés de métal, vus de dessus",
+      "shop.alt": "Le magasin : des étagères d’acier où les lunettes sont posées une à une, et un comptoir jaune vif",
+      "face-4.alt": "Un homme d’environ cinquante-cinq ans aux tempes grises baisse les yeux derrière de fines lunettes en titane",
+      "many.alt": "Quatorze paires de lunettes sur deux rangées, sur fond jaune, vues de dessus",
+      "rows.eye-test": "Examen de vue",
+      "rows.25-minutes-your-numbers-printed": "25 minutes, vos valeurs imprimées",
+      "rows.contact-lens-fitting": "Adaptation de lentilles",
+      "rows.with-a-trial-pair-for-a-week": "Avec une paire d’essai pour une semaine",
+      "rows.single-vision-lenses": "Verres unifocaux",
+      "rows.the-pair-thin-and-hardened": "La paire, fine et durcie",
+      "rows.progressive-lenses": "Verres progressifs",
+      "rows.the-pair-near-and-far-in-one-lens": "La paire, de près et de loin dans un seul verre",
+      "rows.sun-lenses": "Verres solaires",
+      "rows.the-pair-in-your-strength": "La paire, à votre vue",
+      "rows.bent-frame": "Monture tordue",
+      "rows.straightened-while-you-wait": "Redressée pendant que vous attendez",
+      "rows.new-glasses": "Nouvelles lunettes",
+      "rows.contact-lenses": "Lentilles de contact",
+      "rows.headaches-or-tired-eyes": "Maux de tête ou yeux fatigués",
+      "rows.just-a-check": "Un simple contrôle",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    },
+    "cs": {
+      "site.name": "Bottom Row",
+      "home.title": "Domů",
+      "home.description": "Obchod s brýlemi s vlastní vyšetřovnou a dílnou. Objednejte se na měření zraku nebo si nechte odložit obroučky.",
+      "hero.title": "Přečtete",
+      "hero.2": "nejspodnější řádek?",
+      "hero.3": "Měření zraku trvá 25 minut a stojí 38 €.",
+      "hero.4": "Jestli je tenhle řádek snadný, možná nás ještě nepotřebujete.",
+      "hero.book": "Objednat měření",
+      "hero.frames": "Prohlédnout obroučky",
+      "frames6.title": "Šest obrouček podle řádků tabule",
+      "frames6.text": "První řádek je vidět nejlíp. Obroučky taky.",
+      "frame.1.name": "E",
+      "frame.1.price": "240 €",
+      "frame.1.text": "Černý acetát, tloušťka 8 mm",
+      "frame.2.name": "F P",
+      "frame.2.price": "260 €",
+      "frame.2.text": "Kulaté, leštěná ocel",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "240 €",
+      "frame.3.text": "Průhledný žlutý acetát",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "240 €",
+      "frame.4.text": "Lahvově zelený acetát",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "320 €",
+      "frame.5.text": "Matný titan, 11 gramů",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "260 €",
+      "frame.6.text": "Nahoře černé, dole čiré",
+      "exam.title": "25 minut potmě",
+      "exam.text": "Jeden člověk vám změří oči od prvního řádku po poslední, vysvětlí každé číslo a vytiskne vám ho. Můžete s ním k jakémukoli optikovi.",
+      "exam.book": "Objednat měření",
+      "steel.title": "F P váží 16 gramů. Do oběda na ně zapomenete.",
+      "steel.link": "Rezervovat obroučky",
+      "work.title": "Skla vám brousíme hned vedle",
+      "work.text": "Brousíme je a vsazujeme tady, takže většina brýlí je hotová za tři dny. Ohnuté obroučky srovnáme na počkání.",
+      "work.link": "Kolik to stojí",
+      "yellow.title": "Týden na zkoušku",
+      "yellow.text": "Vezměte si domů dvoje obroučky s obyčejnými skly. Zeptejte se lidí, kteří se na vás musí dívat.",
+      "yellow.link": "Rezervovat obroučky",
+      "frames.title": "Obroučky",
+      "frames.description": "Šestery obroučky a kolik u Bottom Row stojí i se skly.",
+      "frames.heading": "Od E po E D F C Z P",
+      "frames.lead": "Každé obroučky máme ve dvou šířkách. Skla se platí zvlášť, ceny jsou v seznamu níž.",
+      "prices.title": "Měření, skla, opravy",
+      "prices.note": "Všechny ceny jsou s daní.",
+      "reserve.title": "Rezervovat obroučky",
+      "reserve.text": "Odložíme vám je do večera toho dne. Nic neplatíte.",
+      "keep.name": "Vaše jméno",
+      "keep.contact": "Vaše e-mailová adresa",
+      "keep.frame": "Obroučky",
+      "keep.date": "Den",
+      "reserve.send": "Rezervovat tyto obroučky",
+      "reserve.done": "Děkujeme. Do večera je na obroučkách vaše jméno.",
+      "test.title": "Měření zraku",
+      "test.description": "Objednejte se u Bottom Row na měření zraku: 25 minut, 38 €, každé číslo vysvětlíme.",
+      "test.heading": "Objednat měření zraku",
+      "test.lead": "25 minut, 38 €. Vezměte s sebou brýle, které teď nosíte, i ty špatné.",
+      "visit.name": "Vaše jméno",
+      "visit.contact": "Vaše e-mailová adresa",
+      "visit.date": "Den",
+      "visit.time": "Čas",
+      "visit.reason": "Proč přicházíte?",
+      "visit.note": "Měli bychom něco vědět?",
+      "exam.send": "Objednat tento čas",
+      "exam.done": "Děkujeme. Čas vám dnes potvrdíme e-mailem.",
+      "step.1.name": "Vaše staré brýle",
+      "step.1.text": "Změříme, co nosíte teď, a zeptáme se, co vám na nich vadí.",
+      "step.1.time": "5 min",
+      "step.2.name": "Tabule",
+      "step.2.text": "Nejdřív každé oko zvlášť, pak obě. Co je lepší, jedna, nebo dvě? Špatná odpověď neexistuje.",
+      "step.2.time": "12 min",
+      "step.3.name": "Oční pozadí",
+      "step.3.text": "Jedna fotka, žádné kapky. Když uvidíme něco, na co by se měl podívat lékař, řekneme vám to.",
+      "step.3.time": "5 min",
+      "step.4.name": "Vaše čísla",
+      "step.4.text": "Vytištěná a vysvětlená. Jsou vaše, ať u nás nakoupíte, nebo ne.",
+      "step.4.time": "3 min",
+      "steps.title": "Co se tam děje",
+      "faq.title": "Často se ptáte",
+      "faq.kids.q": "Měříte zrak i dětem?",
+      "faq.kids.a": "Od šesti let. Mladší děti patří k očnímu lékaři.",
+      "faq.own.q": "Dáte skla do mých starých obrouček?",
+      "faq.own.a": "Většinou ano. Přineste je a my vám předem řekneme, jestli vydrží.",
+      "faq.wrong.q": "Co když si na brýle nezvyknu?",
+      "faq.wrong.a": "Přijďte do šesti týdnů. Přeměříme vás a vybrousíme nová skla, zdarma.",
+      "shop.title": "Obchod",
+      "shop.description": "Kde Bottom Row najdete, kdy má otevřeno a kdo vám změří zrak.",
+      "shop.heading": "Lens Street, na rohu",
+      "shop.lead": "Čtvrť u nádraží. Žlutý pult najdete snadno, i bez brýlí.",
+      "open.title": "Otevřeno",
+      "people.title": "Jsme čtyři a někdo je vždycky v dílně",
+      "people.text": "Dva měří zrak, jeden brousí skla a jeden vám upřímně řekne, když vám obroučky nesluší.",
+      "hours.1.day": "Úterý až pátek",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "Sobota",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "Neděle a pondělí",
+      "hours.3.time": "Zavřeno",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Tento řádek je prázdný",
+      "missing.text": "Není to vašima očima. Na této adrese žádná stránka není.",
+      "missing.home": "Zpět do obchodu",
+      "footer.line": "Lens Street, čtvrť u nádraží",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu. Lidé jsou vymyšlení.",
+      "face-1.alt": "Žena kolem pětašedesáti s krátkými bílými vlasy hledí skrz silné hranaté černé brýle, její tvář vyplňuje obraz",
+      "frame.1.alt": "Silné hranaté černé brýle",
+      "frame.2.alt": "Tenké kulaté ocelové brýle",
+      "frame.3.alt": "Průhledné žluté brýle",
+      "frame.4.alt": "Lahvově zelené brýle",
+      "frame.5.alt": "Úzké brýle z matného titanu",
+      "frame.6.alt": "Brýle nahoře černé a dole čiré",
+      "phoropter.alt": "Oko za čočkou černého měřicího přístroje v temné místnosti",
+      "face-2.alt": "Muž kolem čtyřicítky v tenkých kulatých ocelových brýlích se dívá stranou",
+      "hands.alt": "Dvě ruce vsazují čiré sklo do černých obrouček nad bílým pracovním stolem",
+      "face-3.alt": "Pihovatá žena kolem třicítky hledí skrz průhledné žluté brýle",
+      "mirror.alt": "Smějící se muž s tmavými kudrnami si u kulatého zrcadla zkouší žluté brýle",
+      "lenses.alt": "Řady kulatých zkušebních skel s tenkými kovovými obroučkami, shora",
+      "shop.alt": "Obchod: ocelové police s jednotlivými brýlemi a jasně žlutý pult",
+      "face-4.alt": "Muž kolem pětapadesáti s šedivými spánky se dívá dolů přes úzké titanové brýle",
+      "many.alt": "Čtrnáctery brýle ve dvou řadách na žlutém podkladu, shora",
+      "rows.eye-test": "Měření zraku",
+      "rows.25-minutes-your-numbers-printed": "25 minut, vaše čísla vytištěná",
+      "rows.contact-lens-fitting": "Aplikace kontaktních čoček",
+      "rows.with-a-trial-pair-for-a-week": "Se zkušebním párem na týden",
+      "rows.single-vision-lenses": "Jednoohnisková skla",
+      "rows.the-pair-thin-and-hardened": "Pár, tenká a tvrzená",
+      "rows.progressive-lenses": "Progresivní skla",
+      "rows.the-pair-near-and-far-in-one-lens": "Pár, nablízko i na dálku v jednom skle",
+      "rows.sun-lenses": "Sluneční skla",
+      "rows.the-pair-in-your-strength": "Pár, s vašimi dioptriemi",
+      "rows.bent-frame": "Ohnuté obroučky",
+      "rows.straightened-while-you-wait": "Srovnáme na počkání",
+      "rows.new-glasses": "Nové brýle",
+      "rows.contact-lenses": "Kontaktní čočky",
+      "rows.headaches-or-tired-eyes": "Bolesti hlavy nebo unavené oči",
+      "rows.just-a-check": "Jen kontrola",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    },
+    "da": {
+      "site.name": "Bottom Row",
+      "home.title": "Forside",
+      "home.description": "En brillebutik med eget prøverum og værksted. Bestil en synsprøve, eller reservér et stel.",
+      "hero.title": "Kan du læse",
+      "hero.2": "den nederste linje?",
+      "hero.3": "En synsprøve tager 25 minutter og koster 38 €.",
+      "hero.4": "Er denne linje let, har du måske ikke brug for os endnu.",
+      "hero.book": "Bestil synsprøve",
+      "hero.frames": "Se stellene",
+      "frames6.title": "Seks stel, opkaldt efter synstavlen",
+      "frames6.text": "Den første linje er nemmest at se. Det er stellet også.",
+      "frame.1.name": "E",
+      "frame.1.price": "240 €",
+      "frame.1.text": "Sort acetat, 8 mm tykt",
+      "frame.2.name": "F P",
+      "frame.2.price": "260 €",
+      "frame.2.text": "Rundt, poleret stål",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "240 €",
+      "frame.3.text": "Gennemsigtigt gult acetat",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "240 €",
+      "frame.4.text": "Flaskegrønt acetat",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "320 €",
+      "frame.5.text": "Mat titanium, 11 gram",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "260 €",
+      "frame.6.text": "Sort foroven, klart forneden",
+      "exam.title": "25 minutter i mørke",
+      "exam.text": "Én person prøver dine øjne fra første til sidste linje, forklarer hvert tal og printer det ud til dig. Tag det med til den optiker, du har lyst til.",
+      "exam.book": "Bestil synsprøve",
+      "steel.title": "F P vejer 16 gram. Ved frokosttid har du glemt det.",
+      "steel.link": "Reservér et stel",
+      "work.title": "Dine glas slibes i rummet ved siden af",
+      "work.text": "Vi sliber og monterer dem her, så de fleste briller er klar på tre dage. Et bøjet stel retter vi, mens du venter.",
+      "work.link": "Hvad det koster",
+      "yellow.title": "Prøv dem i en uge",
+      "yellow.text": "Tag to stel med almindeligt glas med hjem. Spørg dem, der skal se på dig.",
+      "yellow.link": "Reservér et stel",
+      "frames.title": "Stel",
+      "frames.description": "Seks stel, og hvad de koster hos Bottom Row, med glas.",
+      "frames.heading": "Fra E til E D F C Z P",
+      "frames.lead": "Alle stel findes i to bredder. Glas koster ekstra, og listen herunder siger hvor meget.",
+      "prices.title": "Prøver, glas, service",
+      "prices.note": "Alle priser er med moms.",
+      "reserve.title": "Reservér et stel",
+      "reserve.text": "Vi gemmer det til dig til om aftenen den dag. Det koster ikke noget.",
+      "keep.name": "Dit navn",
+      "keep.contact": "Din e-mailadresse",
+      "keep.frame": "Stel",
+      "keep.date": "Dag",
+      "reserve.send": "Reservér dette stel",
+      "reserve.done": "Tak. Stellet har dit navn på til om aftenen.",
+      "test.title": "Synsprøve",
+      "test.description": "Bestil en synsprøve hos Bottom Row: 25 minutter, 38 €, og hvert tal bliver forklaret.",
+      "test.heading": "Bestil en synsprøve",
+      "test.lead": "25 minutter, 38 €. Tag de briller med, du går med nu, også de dårlige.",
+      "visit.name": "Dit navn",
+      "visit.contact": "Din e-mailadresse",
+      "visit.date": "Dag",
+      "visit.time": "Tidspunkt",
+      "visit.reason": "Hvorfor kommer du?",
+      "visit.note": "Er der noget, vi bør vide?",
+      "exam.send": "Bestil denne tid",
+      "exam.done": "Tak. Vi bekræfter din tid på e-mail i dag.",
+      "step.1.name": "Dine gamle briller",
+      "step.1.text": "Vi måler det, du går med nu, og spørger, hvad der irriterer dig.",
+      "step.1.time": "5 min",
+      "step.2.name": "Synstavlen",
+      "step.2.text": "Først hvert øje for sig, så begge. Hvad er bedst, et eller to? Der er ingen forkerte svar.",
+      "step.2.time": "12 min",
+      "step.3.name": "Øjets bagside",
+      "step.3.text": "Ét foto, ingen dråber. Ser vi noget, en læge bør se på, siger vi det.",
+      "step.3.time": "5 min",
+      "step.4.name": "Dine tal",
+      "step.4.text": "Printet og forklaret. De er dine, uanset om du køber hos os.",
+      "step.4.time": "3 min",
+      "steps.title": "Hvad der sker",
+      "faq.title": "Ofte spurgt",
+      "faq.kids.q": "Prøver I børns syn?",
+      "faq.kids.a": "Fra seks år. Yngre børn bør ses af en øjenlæge.",
+      "faq.own.q": "Kan I sætte glas i mit gamle stel?",
+      "faq.own.a": "Som regel. Tag det med, så siger vi, før vi går i gang, om det holder.",
+      "faq.wrong.q": "Hvad hvis jeg ikke vænner mig til brillerne?",
+      "faq.wrong.a": "Kom igen inden for seks uger. Vi måler igen og sliber nye glas uden beregning.",
+      "shop.title": "Butikken",
+      "shop.description": "Hvor Bottom Row ligger, hvornår der er åbent, og hvem der prøver dine øjne.",
+      "shop.heading": "Lens Street, på hjørnet",
+      "shop.lead": "Stationskvarteret. Den gule disk er nem at finde, også uden briller.",
+      "open.title": "Åbent",
+      "people.title": "Vi er fire, og én er altid i værkstedet",
+      "people.text": "To prøver øjne, én sliber glas, og én siger ærligt, når et stel ikke klæder dig.",
+      "hours.1.day": "Tirsdag til fredag",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "Lørdag",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "Søndag og mandag",
+      "hours.3.time": "Lukket",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Denne linje er tom",
+      "missing.text": "Det er ikke dine øjne. Der er ingen side på denne adresse.",
+      "missing.home": "Tilbage til butikken",
+      "footer.line": "Lens Street, stationskvarteret",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon. Personerne er opdigtede.",
+      "face-1.alt": "En kvinde på omkring femogtres med kort hvidt hår ser gennem tykke firkantede sorte briller, ansigtet fylder billedet",
+      "frame.1.alt": "Tykke firkantede sorte briller",
+      "frame.2.alt": "Tynde runde stålbriller",
+      "frame.3.alt": "Gennemsigtige gule briller",
+      "frame.4.alt": "Flaskegrønne briller",
+      "frame.5.alt": "Smalle briller i mat titanium",
+      "frame.6.alt": "Briller, sorte foroven og klare forneden",
+      "phoropter.alt": "Et øje bag linsen på et sort synsprøveapparat i et mørkt rum",
+      "face-2.alt": "En mand på omkring fyrre med tynde runde stålbriller ser til siden",
+      "hands.alt": "To hænder sætter et klart glas i et sort stel over et hvidt arbejdsbord",
+      "face-3.alt": "En fregnet kvinde på omkring tredive ser gennem gennemsigtige gule briller",
+      "mirror.alt": "En leende mand med mørke krøller prøver gule briller foran et rundt spejl",
+      "lenses.alt": "Rækker af runde prøveglas med tynde metalkanter, set oppefra",
+      "shop.alt": "Butikken: stålhylder med enkelte briller og en knaldgul disk",
+      "face-4.alt": "En mand på omkring femoghalvtreds med grå tindinger ser ned gennem smalle titaniumbriller",
+      "many.alt": "Fjorten par briller i to rækker på gult, set oppefra",
+      "rows.eye-test": "Synsprøve",
+      "rows.25-minutes-your-numbers-printed": "25 minutter, dine tal på print",
+      "rows.contact-lens-fitting": "Tilpasning af kontaktlinser",
+      "rows.with-a-trial-pair-for-a-week": "Med et prøvepar i en uge",
+      "rows.single-vision-lenses": "Enkeltstyrkeglas",
+      "rows.the-pair-thin-and-hardened": "Et par, tynde og hærdede",
+      "rows.progressive-lenses": "Progressive glas",
+      "rows.the-pair-near-and-far-in-one-lens": "Et par, nær og fjern i ét glas",
+      "rows.sun-lenses": "Solglas",
+      "rows.the-pair-in-your-strength": "Et par i din styrke",
+      "rows.bent-frame": "Bøjet stel",
+      "rows.straightened-while-you-wait": "Rettet, mens du venter",
+      "rows.new-glasses": "Nye briller",
+      "rows.contact-lenses": "Kontaktlinser",
+      "rows.headaches-or-tired-eyes": "Hovedpine eller trætte øjne",
+      "rows.just-a-check": "Bare et tjek",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    },
+    "ar": {
+      "site.name": "Bottom Row",
+      "home.title": "الرئيسية",
+      "home.description": "متجر نظارات فيه غرفة لفحص النظر وورشة خاصة. احجز فحصًا أو إطارًا.",
+      "hero.title": "هل تقرأ",
+      "hero.2": "السطر الأخير؟",
+      "hero.3": "يستغرق فحص النظر 25 دقيقة ويكلف 38 يورو.",
+      "hero.4": "إن كان هذا السطر سهلًا، فقد لا تحتاج إلينا بعد.",
+      "hero.book": "احجز فحص نظر",
+      "hero.frames": "شاهد الإطارات",
+      "frames6.title": "ستة إطارات تحمل أسماء سطور اللوحة",
+      "frames6.text": "السطر الأول هو الأسهل رؤية، وكذلك الإطار.",
+      "frame.1.name": "E",
+      "frame.1.price": "240 €",
+      "frame.1.text": "أسيتات أسود بسُمك 8 مم",
+      "frame.2.name": "F P",
+      "frame.2.price": "260 €",
+      "frame.2.text": "دائري، فولاذ مصقول",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "240 €",
+      "frame.3.text": "أسيتات أصفر شفاف",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "240 €",
+      "frame.4.text": "أسيتات أخضر داكن",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "320 €",
+      "frame.5.text": "تيتانيوم مطفأ، 11 غرامًا",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "260 €",
+      "frame.6.text": "أسود من الأعلى وشفاف من الأسفل",
+      "exam.title": "25 دقيقة في العتمة",
+      "exam.text": "يفحص شخص واحد عينيك من السطر الأول إلى الأخير، ويشرح كل رقم ويطبعه لك. يمكنك أخذه إلى أي متجر نظارات تريد.",
+      "exam.book": "احجز فحص نظر",
+      "steel.title": "يزن F P ستة عشر غرامًا. تنساه قبل الظهر.",
+      "steel.link": "احجز إطارًا",
+      "work.title": "عدساتك تُقطع في الغرفة المجاورة",
+      "work.text": "نقطعها ونركّبها هنا، لذلك تجهز معظم النظارات خلال ثلاثة أيام. أما الإطار المعوج فنعدّله وأنت تنتظر.",
+      "work.link": "كم يكلف",
+      "yellow.title": "جرّبها أسبوعًا",
+      "yellow.text": "خذ إطارين بعدسات عادية إلى البيت، واسأل من ينظرون إليك كل يوم.",
+      "yellow.link": "احجز إطارًا",
+      "frames.title": "الإطارات",
+      "frames.description": "ستة إطارات وأسعارها مع العدسات لدى Bottom Row.",
+      "frames.heading": "من E إلى E D F C Z P",
+      "frames.lead": "كل إطار متوفر بعرضين. العدسات بسعر إضافي تجده في القائمة أدناه.",
+      "prices.title": "الفحوص والعدسات والإصلاحات",
+      "prices.note": "كل الأسعار شاملة الضريبة.",
+      "reserve.title": "احجز إطارًا",
+      "reserve.text": "نحتفظ به لك حتى مساء ذلك اليوم، دون أن تدفع شيئًا.",
+      "keep.name": "اسمك",
+      "keep.contact": "بريدك الإلكتروني",
+      "keep.frame": "الإطار",
+      "keep.date": "اليوم",
+      "reserve.send": "احجز هذا الإطار",
+      "reserve.done": "شكرًا لك. يحمل الإطار اسمك حتى ذلك المساء.",
+      "test.title": "فحص النظر",
+      "test.description": "احجز فحص نظر لدى Bottom Row: 25 دقيقة، 38 يورو، مع شرح كل رقم.",
+      "test.heading": "احجز فحص نظر",
+      "test.lead": "25 دقيقة، 38 يورو. أحضر النظارة التي تضعها الآن، حتى السيئة منها.",
+      "visit.name": "اسمك",
+      "visit.contact": "بريدك الإلكتروني",
+      "visit.date": "اليوم",
+      "visit.time": "الوقت",
+      "visit.reason": "ما سبب زيارتك؟",
+      "visit.note": "هل من شيء ينبغي أن نعرفه؟",
+      "exam.send": "احجز هذا الموعد",
+      "exam.done": "شكرًا لك. نؤكد موعدك اليوم بالبريد الإلكتروني.",
+      "step.1.name": "نظارتك القديمة",
+      "step.1.text": "نقيس ما تضعه الآن ونسألك عمّا يزعجك فيه.",
+      "step.1.time": "5 min",
+      "step.2.name": "اللوحة",
+      "step.2.text": "كل عين وحدها ثم الاثنتان معًا. أيهما أفضل، الأولى أم الثانية؟ لا توجد إجابة خاطئة.",
+      "step.2.time": "12 min",
+      "step.3.name": "قاع العين",
+      "step.3.text": "صورة واحدة دون قطرات. إن رأينا ما يستدعي زيارة طبيب، أخبرناك.",
+      "step.3.time": "5 min",
+      "step.4.name": "أرقامك",
+      "step.4.text": "مطبوعة ومشروحة. هي لك، سواء اشتريت منا أم لا.",
+      "step.4.time": "3 min",
+      "steps.title": "ماذا يحدث هناك",
+      "faq.title": "أسئلة متكررة",
+      "faq.kids.q": "هل تفحصون الأطفال؟",
+      "faq.kids.a": "من عمر ست سنوات. الأصغر سنًا يحتاجون إلى طبيب عيون.",
+      "faq.own.q": "هل يمكنكم تركيب عدسات في إطاري القديم؟",
+      "faq.own.a": "غالبًا. أحضره، ونخبرك قبل أن نبدأ إن كان سيتحمّل.",
+      "faq.wrong.q": "ماذا لو لم أعتد على النظارة؟",
+      "faq.wrong.a": "عُد خلال ستة أسابيع. نقيس من جديد ونقطع عدسات جديدة مجانًا.",
+      "shop.title": "المتجر",
+      "shop.description": "أين يقع Bottom Row ومتى يفتح ومن يفحص عينيك.",
+      "shop.heading": "شارع لِنس، عند الزاوية",
+      "shop.lead": "حي المحطة. من السهل أن تجد الطاولة الصفراء، حتى دون نظارة.",
+      "open.title": "أوقات العمل",
+      "people.title": "نحن أربعة، وواحد منا دائمًا في الورشة",
+      "people.text": "اثنان يفحصان النظر، وواحد يقطع العدسات، وواحد يخبرك بصراحة حين لا يناسبك الإطار.",
+      "hours.1.day": "من الثلاثاء إلى الجمعة",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "السبت",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "الأحد والاثنين",
+      "hours.3.time": "مغلق",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "هذا السطر فارغ",
+      "missing.text": "المشكلة ليست في عينيك. لا توجد صفحة في هذا العنوان.",
+      "missing.home": "العودة إلى المتجر",
+      "footer.line": "شارع لِنس، حي المحطة",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب. الأشخاص من وحي الخيال.",
+      "face-1.alt": "امرأة في نحو الخامسة والستين بشعر أبيض قصير تنظر عبر نظارة سوداء مربعة سميكة، ووجهها يملأ الصورة",
+      "frame.1.alt": "نظارة سوداء مربعة سميكة",
+      "frame.2.alt": "نظارة فولاذية دائرية رفيعة",
+      "frame.3.alt": "نظارة صفراء شفافة",
+      "frame.4.alt": "نظارة خضراء داكنة",
+      "frame.5.alt": "نظارة رفيعة من التيتانيوم المطفأ",
+      "frame.6.alt": "نظارة سوداء من الأعلى وشفافة من الأسفل",
+      "phoropter.alt": "عين تظهر خلف عدسة جهاز أسود لفحص النظر في غرفة معتمة",
+      "face-2.alt": "رجل في نحو الأربعين بنظارة فولاذية دائرية رفيعة ينظر جانبًا",
+      "hands.alt": "يدان تركّبان عدسة شفافة في إطار أسود فوق طاولة عمل بيضاء",
+      "face-3.alt": "امرأة في نحو الثلاثين بوجه منمّش تنظر عبر نظارة صفراء شفافة",
+      "mirror.alt": "رجل بشعر داكن مجعد يضحك وهو يجرّب نظارة صفراء أمام مرآة دائرية",
+      "lenses.alt": "صفوف من عدسات الاختبار الدائرية بحواف معدنية رفيعة، من الأعلى",
+      "shop.alt": "المتجر: رفوف فولاذية عليها نظارات منفردة وطاولة صفراء زاهية",
+      "face-4.alt": "رجل في نحو الخامسة والخمسين بفودين رماديين ينظر إلى الأسفل عبر نظارة تيتانيوم رفيعة",
+      "many.alt": "أربع عشرة نظارة في صفين على خلفية صفراء، من الأعلى",
+      "rows.eye-test": "فحص النظر",
+      "rows.25-minutes-your-numbers-printed": "25 دقيقة، وأرقامك مطبوعة",
+      "rows.contact-lens-fitting": "ملاءمة العدسات اللاصقة",
+      "rows.with-a-trial-pair-for-a-week": "مع زوج للتجربة لمدة أسبوع",
+      "rows.single-vision-lenses": "عدسات أحادية الرؤية",
+      "rows.the-pair-thin-and-hardened": "الزوج، رقيقة ومقوّاة",
+      "rows.progressive-lenses": "عدسات متدرجة",
+      "rows.the-pair-near-and-far-in-one-lens": "الزوج، للقريب والبعيد في عدسة واحدة",
+      "rows.sun-lenses": "عدسات شمسية",
+      "rows.the-pair-in-your-strength": "الزوج، حسب قياسك",
+      "rows.bent-frame": "إطار معوج",
+      "rows.straightened-while-you-wait": "نعدّله وأنت تنتظر",
+      "rows.new-glasses": "نظارة جديدة",
+      "rows.contact-lenses": "عدسات لاصقة",
+      "rows.headaches-or-tired-eyes": "صداع أو إجهاد في العينين",
+      "rows.just-a-check": "مجرد فحص",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    },
+    "zh-CN": {
+      "site.name": "Bottom Row",
+      "home.title": "首页",
+      "home.description": "一家自带验光室和工坊的眼镜店。可预约验光，也可预留镜框。",
+      "hero.title": "您能看清",
+      "hero.2": "最下面一行吗？",
+      "hero.3": "验光需 25 分钟，费用 38 欧元。",
+      "hero.4": "如果这一行看着轻松，您也许还用不着我们。",
+      "hero.book": "预约验光",
+      "hero.frames": "看看镜框",
+      "frames6.title": "六副镜框，以视力表命名",
+      "frames6.text": "第一行最容易看清，这副镜框也是。",
+      "frame.1.name": "E",
+      "frame.1.price": "€240",
+      "frame.1.text": "黑色板材，厚 8 毫米",
+      "frame.2.name": "F P",
+      "frame.2.price": "€260",
+      "frame.2.text": "圆形，抛光钢",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "€240",
+      "frame.3.text": "透明黄色板材",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "€240",
+      "frame.4.text": "瓶绿色板材",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "€320",
+      "frame.5.text": "哑光钛，11 克",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "€260",
+      "frame.6.text": "上黑，下透明",
+      "exam.title": "暗室里的 25 分钟",
+      "exam.text": "由同一个人从第一行测到最后一行，讲解每个数值，并打印给您。拿去哪家眼镜店都行。",
+      "exam.book": "预约验光",
+      "steel.title": "F P 重 16 克。到中午您就忘了它。",
+      "steel.link": "预留镜框",
+      "work.title": "镜片就在隔壁打磨",
+      "work.text": "我们就在这里打磨、装配，多数眼镜三天可取。镜框弯了，等一会儿就能校好。",
+      "work.link": "看看价格",
+      "yellow.title": "试戴一周",
+      "yellow.text": "把两副平光镜框带回家，问问那些天天看着您的人。",
+      "yellow.link": "预留镜框",
+      "frames.title": "镜框",
+      "frames.description": "Bottom Row 的六副镜框，以及镜框和镜片的价格。",
+      "frames.heading": "从 E 到 E D F C Z P",
+      "frames.lead": "每副镜框有两种宽度。镜片另计，价格见下方列表。",
+      "prices.title": "价目表",
+      "prices.note": "所有价格均含税。",
+      "reserve.title": "预留镜框",
+      "reserve.text": "我们为您留到当天晚上，无需付款。",
+      "keep.name": "您的姓名",
+      "keep.contact": "您的邮箱地址",
+      "keep.frame": "镜框",
+      "keep.date": "日期",
+      "reserve.send": "预留这副镜框",
+      "reserve.done": "谢谢。这副镜框会写上您的名字，留到当晚。",
+      "test.title": "验光",
+      "test.description": "在 Bottom Row 预约验光：25 分钟，38 欧元，每个数值都讲清楚。",
+      "test.heading": "预约验光",
+      "test.lead": "25 分钟，38 欧元。请带上您现在戴的眼镜，不合适的也带来。",
+      "visit.name": "您的姓名",
+      "visit.contact": "您的邮箱地址",
+      "visit.date": "日期",
+      "visit.time": "时间",
+      "visit.reason": "您为什么来？",
+      "visit.note": "有什么要告诉我们的吗？",
+      "exam.send": "预约这个时间",
+      "exam.done": "谢谢。我们今天会发邮件确认您的时间。",
+      "step.1.name": "您的旧眼镜",
+      "step.1.text": "先测您现在戴的眼镜，再问问哪里不舒服。",
+      "step.1.time": "5 min",
+      "step.2.name": "视力表",
+      "step.2.text": "先测单眼，再测双眼。一和二，哪个更清楚？没有错误答案。",
+      "step.2.time": "12 min",
+      "step.3.name": "眼底",
+      "step.3.text": "拍一张照片，不滴眼药水。如果发现该看医生的情况，我们会告诉您。",
+      "step.3.time": "5 min",
+      "step.4.name": "您的数值",
+      "step.4.text": "打印出来并讲解清楚。不管在不在我们这里买，都归您。",
+      "step.4.time": "3 min",
+      "steps.title": "里面会做什么",
+      "faq.title": "常见问题",
+      "faq.kids.q": "给孩子验光吗？",
+      "faq.kids.a": "六岁起可以。更小的孩子应去看眼科医生。",
+      "faq.own.q": "能给我的旧镜框配镜片吗？",
+      "faq.own.a": "一般可以。请带来，动手之前我们会告诉您它撑不撑得住。",
+      "faq.wrong.q": "新眼镜戴不惯怎么办？",
+      "faq.wrong.a": "六周之内回来。我们重新测量、重新磨片，不收钱。",
+      "shop.title": "门店",
+      "shop.description": "Bottom Row 在哪里、几点开门、谁为您验光。",
+      "shop.heading": "Lens Street 街角",
+      "shop.lead": "车站区。黄色柜台很好找，不戴眼镜也看得见。",
+      "open.title": "营业时间",
+      "people.title": "我们四个人，总有一个在工坊里",
+      "people.text": "两人验光，一人磨片，还有一人会在镜框不适合您时直说。",
+      "hours.1.day": "周二至周五",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "周六",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "周日和周一",
+      "hours.3.time": "休息",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "这一行是空的",
+      "missing.text": "不是您眼睛的问题。这个地址没有页面。",
+      "missing.home": "回到店里",
+      "footer.line": "车站区 Lens Street",
+      "footer.credits": "照片由 ChatGPT 为此模板制作。人物均为虚构。",
+      "face-1.alt": "一位六十五岁左右的白色短发女士透过厚厚的黑色方框眼镜看过来，面孔占满画面",
+      "frame.1.alt": "厚实的黑色方框眼镜",
+      "frame.2.alt": "纤细的圆形钢框眼镜",
+      "frame.3.alt": "透明黄色眼镜",
+      "frame.4.alt": "瓶绿色眼镜",
+      "frame.5.alt": "纤细的哑光钛框眼镜",
+      "frame.6.alt": "上黑下透明的眼镜",
+      "phoropter.alt": "暗室里，黑色验光仪的镜片后露出一只眼睛",
+      "face-2.alt": "一位四十岁左右的男士戴着纤细的圆形钢框眼镜，望向一侧",
+      "hands.alt": "白色工作台上，一双手把透明镜片装进黑色镜框",
+      "face-3.alt": "一位三十岁左右、长着雀斑的女士透过透明黄色眼镜看过来",
+      "mirror.alt": "一位深色卷发的男士在圆镜前笑着试戴黄色眼镜",
+      "lenses.alt": "俯视：一排排细金属边的圆形试镜片",
+      "shop.alt": "店内：钢制层架上一副副陈列的眼镜，和一张亮黄色柜台",
+      "face-4.alt": "一位五十五岁左右、两鬓斑白的男士戴着纤细的钛框眼镜，低头看着",
+      "many.alt": "俯视：黄色底上排成两行的十四副眼镜",
+      "rows.eye-test": "验光",
+      "rows.25-minutes-your-numbers-printed": "25 分钟，数值打印给您",
+      "rows.contact-lens-fitting": "隐形眼镜验配",
+      "rows.with-a-trial-pair-for-a-week": "含一周试戴片",
+      "rows.single-vision-lenses": "单光镜片",
+      "rows.the-pair-thin-and-hardened": "一副，轻薄加硬",
+      "rows.progressive-lenses": "渐进镜片",
+      "rows.the-pair-near-and-far-in-one-lens": "一副，看近看远一片解决",
+      "rows.sun-lenses": "太阳镜片",
+      "rows.the-pair-in-your-strength": "一副，按您的度数",
+      "rows.bent-frame": "镜框校正",
+      "rows.straightened-while-you-wait": "立等可取",
+      "rows.new-glasses": "配新眼镜",
+      "rows.contact-lenses": "隐形眼镜",
+      "rows.headaches-or-tired-eyes": "头痛或眼睛疲劳",
+      "rows.just-a-check": "只是检查一下",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    },
+    "zh-TW": {
+      "site.name": "Bottom Row",
+      "home.title": "首頁",
+      "home.description": "一家自有驗光室和工坊的眼鏡店。可預約驗光，也可預留鏡框。",
+      "hero.title": "您能看清",
+      "hero.2": "最下面一行嗎？",
+      "hero.3": "驗光需 25 分鐘，費用 38 歐元。",
+      "hero.4": "如果這一行看著輕鬆，您也許還用不著我們。",
+      "hero.book": "預約驗光",
+      "hero.frames": "看看鏡框",
+      "frames6.title": "六副鏡框，以視力表命名",
+      "frames6.text": "第一行最容易看清，這副鏡框也是。",
+      "frame.1.name": "E",
+      "frame.1.price": "€240",
+      "frame.1.text": "黑色板材，厚 8 公釐",
+      "frame.2.name": "F P",
+      "frame.2.price": "€260",
+      "frame.2.text": "圓形，拋光鋼",
+      "frame.3.name": "T O Z",
+      "frame.3.price": "€240",
+      "frame.3.text": "透明黃色板材",
+      "frame.4.name": "L P E D",
+      "frame.4.price": "€240",
+      "frame.4.text": "瓶綠色板材",
+      "frame.5.name": "P E C F D",
+      "frame.5.price": "€320",
+      "frame.5.text": "霧面鈦，11 公克",
+      "frame.6.name": "E D F C Z P",
+      "frame.6.price": "€260",
+      "frame.6.text": "上黑，下透明",
+      "exam.title": "暗室裡的 25 分鐘",
+      "exam.text": "由同一個人從第一行測到最後一行，講解每個數值，並列印給您。拿去哪家眼鏡店都行。",
+      "exam.book": "預約驗光",
+      "steel.title": "F P 重 16 公克。到中午您就忘了它。",
+      "steel.link": "預留鏡框",
+      "work.title": "鏡片就在隔壁打磨",
+      "work.text": "我們就在這裡打磨、裝配，多數眼鏡三天可取。鏡框彎了，等一會兒就能校好。",
+      "work.link": "看看價格",
+      "yellow.title": "試戴一週",
+      "yellow.text": "把兩副平光鏡框帶回家，問問那些天天看著您的人。",
+      "yellow.link": "預留鏡框",
+      "frames.title": "鏡框",
+      "frames.description": "Bottom Row 的六副鏡框，以及鏡框和鏡片的價格。",
+      "frames.heading": "從 E 到 E D F C Z P",
+      "frames.lead": "每副鏡框有兩種寬度。鏡片另計，價格見下方列表。",
+      "prices.title": "價目表",
+      "prices.note": "所有價格均含稅。",
+      "reserve.title": "預留鏡框",
+      "reserve.text": "我們為您留到當天晚上，無需付款。",
+      "keep.name": "您的姓名",
+      "keep.contact": "您的電子郵件地址",
+      "keep.frame": "鏡框",
+      "keep.date": "日期",
+      "reserve.send": "預留這副鏡框",
+      "reserve.done": "謝謝。這副鏡框會寫上您的名字，留到當晚。",
+      "test.title": "驗光",
+      "test.description": "在 Bottom Row 預約驗光：25 分鐘，38 歐元，每個數值都講清楚。",
+      "test.heading": "預約驗光",
+      "test.lead": "25 分鐘，38 歐元。請帶上您現在戴的眼鏡，不合適的也帶來。",
+      "visit.name": "您的姓名",
+      "visit.contact": "您的電子郵件地址",
+      "visit.date": "日期",
+      "visit.time": "時間",
+      "visit.reason": "您為什麼來？",
+      "visit.note": "有什麼要告訴我們的嗎？",
+      "exam.send": "預約這個時間",
+      "exam.done": "謝謝。我們今天會寄電子郵件確認您的時間。",
+      "step.1.name": "您的舊眼鏡",
+      "step.1.text": "先測您現在戴的眼鏡，再問問哪裡不舒服。",
+      "step.1.time": "5 min",
+      "step.2.name": "視力表",
+      "step.2.text": "先測單眼，再測雙眼。一和二，哪個更清楚？沒有錯誤答案。",
+      "step.2.time": "12 min",
+      "step.3.name": "眼底",
+      "step.3.text": "拍一張照片，不點眼藥水。如果發現該看醫生的情況，我們會告訴您。",
+      "step.3.time": "5 min",
+      "step.4.name": "您的數值",
+      "step.4.text": "列印出來並講解清楚。不管在不在我們這裡買，都歸您。",
+      "step.4.time": "3 min",
+      "steps.title": "裡面會做什麼",
+      "faq.title": "常見問題",
+      "faq.kids.q": "幫孩子驗光嗎？",
+      "faq.kids.a": "六歲起可以。更小的孩子應去看眼科醫生。",
+      "faq.own.q": "能幫我的舊鏡框配鏡片嗎？",
+      "faq.own.a": "一般可以。請帶來，動手之前我們會告訴您它撐不撐得住。",
+      "faq.wrong.q": "新眼鏡戴不慣怎麼辦？",
+      "faq.wrong.a": "六週之內回來。我們重新測量、重新磨片，不收錢。",
+      "shop.title": "門市",
+      "shop.description": "Bottom Row 在哪裡、幾點開門、誰為您驗光。",
+      "shop.heading": "Lens Street 街角",
+      "shop.lead": "車站區。黃色櫃檯很好找，不戴眼鏡也看得見。",
+      "open.title": "營業時間",
+      "people.title": "我們四個人，總有一個在工坊裡",
+      "people.text": "兩人驗光，一人磨片，還有一人會在鏡框不適合您時直說。",
+      "hours.1.day": "週二至週五",
+      "hours.1.time": "9:30–18:30",
+      "hours.2.day": "週六",
+      "hours.2.time": "10:00–16:00",
+      "hours.3.day": "週日和週一",
+      "hours.3.time": "休息",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "這一行是空的",
+      "missing.text": "不是您眼睛的問題。這個網址沒有頁面。",
+      "missing.home": "回到店裡",
+      "footer.line": "車站區 Lens Street",
+      "footer.credits": "照片由 ChatGPT 為此範本製作。人物均為虛構。",
+      "face-1.alt": "一位六十五歲左右的白色短髮女士透過厚厚的黑色方框眼鏡看過來，面孔佔滿畫面",
+      "frame.1.alt": "厚實的黑色方框眼鏡",
+      "frame.2.alt": "纖細的圓形鋼框眼鏡",
+      "frame.3.alt": "透明黃色眼鏡",
+      "frame.4.alt": "瓶綠色眼鏡",
+      "frame.5.alt": "纖細的霧面鈦框眼鏡",
+      "frame.6.alt": "上黑下透明的眼鏡",
+      "phoropter.alt": "暗室裡，黑色驗光儀的鏡片後露出一隻眼睛",
+      "face-2.alt": "一位四十歲左右的男士戴著纖細的圓形鋼框眼鏡，望向一側",
+      "hands.alt": "白色工作檯上，一雙手把透明鏡片裝進黑色鏡框",
+      "face-3.alt": "一位三十歲左右、長著雀斑的女士透過透明黃色眼鏡看過來",
+      "mirror.alt": "一位深色捲髮的男士在圓鏡前笑著試戴黃色眼鏡",
+      "lenses.alt": "俯視：一排排細金屬邊的圓形試鏡片",
+      "shop.alt": "店內：鋼製層架上一副副陳列的眼鏡，和一張亮黃色櫃檯",
+      "face-4.alt": "一位五十五歲左右、兩鬢斑白的男士戴著纖細的鈦框眼鏡，低頭看著",
+      "many.alt": "俯視：黃色底上排成兩行的十四副眼鏡",
+      "rows.eye-test": "驗光",
+      "rows.25-minutes-your-numbers-printed": "25 分鐘，數值列印給您",
+      "rows.contact-lens-fitting": "隱形眼鏡驗配",
+      "rows.with-a-trial-pair-for-a-week": "含一週試戴片",
+      "rows.single-vision-lenses": "單光鏡片",
+      "rows.the-pair-thin-and-hardened": "一副，輕薄加硬",
+      "rows.progressive-lenses": "漸進鏡片",
+      "rows.the-pair-near-and-far-in-one-lens": "一副，看近看遠一片解決",
+      "rows.sun-lenses": "太陽鏡片",
+      "rows.the-pair-in-your-strength": "一副，按您的度數",
+      "rows.bent-frame": "鏡框校正",
+      "rows.straightened-while-you-wait": "立等可取",
+      "rows.new-glasses": "配新眼鏡",
+      "rows.contact-lenses": "隱形眼鏡",
+      "rows.headaches-or-tired-eyes": "頭痛或眼睛疲勞",
+      "rows.just-a-check": "只是檢查一下",
+      "rows.9-30": "9:30",
+      "rows.11-00": "11:00",
+      "rows.13-30": "13:30",
+      "rows.15-00": "15:00",
+      "rows.16-30": "16:30",
+      "rows.e": "E",
+      "rows.f-p": "F P",
+      "rows.t-o-z": "T O Z",
+      "rows.l-p-e-d": "L P E D",
+      "rows.p-e-c-f-d": "P E C F D",
+      "rows.e-d-f-c-z-p": "E D F C Z P"
+    }
+  }
+}

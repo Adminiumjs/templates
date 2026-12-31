@@ -1,0 +1,87 @@
+{
+  "format": "adminium.sample/1",
+  "app": "bottom-row",
+  "tables": [
+    {
+      "ref": "tests",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "date": "2027-02-12",
+          "time": "9:30",
+          "reason": "New glasses",
+          "note": "I drive a lot at night."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "date": "2027-02-12",
+          "time": "13:30",
+          "reason": "Headaches or tired eyes",
+          "note": "Eight hours at a screen."
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "date": "2027-02-13",
+          "time": "11:00",
+          "reason": "Contact lenses",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "ref": "reservations",
+      "rows": [
+        {
+          "name": "Dev Example",
+          "contact": "dev@example.com",
+          "frame": "T O Z",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "Lena Sample",
+          "contact": "lena@example.org",
+          "frame": "E",
+          "date": "2027-02-13"
+        }
+      ]
+    },
+    {
+      "ref": "prices",
+      "rows": [
+        {
+          "name": "Eye test",
+          "description": "25 minutes, your numbers printed",
+          "price": 38
+        },
+        {
+          "name": "Contact lens fitting",
+          "description": "With a trial pair for a week",
+          "price": 55
+        },
+        {
+          "name": "Single vision lenses",
+          "description": "The pair, thin and hardened",
+          "price": 120
+        },
+        {
+          "name": "Progressive lenses",
+          "description": "The pair, near and far in one lens",
+          "price": 340
+        },
+        {
+          "name": "Sun lenses",
+          "description": "The pair, in your strength",
+          "price": 150
+        },
+        {
+          "name": "Bent frame",
+          "description": "Straightened while you wait",
+          "price": 12
+        }
+      ]
+    }
+  ]
+}

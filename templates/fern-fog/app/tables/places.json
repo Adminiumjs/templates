@@ -1,0 +1,100 @@
+{
+  "ref": "places",
+  "label": {
+    "en-US": "Place asked for",
+    "de-DE": "Anfrage"
+  },
+  "labelPlural": {
+    "en-US": "Places asked for",
+    "de-DE": "Anfragen"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "default": "",
+      "label": {
+        "en-US": "Name",
+        "de-DE": "Name"
+      }
+    },
+    {
+      "ref": "email",
+      "type": "text",
+      "maxLength": 254,
+      "default": "",
+      "label": {
+        "en-US": "E-mail",
+        "de-DE": "E-Mail"
+      },
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      }
+    },
+    {
+      "ref": "walk",
+      "type": "enum",
+      "enum": [
+        "First fog",
+        "Mushrooms",
+        "The long ridge",
+        "Owls"
+      ],
+      "label": {
+        "en-US": "Walk",
+        "de-DE": "Wanderung"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "date",
+      "label": {
+        "en-US": "Day",
+        "de-DE": "Tag"
+      }
+    },
+    {
+      "ref": "people",
+      "type": "int",
+      "label": {
+        "en-US": "People",
+        "de-DE": "Personen"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Note",
+        "de-DE": "Notiz"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed",
+        "de-DE": "Bestätigt"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

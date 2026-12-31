@@ -1,0 +1,16 @@
+{
+  "ref": "fern-fog-places",
+  "template": "page-crud",
+  "title": {
+    "key": "fern-fog.places",
+    "fallback": "Places asked for"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "places"
+  }
+}

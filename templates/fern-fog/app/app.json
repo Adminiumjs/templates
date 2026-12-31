@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 1,
+  "key": "fern-fog",
+  "name": "Fern & Fog",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "fern-fog.description",
+    "fallback": "Guided forest walks, and the people who ask to come."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Fern & Fog",
+        "de-DE": "Fern & Fog"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

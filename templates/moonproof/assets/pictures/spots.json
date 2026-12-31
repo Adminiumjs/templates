@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "the bakery before dawn",
+    "search": "bakery window night",
+    "file": "hero-5b56d5c4.webp",
+    "alt": "The bakery from across an empty wet street before dawn, its window the only light",
+    "decorative": false
+  },
+  "oven": {
+    "label": "Oven",
+    "shape": "tall",
+    "shows": "at the oven",
+    "search": "baker oven night",
+    "file": "oven-0f7b1c1e.webp",
+    "alt": "A baker from behind, sliding loaves into the oven on a wooden peel",
+    "decorative": false
+  },
+  "rack": {
+    "label": "Rack",
+    "shape": "tall",
+    "shows": "rye on the rack",
+    "search": "dark rye bread",
+    "file": "rack-93235f33.webp",
+    "alt": "Dark round rye loaves on a rack under one lamp",
+    "decorative": false
+  },
+  "crumb": {
+    "label": "Crumb",
+    "shape": "tall",
+    "shows": "a cut loaf",
+    "search": "rye bread crumb",
+    "file": "crumb-36c90cf1.webp",
+    "alt": "A rye loaf cut open on linen, its crumb dense with seeds",
+    "decorative": false
+  },
+  "baskets": {
+    "label": "Baskets",
+    "shape": "tall",
+    "shows": "dough in baskets",
+    "search": "dough proofing baskets",
+    "file": "baskets-15c0e37d.webp",
+    "alt": "Dough rising in cane baskets under linen in blue light",
+    "decorative": false
+  },
+  "hands": {
+    "label": "Hands",
+    "shape": "wide",
+    "shows": "shaping dough",
+    "search": "shaping bread dough",
+    "file": "hands-d129b6aa.webp",
+    "alt": "Hands shaping dough on a floury table under one lamp",
+    "decorative": false
+  },
+  "bun": {
+    "label": "Bun",
+    "shape": "square",
+    "shows": "a cardamom bun",
+    "search": "cardamom bun",
+    "file": "bun-0f8e8075.webp",
+    "alt": "A cardamom bun with sugar on a small dark plate",
+    "decorative": false
+  },
+  "dawn": {
+    "label": "Dawn",
+    "shape": "wide",
+    "shows": "the first customer",
+    "search": "bakery customer morning",
+    "file": "dawn-a7817073.webp",
+    "alt": "A first customer in a winter coat takes a paper bag at the counter at dawn",
+    "decorative": false
+  },
+  "cake": {
+    "label": "Cake",
+    "shape": "tall",
+    "shows": "a poppy seed cake",
+    "search": "poppy seed cake",
+    "file": "cake-3d49bbc7.webp",
+    "alt": "A layered poppy seed cake with pale icing against a dark blue wall",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-06036da0.webp",
+    "alt": "The logo: a sleeping crescent moon in a baker’s hat, and the name Moonproof",
+    "decorative": false
+  },
+  "logo-tall": {
+    "label": "Logo-tall",
+    "shape": "wide",
+    "shows": "the logo, name below",
+    "search": "",
+    "file": "logo-tall-3f3913c6.webp",
+    "alt": "The logo: a sleeping crescent moon in a baker’s hat, and the name Moonproof",
+    "decorative": false
+  }
+}

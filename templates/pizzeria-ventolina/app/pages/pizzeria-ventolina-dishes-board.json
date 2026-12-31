@@ -1,0 +1,22 @@
+{
+  "ref": "pizzeria-ventolina-dishes-board",
+  "template": "page-board",
+  "title": {
+    "key": "pizzeria-ventolina.dishes-board",
+    "fallback": "Dishes"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "square-kanban",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "dishes"
+  },
+  "config": {
+    "board": {
+      "column": "section",
+      "title": "name"
+    }
+  }
+}

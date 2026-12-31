@@ -1,0 +1,16 @@
+{
+  "ref": "plate-nine-prices",
+  "template": "page-crud",
+  "title": {
+    "key": "plate-nine.prices",
+    "fallback": "Prices"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "tag",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "prices"
+  }
+}

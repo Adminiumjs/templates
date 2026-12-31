@@ -1,0 +1,22 @@
+{
+  "ref": "nine-stems-stems-board",
+  "template": "page-board",
+  "title": {
+    "key": "nine-stems.stems-board",
+    "fallback": "Stems and extras"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "square-kanban",
+    "order": 3
+  },
+  "bindings": {
+    "rows": "stems"
+  },
+  "config": {
+    "board": {
+      "column": "section",
+      "title": "name"
+    }
+  }
+}

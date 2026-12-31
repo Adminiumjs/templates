@@ -1,0 +1,1974 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#eceeed",
+        "surface": "#e0e4e2",
+        "surface-2": "#d0d6d3",
+        "fg": "#18201c",
+        "fg-muted": "#4b5751",
+        "border": "#b3bdb8",
+        "accent": "#97401f",
+        "accent-fg": "#ffffff",
+        "accent-2": "#26342c",
+        "accent-2-fg": "#eef1ef"
+      },
+      "dark": {
+        "bg": "#141a17",
+        "surface": "#1c2420",
+        "surface-2": "#28322d",
+        "fg": "#e9edeb",
+        "fg-muted": "#aeb9b3",
+        "border": "#3e4a44",
+        "accent": "#e08a62",
+        "accent-fg": "#141a17",
+        "accent-2": "#26342c",
+        "accent-2-fg": "#eef1ef"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Spectral",
+          "weights": [
+            400
+          ]
+        },
+        {
+          "family": "Public Sans",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Spectral",
+      "body": "Public Sans"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo",
+          "dark": "logo-dark"
+        },
+        "style": {
+          "textSize": "xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "walks",
+          "join"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent-2",
+      "color": "accent-2-fg",
+      "content": "wide",
+      "padding": "2xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "grid",
+        "style": {
+          "columns": 3,
+          "gap": "xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-white"
+            },
+            "style": {
+              "textSize": "4xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "xs"
+            },
+            "children": [
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-season",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.season"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          },
+          {
+            "id": "footer-nav",
+            "kind": "nav",
+            "pages": [
+              "home",
+              "walks",
+              "join"
+            ]
+          }
+        ],
+        "phone": {
+          "columns": 1,
+          "gap": "l"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "hero-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "center",
+                "textAlign": "center"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "7xl"
+                  }
+                },
+                {
+                  "id": "hero-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "hero.lead",
+                  "style": {
+                    "textSize": "xl",
+                    "color": "fg-muted"
+                  }
+                },
+                {
+                  "id": "hero-walks",
+                  "kind": "button",
+                  "label": "hero.walks",
+                  "link": {
+                    "kind": "page",
+                    "page": "walks"
+                  },
+                  "style": {
+                    "self": "center"
+                  }
+                }
+              ]
+            }
+          ],
+          "phone": {
+            "paddingBlock": "xl"
+          }
+        },
+        {
+          "id": "hero-forest",
+          "kind": "section",
+          "name": "The path",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "portrait"
+              }
+            }
+          ]
+        },
+        {
+          "id": "intro",
+          "kind": "section",
+          "name": "The forest",
+          "style": {
+            "content": "page",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "intro-text",
+              "kind": "text",
+              "as": "paragraph",
+              "text": "intro.text",
+              "style": {
+                "font": "heading",
+                "textSize": "3xl"
+              },
+              "phone": {
+                "textSize": "2xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "finds",
+          "kind": "section",
+          "name": "What we stop for",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "finds-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "finds-first",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "finds-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "finds.title",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "find-1",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "find-1-picture",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "mushroom",
+                            "alt": "mushroom.alt"
+                          },
+                          "style": {
+                            "ratio": "portrait",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "find-1-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "find.1.title",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "xl"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "find-1-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "find.1.text",
+                          "style": {
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "find-2",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "find-2-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "fern",
+                        "alt": "fern.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "find-2-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "find.2.title",
+                      "style": {
+                        "textSize": "2xl"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "find-2-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "find.2.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "finds-last",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "finds-space",
+                      "kind": "spacer",
+                      "size": "xl"
+                    },
+                    {
+                      "id": "find-3",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "find-3-picture",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "bark",
+                            "alt": "bark.alt"
+                          },
+                          "style": {
+                            "ratio": "portrait",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "find-3-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "find.3.title",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "xl"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "find-3-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "find.3.text",
+                          "style": {
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "space",
+          "kind": "section",
+          "name": "Space",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "l"
+          },
+          "children": [
+            {
+              "id": "space-1",
+              "kind": "spacer",
+              "size": "m"
+            }
+          ]
+        },
+        {
+          "id": "fog",
+          "kind": "section",
+          "name": "Fog",
+          "style": {
+            "height": "screen",
+            "content": "wide",
+            "padding": "xl",
+            "shade": "bottom"
+          },
+          "children": [
+            {
+              "id": "fog-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "ridge",
+                "alt": "ridge.alt"
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "fog-words",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "xl",
+                "align": "end",
+                "height": "screen"
+              },
+              "children": [
+                {
+                  "id": "fog-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "fog.title",
+                  "style": {
+                    "textSize": "6xl"
+                  }
+                },
+                {
+                  "id": "fog-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "fog.text",
+                  "style": {
+                    "textSize": "l",
+                    "width": "narrow",
+                    "self": "end"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "height": "auto"
+              }
+            }
+          ],
+          "phone": {
+            "height": "half"
+          }
+        },
+        {
+          "id": "need",
+          "kind": "section",
+          "name": "What you need",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "need-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "need-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "boots",
+                    "alt": "boots.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  }
+                },
+                {
+                  "id": "need-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "2xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "need-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "day.title",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "need-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "need-1",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-3",
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "need-1-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "day.1.title",
+                          "style": {
+                            "textSize": "xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "need-1-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "day.1.text"
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "need-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "need-2",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-3",
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "need-2-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "day.2.title",
+                          "style": {
+                            "textSize": "xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "need-2-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "day.2.text"
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "xs"
+                      }
+                    },
+                    {
+                      "id": "need-r3",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "need-3",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-3",
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "need-3-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "day.3.title",
+                          "style": {
+                            "textSize": "xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "need-3-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "day.3.text"
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "xs"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "walks-home",
+          "kind": "section",
+          "name": "The walks",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "walks-home-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "walks-home-prices",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "walks",
+                    "name": "name",
+                    "price": "price",
+                    "group": "kind",
+                    "description": "description",
+                    "currency": "EUR",
+                    "note": "walks.note"
+                  }
+                },
+                {
+                  "id": "walks-home-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "walks-home-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "walks.heading",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "walks-home-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "walks.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "walks-home-ask",
+                      "kind": "button",
+                      "label": "walks.ask",
+                      "link": {
+                        "kind": "page",
+                        "page": "join"
+                      }
+                    },
+                    {
+                      "id": "walks-home-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "tea",
+                        "alt": "tea.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none",
+                        "self": "stretch"
+                      },
+                      "phone": {
+                        "ratio": "square"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walks",
+      "address": "walks",
+      "title": "walks.title",
+      "description": "walks.description",
+      "sections": [
+        {
+          "id": "walks-top",
+          "kind": "section",
+          "name": "The walks",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "walks-top-words",
+              "kind": "stack",
+              "style": {
+                "gap": "m",
+                "align": "center",
+                "textAlign": "center"
+              },
+              "children": [
+                {
+                  "id": "walks-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "walks.heading",
+                  "style": {
+                    "textSize": "7xl"
+                  }
+                },
+                {
+                  "id": "walks-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "walks.lead",
+                  "style": {
+                    "textSize": "l",
+                    "color": "fg-muted",
+                    "width": "narrow",
+                    "self": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "walks-picture",
+          "kind": "section",
+          "name": "The bridge",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "walks-picture-1",
+              "kind": "picture",
+              "picture": {
+                "src": "bridge",
+                "alt": "bridge.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "walks-list",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "page",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "walks-prices-col",
+              "kind": "stack",
+              "style": {
+                "gap": "xl",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "walk-prices",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "walks",
+                    "name": "name",
+                    "price": "price",
+                    "group": "kind",
+                    "description": "description",
+                    "currency": "EUR",
+                    "title": "walks.list",
+                    "note": "walks.note"
+                  }
+                },
+                {
+                  "id": "walks-ask",
+                  "kind": "button",
+                  "label": "walks.ask",
+                  "link": {
+                    "kind": "page",
+                    "page": "join"
+                  },
+                  "look": "primary",
+                  "style": {
+                    "self": "start"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "walks-end",
+          "kind": "section",
+          "name": "Moss",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "walks-end-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "moss",
+                "alt": "moss.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "address": "join",
+      "title": "join.title",
+      "description": "join.description",
+      "sections": [
+        {
+          "id": "join",
+          "kind": "section",
+          "name": "Join",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "join-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "join-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "join-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "join.heading",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "join-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "join.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "join-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "fern",
+                        "alt": "fern.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      },
+                      "phone": {
+                        "ratio": "photo"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "join-card",
+                  "kind": "stack",
+                  "style": {
+                    "background": "surface",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "join-form",
+                      "kind": "form",
+                      "entry": "places",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "join.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "email",
+                          "label": "join.email",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "walk",
+                          "label": "join.walk",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "day",
+                          "label": "join.day",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "people",
+                          "label": "join.people",
+                          "kind": "number",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "join.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "join.send",
+                      "done": "join.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Good to know",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-fit",
+                      "kind": "disclosure",
+                      "summary": "faq.fit.q",
+                      "children": [
+                        {
+                          "id": "faq-fit-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.fit.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-dog",
+                      "kind": "disclosure",
+                      "summary": "faq.dog.q",
+                      "children": [
+                        {
+                          "id": "faq-dog-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.dog.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-cancel",
+                      "kind": "disclosure",
+                      "summary": "faq.cancel.q",
+                      "children": [
+                        {
+                          "id": "faq-cancel-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.cancel.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "center",
+                "textAlign": "center",
+                "height": "half",
+                "justify": "center"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  },
+                  "style": {
+                    "self": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Fern & Fog",
+      "home.title": "Home",
+      "home.description": "Slow guided walks in an old mountain forest, six people at a time.",
+      "hero.title": "Slow walks in an old forest",
+      "hero.lead": "Six people, one guide, and no hurry to reach the top.",
+      "hero.walks": "See the walks",
+      "intro.text": "Some of these beeches are three hundred years old. We walk between them slowly enough to hear a woodpecker, smell the mushrooms and find out what lives under a log.",
+      "finds.title": "What we stop for",
+      "find.1.title": "Mushrooms",
+      "find.1.text": "Which to eat, which to admire, and which to leave alone.",
+      "find.2.title": "Ferns",
+      "find.2.text": "Older than the trees, and older than the birds.",
+      "find.3.title": "Old bark",
+      "find.3.text": "Lichen tells you how clean the air has been.",
+      "fog.title": "Fog is good weather",
+      "fog.text": "Sounds carry further, colours get deeper and the deer come closer. We walk in fog on purpose, and only a storm sends us home.",
+      "day.title": "What you need",
+      "day.1.title": "Boots with a profile",
+      "day.1.text": "The paths are roots and wet leaves. We have no boots to lend.",
+      "day.2.title": "Something warm",
+      "day.2.text": "It is five degrees colder under the trees than in the village.",
+      "day.3.title": "Nothing to drink",
+      "day.3.text": "There is tea on every walk. We carry the pot.",
+      "walks.title": "Walks",
+      "walks.description": "Every walk with its length and its price per person.",
+      "walks.heading": "The walks",
+      "walks.lead": "All of them start at the old sawmill. We are back when we said we would be.",
+      "walks.list": "Price per person",
+      "walks.note": "Tea is included. Children from ten years on may come.",
+      "walks.ask": "Ask for a place",
+      "join.title": "Join",
+      "join.description": "Ask for a place on a forest walk.",
+      "join.heading": "Ask for a place",
+      "join.lead": "Tell us which walk and which day. We write back within a day and tell you what to wear.",
+      "join.name": "Your name",
+      "join.email": "Your e-mail address",
+      "join.walk": "Which walk?",
+      "join.day": "Which day?",
+      "join.people": "How many of you?",
+      "join.note": "Anything we should know?",
+      "join.send": "Ask for a place",
+      "join.done": "Thank you. We write back within a day.",
+      "faq.title": "Good to know",
+      "faq.fit.q": "How fit do I have to be?",
+      "faq.fit.a": "If you can climb to a fourth floor, you can come on every walk but the long ridge.",
+      "faq.dog.q": "May my dog come?",
+      "faq.dog.a": "Not on these walks. The deer would leave before we arrive.",
+      "faq.cancel.q": "What if I can’t come?",
+      "faq.cancel.a": "Write to us by the evening before, and you choose another day.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Lost in the fog",
+      "missing.text": "This page has moved, or the address has a typo.",
+      "missing.home": "Back to the path",
+      "footer.line": "The old sawmill, Your Town",
+      "footer.season": "We walk from September to May.",
+      "footer.credits": "Photographs and logo made with ChatGPT for this template.",
+      "hero.alt": "Tall old trees fading into fog, five walkers small on a narrow path",
+      "mushroom.alt": "Hands holding a wild mushroom and a small knife above moss",
+      "fern.alt": "A fern frond with water drops, fog behind it",
+      "bark.alt": "The bark of an old beech covered in lichen",
+      "ridge.alt": "Two walkers on a ridge above a sea of fog, fir tops standing out",
+      "boots.alt": "Worn hiking boots on a path full of roots",
+      "tea.alt": "A steaming enamel cup of tea in gloved hands",
+      "bridge.alt": "Walkers from behind on a wooden footbridge over a forest stream",
+      "moss.alt": "A carpet of moss with tiny mushrooms, seen from the ground",
+      "rows.morning": "Morning",
+      "rows.whole-day": "Whole day",
+      "rows.after-dark": "After dark",
+      "rows.first-fog": "First fog",
+      "rows.two-hours-along-the-stream-starting-at-seven": "Two hours along the stream, starting at seven",
+      "rows.moss-and-small-things": "Moss and small things",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "On our knees with a magnifying glass, two hours",
+      "rows.mushrooms": "Mushrooms",
+      "rows.basket-knife-and-a-good-book-five-hours": "Basket, knife and a good book, five hours with soup",
+      "rows.the-long-ridge": "The long ridge",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "Fourteen kilometres above the fog, seven hours",
+      "rows.owls": "Owls",
+      "rows.we-listen-more-than-we-walk-two-hours": "We listen more than we walk, two hours",
+      "rows.without-a-torch": "Without a torch",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "Your eyes need twenty minutes, then they manage"
+    },
+    "de": {
+      "site.name": "Fern & Fog",
+      "home.title": "Startseite",
+      "home.description": "Langsame geführte Wanderungen in einem alten Bergwald, sechs Leute pro Gruppe.",
+      "hero.title": "Langsam durch einen alten Wald",
+      "hero.lead": "Sechs Leute, ein Guide und keine Eile, oben anzukommen.",
+      "hero.walks": "Zu den Wanderungen",
+      "intro.text": "Manche dieser Buchen sind dreihundert Jahre alt. Wir gehen so langsam zwischen ihnen hindurch, dass wir den Specht hören, die Pilze riechen und herausfinden, wer unter einem Baumstamm wohnt.",
+      "finds.title": "Wofür wir stehen bleiben",
+      "find.1.title": "Pilze",
+      "find.1.text": "Welche man isst, welche man bewundert und welche man stehen lässt.",
+      "find.2.title": "Farne",
+      "find.2.text": "Älter als die Bäume und älter als die Vögel.",
+      "find.3.title": "Alte Rinde",
+      "find.3.text": "Flechten verraten, wie sauber die Luft war.",
+      "fog.title": "Nebel ist gutes Wetter",
+      "fog.text": "Geräusche tragen weiter, Farben werden tiefer, und die Rehe kommen näher. Wir gehen mit Absicht im Nebel, und nur ein Sturm schickt uns nach Hause.",
+      "day.title": "Was Sie brauchen",
+      "day.1.title": "Schuhe mit Profil",
+      "day.1.text": "Die Wege bestehen aus Wurzeln und nassem Laub. Wir haben keine Schuhe zu verleihen.",
+      "day.2.title": "Etwas Warmes",
+      "day.2.text": "Unter den Bäumen ist es fünf Grad kälter als im Dorf.",
+      "day.3.title": "Nichts zu trinken",
+      "day.3.text": "Tee gibt es auf jeder Wanderung. Die Kanne tragen wir.",
+      "walks.title": "Wanderungen",
+      "walks.description": "Alle Wanderungen mit Länge und Preis pro Person.",
+      "walks.heading": "Die Touren",
+      "walks.lead": "Alle beginnen am alten Sägewerk. Wir sind zurück, wann wir es gesagt haben.",
+      "walks.list": "Preis pro Person",
+      "walks.note": "Tee ist dabei. Kinder ab zehn Jahren können mitkommen.",
+      "walks.ask": "Platz anfragen",
+      "join.title": "Mitkommen",
+      "join.description": "Einen Platz auf einer Waldwanderung anfragen.",
+      "join.heading": "Platz anfragen",
+      "join.lead": "Sagen Sie uns, welche Wanderung und welcher Tag. Wir schreiben innerhalb eines Tages zurück und sagen, was Sie anziehen sollten.",
+      "join.name": "Ihr Name",
+      "join.email": "Ihre E-Mail-Adresse",
+      "join.walk": "Welche Wanderung?",
+      "join.day": "Welcher Tag?",
+      "join.people": "Zu wievielt kommen Sie?",
+      "join.note": "Sollten wir etwas wissen?",
+      "join.send": "Platz anfragen",
+      "join.done": "Danke. Wir schreiben innerhalb eines Tages zurück.",
+      "faq.title": "Gut zu wissen",
+      "faq.fit.q": "Wie fit muss ich sein?",
+      "faq.fit.a": "Wer in den vierten Stock kommt, schafft jede Wanderung außer dem langen Grat.",
+      "faq.dog.q": "Darf mein Hund mit?",
+      "faq.dog.a": "Auf diese Wanderungen nicht. Die Rehe wären weg, bevor wir ankommen.",
+      "faq.cancel.q": "Und wenn ich nicht kommen kann?",
+      "faq.cancel.a": "Schreiben Sie uns bis zum Vorabend, dann suchen Sie sich einen anderen Tag aus.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Im Nebel verlaufen",
+      "missing.text": "Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler.",
+      "missing.home": "Zurück auf den Weg",
+      "footer.line": "Das alte Sägewerk, Ihre Stadt",
+      "footer.season": "Wir gehen von September bis Mai.",
+      "footer.credits": "Fotos und Logo: mit ChatGPT für diese Vorlage erstellt.",
+      "hero.alt": "Hohe alte Bäume verschwinden im Nebel, klein fünf Wandernde auf einem schmalen Weg",
+      "mushroom.alt": "Hände halten einen Waldpilz und ein kleines Messer über Moos",
+      "fern.alt": "Ein Farnwedel mit Wassertropfen, dahinter Nebel",
+      "bark.alt": "Die Rinde einer alten Buche, von Flechten bedeckt",
+      "ridge.alt": "Zwei Wandernde auf einem Grat über einem Nebelmeer, aus dem Tannenspitzen ragen",
+      "boots.alt": "Abgetragene Wanderschuhe auf einem Weg voller Wurzeln",
+      "tea.alt": "Ein dampfender Emaillebecher mit Tee in behandschuhten Händen",
+      "bridge.alt": "Wandernde von hinten auf einem Holzsteg über einem Waldbach",
+      "moss.alt": "Ein Moosteppich mit winzigen Pilzen, vom Boden aus gesehen",
+      "rows.morning": "Morgens",
+      "rows.whole-day": "Ganzer Tag",
+      "rows.after-dark": "Nach Einbruch der Dunkelheit",
+      "rows.first-fog": "Erster Nebel",
+      "rows.two-hours-along-the-stream-starting-at-seven": "Zwei Stunden am Bach entlang, Start um sieben",
+      "rows.moss-and-small-things": "Moos und kleine Dinge",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "Auf den Knien mit der Lupe, zwei Stunden",
+      "rows.mushrooms": "Pilze",
+      "rows.basket-knife-and-a-good-book-five-hours": "Korb, Messer und ein gutes Buch, fünf Stunden mit Suppe",
+      "rows.the-long-ridge": "Der lange Grat",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "Vierzehn Kilometer über dem Nebel, sieben Stunden",
+      "rows.owls": "Eulen",
+      "rows.we-listen-more-than-we-walk-two-hours": "Wir lauschen mehr, als wir gehen, zwei Stunden",
+      "rows.without-a-torch": "Ohne Taschenlampe",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "Die Augen brauchen zwanzig Minuten, dann geht es"
+    },
+    "fr": {
+      "site.name": "Fern & Fog",
+      "home.title": "Accueil",
+      "home.description": "Balades lentes et guidées dans une vieille forêt de montagne, six personnes à la fois.",
+      "hero.title": "Balades lentes en vieille forêt",
+      "hero.lead": "Six personnes, un guide, et aucune hâte d’arriver en haut.",
+      "hero.walks": "Voir les balades",
+      "intro.text": "Certains de ces hêtres ont trois cents ans. Nous marchons entre eux assez lentement pour entendre un pic, sentir les champignons et découvrir qui vit sous un tronc.",
+      "finds.title": "Ce qui nous arrête",
+      "find.1.title": "Champignons",
+      "find.1.text": "Ceux qu’on mange, ceux qu’on admire et ceux qu’on laisse en paix.",
+      "find.2.title": "Fougères",
+      "find.2.text": "Plus anciennes que les arbres, plus anciennes que les oiseaux.",
+      "find.3.title": "Vieilles écorces",
+      "find.3.text": "Le lichen dit si l’air a été pur.",
+      "fog.title": "Le brouillard, c’est du beau temps",
+      "fog.text": "Les sons portent plus loin, les couleurs sont plus profondes et les chevreuils s’approchent. Nous marchons exprès dans le brouillard, et seule une tempête nous fait rentrer.",
+      "day.title": "Ce qu’il vous faut",
+      "day.1.title": "Des semelles crantées",
+      "day.1.text": "Les sentiers sont faits de racines et de feuilles mouillées. Nous n’avons pas de chaussures à prêter.",
+      "day.2.title": "Un vêtement chaud",
+      "day.2.text": "Il fait cinq degrés de moins sous les arbres qu’au village.",
+      "day.3.title": "Rien à boire",
+      "day.3.text": "Il y a du thé à chaque balade. Nous portons la théière.",
+      "walks.title": "Balades",
+      "walks.description": "Toutes les balades avec leur durée et leur prix par personne.",
+      "walks.heading": "Les balades",
+      "walks.lead": "Toutes partent de l’ancienne scierie. Nous rentrons à l’heure annoncée.",
+      "walks.list": "Prix par personne",
+      "walks.note": "Le thé est compris. Les enfants sont les bienvenus dès dix ans.",
+      "walks.ask": "Demander une place",
+      "join.title": "Venir",
+      "join.description": "Demandez une place pour une balade en forêt.",
+      "join.heading": "Demander une place",
+      "join.lead": "Dites-nous quelle balade et quel jour. Nous répondons sous un jour et vous disons comment vous habiller.",
+      "join.name": "Votre nom",
+      "join.email": "Votre adresse e-mail",
+      "join.walk": "Quelle balade ?",
+      "join.day": "Quel jour ?",
+      "join.people": "Combien serez-vous ?",
+      "join.note": "Quelque chose à nous signaler ?",
+      "join.send": "Demander une place",
+      "join.done": "Merci. Nous répondons sous un jour.",
+      "faq.title": "Bon à savoir",
+      "faq.fit.q": "Faut-il être en forme ?",
+      "faq.fit.a": "Si vous montez quatre étages, vous pouvez faire toutes les balades, sauf la longue crête.",
+      "faq.dog.q": "Mon chien peut-il venir ?",
+      "faq.dog.a": "Pas sur ces balades. Les chevreuils partiraient avant notre arrivée.",
+      "faq.cancel.q": "Et si je ne peux pas venir ?",
+      "faq.cancel.a": "Écrivez-nous avant la veille au soir et vous choisissez un autre jour.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Perdu dans le brouillard",
+      "missing.text": "La page a changé d’adresse, ou l’adresse contient une faute de frappe.",
+      "missing.home": "Retour au sentier",
+      "footer.line": "L’ancienne scierie, votre ville",
+      "footer.season": "Nous marchons de septembre à mai.",
+      "footer.credits": "Photographies et logo créés avec ChatGPT pour ce modèle.",
+      "hero.alt": "De grands arbres anciens s’effacent dans le brouillard, cinq marcheurs tout petits sur un sentier étroit",
+      "mushroom.alt": "Des mains tiennent un champignon sauvage et un petit couteau au-dessus de la mousse",
+      "fern.alt": "Une fronde de fougère couverte de gouttes, le brouillard derrière",
+      "bark.alt": "L’écorce d’un vieux hêtre couverte de lichen",
+      "ridge.alt": "Deux marcheurs sur une crête au-dessus d’une mer de brouillard, d’où dépassent des cimes de sapins",
+      "boots.alt": "Des chaussures de marche usées sur un sentier plein de racines",
+      "tea.alt": "Une tasse émaillée de thé fumant entre des mains gantées",
+      "bridge.alt": "Des marcheurs de dos sur une passerelle en bois au-dessus d’un ruisseau",
+      "moss.alt": "Un tapis de mousse et de minuscules champignons, vus au ras du sol",
+      "rows.morning": "Le matin",
+      "rows.whole-day": "Journée entière",
+      "rows.after-dark": "À la nuit tombée",
+      "rows.first-fog": "Premier brouillard",
+      "rows.two-hours-along-the-stream-starting-at-seven": "Deux heures le long du ruisseau, départ à sept heures",
+      "rows.moss-and-small-things": "Mousses et petites choses",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "À genoux avec une loupe, deux heures",
+      "rows.mushrooms": "Champignons",
+      "rows.basket-knife-and-a-good-book-five-hours": "Panier, couteau et bon livre, cinq heures avec une soupe",
+      "rows.the-long-ridge": "La longue crête",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "Quatorze kilomètres au-dessus du brouillard, sept heures",
+      "rows.owls": "Chouettes et hiboux",
+      "rows.we-listen-more-than-we-walk-two-hours": "On écoute plus qu’on ne marche, deux heures",
+      "rows.without-a-torch": "Sans lampe",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "Vos yeux ont besoin de vingt minutes, puis ils s’y font"
+    },
+    "cs": {
+      "site.name": "Fern & Fog",
+      "home.title": "Domů",
+      "home.description": "Pomalé procházky s průvodcem ve starém horském lese, vždy po šesti lidech.",
+      "hero.title": "Pomalu starým lesem",
+      "hero.lead": "Šest lidí, jeden průvodce a žádný spěch na vrchol.",
+      "hero.walks": "Prohlédnout procházky",
+      "intro.text": "Některým z těchto buků je tři sta let. Jdeme mezi nimi tak pomalu, že slyšíme datla, cítíme houby a zjistíme, kdo bydlí pod kládou.",
+      "finds.title": "Kvůli čemu se zastavíme",
+      "find.1.title": "Houby",
+      "find.1.text": "Které jíst, které obdivovat a které nechat být.",
+      "find.2.title": "Kapradiny",
+      "find.2.text": "Starší než stromy a starší než ptáci.",
+      "find.3.title": "Stará kůra",
+      "find.3.text": "Lišejník prozradí, jak čistý byl vzduch.",
+      "fog.title": "Mlha je dobré počasí",
+      "fog.text": "Zvuky se nesou dál, barvy jsou hlubší a srnky přijdou blíž. Do mlhy chodíme schválně a domů nás zažene jen bouřka.",
+      "day.title": "Co potřebujete",
+      "day.1.title": "Boty se vzorkem",
+      "day.1.text": "Cesty jsou samé kořeny a mokré listí. Boty nepůjčujeme.",
+      "day.2.title": "Něco teplého",
+      "day.2.text": "Pod stromy je o pět stupňů chladněji než ve vsi.",
+      "day.3.title": "Žádné pití",
+      "day.3.text": "Čaj je na každé procházce. Konvici neseme my.",
+      "walks.title": "Procházky",
+      "walks.description": "Všechny procházky s délkou a cenou za osobu.",
+      "walks.heading": "Procházky",
+      "walks.lead": "Všechny začínají u staré pily. Vracíme se, kdy jsme řekli.",
+      "walks.list": "Cena za osobu",
+      "walks.note": "Čaj je v ceně. Děti mohou od deseti let.",
+      "walks.ask": "Požádat o místo",
+      "join.title": "Přidat se",
+      "join.description": "Požádejte o místo na lesní procházce.",
+      "join.heading": "Požádat o místo",
+      "join.lead": "Napište nám, která procházka a který den. Do jednoho dne odepíšeme a poradíme, co na sebe.",
+      "join.name": "Vaše jméno",
+      "join.email": "Vaše e-mailová adresa",
+      "join.walk": "Která procházka?",
+      "join.day": "Který den?",
+      "join.people": "Kolik vás bude?",
+      "join.note": "Měli bychom něco vědět?",
+      "join.send": "Požádat o místo",
+      "join.done": "Děkujeme. Do jednoho dne odepíšeme.",
+      "faq.title": "Dobré vědět",
+      "faq.fit.q": "Jakou musím mít kondici?",
+      "faq.fit.a": "Kdo vyjde do čtvrtého patra, zvládne všechny procházky kromě dlouhého hřebene.",
+      "faq.dog.q": "Může se mnou pes?",
+      "faq.dog.a": "Na tyhle procházky ne. Srnky by utekly dřív, než dorazíme.",
+      "faq.cancel.q": "Co když nebudu moct přijít?",
+      "faq.cancel.a": "Napište nám do večera předchozího dne a vyberete si jiný den.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Ztraceno v mlze",
+      "missing.text": "Stránka se přestěhovala, nebo je v adrese překlep.",
+      "missing.home": "Zpátky na cestu",
+      "footer.line": "Stará pila, vaše město",
+      "footer.season": "Chodíme od září do května.",
+      "footer.credits": "Fotografie a logo vytvořené pomocí ChatGPT pro tuto šablonu.",
+      "hero.alt": "Vysoké staré stromy mizí v mlze, na úzké pěšině pět malých postav",
+      "mushroom.alt": "Ruce drží lesní houbu a malý nůž nad mechem",
+      "fern.alt": "List kapradiny s kapkami vody, za ním mlha",
+      "bark.alt": "Kůra starého buku porostlá lišejníkem",
+      "ridge.alt": "Dva lidé na hřebeni nad mořem mlhy, z něhož čnějí špičky jedlí",
+      "boots.alt": "Obnošené turistické boty na cestě plné kořenů",
+      "tea.alt": "Smaltovaný hrnek s kouřícím čajem v rukou v rukavicích",
+      "bridge.alt": "Lidé zezadu na dřevěné lávce přes lesní potok",
+      "moss.alt": "Koberec mechu s drobnými houbami při pohledu od země",
+      "rows.morning": "Ráno",
+      "rows.whole-day": "Celý den",
+      "rows.after-dark": "Po setmění",
+      "rows.first-fog": "První mlha",
+      "rows.two-hours-along-the-stream-starting-at-seven": "Dvě hodiny podél potoka, začátek v sedm",
+      "rows.moss-and-small-things": "Mech a drobnosti",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "Na kolenou s lupou, dvě hodiny",
+      "rows.mushrooms": "Houby",
+      "rows.basket-knife-and-a-good-book-five-hours": "Košík, nůž a dobrá knížka, pět hodin s polévkou",
+      "rows.the-long-ridge": "Dlouhý hřeben",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "Čtrnáct kilometrů nad mlhou, sedm hodin",
+      "rows.owls": "Sovy",
+      "rows.we-listen-more-than-we-walk-two-hours": "Víc posloucháme, než jdeme, dvě hodiny",
+      "rows.without-a-torch": "Bez baterky",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "Oči potřebují dvacet minut, pak si zvyknou"
+    },
+    "da": {
+      "site.name": "Fern & Fog",
+      "home.title": "Forside",
+      "home.description": "Langsomme guidede ture i en gammel bjergskov, seks personer ad gangen.",
+      "hero.title": "Rolige ture i en gammel skov",
+      "hero.lead": "Seks personer, én guide og intet hastværk mod toppen.",
+      "hero.walks": "Se turene",
+      "intro.text": "Nogle af disse bøge er tre hundrede år gamle. Vi går så langsomt mellem dem, at vi kan høre en spætte, dufte svampene og finde ud af, hvem der bor under en træstamme.",
+      "finds.title": "Det stopper vi op for",
+      "find.1.title": "Svampe",
+      "find.1.text": "Hvilke man spiser, hvilke man beundrer, og hvilke man lader stå.",
+      "find.2.title": "Bregner",
+      "find.2.text": "Ældre end træerne og ældre end fuglene.",
+      "find.3.title": "Gammel bark",
+      "find.3.text": "Lav fortæller, hvor ren luften har været.",
+      "fog.title": "Tåge er godt vejr",
+      "fog.text": "Lyde bæres længere, farver bliver dybere, og rådyrene kommer tættere på. Vi går i tåge med vilje, og kun en storm sender os hjem.",
+      "day.title": "Det skal du bruge",
+      "day.1.title": "Støvler med mønster",
+      "day.1.text": "Stierne er rødder og våde blade. Vi har ingen støvler at låne ud.",
+      "day.2.title": "Noget varmt",
+      "day.2.text": "Der er fem grader koldere under træerne end i landsbyen.",
+      "day.3.title": "Intet at drikke",
+      "day.3.text": "Der er te på hver tur. Vi bærer kanden.",
+      "walks.title": "Ture",
+      "walks.description": "Alle ture med længde og pris pr. person.",
+      "walks.heading": "Turene",
+      "walks.lead": "De starter alle ved det gamle savværk. Vi er tilbage, når vi har sagt det.",
+      "walks.list": "Pris pr. person",
+      "walks.note": "Te er inkluderet. Børn kan komme med fra ti år.",
+      "walks.ask": "Spørg om en plads",
+      "join.title": "Kom med",
+      "join.description": "Spørg om en plads på en skovtur.",
+      "join.heading": "Spørg om en plads",
+      "join.lead": "Fortæl os hvilken tur og hvilken dag. Vi skriver tilbage inden for et døgn og siger, hvad du skal tage på.",
+      "join.name": "Dit navn",
+      "join.email": "Din e-mailadresse",
+      "join.walk": "Hvilken tur?",
+      "join.day": "Hvilken dag?",
+      "join.people": "Hvor mange er I?",
+      "join.note": "Er der noget, vi skal vide?",
+      "join.send": "Spørg om en plads",
+      "join.done": "Tak. Vi skriver tilbage inden for et døgn.",
+      "faq.title": "Godt at vide",
+      "faq.fit.q": "Hvor god form skal jeg være i?",
+      "faq.fit.a": "Kan du gå op på fjerde sal, kan du klare alle ture undtagen den lange højderyg.",
+      "faq.dog.q": "Må min hund komme med?",
+      "faq.dog.a": "Ikke på disse ture. Rådyrene ville være væk, før vi nåede frem.",
+      "faq.cancel.q": "Hvad hvis jeg ikke kan komme?",
+      "faq.cancel.a": "Skriv til os senest aftenen før, så vælger du en anden dag.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Faret vild i tågen",
+      "missing.text": "Siden er flyttet, eller der er en slåfejl i adressen.",
+      "missing.home": "Tilbage til stien",
+      "footer.line": "Det gamle savværk, din by",
+      "footer.season": "Vi går fra september til maj.",
+      "footer.credits": "Fotografier og logo lavet med ChatGPT til denne skabelon.",
+      "hero.alt": "Høje gamle træer forsvinder i tågen, fem små vandrere på en smal sti",
+      "mushroom.alt": "Hænder holder en vild svamp og en lille kniv over mos",
+      "fern.alt": "Et bregneblad med vanddråber, tåge bagved",
+      "bark.alt": "Barken på en gammel bøg dækket af lav",
+      "ridge.alt": "To vandrere på en højderyg over et hav af tåge, hvor grantoppe stikker op",
+      "boots.alt": "Slidte vandrestøvler på en sti fuld af rødder",
+      "tea.alt": "Et dampende emaljekrus med te i hænder med vanter",
+      "bridge.alt": "Vandrere set bagfra på en gangbro af træ over en skovbæk",
+      "moss.alt": "Et tæppe af mos med bittesmå svampe set fra jorden",
+      "rows.morning": "Morgen",
+      "rows.whole-day": "Hele dagen",
+      "rows.after-dark": "Efter mørkets frembrud",
+      "rows.first-fog": "Den første tåge",
+      "rows.two-hours-along-the-stream-starting-at-seven": "To timer langs bækken, start klokken syv",
+      "rows.moss-and-small-things": "Mos og små ting",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "På knæ med lup, to timer",
+      "rows.mushrooms": "Svampe",
+      "rows.basket-knife-and-a-good-book-five-hours": "Kurv, kniv og en god bog, fem timer med suppe",
+      "rows.the-long-ridge": "Den lange højderyg",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "Fjorten kilometer over tågen, syv timer",
+      "rows.owls": "Ugler",
+      "rows.we-listen-more-than-we-walk-two-hours": "Vi lytter mere, end vi går, to timer",
+      "rows.without-a-torch": "Uden lygte",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "Øjnene skal bruge tyve minutter, så går det"
+    },
+    "ar": {
+      "site.name": "Fern & Fog",
+      "home.title": "الرئيسية",
+      "home.description": "جولات هادئة مع مرشد في غابة جبلية قديمة، ستة أشخاص في كل مرة.",
+      "hero.title": "مشي هادئ في غابة قديمة",
+      "hero.lead": "ستة أشخاص ومرشد واحد ولا عجلة للوصول إلى القمة.",
+      "hero.walks": "شاهد الجولات",
+      "intro.text": "عمر بعض أشجار الزان هذه ثلاثمئة عام. نمشي بينها ببطء يكفي لنسمع نقّار الخشب ونشمّ الفطر ونكتشف من يعيش تحت جذع ساقط.",
+      "finds.title": "ما نتوقف عنده",
+      "find.1.title": "الفطر",
+      "find.1.text": "ما يؤكل وما يُتأمّل وما يُترك في مكانه.",
+      "find.2.title": "السراخس",
+      "find.2.text": "أقدم من الأشجار وأقدم من الطيور.",
+      "find.3.title": "اللحاء القديم",
+      "find.3.text": "تخبرك الأشنات بمدى نقاء الهواء.",
+      "fog.title": "الضباب طقس جميل",
+      "fog.text": "تصل الأصوات أبعد وتزداد الألوان عمقًا وتقترب الأيائل. نمشي في الضباب عن قصد، ولا تعيدنا إلى البيت إلا عاصفة.",
+      "day.title": "ما تحتاج إليه",
+      "day.1.title": "حذاء بنعل محزّز",
+      "day.1.text": "الدروب جذور وأوراق مبللة. ليست لدينا أحذية للإعارة.",
+      "day.2.title": "شيء دافئ",
+      "day.2.text": "تحت الأشجار أبرد من القرية بخمس درجات.",
+      "day.3.title": "لا مشروبات",
+      "day.3.text": "الشاي حاضر في كل جولة، ونحن نحمل الإبريق.",
+      "walks.title": "الجولات",
+      "walks.description": "كل الجولات مع مدتها وسعرها للشخص.",
+      "walks.heading": "الجولات",
+      "walks.lead": "تبدأ كلها من المنشرة القديمة. ونعود في الموعد الذي وعدنا به.",
+      "walks.list": "السعر للشخص",
+      "walks.note": "الشاي مشمول. يمكن للأطفال من عمر عشر سنوات المشاركة.",
+      "walks.ask": "اطلب مكانًا",
+      "join.title": "انضم",
+      "join.description": "اطلب مكانًا في جولة بالغابة.",
+      "join.heading": "اطلب مكانًا",
+      "join.lead": "أخبرنا بالجولة واليوم. نرد خلال يوم ونخبرك بما ترتديه.",
+      "join.name": "اسمك",
+      "join.email": "بريدك الإلكتروني",
+      "join.walk": "أي جولة؟",
+      "join.day": "أي يوم؟",
+      "join.people": "كم عددكم؟",
+      "join.note": "هل من شيء ينبغي أن نعرفه؟",
+      "join.send": "اطلب مكانًا",
+      "join.done": "شكرًا. نرد خلال يوم واحد.",
+      "faq.title": "من المفيد أن تعرف",
+      "faq.fit.q": "ما مستوى اللياقة المطلوب؟",
+      "faq.fit.a": "إن كنت تصعد إلى الطابق الرابع فبإمكانك المشاركة في كل الجولات ما عدا الحافة الطويلة.",
+      "faq.dog.q": "هل يمكنني إحضار كلبي؟",
+      "faq.dog.a": "ليس في هذه الجولات. سترحل الأيائل قبل أن نصل.",
+      "faq.cancel.q": "ماذا لو لم أستطع الحضور؟",
+      "faq.cancel.a": "اكتب لنا حتى مساء اليوم السابق واختر يومًا آخر.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "ضائع في الضباب",
+      "missing.text": "انتقلت الصفحة أو أن في العنوان خطأً مطبعيًا.",
+      "missing.home": "العودة إلى الدرب",
+      "footer.line": "المنشرة القديمة، مدينتك",
+      "footer.season": "نمشي من سبتمبر إلى مايو.",
+      "footer.credits": "الصور والشعار مصنوعة باستخدام ChatGPT لهذا القالب.",
+      "hero.alt": "أشجار قديمة عالية تتلاشى في الضباب، وخمسة مشاة صغار على درب ضيق",
+      "mushroom.alt": "يدان تمسكان فطرًا بريًا وسكينًا صغيرة فوق الطحلب",
+      "fern.alt": "ورقة سرخس عليها قطرات ماء وخلفها الضباب",
+      "bark.alt": "لحاء شجرة زان قديمة تغطيه الأشنات",
+      "ridge.alt": "شخصان على حافة فوق بحر من الضباب تبرز منه قمم أشجار التنوب",
+      "boots.alt": "حذاء مشي بالٍ على درب مليء بالجذور",
+      "tea.alt": "كوب مطلي بالمينا فيه شاي ساخن بين يدين بقفازين",
+      "bridge.alt": "مشاة من الخلف على جسر خشبي فوق جدول في الغابة",
+      "moss.alt": "بساط من الطحالب وفطر صغير جدًا من مستوى الأرض",
+      "rows.morning": "صباحًا",
+      "rows.whole-day": "يوم كامل",
+      "rows.after-dark": "بعد حلول الظلام",
+      "rows.first-fog": "أول الضباب",
+      "rows.two-hours-along-the-stream-starting-at-seven": "ساعتان على طول الجدول، الانطلاق في السابعة",
+      "rows.moss-and-small-things": "الطحالب والأشياء الصغيرة",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "على ركبنا مع عدسة مكبّرة، ساعتان",
+      "rows.mushrooms": "الفطر",
+      "rows.basket-knife-and-a-good-book-five-hours": "سلة وسكين وكتاب جيد، خمس ساعات مع حساء",
+      "rows.the-long-ridge": "الحافة الطويلة",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "أربعة عشر كيلومترًا فوق الضباب، سبع ساعات",
+      "rows.owls": "البوم",
+      "rows.we-listen-more-than-we-walk-two-hours": "نصغي أكثر مما نمشي، ساعتان",
+      "rows.without-a-torch": "بلا مصباح",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "تحتاج عيناك إلى عشرين دقيقة ثم تعتادان"
+    },
+    "zh-CN": {
+      "site.name": "Fern & Fog",
+      "home.title": "首页",
+      "home.description": "在古老的山林里慢慢走，有向导带路，每次六人。",
+      "hero.title": "在老森林里慢慢走",
+      "hero.lead": "六个人，一位向导，不急着登顶。",
+      "hero.walks": "查看路线",
+      "intro.text": "这里有些山毛榉已经三百岁了。我们在林间慢慢走，慢到听得见啄木鸟、闻得到蘑菇，也看得见倒木下面住着谁。",
+      "finds.title": "我们为它们停下",
+      "find.1.title": "蘑菇",
+      "find.1.text": "哪些能吃，哪些只看，哪些别碰。",
+      "find.2.title": "蕨类",
+      "find.2.text": "比树更古老，也比鸟更古老。",
+      "find.3.title": "老树皮",
+      "find.3.text": "地衣会告诉您这里的空气有多干净。",
+      "fog.title": "起雾就是好天气",
+      "fog.text": "声音传得更远，颜色更深，鹿也离得更近。我们特意在雾里走，只有暴风雨才会让我们回家。",
+      "day.title": "需要准备什么",
+      "day.1.title": "防滑登山鞋",
+      "day.1.text": "路上都是树根和湿树叶。我们不出借鞋子。",
+      "day.2.title": "保暖衣物",
+      "day.2.text": "树下比村里冷五度。",
+      "day.3.title": "不用带水",
+      "day.3.text": "每条路线都有茶喝，茶壶我们来背。",
+      "walks.title": "路线",
+      "walks.description": "所有路线的时长和每人价格。",
+      "walks.heading": "路线",
+      "walks.lead": "都从老锯木厂出发，说几点回来就几点回来。",
+      "walks.list": "每人价格",
+      "walks.note": "含茶。十岁以上的孩子可以参加。",
+      "walks.ask": "申请名额",
+      "join.title": "参加",
+      "join.description": "申请参加林中漫步。",
+      "join.heading": "申请名额",
+      "join.lead": "告诉我们路线和日期。我们一天内回复，并告诉您该穿什么。",
+      "join.name": "您的姓名",
+      "join.email": "您的邮箱地址",
+      "join.walk": "哪条路线？",
+      "join.day": "哪一天？",
+      "join.people": "几个人？",
+      "join.note": "有什么要告诉我们的吗？",
+      "join.send": "申请名额",
+      "join.done": "谢谢。我们一天内回复。",
+      "faq.title": "须知",
+      "faq.fit.q": "需要多好的体力？",
+      "faq.fit.a": "能爬上四楼，就能走除长山脊以外的所有路线。",
+      "faq.dog.q": "可以带狗吗？",
+      "faq.dog.a": "这些路线不行。我们还没到，鹿就跑了。",
+      "faq.cancel.q": "来不了怎么办？",
+      "faq.cancel.a": "前一天晚上之前写信给我们，改选另一天就好。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "在雾里迷路了",
+      "missing.text": "页面已移走，或者地址有拼写错误。",
+      "missing.home": "回到小路",
+      "footer.line": "您的城市，老锯木厂",
+      "footer.season": "九月至次年五月开放。",
+      "footer.credits": "照片和标志由 ChatGPT 为此模板制作。",
+      "hero.alt": "高大的老树隐没在雾中，窄路上走着五个小小的人影",
+      "mushroom.alt": "双手在苔藓上方拿着野生蘑菇和小刀",
+      "fern.alt": "挂着水珠的蕨叶，背后是雾",
+      "bark.alt": "长满地衣的老山毛榉树皮",
+      "ridge.alt": "两个人站在山脊上，脚下是雾海，冷杉树梢露出雾面",
+      "boots.alt": "一双旧登山靴走在布满树根的小路上",
+      "tea.alt": "戴手套的双手捧着一杯冒热气的搪瓷杯茶",
+      "bridge.alt": "几个人的背影，走在林间溪流上的木桥",
+      "moss.alt": "贴着地面看，一片苔藓和小小的蘑菇",
+      "rows.morning": "清晨",
+      "rows.whole-day": "全天",
+      "rows.after-dark": "天黑以后",
+      "rows.first-fog": "晨雾",
+      "rows.two-hours-along-the-stream-starting-at-seven": "七点出发，沿溪走两小时",
+      "rows.moss-and-small-things": "苔藓与小东西",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "跪在地上用放大镜看，两小时",
+      "rows.mushrooms": "蘑菇",
+      "rows.basket-knife-and-a-good-book-five-hours": "篮子、小刀和一本好书，五小时，含热汤",
+      "rows.the-long-ridge": "长山脊",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "雾海之上十四公里，七小时",
+      "rows.owls": "猫头鹰",
+      "rows.we-listen-more-than-we-walk-two-hours": "听得多，走得少，两小时",
+      "rows.without-a-torch": "不带手电",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "眼睛适应二十分钟，就看得见了"
+    },
+    "zh-TW": {
+      "site.name": "Fern & Fog",
+      "home.title": "首頁",
+      "home.description": "在古老的山林裡慢慢走，有嚮導帶路，每次六人。",
+      "hero.title": "在老森林裡慢慢走",
+      "hero.lead": "六個人，一位嚮導，不急著登頂。",
+      "hero.walks": "查看路線",
+      "intro.text": "這裡有些山毛櫸已經三百歲了。我們在林間慢慢走，慢到聽得見啄木鳥、聞得到蘑菇，也看得見倒木下面住著誰。",
+      "finds.title": "我們為它們停下",
+      "find.1.title": "蘑菇",
+      "find.1.text": "哪些能吃，哪些只看，哪些別碰。",
+      "find.2.title": "蕨類",
+      "find.2.text": "比樹更古老，也比鳥更古老。",
+      "find.3.title": "老樹皮",
+      "find.3.text": "地衣會告訴您這裡的空氣有多乾淨。",
+      "fog.title": "起霧就是好天氣",
+      "fog.text": "聲音傳得更遠，顏色更深，鹿也離得更近。我們特意在霧裡走，只有暴風雨才會讓我們回家。",
+      "day.title": "需要準備什麼",
+      "day.1.title": "防滑登山鞋",
+      "day.1.text": "路上都是樹根和濕樹葉。我們不出借鞋子。",
+      "day.2.title": "保暖衣物",
+      "day.2.text": "樹下比村裡冷五度。",
+      "day.3.title": "不用帶水",
+      "day.3.text": "每條路線都有茶喝，茶壺我們來背。",
+      "walks.title": "路線",
+      "walks.description": "所有路線的時長和每人價格。",
+      "walks.heading": "路線",
+      "walks.lead": "都從老鋸木廠出發，說幾點回來就幾點回來。",
+      "walks.list": "每人價格",
+      "walks.note": "含茶。十歲以上的孩子可以參加。",
+      "walks.ask": "申請名額",
+      "join.title": "參加",
+      "join.description": "申請參加林中漫步。",
+      "join.heading": "申請名額",
+      "join.lead": "告訴我們路線和日期。我們一天內回覆，並告訴您該穿什麼。",
+      "join.name": "您的姓名",
+      "join.email": "您的電子郵件地址",
+      "join.walk": "哪條路線？",
+      "join.day": "哪一天？",
+      "join.people": "幾個人？",
+      "join.note": "有什麼要告訴我們的嗎？",
+      "join.send": "申請名額",
+      "join.done": "謝謝。我們一天內回覆。",
+      "faq.title": "須知",
+      "faq.fit.q": "需要多好的體力？",
+      "faq.fit.a": "能爬上四樓，就能走除長山脊以外的所有路線。",
+      "faq.dog.q": "可以帶狗嗎？",
+      "faq.dog.a": "這些路線不行。我們還沒到，鹿就跑了。",
+      "faq.cancel.q": "來不了怎麼辦？",
+      "faq.cancel.a": "前一天晚上之前寫信給我們，改選另一天就好。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "在霧裡迷路了",
+      "missing.text": "頁面已移走，或者網址有錯字。",
+      "missing.home": "回到小路",
+      "footer.line": "您的城市，老鋸木廠",
+      "footer.season": "九月至隔年五月開放。",
+      "footer.credits": "照片和標誌由 ChatGPT 為此範本製作。",
+      "hero.alt": "高大的老樹隱沒在霧中，窄路上走著五個小小的人影",
+      "mushroom.alt": "雙手在苔蘚上方拿著野生蘑菇和小刀",
+      "fern.alt": "掛著水珠的蕨葉，背後是霧",
+      "bark.alt": "長滿地衣的老山毛櫸樹皮",
+      "ridge.alt": "兩個人站在山脊上，腳下是霧海，冷杉樹梢露出霧面",
+      "boots.alt": "一雙舊登山靴走在布滿樹根的小路上",
+      "tea.alt": "戴手套的雙手捧著一杯冒熱氣的琺瑯杯茶",
+      "bridge.alt": "幾個人的背影，走在林間溪流上的木橋",
+      "moss.alt": "貼著地面看，一片苔蘚和小小的蘑菇",
+      "rows.morning": "清晨",
+      "rows.whole-day": "全天",
+      "rows.after-dark": "天黑以後",
+      "rows.first-fog": "晨霧",
+      "rows.two-hours-along-the-stream-starting-at-seven": "七點出發，沿溪走兩小時",
+      "rows.moss-and-small-things": "苔蘚與小東西",
+      "rows.on-our-knees-with-a-magnifying-glass-two": "跪在地上用放大鏡看，兩小時",
+      "rows.mushrooms": "蘑菇",
+      "rows.basket-knife-and-a-good-book-five-hours": "籃子、小刀和一本好書，五小時，含熱湯",
+      "rows.the-long-ridge": "長山脊",
+      "rows.fourteen-kilometres-above-the-fog-seven-hours": "霧海之上十四公里，七小時",
+      "rows.owls": "貓頭鷹",
+      "rows.we-listen-more-than-we-walk-two-hours": "聽得多，走得少，兩小時",
+      "rows.without-a-torch": "不帶手電筒",
+      "rows.your-eyes-need-twenty-minutes-then-they-manage": "眼睛適應二十分鐘，就看得見了"
+    }
+  }
+}

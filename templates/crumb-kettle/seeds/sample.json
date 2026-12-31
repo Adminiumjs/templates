@@ -1,0 +1,27 @@
+{
+  "format": "adminium.sample/1",
+  "app": "crumb-kettle",
+  "tables": [
+    {
+      "ref": "messages",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "email": "ada@example.com",
+          "message": "Could you bake a lemon cake for twelve people on Saturday? Nothing with nuts, please."
+        },
+        {
+          "name": "Ben Sample",
+          "email": "ben@example.org",
+          "message": "Do you have a loaf without seeds on Sundays, or should I come on Saturday?"
+        },
+        {
+          "name": "Chloé Test",
+          "email": "chloe@example.net",
+          "message": "Is the garden open when it rains a little?",
+          "handled": true
+        }
+      ]
+    }
+  ]
+}

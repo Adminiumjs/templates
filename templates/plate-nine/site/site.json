@@ -1,0 +1,3746 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#e9edf2",
+        "surface-2": "#f4f6f9",
+        "fg": "#0a0d14",
+        "fg-muted": "#4a5363",
+        "border": "#0a0d14",
+        "accent": "#0a0d14",
+        "accent-fg": "#ffffff",
+        "accent-2": "#0e44db",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#e9edf2",
+        "surface-2": "#f4f6f9",
+        "fg": "#0a0d14",
+        "fg-muted": "#4a5363",
+        "border": "#0a0d14",
+        "accent": "#0a0d14",
+        "accent-fg": "#ffffff",
+        "accent-2": "#0e44db",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Archivo Condensed",
+          "weights": [
+            800
+          ]
+        },
+        {
+          "family": "Archivo",
+          "weights": [
+            400,
+            600
+          ]
+        }
+      ],
+      "heading": "Archivo Condensed",
+      "body": "Archivo"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "background": "surface"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "2xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "sessions",
+          "coaches",
+          "trial"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "5xl"
+            },
+            "phone": {
+              "textSize": "4xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "sessions",
+                  "coaches",
+                  "trial"
+                ]
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          }
+        ],
+        "phone": {
+          "direction": "column",
+          "align": "start"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "The bar",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "hero-words",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "padding": "xl",
+                "gap": "l",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "hero-lines",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "hero.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "5xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "hero-2",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.2",
+                      "style": {
+                        "textSize": "6xl",
+                        "font": "heading",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "5xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hero-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "hero-buttons",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "hero-trial",
+                          "kind": "button",
+                          "label": "hero.trial",
+                          "link": {
+                            "kind": "page",
+                            "page": "trial"
+                          }
+                        },
+                        {
+                          "id": "hero-week",
+                          "kind": "button",
+                          "label": "hero.week",
+                          "link": {
+                            "kind": "page",
+                            "page": "sessions"
+                          },
+                          "look": "secondary"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "tablet": {
+                "columns": 1
+              },
+              "phone": {
+                "columns": 1,
+                "padding": "l"
+              }
+            },
+            {
+              "id": "hero-bar",
+              "kind": "picture",
+              "picture": {
+                "src": "bar",
+                "alt": "bar.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo",
+                "focus": "end"
+              }
+            }
+          ]
+        },
+        {
+          "id": "week",
+          "kind": "section",
+          "name": "The week",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "week-all",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "week-head",
+                  "kind": "stack",
+                  "style": {
+                    "direction": "row",
+                    "justify": "between",
+                    "align": "end",
+                    "gap": "m",
+                    "wrap": true
+                  },
+                  "children": [
+                    {
+                      "id": "week-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "week.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "week-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "week.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "w-board",
+                  "kind": "board",
+                  "entry": "hours",
+                  "by": "day",
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "w-b-cell",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "w-b-time",
+                          "kind": "field",
+                          "column": "time",
+                          "style": {
+                            "textSize": "2xl",
+                            "font": "heading",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "w-b-name",
+                          "kind": "field",
+                          "column": "name",
+                          "style": {
+                            "textSize": "m",
+                            "weight": "medium"
+                          }
+                        },
+                        {
+                          "id": "w-b-coach",
+                          "kind": "field",
+                          "column": "coach",
+                          "style": {
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "tablet": {
+                    "visible": false
+                  },
+                  "phone": {
+                    "visible": false
+                  }
+                },
+                {
+                  "id": "w-list",
+                  "kind": "groups",
+                  "entry": "hours",
+                  "by": "day",
+                  "style": {
+                    "visible": false
+                  },
+                  "children": [
+                    {
+                      "id": "w-l-cell",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "w-l-time",
+                          "kind": "field",
+                          "column": "time",
+                          "style": {
+                            "textSize": "2xl",
+                            "font": "heading",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "w-l-name",
+                          "kind": "field",
+                          "column": "name",
+                          "style": {
+                            "textSize": "m",
+                            "weight": "medium"
+                          }
+                        },
+                        {
+                          "id": "w-l-coach",
+                          "kind": "field",
+                          "column": "coach",
+                          "style": {
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "tablet": {
+                    "visible": true,
+                    "columns": 4
+                  },
+                  "phone": {
+                    "visible": true,
+                    "columns": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nine",
+          "kind": "section",
+          "name": "Nine people",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "nine-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "nine-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "nine",
+                    "alt": "nine.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "nine-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "between",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "nine-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "nine.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "nine-side",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "nine-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "nine.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "nine-link",
+                          "kind": "button",
+                          "label": "nine.link",
+                          "link": {
+                            "kind": "page",
+                            "page": "coaches"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 1
+              },
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "hour",
+          "kind": "section",
+          "name": "An hour",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "hour-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "hour-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hands",
+                    "alt": "hands.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "hour-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "between"
+                  },
+                  "children": [
+                    {
+                      "id": "hour-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "hour.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      }
+                    },
+                    {
+                      "id": "hour-parts",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "h-1-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "h-1",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "h-1-m",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.1.takes",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "weight": "bold"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "h-1-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "h-1-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.1.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "bold"
+                                  }
+                                },
+                                {
+                                  "id": "h-1-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.1.text",
+                                  "style": {
+                                    "textSize": "l",
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "h-2-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "h-2",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "h-2-m",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.2.takes",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "weight": "bold"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "h-2-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "h-2-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.2.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "bold"
+                                  }
+                                },
+                                {
+                                  "id": "h-2-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.2.text",
+                                  "style": {
+                                    "textSize": "l",
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "h-3-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "h-3",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "h-3-m",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.3.takes",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "weight": "bold"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "h-3-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "h-3-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.3.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "bold"
+                                  }
+                                },
+                                {
+                                  "id": "h-3-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.3.text",
+                                  "style": {
+                                    "textSize": "l",
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "h-4-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "h-4",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "h-4-m",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.4.takes",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "weight": "bold"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "h-4-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "h-4-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.4.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "bold"
+                                  }
+                                },
+                                {
+                                  "id": "h-4-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.4.text",
+                                  "style": {
+                                    "textSize": "l",
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "book",
+          "kind": "section",
+          "name": "The notebook",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "book-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "lift",
+                "alt": "lift.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "square"
+              }
+            },
+            {
+              "id": "book-words",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "2xl",
+                "align": "end",
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "book-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "book.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "book-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "book-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "book.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "book-link",
+                      "kind": "button",
+                      "label": "book.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "sessions"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "padding": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "old",
+          "kind": "section",
+          "name": "Sixty Plus",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "old-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "old-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "old-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "old.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "old-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "old.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "medium",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "old-link",
+                      "kind": "button",
+                      "label": "old.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "sessions"
+                      },
+                      "look": "secondary"
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "l"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "old-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "seventy",
+                    "alt": "seventy.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "last",
+          "kind": "section",
+          "name": "The first hour",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "last-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "rest",
+                "alt": "rest.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            },
+            {
+              "id": "last-words",
+              "kind": "stack",
+              "style": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "l",
+                "wrap": true,
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "last-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "last.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "last-link",
+                  "kind": "button",
+                  "label": "last.link",
+                  "link": {
+                    "kind": "page",
+                    "page": "trial"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "direction": "column",
+                "align": "start"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sessions",
+      "address": "sessions",
+      "title": "sessions.title",
+      "description": "sessions.description",
+      "sections": [
+        {
+          "id": "sessions-top",
+          "kind": "section",
+          "name": "Sessions",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "sessions-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "sessions-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "sessions.heading",
+                  "style": {
+                    "textSize": "7xl",
+                    "weight": "bold"
+                  },
+                  "phone": {
+                    "textSize": "6xl"
+                  }
+                },
+                {
+                  "id": "sessions-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "sessions.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-first",
+          "kind": "section",
+          "name": "Session first",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "k-first-g",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "k-first-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "laugh",
+                    "alt": "laugh.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none",
+                    "focus": "top",
+                    "order": "auto"
+                  },
+                  "phone": {
+                    "ratio": "square",
+                    "order": "first"
+                  }
+                },
+                {
+                  "id": "k-first-w",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "m",
+                    "justify": "between"
+                  },
+                  "children": [
+                    {
+                      "id": "k-first-d",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "kind.first.days",
+                      "style": {
+                        "textSize": "l",
+                        "weight": "medium"
+                      }
+                    },
+                    {
+                      "id": "k-first-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "k-first-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "kind.first.name",
+                          "style": {
+                            "textSize": "6xl",
+                            "weight": "bold"
+                          },
+                          "tablet": {
+                            "textSize": "3xl"
+                          },
+                          "phone": {
+                            "textSize": "5xl"
+                          }
+                        },
+                        {
+                          "id": "k-first-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "kind.first.text",
+                          "style": {
+                            "textSize": "l",
+                            "width": "medium",
+                            "self": "start"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "gap": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-heavy",
+          "kind": "section",
+          "name": "Session heavy",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "k-heavy-g",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "k-heavy-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "plates",
+                    "alt": "plates.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none",
+                    "focus": "top",
+                    "order": "last"
+                  },
+                  "phone": {
+                    "ratio": "square",
+                    "order": "first"
+                  }
+                },
+                {
+                  "id": "k-heavy-w",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "m",
+                    "justify": "between"
+                  },
+                  "children": [
+                    {
+                      "id": "k-heavy-d",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "kind.heavy.days",
+                      "style": {
+                        "textSize": "l",
+                        "weight": "medium"
+                      }
+                    },
+                    {
+                      "id": "k-heavy-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "k-heavy-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "kind.heavy.name",
+                          "style": {
+                            "textSize": "6xl",
+                            "weight": "bold"
+                          },
+                          "tablet": {
+                            "textSize": "3xl"
+                          },
+                          "phone": {
+                            "textSize": "5xl"
+                          }
+                        },
+                        {
+                          "id": "k-heavy-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "kind.heavy.text",
+                          "style": {
+                            "textSize": "l",
+                            "width": "medium",
+                            "self": "start"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "gap": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-engine",
+          "kind": "section",
+          "name": "Session engine",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "k-engine-g",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "k-engine-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bell",
+                    "alt": "bell.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none",
+                    "focus": "top",
+                    "order": "auto"
+                  },
+                  "phone": {
+                    "ratio": "square",
+                    "order": "first"
+                  }
+                },
+                {
+                  "id": "k-engine-w",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "m",
+                    "justify": "between"
+                  },
+                  "children": [
+                    {
+                      "id": "k-engine-d",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "kind.engine.days",
+                      "style": {
+                        "textSize": "l",
+                        "weight": "medium"
+                      }
+                    },
+                    {
+                      "id": "k-engine-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "k-engine-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "kind.engine.name",
+                          "style": {
+                            "textSize": "6xl",
+                            "weight": "bold"
+                          },
+                          "tablet": {
+                            "textSize": "3xl"
+                          },
+                          "phone": {
+                            "textSize": "5xl"
+                          }
+                        },
+                        {
+                          "id": "k-engine-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "kind.engine.text",
+                          "style": {
+                            "textSize": "l",
+                            "width": "medium",
+                            "self": "start"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "gap": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-sixty",
+          "kind": "section",
+          "name": "Session sixty",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "k-sixty-g",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "k-sixty-w",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "m",
+                    "justify": "between"
+                  },
+                  "children": [
+                    {
+                      "id": "k-sixty-d",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "kind.sixty.days",
+                      "style": {
+                        "textSize": "l",
+                        "weight": "medium"
+                      }
+                    },
+                    {
+                      "id": "k-sixty-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "k-sixty-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "kind.sixty.name",
+                          "style": {
+                            "textSize": "6xl",
+                            "weight": "bold"
+                          },
+                          "tablet": {
+                            "textSize": "3xl"
+                          },
+                          "phone": {
+                            "textSize": "5xl"
+                          }
+                        },
+                        {
+                          "id": "k-sixty-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "kind.sixty.text",
+                          "style": {
+                            "textSize": "l",
+                            "width": "medium",
+                            "self": "start"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "gap": "l"
+                  }
+                },
+                {
+                  "id": "k-sixty-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "seventy",
+                    "alt": "seventy.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "prices",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "prices-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "prices-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "prices.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "prices-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "prices-rows",
+                      "kind": "rows",
+                      "entry": "prices",
+                      "style": {
+                        "columns": 1,
+                        "gap": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "price-head",
+                          "kind": "grid",
+                          "style": {
+                            "split": "2-1",
+                            "align": "center",
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "price-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "price-name",
+                                  "kind": "field",
+                                  "column": "name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "bold"
+                                  }
+                                },
+                                {
+                                  "id": "price-text",
+                                  "kind": "field",
+                                  "column": "description",
+                                  "style": {
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "price-price",
+                              "kind": "field",
+                              "column": "price",
+                              "as": "money",
+                              "style": {
+                                "textSize": "xl",
+                                "weight": "medium",
+                                "textAlign": "end"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "prices-note",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "prices.note",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "tablet": {
+                "columns": 1,
+                "gap": "l"
+              },
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coaches",
+      "address": "coaches",
+      "title": "coaches.title",
+      "description": "coaches.description",
+      "sections": [
+        {
+          "id": "coaches-top",
+          "kind": "section",
+          "name": "Coaches",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "coaches-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "coaches-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "coaches.heading",
+                  "style": {
+                    "textSize": "7xl",
+                    "weight": "bold"
+                  },
+                  "phone": {
+                    "textSize": "6xl"
+                  }
+                },
+                {
+                  "id": "coaches-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "coaches.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "coaches-all",
+          "kind": "section",
+          "name": "Four coaches",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "coaches-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 4,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "c-ife",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "c-ife-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "ife",
+                        "alt": "ife.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none",
+                        "focus": "top"
+                      }
+                    },
+                    {
+                      "id": "c-ife-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "c-ife-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "ife.name",
+                          "style": {
+                            "textSize": "3xl",
+                            "weight": "bold"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "c-ife-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "ife.text",
+                          "style": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "m"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "c-marek",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "c-marek-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "marek",
+                        "alt": "marek.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none",
+                        "focus": "top"
+                      }
+                    },
+                    {
+                      "id": "c-marek-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "c-marek-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "marek.name",
+                          "style": {
+                            "textSize": "3xl",
+                            "weight": "bold"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "c-marek-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "marek.text",
+                          "style": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "m"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "c-asha",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "c-asha-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "asha",
+                        "alt": "asha.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none",
+                        "focus": "top"
+                      }
+                    },
+                    {
+                      "id": "c-asha-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "c-asha-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "asha.name",
+                          "style": {
+                            "textSize": "3xl",
+                            "weight": "bold"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "c-asha-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "asha.text",
+                          "style": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "m"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "c-colm",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "c-colm-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "colm",
+                        "alt": "colm.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none",
+                        "focus": "top"
+                      }
+                    },
+                    {
+                      "id": "c-colm-w",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "l",
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "c-colm-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "colm.name",
+                          "style": {
+                            "textSize": "3xl",
+                            "weight": "bold"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "c-colm-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "colm.text",
+                          "style": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "s"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "padding": "m"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "tablet": {
+                "columns": 2,
+                "gap": "none"
+              },
+              "phone": {
+                "columns": 2,
+                "gap": "none"
+              }
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "kind": "section",
+          "name": "The workshop",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "house-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "room",
+                "alt": "room.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            },
+            {
+              "id": "house-words",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "2xl",
+                "align": "end",
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "house-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "house.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "house-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "house.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "padding": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "address": "trial-hour",
+      "title": "trial.title",
+      "description": "trial.description",
+      "sections": [
+        {
+          "id": "trial",
+          "kind": "section",
+          "name": "Trial hour",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "trial-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "trial-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "trial-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "trial.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "trial-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "trial.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "try",
+                      "kind": "form",
+                      "entry": "trials",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "try.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "try.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "session",
+                          "label": "try.session",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "date",
+                          "label": "try.date",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "try.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "trial.send",
+                      "done": "trial.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "trial-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bell",
+                    "alt": "bell.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "where",
+          "kind": "section",
+          "name": "Where and when",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "where-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "where-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "where-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "where.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "where-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "where.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "open",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "open-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "open.title",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "open-list",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-1-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.day"
+                            },
+                            {
+                              "id": "open-list-1-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "open-list-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "open-list-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-2-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.day"
+                            },
+                            {
+                              "id": "open-list-2-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "open-list-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "open-list-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-3-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.day"
+                            },
+                            {
+                              "id": "open-list-3-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  },
+                  "tablet": {
+                    "textSize": "2xl"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-fit",
+                      "kind": "disclosure",
+                      "summary": "faq.fit.q",
+                      "children": [
+                        {
+                          "id": "faq-fit-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.fit.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-late",
+                      "kind": "disclosure",
+                      "summary": "faq.late.q",
+                      "children": [
+                        {
+                          "id": "faq-late-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.late.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-stop",
+                      "kind": "disclosure",
+                      "summary": "faq.stop.q",
+                      "children": [
+                        {
+                          "id": "faq-stop-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.stop.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Plate Nine",
+      "home.title": "Home",
+      "home.description": "A small strength gym: nine people an hour, one coach, and a week you can read on one page.",
+      "hero.title": "Eight on the bar.",
+      "hero.2": "The ninth is you.",
+      "hero.text": "A strength gym in an old bus workshop. Nine people an hour, one coach.",
+      "hero.trial": "Book a trial hour",
+      "hero.week": "Sessions and prices",
+      "week.title": "The week",
+      "week.text": "Every hour is open to every member. Come to one, or to four.",
+      "nine.title": "Nine people. One coach. One hour.",
+      "nine.text": "With nine, the coach sees every lift and knows every name. When the ninth place is taken, the hour is full.",
+      "nine.link": "Meet the coaches",
+      "hour.title": "What happens in an hour",
+      "part.1.name": "Warm up",
+      "part.1.text": "Hips, shoulders, and an empty bar.",
+      "part.1.takes": "10 min",
+      "part.2.name": "One big lift",
+      "part.2.text": "Squat, press or pull. Five sets, and the coach picks the weight with you.",
+      "part.2.takes": "30 min",
+      "part.3.name": "All together",
+      "part.3.text": "Kettlebells, the rower or a sled, two by two.",
+      "part.3.takes": "15 min",
+      "part.4.name": "Write it down",
+      "part.4.text": "Your weights go in your notebook. It stays on our shelf.",
+      "part.4.takes": "5 min",
+      "book.title": "In June, read what you wrote in January",
+      "book.text": "Most people who start with us have never held a bar. After half a year, most of them lift their own weight off the floor.",
+      "book.link": "Start with First Bar",
+      "old.title": "The oldest of us is 78",
+      "old.text": "Sixty Plus trains on Tuesday and Thursday at ten. Same bar, same coach, more time between the sets.",
+      "old.link": "See the sessions",
+      "last.title": "Your first hour costs nothing",
+      "last.link": "Book a trial hour",
+      "sessions.title": "Sessions",
+      "sessions.description": "The four kinds of hour at Plate Nine, and what they cost.",
+      "sessions.heading": "Four kinds of hour",
+      "sessions.lead": "If you do not know which one, it is First Bar.",
+      "kind.first.name": "First Bar",
+      "kind.first.days": "Every day, midday or evening",
+      "kind.first.text": "For your first ten weeks. You learn to squat, press and pull with an empty bar, and add weight when the coach nods.",
+      "kind.heavy.name": "Heavy",
+      "kind.heavy.days": "Every day, early or late",
+      "kind.heavy.text": "Few repeats, long breaks, more on the bar than last month. For people who know the lifts.",
+      "kind.engine.name": "Engine",
+      "kind.engine.days": "Every day",
+      "kind.engine.text": "Kettlebells, rower and sled. Your heart does the work, and the bar rests.",
+      "kind.sixty.name": "Sixty Plus",
+      "kind.sixty.days": "Tuesday and Thursday, 10:00",
+      "kind.sixty.text": "Strong legs, straight back, sure feet. We start where you are, with a chair nearby if you like.",
+      "prices.title": "Prices",
+      "prices.note": "All prices with tax. No joining fee, and you can stop at the end of any month.",
+      "coaches.title": "Coaches",
+      "coaches.description": "The four coaches of Plate Nine and what they are good at.",
+      "coaches.heading": "They count for you",
+      "coaches.lead": "Four coaches, all of them on the floor, none of them behind a desk.",
+      "ife.name": "Ife",
+      "ife.text": "Teaches First Bar. Used to be afraid of the squat rack herself.",
+      "marek.name": "Marek",
+      "marek.text": "Heavy. Twenty years under the bar, and says about ten words an hour.",
+      "asha.name": "Asha",
+      "asha.text": "Sixty Plus and Heavy. A physiotherapist who watches your back.",
+      "colm.name": "Colm",
+      "colm.text": "Engine. Laughs most when you laugh least.",
+      "house.title": "Buses were repaired here until 1998",
+      "house.text": "The floor is new, the windows are not. Six racks, nine places, and daylight all day.",
+      "trial.title": "Trial hour",
+      "trial.description": "Book a free trial hour at Plate Nine.",
+      "trial.heading": "Take the ninth place",
+      "trial.lead": "One hour, free. Bring flat shoes and a towel.",
+      "try.name": "Your name",
+      "try.contact": "Your e-mail address",
+      "try.session": "Session",
+      "try.date": "Day",
+      "try.note": "Anything the coach should know?",
+      "trial.send": "Book my trial hour",
+      "trial.done": "Thank you. The coach writes to you today with the time.",
+      "where.title": "Depot Street 9",
+      "where.text": "Behind the tram stop, through the blue door. Showers and lockers are inside.",
+      "open.title": "Open",
+      "hours.1.day": "Monday to Friday",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "Saturday, open floor",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Sunday",
+      "hours.3.time": "Closed",
+      "faq.title": "Often asked",
+      "faq.fit.q": "Do I have to be fit first?",
+      "faq.fit.a": "No. You get fit here. Tell the coach what hurts and what you have not done for years.",
+      "faq.late.q": "What if the hour is full?",
+      "faq.late.a": "Then nine people came before you. Write to us, and we keep a place in the next one.",
+      "faq.stop.q": "How do I stop?",
+      "faq.stop.a": "One e-mail before the end of the month. We will miss you, but we will not call you.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Nothing on this bar",
+      "missing.text": "There is no page at this address.",
+      "missing.home": "Back to the start",
+      "footer.line": "Depot Street, Tram Quarter",
+      "footer.credits": "Photographs made with ChatGPT for this template. The people are invented.",
+      "bar.alt": "A loaded bar on a blue floor in the morning sun, with one red plate leaning in front of it",
+      "nine.alt": "Nine people in three rows lift kettlebells on a blue floor, a coach walks between them, seen from above",
+      "hands.alt": "Two hands with chalk hold a steel bar",
+      "lift.alt": "A woman of about forty-five stands with a loaded bar in her hands, in front of a white brick wall",
+      "seventy.alt": "A man of about seventy with a white beard lifts a bar from the floor, a coach crouches beside him and watches",
+      "rest.alt": "Three people of different ages sit on the blue floor against the wall and talk",
+      "laugh.alt": "A woman with a towel round her neck sits on a wooden box and laughs",
+      "plates.alt": "Four round plates lie on each other: black, white, blue and a small red one on top",
+      "bell.alt": "A black kettlebell with a white handprint of chalk, on a blue floor",
+      "ife.alt": "Ife, a woman with short dark hair, smiles a little",
+      "marek.alt": "Marek, a man with a shaved head and grey stubble",
+      "asha.alt": "Asha, a woman with a long dark plait, smiles",
+      "colm.alt": "Colm, a man with red hair and a beard, laughs",
+      "room.alt": "The empty gym in the morning: blue floor, white brick and six black racks in a row",
+      "rows.first-bar": "First Bar",
+      "rows.heavy": "Heavy",
+      "rows.engine": "Engine",
+      "rows.sixty-plus": "Sixty Plus",
+      "rows.monday": "Monday",
+      "rows.tuesday": "Tuesday",
+      "rows.wednesday": "Wednesday",
+      "rows.thursday": "Thursday",
+      "rows.friday": "Friday",
+      "rows.ife": "Ife",
+      "rows.marek": "Marek",
+      "rows.asha": "Asha",
+      "rows.colm": "Colm",
+      "rows.trial-hour": "Trial hour",
+      "rows.once-with-the-coach": "Once, with the coach",
+      "rows.single-hour": "Single hour",
+      "rows.pay-when-you-come": "Pay when you come",
+      "rows.ten-hours": "Ten hours",
+      "rows.good-for-half-a-year": "Good for half a year",
+      "rows.a-month": "A month",
+      "rows.as-many-hours-as-you-like": "As many hours as you like",
+      "rows.a-month-sixty-plus": "A month, Sixty Plus",
+      "rows.tuesday-and-thursday": "Tuesday and Thursday"
+    },
+    "de": {
+      "site.name": "Plate Nine",
+      "home.title": "Startseite",
+      "home.description": "Ein kleines Studio für Krafttraining: neun Leute pro Stunde, ein Coach und eine Woche, die auf eine Seite passt.",
+      "hero.title": "Acht auf der Stange.",
+      "hero.2": "Die neunte bist du.",
+      "hero.text": "Krafttraining in einer alten Buswerkstatt. Neun Leute pro Stunde, ein Coach.",
+      "hero.trial": "Probestunde buchen",
+      "hero.week": "Kurse und Preise",
+      "week.title": "Die Woche",
+      "week.text": "Jede Stunde ist für alle Mitglieder offen. Komm einmal oder viermal.",
+      "nine.title": "Neun Leute. Ein Coach. Eine Stunde.",
+      "nine.text": "Bei neun sieht der Coach jede Wiederholung und kennt jeden Namen. Ist der neunte Platz weg, ist die Stunde voll.",
+      "nine.link": "Die Coaches kennenlernen",
+      "hour.title": "Was in einer Stunde passiert",
+      "part.1.name": "Aufwärmen",
+      "part.1.text": "Hüfte, Schultern und eine leere Stange.",
+      "part.1.takes": "10 Min.",
+      "part.2.name": "Eine große Übung",
+      "part.2.text": "Beugen, drücken oder ziehen. Fünf Sätze, und das Gewicht wählst du mit dem Coach.",
+      "part.2.takes": "30 Min.",
+      "part.3.name": "Alle zusammen",
+      "part.3.text": "Kettlebells, Rudergerät oder Schlitten, immer zu zweit.",
+      "part.3.takes": "15 Min.",
+      "part.4.name": "Aufschreiben",
+      "part.4.text": "Deine Gewichte kommen in dein Heft. Es bleibt in unserem Regal.",
+      "part.4.takes": "5 Min.",
+      "book.title": "Im Juni liest du, was du im Januar notiert hast",
+      "book.text": "Die meisten hatten noch nie eine Stange in der Hand, bevor sie zu uns kamen. Nach einem halben Jahr heben die meisten ihr eigenes Gewicht vom Boden.",
+      "book.link": "Mit Erste Stange anfangen",
+      "old.title": "Unser ältestes Mitglied ist 78",
+      "old.text": "Sechzig plus trainiert dienstags und donnerstags um zehn. Dieselbe Stange, derselbe Coach, mehr Pause zwischen den Sätzen.",
+      "old.link": "Kurse ansehen",
+      "last.title": "Die erste Stunde kostet nichts",
+      "last.link": "Probestunde buchen",
+      "sessions.title": "Kurse",
+      "sessions.description": "Die vier Kurse bei Plate Nine und was sie kosten.",
+      "sessions.heading": "Vier Arten von Stunden",
+      "sessions.lead": "Wenn du nicht weißt, welche, dann Erste Stange.",
+      "kind.first.name": "Erste Stange",
+      "kind.first.days": "Jeden Tag, mittags oder abends",
+      "kind.first.text": "Für die ersten zehn Wochen. Du lernst Beugen, Drücken und Ziehen mit der leeren Stange und legst Gewicht auf, wenn der Coach nickt.",
+      "kind.heavy.name": "Schwer",
+      "kind.heavy.days": "Jeden Tag, früh oder spät",
+      "kind.heavy.text": "Wenige Wiederholungen, lange Pausen, mehr auf der Stange als letzten Monat. Für alle, die die Übungen kennen.",
+      "kind.engine.name": "Motor",
+      "kind.engine.days": "Jeden Tag",
+      "kind.engine.text": "Kettlebells, Rudergerät und Schlitten. Das Herz arbeitet, die Stange hat Pause.",
+      "kind.sixty.name": "Sechzig plus",
+      "kind.sixty.days": "Dienstag und Donnerstag, 10:00",
+      "kind.sixty.text": "Starke Beine, gerader Rücken, sichere Füße. Wir fangen da an, wo du stehst, auf Wunsch mit einem Stuhl daneben.",
+      "prices.title": "Preise",
+      "prices.note": "Alle Preise mit Steuer. Keine Aufnahmegebühr, und du kannst zu jedem Monatsende aufhören.",
+      "coaches.title": "Coaches",
+      "coaches.description": "Die vier Coaches von Plate Nine und was sie gut können.",
+      "coaches.heading": "Sie zählen für dich mit",
+      "coaches.lead": "Vier Coaches, alle auf der Fläche, niemand hinter einem Schreibtisch.",
+      "ife.name": "Ife",
+      "ife.text": "Leitet Erste Stange. Hatte früher selbst Angst vor dem Rack.",
+      "marek.name": "Marek",
+      "marek.text": "Schwer. Seit zwanzig Jahren unter der Stange, sagt etwa zehn Wörter pro Stunde.",
+      "asha.name": "Asha",
+      "asha.text": "Sechzig plus und Schwer. Physiotherapeutin, die auf deinen Rücken achtet.",
+      "colm.name": "Colm",
+      "colm.text": "Motor. Lacht am meisten, wenn du am wenigsten lachst.",
+      "house.title": "Bis 1998 wurden hier Busse repariert",
+      "house.text": "Der Boden ist neu, die Fenster nicht. Sechs Racks, neun Plätze und den ganzen Tag Tageslicht.",
+      "trial.title": "Probestunde",
+      "trial.description": "Kostenlose Probestunde bei Plate Nine buchen.",
+      "trial.heading": "Nimm den neunten Platz",
+      "trial.lead": "Eine Stunde, kostenlos. Bring flache Schuhe und ein Handtuch mit.",
+      "try.name": "Dein Name",
+      "try.contact": "Deine E-Mail-Adresse",
+      "try.session": "Kurs",
+      "try.date": "Tag",
+      "try.note": "Was sollte der Coach wissen?",
+      "trial.send": "Probestunde buchen",
+      "trial.done": "Danke. Der Coach schreibt dir heute noch mit der Uhrzeit.",
+      "where.title": "Depotstraße 9",
+      "where.text": "Hinter der Tramhaltestelle, durch die blaue Tür. Duschen und Schließfächer sind drinnen.",
+      "open.title": "Geöffnet",
+      "hours.1.day": "Montag bis Freitag",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "Samstag, freies Training",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Sonntag",
+      "hours.3.time": "Geschlossen",
+      "faq.title": "Oft gefragt",
+      "faq.fit.q": "Muss ich vorher schon fit sein?",
+      "faq.fit.a": "Nein. Fit wirst du hier. Sag dem Coach, was wehtut und was du seit Jahren nicht mehr gemacht hast.",
+      "faq.late.q": "Was, wenn die Stunde voll ist?",
+      "faq.late.a": "Dann waren neun Leute schneller. Schreib uns, und wir halten dir in der nächsten einen Platz frei.",
+      "faq.stop.q": "Wie höre ich auf?",
+      "faq.stop.a": "Mit einer E-Mail vor Monatsende. Du wirst uns fehlen, aber wir rufen dich nicht an.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Diese Stange ist leer",
+      "missing.text": "Unter dieser Adresse gibt es keine Seite.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.line": "Depotstraße, Tramviertel",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt. Die Personen sind erfunden.",
+      "bar.alt": "Eine beladene Langhantel auf blauem Boden in der Morgensonne, davor lehnt eine rote Scheibe",
+      "nine.alt": "Neun Leute in drei Reihen heben Kettlebells auf blauem Boden, ein Coach geht zwischen ihnen hindurch, von oben gesehen",
+      "hands.alt": "Zwei Hände mit Magnesia halten eine Stahlstange",
+      "lift.alt": "Eine Frau um die fünfundvierzig steht mit einer beladenen Stange in den Händen vor einer weißen Ziegelwand",
+      "seventy.alt": "Ein Mann um die siebzig mit weißem Bart hebt eine Stange vom Boden, eine Trainerin hockt daneben und schaut zu",
+      "rest.alt": "Drei Menschen verschiedenen Alters sitzen auf dem blauen Boden an der Wand und unterhalten sich",
+      "laugh.alt": "Eine Frau mit einem Handtuch um den Hals sitzt auf einer Holzkiste und lacht",
+      "plates.alt": "Vier runde Scheiben liegen aufeinander: schwarz, weiß, blau und oben eine kleine rote",
+      "bell.alt": "Eine schwarze Kettlebell mit einem weißen Handabdruck aus Magnesia auf blauem Boden",
+      "ife.alt": "Ife, eine Frau mit kurzen dunklen Haaren, lächelt ein wenig",
+      "marek.alt": "Marek, ein Mann mit rasiertem Kopf und grauem Dreitagebart",
+      "asha.alt": "Asha, eine Frau mit langem dunklem Zopf, lächelt",
+      "colm.alt": "Colm, ein Mann mit roten Haaren und Bart, lacht",
+      "room.alt": "Das leere Studio am Morgen: blauer Boden, weiße Ziegel und sechs schwarze Racks in einer Reihe",
+      "rows.first-bar": "Erste Stange",
+      "rows.heavy": "Schwer",
+      "rows.engine": "Motor",
+      "rows.sixty-plus": "Sechzig plus",
+      "rows.monday": "Montag",
+      "rows.tuesday": "Dienstag",
+      "rows.wednesday": "Mittwoch",
+      "rows.thursday": "Donnerstag",
+      "rows.friday": "Freitag",
+      "rows.ife": "Ife",
+      "rows.marek": "Marek",
+      "rows.asha": "Asha",
+      "rows.colm": "Colm",
+      "rows.trial-hour": "Probestunde",
+      "rows.once-with-the-coach": "Einmal, mit dem Coach",
+      "rows.single-hour": "Einzelstunde",
+      "rows.pay-when-you-come": "Zahlen, wenn du kommst",
+      "rows.ten-hours": "Zehn Stunden",
+      "rows.good-for-half-a-year": "Ein halbes Jahr gültig",
+      "rows.a-month": "Ein Monat",
+      "rows.as-many-hours-as-you-like": "So viele Stunden, wie du willst",
+      "rows.a-month-sixty-plus": "Ein Monat, Sechzig plus",
+      "rows.tuesday-and-thursday": "Dienstag und Donnerstag"
+    },
+    "fr": {
+      "site.name": "Plate Nine",
+      "home.title": "Accueil",
+      "home.description": "Une petite salle de force : neuf personnes par heure, un coach et une semaine qui tient sur une page.",
+      "hero.title": "Huit sur la barre.",
+      "hero.2": "Le neuvième, c’est vous.",
+      "hero.text": "Une salle de force dans un ancien atelier de bus. Neuf personnes par heure, un coach.",
+      "hero.trial": "Réserver une heure d’essai",
+      "hero.week": "Séances et tarifs",
+      "week.title": "La semaine",
+      "week.text": "Chaque heure est ouverte à tous les membres. Venez une fois, ou quatre.",
+      "nine.title": "Neuf personnes. Un coach. Une heure.",
+      "nine.text": "À neuf, le coach voit chaque mouvement et connaît chaque prénom. Quand la neuvième place est prise, l’heure est complète.",
+      "nine.link": "Rencontrer les coachs",
+      "hour.title": "Ce qui se passe en une heure",
+      "part.1.name": "S’échauffer",
+      "part.1.text": "Les hanches, les épaules et une barre vide.",
+      "part.1.takes": "10 min",
+      "part.2.name": "Un grand mouvement",
+      "part.2.text": "Squat, développé ou tirage. Cinq séries, et le coach choisit le poids avec vous.",
+      "part.2.takes": "30 min",
+      "part.3.name": "Tous ensemble",
+      "part.3.text": "Kettlebells, rameur ou traîneau, deux par deux.",
+      "part.3.takes": "15 min",
+      "part.4.name": "Noter",
+      "part.4.text": "Vos poids vont dans votre carnet. Il reste sur notre étagère.",
+      "part.4.takes": "5 min",
+      "book.title": "En juin, relisez ce que vous avez noté en janvier",
+      "book.text": "La plupart de ceux qui commencent ici n’ont jamais tenu une barre. Au bout de six mois, la plupart soulèvent leur propre poids.",
+      "book.link": "Commencer par Première barre",
+      "old.title": "Notre doyen a 78 ans",
+      "old.text": "Soixante et plus s’entraîne le mardi et le jeudi à dix heures. Même barre, même coach, plus de temps entre les séries.",
+      "old.link": "Voir les séances",
+      "last.title": "La première heure est gratuite",
+      "last.link": "Réserver une heure d’essai",
+      "sessions.title": "Séances",
+      "sessions.description": "Les quatre séances de Plate Nine et leurs tarifs.",
+      "sessions.heading": "Quatre sortes d’heures",
+      "sessions.lead": "Si vous hésitez, c’est Première barre.",
+      "kind.first.name": "Première barre",
+      "kind.first.days": "Tous les jours, midi ou soir",
+      "kind.first.text": "Pour vos dix premières semaines. Vous apprenez le squat, le développé et le tirage avec une barre vide, et vous ajoutez du poids quand le coach fait oui de la tête.",
+      "kind.heavy.name": "Lourd",
+      "kind.heavy.days": "Tous les jours, tôt ou tard",
+      "kind.heavy.text": "Peu de répétitions, de longues pauses, plus de poids que le mois dernier. Pour celles et ceux qui connaissent les mouvements.",
+      "kind.engine.name": "Moteur",
+      "kind.engine.days": "Tous les jours",
+      "kind.engine.text": "Kettlebells, rameur et traîneau. Le cœur travaille, la barre se repose.",
+      "kind.sixty.name": "Soixante et plus",
+      "kind.sixty.days": "Mardi et jeudi, 10:00",
+      "kind.sixty.text": "Des jambes solides, un dos droit, des pieds sûrs. Nous partons de là où vous en êtes, avec une chaise à côté si vous voulez.",
+      "prices.title": "Tarifs",
+      "prices.note": "Tous les prix sont TTC. Pas de frais d’inscription, et vous pouvez arrêter à la fin de chaque mois.",
+      "coaches.title": "Coachs",
+      "coaches.description": "Les quatre coachs de Plate Nine et leurs points forts.",
+      "coaches.heading": "Ils comptent pour vous",
+      "coaches.lead": "Quatre coachs, tous dans la salle, aucun derrière un bureau.",
+      "ife.name": "Ife",
+      "ife.text": "Anime Première barre. Avait elle-même peur de la cage à squat.",
+      "marek.name": "Marek",
+      "marek.text": "Lourd. Vingt ans sous la barre, et une dizaine de mots par heure.",
+      "asha.name": "Asha",
+      "asha.text": "Soixante et plus, et Lourd. Une kiné qui surveille votre dos.",
+      "colm.name": "Colm",
+      "colm.text": "Moteur. Rit le plus quand vous riez le moins.",
+      "house.title": "On réparait des bus ici jusqu’en 1998",
+      "house.text": "Le sol est neuf, les fenêtres non. Six racks, neuf places et la lumière du jour du matin au soir.",
+      "trial.title": "Heure d’essai",
+      "trial.description": "Réservez une heure d’essai gratuite chez Plate Nine.",
+      "trial.heading": "Prenez la neuvième place",
+      "trial.lead": "Une heure, gratuite. Apportez des chaussures plates et une serviette.",
+      "try.name": "Votre nom",
+      "try.contact": "Votre adresse e-mail",
+      "try.session": "Séance",
+      "try.date": "Jour",
+      "try.note": "Quelque chose que le coach devrait savoir ?",
+      "trial.send": "Réserver mon heure d’essai",
+      "trial.done": "Merci. Le coach vous écrit aujourd’hui pour vous donner l’heure.",
+      "where.title": "9, rue du Dépôt",
+      "where.text": "Derrière l’arrêt de tram, par la porte bleue. Douches et casiers à l’intérieur.",
+      "open.title": "Horaires",
+      "hours.1.day": "Du lundi au vendredi",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "Samedi, accès libre",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Dimanche",
+      "hours.3.time": "Fermé",
+      "faq.title": "Questions fréquentes",
+      "faq.fit.q": "Faut-il déjà être en forme ?",
+      "faq.fit.a": "Non. La forme, elle vient ici. Dites au coach ce qui fait mal et ce que vous n’avez pas fait depuis des années.",
+      "faq.late.q": "Et si l’heure est complète ?",
+      "faq.late.a": "C’est que neuf personnes sont arrivées avant vous. Écrivez-nous, et nous vous gardons une place dans la suivante.",
+      "faq.stop.q": "Comment arrêter ?",
+      "faq.stop.a": "Un e-mail avant la fin du mois. Vous nous manquerez, mais nous ne vous appellerons pas.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Rien sur cette barre",
+      "missing.text": "Il n’y a pas de page à cette adresse.",
+      "missing.home": "Retour à l’accueil",
+      "footer.line": "Rue du Dépôt, quartier du Tram",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle. Les personnes sont inventées.",
+      "bar.alt": "Une barre chargée sur un sol bleu au soleil du matin, un disque rouge appuyé devant",
+      "nine.alt": "Neuf personnes sur trois rangs soulèvent des kettlebells sur un sol bleu, un coach passe entre elles, vu d’en haut",
+      "hands.alt": "Deux mains couvertes de magnésie tiennent une barre d’acier",
+      "lift.alt": "Une femme d’environ quarante-cinq ans, debout, tient une barre chargée devant un mur de briques blanches",
+      "seventy.alt": "Un homme d’environ soixante-dix ans à la barbe blanche soulève une barre du sol, une coach accroupie à côté l’observe",
+      "rest.alt": "Trois personnes d’âges différents discutent, assises sur le sol bleu contre le mur",
+      "laugh.alt": "Une femme, une serviette autour du cou, rit, assise sur une caisse en bois",
+      "plates.alt": "Quatre disques ronds empilés : noir, blanc, bleu et un petit rouge au-dessus",
+      "bell.alt": "Un kettlebell noir avec l’empreinte blanche d’une main à la magnésie, sur un sol bleu",
+      "ife.alt": "Ife, une femme aux cheveux bruns et courts, sourit légèrement",
+      "marek.alt": "Marek, un homme au crâne rasé et à la barbe grise de quelques jours",
+      "asha.alt": "Asha, une femme à la longue tresse brune, sourit",
+      "colm.alt": "Colm, un homme roux et barbu, rit",
+      "room.alt": "La salle vide au matin : sol bleu, briques blanches et six racks noirs alignés",
+      "rows.first-bar": "Première barre",
+      "rows.heavy": "Lourd",
+      "rows.engine": "Moteur",
+      "rows.sixty-plus": "Soixante et plus",
+      "rows.monday": "Lundi",
+      "rows.tuesday": "Mardi",
+      "rows.wednesday": "Mercredi",
+      "rows.thursday": "Jeudi",
+      "rows.friday": "Vendredi",
+      "rows.ife": "Ife",
+      "rows.marek": "Marek",
+      "rows.asha": "Asha",
+      "rows.colm": "Colm",
+      "rows.trial-hour": "Heure d’essai",
+      "rows.once-with-the-coach": "Une fois, avec le coach",
+      "rows.single-hour": "Heure à l’unité",
+      "rows.pay-when-you-come": "À payer sur place",
+      "rows.ten-hours": "Dix heures",
+      "rows.good-for-half-a-year": "Valable six mois",
+      "rows.a-month": "Un mois",
+      "rows.as-many-hours-as-you-like": "Autant d’heures que vous voulez",
+      "rows.a-month-sixty-plus": "Un mois, Soixante et plus",
+      "rows.tuesday-and-thursday": "Mardi et jeudi"
+    },
+    "cs": {
+      "site.name": "Plate Nine",
+      "home.title": "Domů",
+      "home.description": "Malá posilovna: devět lidí na hodinu, jeden trenér a týden, který se vejde na jednu stránku.",
+      "hero.title": "Osm na čince.",
+      "hero.2": "Devátý jste vy.",
+      "hero.text": "Posilovna ve staré autobusové dílně. Devět lidí na hodinu, jeden trenér.",
+      "hero.trial": "Rezervovat zkušební hodinu",
+      "hero.week": "Lekce a ceny",
+      "week.title": "Týden",
+      "week.text": "Každá hodina je otevřená všem členům. Přijďte jednou, nebo čtyřikrát.",
+      "nine.title": "Devět lidí. Jeden trenér. Jedna hodina.",
+      "nine.text": "Když je vás devět, trenér vidí každý zdvih a zná každé jméno. Jakmile je deváté místo obsazené, je hodina plná.",
+      "nine.link": "Poznat trenéry",
+      "hour.title": "Co se děje za hodinu",
+      "part.1.name": "Zahřátí",
+      "part.1.text": "Kyčle, ramena a prázdná osa.",
+      "part.1.takes": "10 min",
+      "part.2.name": "Jeden velký cvik",
+      "part.2.text": "Dřep, tlak nebo tah. Pět sérií a váhu vybere trenér s vámi.",
+      "part.2.takes": "30 min",
+      "part.3.name": "Všichni dohromady",
+      "part.3.text": "Kettlebelly, veslo nebo saně, vždy po dvou.",
+      "part.3.takes": "15 min",
+      "part.4.name": "Zapsat",
+      "part.4.text": "Váhy si zapíšete do sešitu. Ten zůstává u nás na polici.",
+      "part.4.takes": "5 min",
+      "book.title": "V červnu si přečtěte, co jste zapsali v lednu",
+      "book.text": "Většina lidí, kteří u nás začínají, nikdy nedržela činku. Po půl roce většina zvedne ze země svou vlastní váhu.",
+      "book.link": "Začít s První činkou",
+      "old.title": "Nejstaršímu z nás je 78",
+      "old.text": "Šedesát plus cvičí v úterý a ve čtvrtek v deset. Stejná činka, stejný trenér, víc času mezi sériemi.",
+      "old.link": "Prohlédnout lekce",
+      "last.title": "První hodina nic nestojí",
+      "last.link": "Rezervovat zkušební hodinu",
+      "sessions.title": "Lekce",
+      "sessions.description": "Čtyři druhy lekcí v Plate Nine a kolik stojí.",
+      "sessions.heading": "Čtyři druhy hodin",
+      "sessions.lead": "Pokud nevíte kterou, je to První činka.",
+      "kind.first.name": "První činka",
+      "kind.first.days": "Každý den, v poledne nebo večer",
+      "kind.first.text": "Na prvních deset týdnů. Naučíte se dřep, tlak a tah s prázdnou osou a přidáte, až trenér kývne.",
+      "kind.heavy.name": "Těžká",
+      "kind.heavy.days": "Každý den, brzy ráno nebo večer",
+      "kind.heavy.text": "Málo opakování, dlouhé pauzy, na čince víc než minulý měsíc. Pro ty, kdo cviky znají.",
+      "kind.engine.name": "Motor",
+      "kind.engine.days": "Každý den",
+      "kind.engine.text": "Kettlebelly, veslo a saně. Pracuje srdce, činka odpočívá.",
+      "kind.sixty.name": "Šedesát plus",
+      "kind.sixty.days": "Úterý a čtvrtek, 10:00",
+      "kind.sixty.text": "Silné nohy, rovná záda, jistý krok. Začneme tam, kde jste, a když chcete, s židlí po ruce.",
+      "prices.title": "Ceny",
+      "prices.note": "Všechny ceny jsou s daní. Žádný vstupní poplatek a skončit můžete ke konci každého měsíce.",
+      "coaches.title": "Trenéři",
+      "coaches.description": "Čtyři trenéři Plate Nine a v čem jsou dobří.",
+      "coaches.heading": "Počítají za vás",
+      "coaches.lead": "Čtyři trenéři, všichni na place, nikdo za stolem.",
+      "ife.name": "Ife",
+      "ife.text": "Vede První činku. Sama se kdysi bála stojanu na dřepy.",
+      "marek.name": "Marek",
+      "marek.text": "Těžká. Dvacet let pod činkou a asi deset slov za hodinu.",
+      "asha.name": "Asha",
+      "asha.text": "Šedesát plus a Těžká. Fyzioterapeutka, která hlídá vaše záda.",
+      "colm.name": "Colm",
+      "colm.text": "Motor. Směje se nejvíc, když vám do smíchu není.",
+      "house.title": "Do roku 1998 se tu opravovaly autobusy",
+      "house.text": "Podlaha je nová, okna ne. Šest stojanů, devět míst a denní světlo celý den.",
+      "trial.title": "Zkušební hodina",
+      "trial.description": "Rezervujte si v Plate Nine zkušební hodinu zdarma.",
+      "trial.heading": "Obsaďte deváté místo",
+      "trial.lead": "Jedna hodina, zdarma. Vezměte si boty s plochou podrážkou a ručník.",
+      "try.name": "Vaše jméno",
+      "try.contact": "Vaše e-mailová adresa",
+      "try.session": "Lekce",
+      "try.date": "Den",
+      "try.note": "Měl by trenér něco vědět?",
+      "trial.send": "Rezervovat zkušební hodinu",
+      "trial.done": "Děkujeme. Trenér vám ještě dnes napíše čas.",
+      "where.title": "Depotní 9",
+      "where.text": "Za tramvajovou zastávkou, modrými dveřmi. Sprchy a skříňky jsou uvnitř.",
+      "open.title": "Otevřeno",
+      "hours.1.day": "Pondělí až pátek",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "Sobota, volný trénink",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Neděle",
+      "hours.3.time": "Zavřeno",
+      "faq.title": "Časté otázky",
+      "faq.fit.q": "Musím být nejdřív v kondici?",
+      "faq.fit.a": "Ne. Do kondice se dostanete tady. Řekněte trenérovi, co vás bolí a co jste roky nedělali.",
+      "faq.late.q": "Co když je hodina plná?",
+      "faq.late.a": "Pak bylo devět lidí rychlejších. Napište nám a v další vám místo podržíme.",
+      "faq.stop.q": "Jak můžu skončit?",
+      "faq.stop.a": "Stačí e-mail před koncem měsíce. Budete nám chybět, ale volat vám nebudeme.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Na téhle čince nic není",
+      "missing.text": "Na této adrese žádná stránka není.",
+      "missing.home": "Zpět na začátek",
+      "footer.line": "Depotní, Tramvajová čtvrť",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu. Lidé na nich jsou smyšlení.",
+      "bar.alt": "Naložená činka na modré podlaze v ranním slunci, o ni se opírá červený kotouč",
+      "nine.alt": "Devět lidí ve třech řadách zvedá kettlebelly na modré podlaze, mezi nimi prochází trenér, pohled shora",
+      "hands.alt": "Dvě ruce s magnéziem drží ocelovou osu",
+      "lift.alt": "Asi pětačtyřicetiletá žena stojí s naloženou činkou v rukou před bílou cihlovou zdí",
+      "seventy.alt": "Asi sedmdesátiletý muž s bílým plnovousem zvedá činku ze země, trenérka dřepí vedle a sleduje ho",
+      "rest.alt": "Tři lidé různého věku sedí na modré podlaze u zdi a povídají si",
+      "laugh.alt": "Žena s ručníkem kolem krku sedí na dřevěné bedně a směje se",
+      "plates.alt": "Čtyři kulaté kotouče na sobě: černý, bílý, modrý a nahoře malý červený",
+      "bell.alt": "Černý kettlebell s bílým otiskem ruky od magnézia na modré podlaze",
+      "ife.alt": "Ife, žena s krátkými tmavými vlasy, se lehce usmívá",
+      "marek.alt": "Marek, muž s vyholenou hlavou a šedým strništěm",
+      "asha.alt": "Asha, žena s dlouhým tmavým copem, se usmívá",
+      "colm.alt": "Colm, muž s rezavými vlasy a plnovousem, se směje",
+      "room.alt": "Prázdná posilovna ráno: modrá podlaha, bílé cihly a šest černých stojanů v řadě",
+      "rows.first-bar": "První činka",
+      "rows.heavy": "Těžká",
+      "rows.engine": "Motor",
+      "rows.sixty-plus": "Šedesát plus",
+      "rows.monday": "Pondělí",
+      "rows.tuesday": "Úterý",
+      "rows.wednesday": "Středa",
+      "rows.thursday": "Čtvrtek",
+      "rows.friday": "Pátek",
+      "rows.ife": "Ife",
+      "rows.marek": "Marek",
+      "rows.asha": "Asha",
+      "rows.colm": "Colm",
+      "rows.trial-hour": "Zkušební hodina",
+      "rows.once-with-the-coach": "Jednou, s trenérem",
+      "rows.single-hour": "Jedna hodina",
+      "rows.pay-when-you-come": "Platíte na místě",
+      "rows.ten-hours": "Deset hodin",
+      "rows.good-for-half-a-year": "Platí půl roku",
+      "rows.a-month": "Měsíc",
+      "rows.as-many-hours-as-you-like": "Kolik hodin chcete",
+      "rows.a-month-sixty-plus": "Měsíc, Šedesát plus",
+      "rows.tuesday-and-thursday": "Úterý a čtvrtek"
+    },
+    "da": {
+      "site.name": "Plate Nine",
+      "home.title": "Forside",
+      "home.description": "Et lille styrkecenter: ni personer i timen, én træner og en uge, der kan stå på én side.",
+      "hero.title": "Otte på stangen.",
+      "hero.2": "Den niende er dig.",
+      "hero.text": "Styrketræning i et gammelt busværksted. Ni personer i timen, én træner.",
+      "hero.trial": "Book en prøvetime",
+      "hero.week": "Hold og priser",
+      "week.title": "Ugen",
+      "week.text": "Alle timer er åbne for alle medlemmer. Kom til én eller til fire.",
+      "nine.title": "Ni personer. Én træner. Én time.",
+      "nine.text": "Med ni ser træneren hvert løft og kender hvert navn. Når den niende plads er taget, er timen fuld.",
+      "nine.link": "Mød trænerne",
+      "hour.title": "Det sker der på en time",
+      "part.1.name": "Varm op",
+      "part.1.text": "Hofter, skuldre og en tom stang.",
+      "part.1.takes": "10 min.",
+      "part.2.name": "Ét stort løft",
+      "part.2.text": "Squat, pres eller træk. Fem sæt, og træneren vælger vægten sammen med dig.",
+      "part.2.takes": "30 min.",
+      "part.3.name": "Alle sammen",
+      "part.3.text": "Kettlebells, romaskine eller slæde, to og to.",
+      "part.3.takes": "15 min.",
+      "part.4.name": "Skriv det ned",
+      "part.4.text": "Dine vægte skrives i din notesbog. Den står på vores hylde.",
+      "part.4.takes": "5 min.",
+      "book.title": "Læs i juni, hvad du skrev i januar",
+      "book.text": "De fleste, der begynder hos os, har aldrig holdt en stang. Efter et halvt år løfter de fleste deres egen vægt fra gulvet.",
+      "book.link": "Start med Første stang",
+      "old.title": "Den ældste af os er 78",
+      "old.text": "Tres plus træner tirsdag og torsdag klokken ti. Samme stang, samme træner, mere tid mellem sættene.",
+      "old.link": "Se holdene",
+      "last.title": "Den første time koster ikke noget",
+      "last.link": "Book en prøvetime",
+      "sessions.title": "Hold",
+      "sessions.description": "De fire slags hold hos Plate Nine, og hvad de koster.",
+      "sessions.heading": "Fire slags timer",
+      "sessions.lead": "Hvis du er i tvivl, er det Første stang.",
+      "kind.first.name": "Første stang",
+      "kind.first.days": "Hver dag, middag eller aften",
+      "kind.first.text": "Til de første ti uger. Du lærer squat, pres og træk med en tom stang og lægger vægt på, når træneren nikker.",
+      "kind.heavy.name": "Tungt",
+      "kind.heavy.days": "Hver dag, tidligt eller sent",
+      "kind.heavy.text": "Få gentagelser, lange pauser, mere på stangen end sidste måned. For dem, der kender løftene.",
+      "kind.engine.name": "Motor",
+      "kind.engine.days": "Hver dag",
+      "kind.engine.text": "Kettlebells, romaskine og slæde. Hjertet arbejder, og stangen holder fri.",
+      "kind.sixty.name": "Tres plus",
+      "kind.sixty.days": "Tirsdag og torsdag, 10:00",
+      "kind.sixty.text": "Stærke ben, rank ryg, sikre fødder. Vi begynder dér, hvor du er, med en stol ved siden af, hvis du vil.",
+      "prices.title": "Priser",
+      "prices.note": "Alle priser er med moms. Intet indmeldelsesgebyr, og du kan stoppe ved udgangen af hver måned.",
+      "coaches.title": "Trænere",
+      "coaches.description": "De fire trænere hos Plate Nine, og hvad de er gode til.",
+      "coaches.heading": "De tæller for dig",
+      "coaches.lead": "Fire trænere, alle på gulvet, ingen bag et skrivebord.",
+      "ife.name": "Ife",
+      "ife.text": "Står for Første stang. Var engang selv bange for squatstativet.",
+      "marek.name": "Marek",
+      "marek.text": "Tungt. Tyve år under stangen og cirka ti ord i timen.",
+      "asha.name": "Asha",
+      "asha.text": "Tres plus og Tungt. En fysioterapeut, der holder øje med din ryg.",
+      "colm.name": "Colm",
+      "colm.text": "Motor. Griner mest, når du griner mindst.",
+      "house.title": "Her blev der repareret busser indtil 1998",
+      "house.text": "Gulvet er nyt, vinduerne er ikke. Seks stativer, ni pladser og dagslys hele dagen.",
+      "trial.title": "Prøvetime",
+      "trial.description": "Book en gratis prøvetime hos Plate Nine.",
+      "trial.heading": "Tag den niende plads",
+      "trial.lead": "Én time, gratis. Tag flade sko og et håndklæde med.",
+      "try.name": "Dit navn",
+      "try.contact": "Din e-mailadresse",
+      "try.session": "Hold",
+      "try.date": "Dag",
+      "try.note": "Er der noget, træneren bør vide?",
+      "trial.send": "Book min prøvetime",
+      "trial.done": "Tak. Træneren skriver til dig i dag med tidspunktet.",
+      "where.title": "Depotgade 9",
+      "where.text": "Bag sporvognsstoppet, ind ad den blå dør. Bad og skabe er indenfor.",
+      "open.title": "Åbent",
+      "hours.1.day": "Mandag til fredag",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "Lørdag, fri træning",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Søndag",
+      "hours.3.time": "Lukket",
+      "faq.title": "Ofte spurgt",
+      "faq.fit.q": "Skal jeg være i form først?",
+      "faq.fit.a": "Nej. Det kommer du her. Fortæl træneren, hvad der gør ondt, og hvad du ikke har gjort i årevis.",
+      "faq.late.q": "Hvad hvis timen er fuld?",
+      "faq.late.a": "Så kom ni personer før dig. Skriv til os, så holder vi en plads i den næste.",
+      "faq.stop.q": "Hvordan stopper jeg?",
+      "faq.stop.a": "Send én e-mail inden månedens udgang. Vi kommer til at savne dig, men vi ringer ikke.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Intet på denne stang",
+      "missing.text": "Der er ingen side på denne adresse.",
+      "missing.home": "Tilbage til forsiden",
+      "footer.line": "Depotgade, Sporvognskvarteret",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon. Personerne er opdigtede.",
+      "bar.alt": "En stang med vægte på et blåt gulv i morgensolen, en rød skive læner sig op ad den",
+      "nine.alt": "Ni personer i tre rækker løfter kettlebells på et blåt gulv, en træner går imellem dem, set ovenfra",
+      "hands.alt": "To hænder med kalk holder en stålstang",
+      "lift.alt": "En kvinde på omkring femogfyrre står med en stang med vægte i hænderne foran en hvid murstensvæg",
+      "seventy.alt": "En mand på omkring halvfjerds med hvidt skæg løfter en stang fra gulvet, en træner sidder på hug ved siden af og ser på",
+      "rest.alt": "Tre mennesker i forskellige aldre sidder på det blå gulv op ad væggen og snakker",
+      "laugh.alt": "En kvinde med et håndklæde om halsen sidder på en trækasse og griner",
+      "plates.alt": "Fire runde skiver oven på hinanden: sort, hvid, blå og en lille rød øverst",
+      "bell.alt": "En sort kettlebell med et hvidt håndaftryk af kalk på et blåt gulv",
+      "ife.alt": "Ife, en kvinde med kort mørkt hår, smiler lidt",
+      "marek.alt": "Marek, en mand med glatbarberet hoved og grå skægstubbe",
+      "asha.alt": "Asha, en kvinde med en lang mørk fletning, smiler",
+      "colm.alt": "Colm, en mand med rødt hår og skæg, griner",
+      "room.alt": "Det tomme center om morgenen: blåt gulv, hvide mursten og seks sorte stativer på række",
+      "rows.first-bar": "Første stang",
+      "rows.heavy": "Tungt",
+      "rows.engine": "Motor",
+      "rows.sixty-plus": "Tres plus",
+      "rows.monday": "Mandag",
+      "rows.tuesday": "Tirsdag",
+      "rows.wednesday": "Onsdag",
+      "rows.thursday": "Torsdag",
+      "rows.friday": "Fredag",
+      "rows.ife": "Ife",
+      "rows.marek": "Marek",
+      "rows.asha": "Asha",
+      "rows.colm": "Colm",
+      "rows.trial-hour": "Prøvetime",
+      "rows.once-with-the-coach": "Én gang, med træneren",
+      "rows.single-hour": "Enkelt time",
+      "rows.pay-when-you-come": "Betal, når du kommer",
+      "rows.ten-hours": "Ti timer",
+      "rows.good-for-half-a-year": "Gælder et halvt år",
+      "rows.a-month": "En måned",
+      "rows.as-many-hours-as-you-like": "Så mange timer, du vil",
+      "rows.a-month-sixty-plus": "En måned, Tres plus",
+      "rows.tuesday-and-thursday": "Tirsdag og torsdag"
+    },
+    "ar": {
+      "site.name": "Plate Nine",
+      "home.title": "الرئيسية",
+      "home.description": "نادٍ صغير لتمارين القوة: تسعة أشخاص في الساعة ومدرب واحد وأسبوع يُقرأ في صفحة واحدة.",
+      "hero.title": "ثمانية على البار.",
+      "hero.2": "والتاسع أنت.",
+      "hero.text": "نادٍ لتمارين القوة في ورشة حافلات قديمة. تسعة أشخاص في الساعة ومدرب واحد.",
+      "hero.trial": "احجز ساعة تجريبية",
+      "hero.week": "الحصص والأسعار",
+      "week.title": "الأسبوع",
+      "week.text": "كل ساعة مفتوحة لجميع الأعضاء. تعال مرة واحدة أو أربع مرات.",
+      "nine.title": "تسعة أشخاص. مدرب واحد. ساعة واحدة.",
+      "nine.text": "مع تسعة أشخاص يرى المدرب كل رفعة ويعرف كل اسم. وعندما يُحجز المكان التاسع تكتمل الساعة.",
+      "nine.link": "تعرّف على المدربين",
+      "hour.title": "ماذا يحدث في ساعة",
+      "part.1.name": "الإحماء",
+      "part.1.text": "الوركان والكتفان وبار فارغ.",
+      "part.1.takes": "10 دقائق",
+      "part.2.name": "رفعة كبيرة واحدة",
+      "part.2.text": "سكوات أو دفع أو سحب. خمس مجموعات، ويختار المدرب الوزن معك.",
+      "part.2.takes": "30 دقيقة",
+      "part.3.name": "الجميع معًا",
+      "part.3.text": "كيتل بل أو جهاز التجديف أو الزلاجة، اثنان اثنان.",
+      "part.3.takes": "15 دقيقة",
+      "part.4.name": "التدوين",
+      "part.4.text": "تُكتب أوزانك في دفترك، ويبقى الدفتر على رفّنا.",
+      "part.4.takes": "5 دقائق",
+      "book.title": "اقرأ في يونيو ما كتبته في يناير",
+      "book.text": "معظم من يبدؤون معنا لم يمسكوا بارًا من قبل. وبعد نصف سنة يرفع معظمهم وزن أجسامهم عن الأرض.",
+      "book.link": "ابدأ بحصة البار الأول",
+      "old.title": "أكبرنا سنًا عمره 78",
+      "old.text": "تتدرب مجموعة ستون فأكثر يومي الثلاثاء والخميس في العاشرة. البار نفسه والمدرب نفسه، ووقت أطول بين المجموعات.",
+      "old.link": "شاهد الحصص",
+      "last.title": "ساعتك الأولى مجانية",
+      "last.link": "احجز ساعة تجريبية",
+      "sessions.title": "الحصص",
+      "sessions.description": "أنواع الحصص الأربعة في Plate Nine وأسعارها.",
+      "sessions.heading": "أربعة أنواع من الساعات",
+      "sessions.lead": "إن لم تعرف أيها تختار، فاختر البار الأول.",
+      "kind.first.name": "البار الأول",
+      "kind.first.days": "كل يوم، ظهرًا أو مساءً",
+      "kind.first.text": "لأسابيعك العشرة الأولى. تتعلم السكوات والدفع والسحب ببار فارغ، وتضيف الوزن حين يومئ المدرب برأسه.",
+      "kind.heavy.name": "الثقيل",
+      "kind.heavy.days": "كل يوم، باكرًا أو متأخرًا",
+      "kind.heavy.text": "تكرارات قليلة وراحة طويلة ووزن أكبر من الشهر الماضي. لمن يعرفون الرفعات.",
+      "kind.engine.name": "المحرّك",
+      "kind.engine.days": "كل يوم",
+      "kind.engine.text": "كيتل بل وتجديف وزلاجة. القلب يعمل والبار يستريح.",
+      "kind.sixty.name": "ستون فأكثر",
+      "kind.sixty.days": "الثلاثاء والخميس، 10:00",
+      "kind.sixty.text": "ساقان قويتان وظهر مستقيم وقدمان ثابتتان. نبدأ من حيث أنت، مع كرسي قريب إن أحببت.",
+      "prices.title": "الأسعار",
+      "prices.note": "جميع الأسعار شاملة الضريبة. لا رسوم انضمام، ويمكنك التوقف في نهاية أي شهر.",
+      "coaches.title": "المدربون",
+      "coaches.description": "مدربو Plate Nine الأربعة وما يجيدونه.",
+      "coaches.heading": "يعدّون عنك",
+      "coaches.lead": "أربعة مدربين، كلهم في الصالة ولا أحد خلف مكتب.",
+      "ife.name": "إيفي",
+      "ife.text": "تدرّب حصة البار الأول. كانت هي نفسها تخاف من حامل السكوات.",
+      "marek.name": "ماريك",
+      "marek.text": "الثقيل. عشرون عامًا تحت البار، ونحو عشر كلمات في الساعة.",
+      "asha.name": "آشا",
+      "asha.text": "ستون فأكثر والثقيل. اختصاصية علاج طبيعي تراقب ظهرك.",
+      "colm.name": "كولم",
+      "colm.text": "المحرّك. يضحك أكثر حين تضحك أنت أقل.",
+      "house.title": "كانت الحافلات تُصلَح هنا حتى عام 1998",
+      "house.text": "الأرضية جديدة أما النوافذ فلا. ستة حوامل وتسعة أماكن وضوء النهار طوال اليوم.",
+      "trial.title": "ساعة تجريبية",
+      "trial.description": "احجز ساعة تجريبية مجانية في Plate Nine.",
+      "trial.heading": "خذ المكان التاسع",
+      "trial.lead": "ساعة واحدة مجانية. أحضر حذاءً مسطحًا ومنشفة.",
+      "try.name": "اسمك",
+      "try.contact": "بريدك الإلكتروني",
+      "try.session": "الحصة",
+      "try.date": "اليوم",
+      "try.note": "هل هناك ما يجب أن يعرفه المدرب؟",
+      "trial.send": "احجز ساعتي التجريبية",
+      "trial.done": "شكرًا لك. سيكتب لك المدرب اليوم ويخبرك بالموعد.",
+      "where.title": "شارع المستودع 9",
+      "where.text": "خلف محطة الترام، عبر الباب الأزرق. الحمامات والخزائن في الداخل.",
+      "open.title": "مواعيد العمل",
+      "hours.1.day": "من الاثنين إلى الجمعة",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "السبت، تدريب حر",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "الأحد",
+      "hours.3.time": "مغلق",
+      "faq.title": "أسئلة شائعة",
+      "faq.fit.q": "هل يجب أن أكون لائقًا بدنيًا أولًا؟",
+      "faq.fit.a": "لا. ستكتسب اللياقة هنا. أخبر المدرب بما يؤلمك وبما لم تفعله منذ سنوات.",
+      "faq.late.q": "ماذا لو اكتملت الساعة؟",
+      "faq.late.a": "إذن سبقك تسعة أشخاص. اكتب إلينا ونحتفظ لك بمكان في الساعة التالية.",
+      "faq.stop.q": "كيف أتوقف؟",
+      "faq.stop.a": "رسالة بريد واحدة قبل نهاية الشهر. سنشتاق إليك، لكننا لن نتصل بك.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "لا شيء على هذا البار",
+      "missing.text": "لا توجد صفحة في هذا العنوان.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "شارع المستودع، حي الترام",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب، والأشخاص فيها من وحي الخيال.",
+      "bar.alt": "بار محمّل على أرضية زرقاء في شمس الصباح، ويستند إليه قرص أحمر",
+      "nine.alt": "تسعة أشخاص في ثلاثة صفوف يرفعون الكيتل بل على أرضية زرقاء ويمشي مدرب بينهم، من الأعلى",
+      "hands.alt": "يدان عليهما طباشير تمسكان بارًا فولاذيًا",
+      "lift.alt": "امرأة في نحو الخامسة والأربعين تقف وفي يديها بار محمّل أمام جدار من الطوب الأبيض",
+      "seventy.alt": "رجل في نحو السبعين بلحية بيضاء يرفع بارًا عن الأرض، ومدربة تجلس القرفصاء بجانبه وتراقبه",
+      "rest.alt": "ثلاثة أشخاص من أعمار مختلفة يجلسون على الأرضية الزرقاء عند الجدار ويتحدثون",
+      "laugh.alt": "امرأة حول عنقها منشفة تجلس على صندوق خشبي وتضحك",
+      "plates.alt": "أربعة أقراص مستديرة بعضها فوق بعض: أسود وأبيض وأزرق وفوقها أحمر صغير",
+      "bell.alt": "كيتل بل سوداء عليها أثر يد أبيض من الطباشير على أرضية زرقاء",
+      "ife.alt": "إيفي، امرأة بشعر داكن قصير، تبتسم قليلًا",
+      "marek.alt": "ماريك، رجل حليق الرأس بلحية خفيفة رمادية",
+      "asha.alt": "آشا، امرأة بضفيرة داكنة طويلة، تبتسم",
+      "colm.alt": "كولم، رجل بشعر أحمر ولحية، يضحك",
+      "room.alt": "النادي الفارغ في الصباح: أرضية زرقاء وطوب أبيض وستة حوامل سوداء في صف",
+      "rows.first-bar": "البار الأول",
+      "rows.heavy": "الثقيل",
+      "rows.engine": "المحرّك",
+      "rows.sixty-plus": "ستون فأكثر",
+      "rows.monday": "الاثنين",
+      "rows.tuesday": "الثلاثاء",
+      "rows.wednesday": "الأربعاء",
+      "rows.thursday": "الخميس",
+      "rows.friday": "الجمعة",
+      "rows.ife": "إيفي",
+      "rows.marek": "ماريك",
+      "rows.asha": "آشا",
+      "rows.colm": "كولم",
+      "rows.trial-hour": "ساعة تجريبية",
+      "rows.once-with-the-coach": "مرة واحدة مع المدرب",
+      "rows.single-hour": "ساعة واحدة",
+      "rows.pay-when-you-come": "تدفع عند الحضور",
+      "rows.ten-hours": "عشر ساعات",
+      "rows.good-for-half-a-year": "صالحة لنصف سنة",
+      "rows.a-month": "شهر",
+      "rows.as-many-hours-as-you-like": "أي عدد من الساعات تريده",
+      "rows.a-month-sixty-plus": "شهر، ستون فأكثر",
+      "rows.tuesday-and-thursday": "الثلاثاء والخميس"
+    },
+    "zh-CN": {
+      "site.name": "Plate Nine",
+      "home.title": "首页",
+      "home.description": "一家小小的力量训练馆：每小时九个人，一位教练，一周课表一页看完。",
+      "hero.title": "杠上已有八片。",
+      "hero.2": "第九片就是你。",
+      "hero.text": "旧公交车修理厂里的力量训练馆。每小时九个人，一位教练。",
+      "hero.trial": "预约体验课",
+      "hero.week": "课程与价格",
+      "week.title": "一周课表",
+      "week.text": "每节课对所有会员开放。来一次也行，来四次也行。",
+      "nine.title": "九个人。一位教练。一小时。",
+      "nine.text": "九个人，教练看得到每一次动作，也叫得出每个名字。第九个位置有人了，这节课就满了。",
+      "nine.link": "认识教练",
+      "hour.title": "一小时里做什么",
+      "part.1.name": "热身",
+      "part.1.text": "髋、肩，还有一根空杠。",
+      "part.1.takes": "10 分钟",
+      "part.2.name": "一个大动作",
+      "part.2.text": "深蹲、推举或硬拉。做五组，重量由教练和你一起定。",
+      "part.2.takes": "30 分钟",
+      "part.3.name": "一起来",
+      "part.3.text": "壶铃、划船机或雪橇，两人一组。",
+      "part.3.takes": "15 分钟",
+      "part.4.name": "记下来",
+      "part.4.text": "把重量写进你的本子。本子就放在我们的架子上。",
+      "part.4.takes": "5 分钟",
+      "book.title": "六月，翻翻一月写下的数字",
+      "book.text": "大多数人刚来时从没握过杠铃。半年后，大多数人能把和自己体重一样的重量拉离地面。",
+      "book.link": "从“第一杠”开始",
+      "old.title": "我们最年长的会员 78 岁",
+      "old.text": "“六十加”每周二、周四上午十点训练。同样的杠铃，同样的教练，组间休息更长。",
+      "old.link": "查看课程",
+      "last.title": "第一节课免费",
+      "last.link": "预约体验课",
+      "sessions.title": "课程",
+      "sessions.description": "Plate Nine 的四种课程和价格。",
+      "sessions.heading": "四种课",
+      "sessions.lead": "不知道选哪种？那就是“第一杠”。",
+      "kind.first.name": "第一杠",
+      "kind.first.days": "每天，中午或晚上",
+      "kind.first.text": "适合最初十周。用空杠学会蹲、推、拉，教练点头了再加重量。",
+      "kind.heavy.name": "大重量",
+      "kind.heavy.days": "每天，清早或晚间",
+      "kind.heavy.text": "次数少，休息长，重量比上个月多。适合已经会动作的人。",
+      "kind.engine.name": "引擎",
+      "kind.engine.days": "每天",
+      "kind.engine.text": "壶铃、划船机和雪橇。心脏干活，杠铃休息。",
+      "kind.sixty.name": "六十加",
+      "kind.sixty.days": "周二和周四，10:00",
+      "kind.sixty.text": "腿有力，背挺直，脚步稳。从你现在的状态开始，需要的话旁边放把椅子。",
+      "prices.title": "价格",
+      "prices.note": "所有价格均含税。没有入会费，任何一个月底都可以停。",
+      "coaches.title": "教练",
+      "coaches.description": "Plate Nine 的四位教练和他们的专长。",
+      "coaches.heading": "他们替你数",
+      "coaches.lead": "四位教练都在场上，没有一个坐在办公桌后面。",
+      "ife.name": "伊菲",
+      "ife.text": "带“第一杠”。她自己也曾害怕深蹲架。",
+      "marek.name": "马雷克",
+      "marek.text": "带“大重量”。练了二十年，一小时大约说十个字。",
+      "asha.name": "阿莎",
+      "asha.text": "带“六十加”和“大重量”。她是理疗师，盯着你的背。",
+      "colm.name": "科尔姆",
+      "colm.text": "带“引擎”。你最笑不出来的时候，他笑得最开心。",
+      "house.title": "1998 年以前，这里修公交车",
+      "house.text": "地板是新的，窗户不是。六个架子，九个位置，整天都有自然光。",
+      "trial.title": "体验课",
+      "trial.description": "预约 Plate Nine 的免费体验课。",
+      "trial.heading": "第九个位置留给你",
+      "trial.lead": "一小时，免费。带一双平底鞋和一条毛巾。",
+      "try.name": "你的姓名",
+      "try.contact": "你的邮箱地址",
+      "try.session": "课程",
+      "try.date": "日期",
+      "try.note": "有什么需要教练知道的吗？",
+      "trial.send": "预约我的体验课",
+      "trial.done": "谢谢。教练今天会写信告诉你时间。",
+      "where.title": "车库街 9 号",
+      "where.text": "电车站后面，进蓝色的门。里面有淋浴和储物柜。",
+      "open.title": "开放时间",
+      "hours.1.day": "周一至周五",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "周六，自由训练",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "周日",
+      "hours.3.time": "休息",
+      "faq.title": "常见问题",
+      "faq.fit.q": "我得先有体能基础吗？",
+      "faq.fit.a": "不用。体能就是在这里练出来的。告诉教练哪里疼，哪些动作好几年没做过。",
+      "faq.late.q": "课满了怎么办？",
+      "faq.late.a": "那是有九个人比你先到。写信给我们，下一节课给你留位置。",
+      "faq.stop.q": "不想练了怎么办？",
+      "faq.stop.a": "月底前发一封邮件就行。我们会想你，但不会打电话。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "这根杠上什么都没有",
+      "missing.text": "这个地址没有页面。",
+      "missing.home": "回到首页",
+      "footer.line": "电车区，车库街",
+      "footer.credits": "照片由 ChatGPT 为此模板制作，人物均为虚构。",
+      "bar.alt": "晨光里，蓝色地板上放着一根装好片的杠铃，前面靠着一片红色杠铃片",
+      "nine.alt": "俯视：九个人排成三排，在蓝色地板上提壶铃，教练在中间走动",
+      "hands.alt": "两只抹了镁粉的手握着钢杠",
+      "lift.alt": "一位约四十五岁的女士双手提着装好片的杠铃，站在白砖墙前",
+      "seventy.alt": "一位约七十岁、留白胡子的男士从地上拉起杠铃，教练蹲在旁边看着",
+      "rest.alt": "三位年龄不同的人靠墙坐在蓝色地板上聊天",
+      "laugh.alt": "一位脖子上搭着毛巾的女士坐在木箱上大笑",
+      "plates.alt": "四片圆形杠铃片叠在一起：黑、白、蓝，最上面是一片小的红色",
+      "bell.alt": "蓝色地板上的黑色壶铃，上面有一个白色镁粉手印",
+      "ife.alt": "伊菲，一位深色短发女士，微微笑着",
+      "marek.alt": "马雷克，一位光头、留着灰色胡茬的男士",
+      "asha.alt": "阿莎，一位梳着深色长辫的女士，面带微笑",
+      "colm.alt": "科尔姆，一位红头发、留胡子的男士，正在大笑",
+      "room.alt": "清晨空无一人的训练馆：蓝色地板、白砖墙和一排六个黑色架子",
+      "rows.first-bar": "第一杠",
+      "rows.heavy": "大重量",
+      "rows.engine": "引擎",
+      "rows.sixty-plus": "六十加",
+      "rows.monday": "周一",
+      "rows.tuesday": "周二",
+      "rows.wednesday": "周三",
+      "rows.thursday": "周四",
+      "rows.friday": "周五",
+      "rows.ife": "伊菲",
+      "rows.marek": "马雷克",
+      "rows.asha": "阿莎",
+      "rows.colm": "科尔姆",
+      "rows.trial-hour": "体验课",
+      "rows.once-with-the-coach": "一次，教练陪同",
+      "rows.single-hour": "单次课",
+      "rows.pay-when-you-come": "到店付款",
+      "rows.ten-hours": "十次课",
+      "rows.good-for-half-a-year": "半年内有效",
+      "rows.a-month": "包月",
+      "rows.as-many-hours-as-you-like": "课程不限次数",
+      "rows.a-month-sixty-plus": "包月，六十加",
+      "rows.tuesday-and-thursday": "周二和周四"
+    },
+    "zh-TW": {
+      "site.name": "Plate Nine",
+      "home.title": "首頁",
+      "home.description": "一家小小的力量訓練館：每小時九個人，一位教練，一週課表一頁看完。",
+      "hero.title": "槓上已有八片。",
+      "hero.2": "第九片就是你。",
+      "hero.text": "舊公車修理廠裡的力量訓練館。每小時九個人，一位教練。",
+      "hero.trial": "預約體驗課",
+      "hero.week": "課程與價格",
+      "week.title": "一週課表",
+      "week.text": "每堂課對所有會員開放。來一次也行，來四次也行。",
+      "nine.title": "九個人。一位教練。一小時。",
+      "nine.text": "九個人，教練看得到每一次動作，也叫得出每個名字。第九個位置有人了，這堂課就滿了。",
+      "nine.link": "認識教練",
+      "hour.title": "一小時裡做什麼",
+      "part.1.name": "熱身",
+      "part.1.text": "髖、肩，還有一根空槓。",
+      "part.1.takes": "10 分鐘",
+      "part.2.name": "一個大動作",
+      "part.2.text": "深蹲、推舉或硬舉。做五組，重量由教練和你一起定。",
+      "part.2.takes": "30 分鐘",
+      "part.3.name": "一起來",
+      "part.3.text": "壺鈴、划船機或雪橇，兩人一組。",
+      "part.3.takes": "15 分鐘",
+      "part.4.name": "記下來",
+      "part.4.text": "把重量寫進你的本子。本子就放在我們的架子上。",
+      "part.4.takes": "5 分鐘",
+      "book.title": "六月，翻翻一月寫下的數字",
+      "book.text": "大多數人剛來時從沒握過槓鈴。半年後，大多數人能把和自己體重一樣的重量拉離地面。",
+      "book.link": "從「第一槓」開始",
+      "old.title": "我們最年長的會員 78 歲",
+      "old.text": "「六十加」每週二、週四上午十點訓練。同樣的槓鈴，同樣的教練，組間休息更長。",
+      "old.link": "查看課程",
+      "last.title": "第一堂課免費",
+      "last.link": "預約體驗課",
+      "sessions.title": "課程",
+      "sessions.description": "Plate Nine 的四種課程和價格。",
+      "sessions.heading": "四種課",
+      "sessions.lead": "不知道選哪種？那就是「第一槓」。",
+      "kind.first.name": "第一槓",
+      "kind.first.days": "每天，中午或晚上",
+      "kind.first.text": "適合最初十週。用空槓學會蹲、推、拉，教練點頭了再加重量。",
+      "kind.heavy.name": "大重量",
+      "kind.heavy.days": "每天，清早或晚間",
+      "kind.heavy.text": "次數少，休息長，重量比上個月多。適合已經會動作的人。",
+      "kind.engine.name": "引擎",
+      "kind.engine.days": "每天",
+      "kind.engine.text": "壺鈴、划船機和雪橇。心臟幹活，槓鈴休息。",
+      "kind.sixty.name": "六十加",
+      "kind.sixty.days": "週二和週四，10:00",
+      "kind.sixty.text": "腿有力，背挺直，腳步穩。從你現在的狀態開始，需要的話旁邊放把椅子。",
+      "prices.title": "價格",
+      "prices.note": "所有價格均含稅。沒有入會費，任何一個月底都可以停。",
+      "coaches.title": "教練",
+      "coaches.description": "Plate Nine 的四位教練和他們的專長。",
+      "coaches.heading": "他們替你數",
+      "coaches.lead": "四位教練都在場上，沒有一個坐在辦公桌後面。",
+      "ife.name": "伊菲",
+      "ife.text": "帶「第一槓」。她自己也曾害怕深蹲架。",
+      "marek.name": "馬雷克",
+      "marek.text": "帶「大重量」。練了二十年，一小時大約說十個字。",
+      "asha.name": "阿莎",
+      "asha.text": "帶「六十加」和「大重量」。她是物理治療師，盯著你的背。",
+      "colm.name": "科爾姆",
+      "colm.text": "帶「引擎」。你最笑不出來的時候，他笑得最開心。",
+      "house.title": "1998 年以前，這裡修公車",
+      "house.text": "地板是新的，窗戶不是。六個架子，九個位置，整天都有自然光。",
+      "trial.title": "體驗課",
+      "trial.description": "預約 Plate Nine 的免費體驗課。",
+      "trial.heading": "第九個位置留給你",
+      "trial.lead": "一小時，免費。帶一雙平底鞋和一條毛巾。",
+      "try.name": "你的姓名",
+      "try.contact": "你的電子郵件地址",
+      "try.session": "課程",
+      "try.date": "日期",
+      "try.note": "有什麼需要教練知道的嗎？",
+      "trial.send": "預約我的體驗課",
+      "trial.done": "謝謝。教練今天會寫信告訴你時間。",
+      "where.title": "車庫街 9 號",
+      "where.text": "電車站後面，進藍色的門。裡面有淋浴和置物櫃。",
+      "open.title": "開放時間",
+      "hours.1.day": "週一至週五",
+      "hours.1.time": "6:15–20:30",
+      "hours.2.day": "週六，自由訓練",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "週日",
+      "hours.3.time": "休息",
+      "faq.title": "常見問題",
+      "faq.fit.q": "我得先有體能基礎嗎？",
+      "faq.fit.a": "不用。體能就是在這裡練出來的。告訴教練哪裡疼，哪些動作好幾年沒做過。",
+      "faq.late.q": "課滿了怎麼辦？",
+      "faq.late.a": "那是有九個人比你先到。寫信給我們，下一堂課給你留位置。",
+      "faq.stop.q": "不想練了怎麼辦？",
+      "faq.stop.a": "月底前寄一封電子郵件就行。我們會想你，但不會打電話。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "這根槓上什麼都沒有",
+      "missing.text": "這個網址沒有頁面。",
+      "missing.home": "回到首頁",
+      "footer.line": "電車區，車庫街",
+      "footer.credits": "照片由 ChatGPT 為此範本製作，人物均為虛構。",
+      "bar.alt": "晨光裡，藍色地板上放著一根裝好片的槓鈴，前面靠著一片紅色槓片",
+      "nine.alt": "俯視：九個人排成三排，在藍色地板上提壺鈴，教練在中間走動",
+      "hands.alt": "兩隻抹了鎂粉的手握著鋼槓",
+      "lift.alt": "一位約四十五歲的女士雙手提著裝好片的槓鈴，站在白磚牆前",
+      "seventy.alt": "一位約七十歲、留白鬍子的男士從地上拉起槓鈴，教練蹲在旁邊看著",
+      "rest.alt": "三位年齡不同的人靠牆坐在藍色地板上聊天",
+      "laugh.alt": "一位脖子上搭著毛巾的女士坐在木箱上大笑",
+      "plates.alt": "四片圓形槓片疊在一起：黑、白、藍，最上面是一片小的紅色",
+      "bell.alt": "藍色地板上的黑色壺鈴，上面有一個白色鎂粉手印",
+      "ife.alt": "伊菲，一位深色短髮女士，微微笑著",
+      "marek.alt": "馬雷克，一位光頭、留著灰色鬍渣的男士",
+      "asha.alt": "阿莎，一位梳著深色長辮的女士，面帶微笑",
+      "colm.alt": "科爾姆，一位紅頭髮、留鬍子的男士，正在大笑",
+      "room.alt": "清晨空無一人的訓練館：藍色地板、白磚牆和一排六個黑色架子",
+      "rows.first-bar": "第一槓",
+      "rows.heavy": "大重量",
+      "rows.engine": "引擎",
+      "rows.sixty-plus": "六十加",
+      "rows.monday": "週一",
+      "rows.tuesday": "週二",
+      "rows.wednesday": "週三",
+      "rows.thursday": "週四",
+      "rows.friday": "週五",
+      "rows.ife": "伊菲",
+      "rows.marek": "馬雷克",
+      "rows.asha": "阿莎",
+      "rows.colm": "科爾姆",
+      "rows.trial-hour": "體驗課",
+      "rows.once-with-the-coach": "一次，教練陪同",
+      "rows.single-hour": "單次課",
+      "rows.pay-when-you-come": "到店付款",
+      "rows.ten-hours": "十次課",
+      "rows.good-for-half-a-year": "半年內有效",
+      "rows.a-month": "包月",
+      "rows.as-many-hours-as-you-like": "課程不限次數",
+      "rows.a-month-sixty-plus": "包月，六十加",
+      "rows.tuesday-and-thursday": "週二和週四"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "format": "adminium.sample/1",
+  "app": "pizzeria-ventolina",
+  "tables": [
+    {
+      "ref": "dishes",
+      "rows": [
+        {
+          "name": "Bruschetta al pomodoro",
+          "description": "Toasted bread with tomatoes, garlic and basil",
+          "price": 6.5,
+          "section": "Antipasti"
+        },
+        {
+          "name": "Burrata",
+          "description": "Burrata with roasted cherry tomatoes and olive oil",
+          "price": 9,
+          "section": "Antipasti"
+        },
+        {
+          "name": "Margherita",
+          "description": "Tomato, fior di latte and basil",
+          "price": 9,
+          "section": "Pizze rosse"
+        },
+        {
+          "name": "Marinara",
+          "description": "Tomato, garlic, oregano and olive oil",
+          "price": 7.5,
+          "section": "Pizze rosse"
+        },
+        {
+          "name": "Piccante",
+          "description": "Tomato, fior di latte and roasted hot peppers",
+          "price": 11.5,
+          "section": "Pizze rosse"
+        },
+        {
+          "name": "Ortolana",
+          "description": "Tomato, fior di latte and grilled vegetables from the farm",
+          "price": 12,
+          "section": "Pizze rosse"
+        },
+        {
+          "name": "Quattro formaggi",
+          "description": "Fior di latte, gorgonzola, parmesan and pecorino",
+          "price": 12.5,
+          "section": "Pizze bianche"
+        },
+        {
+          "name": "Patate e rosmarino",
+          "description": "Fior di latte, thin potato slices and rosemary",
+          "price": 11,
+          "section": "Pizze bianche"
+        },
+        {
+          "name": "Tiramisù",
+          "description": "Made here every morning",
+          "price": 6,
+          "section": "Dolci"
+        },
+        {
+          "name": "Panna cotta",
+          "description": "With a sauce of red berries",
+          "price": 5.5,
+          "section": "Dolci"
+        },
+        {
+          "name": "Lemonade",
+          "description": "Made here, with lemons and mint",
+          "price": 3.5,
+          "section": "Drinks"
+        },
+        {
+          "name": "Sparkling water",
+          "description": "A litre bottle for the table",
+          "price": 3,
+          "section": "Drinks"
+        }
+      ]
+    },
+    {
+      "ref": "bookings",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "date": "2026-12-18",
+          "time": "19:30",
+          "people": 4,
+          "note": "A high chair, please.",
+          "confirmed": true
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "date": "2026-12-19",
+          "time": "12:30",
+          "people": 2,
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "date": "2026-12-20",
+          "time": "18:00",
+          "people": 6,
+          "note": "One of us cannot eat gluten."
+        }
+      ]
+    },
+    {
+      "ref": "messages",
+      "rows": [
+        {
+          "name": "Dev Example",
+          "email": "dev@example.com",
+          "message": "We are twelve for a birthday in January. Can we have the back room?"
+        },
+        {
+          "name": "Eva Sample",
+          "email": "eva@example.org",
+          "message": "Do you have a pizza without cheese for my son?",
+          "handled": true
+        }
+      ]
+    }
+  ]
+}

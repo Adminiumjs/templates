@@ -1,0 +1,16 @@
+{
+  "ref": "plate-nine-hours",
+  "template": "page-crud",
+  "title": {
+    "key": "plate-nine.hours",
+    "fallback": "The week"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "hours"
+  }
+}

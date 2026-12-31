@@ -1,0 +1,137 @@
+{
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "nine single stems",
+    "search": "single flowers in bottles",
+    "file": "hero-115a5fe4.webp",
+    "alt": "Nine different flowers in a row, each in its own small glass bottle, on pistachio green",
+    "decorative": false
+  },
+  "stems-9": {
+    "label": "Stems-9",
+    "shape": "tall",
+    "shows": "nine stems",
+    "search": "small bouquet",
+    "file": "stems-9-9f48152f.webp",
+    "alt": "A small bouquet of nine stems in a glass vase",
+    "decorative": false
+  },
+  "stems-15": {
+    "label": "Stems-15",
+    "shape": "tall",
+    "shows": "fifteen stems",
+    "search": "bouquet pink",
+    "file": "stems-15-5510ee2d.webp",
+    "alt": "A bouquet of fifteen stems, white and coral with a lot of green, on fuchsia",
+    "decorative": false
+  },
+  "stems-25": {
+    "label": "Stems-25",
+    "shape": "tall",
+    "shows": "twenty-five stems",
+    "search": "large bouquet",
+    "file": "stems-25-44a672f6.webp",
+    "alt": "A large bouquet of twenty-five stems on deep green",
+    "decorative": false
+  },
+  "hands": {
+    "label": "Hands",
+    "shape": "tall",
+    "shows": "hands at work",
+    "search": "florist hands",
+    "file": "hands-b2d3eeaa.webp",
+    "alt": "A florist strips the leaves from a rose stem over a white table",
+    "decorative": false
+  },
+  "shop": {
+    "label": "Shop",
+    "shape": "wide",
+    "shows": "the shop",
+    "search": "flower shop buckets",
+    "file": "shop-3191638e.webp",
+    "alt": "The shop: white tiles and a long wall of zinc buckets full of flowers, from white to red",
+    "decorative": false
+  },
+  "walk": {
+    "label": "Walk",
+    "shape": "tall",
+    "shows": "carrying a bouquet",
+    "search": "woman carrying bouquet",
+    "file": "walk-6bf2f73f.webp",
+    "alt": "Someone in a green coat carries a huge bouquet in white paper that hides their face",
+    "decorative": false
+  },
+  "peony": {
+    "label": "Peony",
+    "shape": "square",
+    "shows": "a peony close up",
+    "search": "peony macro",
+    "file": "peony-6bd389b1.webp",
+    "alt": "The petals of a fuchsia peony with drops of water, very close",
+    "decorative": false
+  },
+  "market": {
+    "label": "Market",
+    "shape": "wide",
+    "shows": "the market at five",
+    "search": "flower market",
+    "file": "market-4dd534b8.webp",
+    "alt": "Crates of tulips and ranunculus stacked high at the flower market, early in the morning",
+    "decorative": false
+  },
+  "table": {
+    "label": "Table",
+    "shape": "square",
+    "shows": "wrapping",
+    "search": "wrapping bouquet",
+    "file": "table-c6dbc818.webp",
+    "alt": "A bouquet half wrapped in white paper, with green string and scissors, from above",
+    "decorative": false
+  },
+  "days": {
+    "label": "Days",
+    "shape": "tall",
+    "shows": "day nine",
+    "search": "bouquet window",
+    "file": "days-577a3823.webp",
+    "alt": "A bouquet on a window sill after nine days, still full, with a few fallen petals",
+    "decorative": false
+  },
+  "wedding": {
+    "label": "Wedding",
+    "shape": "tall",
+    "shows": "a wedding table",
+    "search": "wedding table flowers",
+    "file": "wedding-6a9b51e7.webp",
+    "alt": "A long white table with low bowls of fuchsia, coral and white flowers along the middle",
+    "decorative": false
+  },
+  "bike": {
+    "label": "Bike",
+    "shape": "square",
+    "shows": "the delivery bike",
+    "search": "flower delivery bicycle",
+    "file": "bike-3f479e6c.webp",
+    "alt": "A bicycle with a front crate full of wrapped bouquets at a white tiled wall",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-d70261aa.webp",
+    "alt": "The logo: nine stems tied together, and the name Nine Stems",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-c1352456.webp",
+    "alt": "The logo: nine stems tied together, and the name Nine Stems",
+    "decorative": false
+  }
+}

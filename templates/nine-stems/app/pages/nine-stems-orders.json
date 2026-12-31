@@ -1,0 +1,16 @@
+{
+  "ref": "nine-stems-orders",
+  "template": "page-crud",
+  "title": {
+    "key": "nine-stems.orders",
+    "fallback": "Orders"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "orders"
+  }
+}

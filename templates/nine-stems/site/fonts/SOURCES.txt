@@ -1,0 +1,4 @@
+red-rose-400.woff2 https://raw.githubusercontent.com/googlefonts/RedRose/master/glyphs/woff2%20glyphs/RedRose-Regular.woff2
+red-rose-700.woff2 https://raw.githubusercontent.com/googlefonts/RedRose/master/glyphs/woff2%20glyphs/RedRose-Bold.woff2
+familjen-grotesk-400.woff2 https://raw.githubusercontent.com/Familjen-Sthlm/Familjen-Grotesk/master/fonts/webfonts/FamiljenGrotesk-Regular.woff2
+familjen-grotesk-700.woff2 https://raw.githubusercontent.com/Familjen-Sthlm/Familjen-Grotesk/master/fonts/webfonts/FamiljenGrotesk-Bold.woff2

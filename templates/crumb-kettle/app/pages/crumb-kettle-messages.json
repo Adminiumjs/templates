@@ -1,0 +1,16 @@
+{
+  "ref": "crumb-kettle-messages",
+  "template": "page-crud",
+  "title": {
+    "key": "crumb-kettle.messages",
+    "fallback": "Messages"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "messages"
+  }
+}

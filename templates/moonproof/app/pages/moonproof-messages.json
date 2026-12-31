@@ -1,0 +1,16 @@
+{
+  "ref": "moonproof-messages",
+  "template": "page-crud",
+  "title": {
+    "key": "moonproof.messages",
+    "fallback": "Messages"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "messages"
+  }
+}

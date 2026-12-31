@@ -1,0 +1,83 @@
+{
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-75e24367.webp",
+    "alt": "The logo: the name Comb & Clover with a clover for an o and a comb below",
+    "decorative": false
+  },
+  "logo-dark": {
+    "label": "Logo-dark",
+    "shape": "wide",
+    "shows": "the logo for a dark page",
+    "search": "",
+    "file": "logo-dark-a3bcbf59.webp",
+    "alt": "The logo: the name Comb & Clover with a clover for an o and a comb below",
+    "decorative": false
+  },
+  "hero": {
+    "label": "Hero",
+    "shape": "tall",
+    "shows": "a finished haircut",
+    "search": "dark bob haircut",
+    "file": "hero-0cbb341f.webp",
+    "alt": "A chin-length dark bob seen from behind, by a green door",
+    "decorative": false
+  },
+  "room": {
+    "label": "Room",
+    "shape": "wide",
+    "shows": "the studio",
+    "search": "hair salon interior",
+    "file": "room-125944df.webp",
+    "alt": "The studio: two leather chairs, two round mirrors and a tall window",
+    "decorative": false
+  },
+  "hands": {
+    "label": "Hands",
+    "shape": "tall",
+    "shows": "a cut in progress",
+    "search": "cutting hair",
+    "file": "hands-84eba531.webp",
+    "alt": "Hands cutting wet hair with scissors and a comb",
+    "decorative": false
+  },
+  "silver": {
+    "label": "Silver",
+    "shape": "tall",
+    "shows": "short silver hair",
+    "search": "man silver hair",
+    "file": "silver-d1f78cfa.webp",
+    "alt": "A man with short silver hair, in profile",
+    "decorative": false
+  },
+  "curls": {
+    "label": "Curls",
+    "shape": "tall",
+    "shows": "curly hair",
+    "search": "curly red hair",
+    "file": "curls-d9db0314.webp",
+    "alt": "A woman with copper curls looking towards the window",
+    "decorative": false
+  },
+  "colour": {
+    "label": "Colour",
+    "shape": "tall",
+    "shows": "colour being mixed",
+    "search": "hair colour bowl",
+    "file": "colour-49e0e037.webp",
+    "alt": "A bowl of hair colour, a brush and foils on a shelf",
+    "decorative": false
+  },
+  "waves": {
+    "label": "Waves",
+    "shape": "wide",
+    "shows": "long wavy hair",
+    "search": "long wavy hair",
+    "file": "waves-fa0aa683.webp",
+    "alt": "Long wavy brown hair seen from behind",
+    "decorative": false
+  }
+}

@@ -1,0 +1,1838 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#f7f8f5",
+        "surface": "#e9ede6",
+        "surface-2": "#dbe2d8",
+        "fg": "#14231b",
+        "fg-muted": "#4b5a51",
+        "border": "#c3cdc2",
+        "accent": "#1f5a3d",
+        "accent-fg": "#ffffff",
+        "accent-2": "#cfe0c4",
+        "accent-2-fg": "#14231b"
+      },
+      "dark": {
+        "bg": "#101813",
+        "surface": "#18231c",
+        "surface-2": "#223027",
+        "fg": "#eef3ec",
+        "fg-muted": "#b0beb3",
+        "border": "#36463b",
+        "accent": "#9ccba6",
+        "accent-fg": "#101813",
+        "accent-2": "#1f5a3d",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Bodoni Moda",
+          "weights": [
+            500
+          ]
+        },
+        {
+          "family": "Hanken Grotesk",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Bodoni Moda",
+      "body": "Hanken Grotesk"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo",
+          "dark": "logo-dark"
+        },
+        "style": {
+          "textSize": "l"
+        },
+        "phone": {
+          "textSize": "m"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "prices",
+          "book"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "surface-2",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "l",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-name",
+                "kind": "link",
+                "label": "site.name",
+                "link": {
+                  "kind": "page",
+                  "page": "home"
+                },
+                "logo": {
+                  "src": "logo",
+                  "dark": "logo-dark"
+                },
+                "style": {
+                  "textSize": "2xl"
+                }
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line.b"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s",
+                  "color": "fg-muted"
+                }
+              }
+            ]
+          },
+          {
+            "id": "footer-nav",
+            "kind": "nav",
+            "pages": [
+              "home",
+              "prices",
+              "book"
+            ]
+          }
+        ],
+        "phone": {
+          "columns": 1
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "hero-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "hero-words",
+                  "kind": "stack",
+                  "style": {
+                    "height": "screen",
+                    "padding": "xl",
+                    "justify": "between",
+                    "gap": "2xl",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "hero.title",
+                      "style": {
+                        "textSize": "6xl"
+                      }
+                    },
+                    {
+                      "id": "hero-more",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l",
+                        "width": "narrow",
+                        "self": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "hero-lead",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hero.lead",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "hero-buttons",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "hero-book",
+                              "kind": "button",
+                              "label": "hero.book",
+                              "link": {
+                                "kind": "page",
+                                "page": "book"
+                              }
+                            },
+                            {
+                              "id": "hero-prices",
+                              "kind": "button",
+                              "label": "hero.prices",
+                              "link": {
+                                "kind": "page",
+                                "page": "prices"
+                              },
+                              "look": "secondary"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "xl"
+                  },
+                  "phone": {
+                    "height": "auto",
+                    "padding": "l",
+                    "gap": "l"
+                  }
+                },
+                {
+                  "id": "hero-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hero",
+                    "alt": "hero.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none",
+                    "focus": "top"
+                  },
+                  "phone": {
+                    "ratio": "portrait",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "what",
+          "kind": "section",
+          "name": "What we do",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "what-list",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "what-cut",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-3",
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "what-cut-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "what.cut.title",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "what-cut-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "what.cut.text",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                },
+                {
+                  "id": "what-r1",
+                  "kind": "divider"
+                },
+                {
+                  "id": "what-colour",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-3",
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "what-colour-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "what.colour.title",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "what-colour-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "what.colour.text",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                },
+                {
+                  "id": "what-r2",
+                  "kind": "divider"
+                },
+                {
+                  "id": "what-care",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-3",
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "what-care-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "what.care.title",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "what-care-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "what.care.text",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "work",
+          "kind": "section",
+          "name": "Hair",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "work-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "l",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "work-curls",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "curls",
+                    "alt": "curls.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                },
+                {
+                  "id": "work-silver",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "silver",
+                    "alt": "silver.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "s"
+              }
+            }
+          ]
+        },
+        {
+          "id": "plain",
+          "kind": "section",
+          "name": "How we work",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "plain-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "plain-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "plain.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "width": "wide",
+                    "self": "start"
+                  }
+                },
+                {
+                  "id": "plain-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "prices.lead",
+                  "style": {
+                    "textSize": "l",
+                    "color": "fg-muted",
+                    "width": "narrow",
+                    "self": "start"
+                  }
+                },
+                {
+                  "id": "plain-prices",
+                  "kind": "button",
+                  "label": "hero.prices",
+                  "link": {
+                    "kind": "page",
+                    "page": "prices"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room",
+          "kind": "section",
+          "name": "The studio",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "room-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "room",
+                "alt": "room.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Visit us",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "visit-where",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "visit.title",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "visit-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "visit.where.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "narrow",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "visit-book",
+                      "kind": "button",
+                      "label": "visit.book",
+                      "link": {
+                        "kind": "page",
+                        "page": "book"
+                      },
+                      "look": "secondary"
+                    }
+                  ]
+                },
+                {
+                  "id": "visit-hours",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-hours-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "visit.hours.title",
+                      "style": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "visit-list",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "s",
+                        "textSize": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-list-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-1-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.1.day"
+                            },
+                            {
+                              "id": "visit-list-1-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.1.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-2-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.2.day"
+                            },
+                            {
+                              "id": "visit-list-2-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.2.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "visit-list-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "visit-list-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-3-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.3.day"
+                            },
+                            {
+                              "id": "visit-list-3-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "visit.hours.3.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prices",
+      "address": "prices",
+      "title": "prices.title",
+      "description": "prices.description",
+      "sections": [
+        {
+          "id": "prices-top",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "prices-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "prices-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "prices-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "prices.heading",
+                      "style": {
+                        "textSize": "6xl"
+                      }
+                    },
+                    {
+                      "id": "prices-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "prices.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "prices-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "colour",
+                        "alt": "colour.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait"
+                      },
+                      "phone": {
+                        "ratio": "photo"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "price-list",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "services",
+                    "name": "name",
+                    "price": "price",
+                    "group": "section",
+                    "description": "description",
+                    "currency": "EUR",
+                    "note": "prices.note"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "prices-end",
+          "kind": "section",
+          "name": "Book",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "shade": "medium",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "prices-end-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "waves",
+                "alt": "waves.alt"
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "prices-end-words",
+              "kind": "stack",
+              "style": {
+                "height": "half",
+                "justify": "center",
+                "align": "center",
+                "textAlign": "center",
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "prices-end-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "plain.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "width": "wide"
+                  }
+                },
+                {
+                  "id": "prices-end-book",
+                  "kind": "button",
+                  "label": "hero.book",
+                  "link": {
+                    "kind": "page",
+                    "page": "book"
+                  },
+                  "style": {
+                    "self": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "address": "book",
+      "title": "book.title",
+      "description": "book.description",
+      "sections": [
+        {
+          "id": "book",
+          "kind": "section",
+          "name": "Book",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "book-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "book-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hands",
+                    "alt": "hands.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  }
+                },
+                {
+                  "id": "book-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "book-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "book.heading",
+                      "style": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "book-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "book.lead",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "booking",
+                      "kind": "part",
+                      "part": "booking-request",
+                      "settings": {
+                        "entry": "requests",
+                        "name": "name",
+                        "contact": "contact",
+                        "date": "date",
+                        "time": "time",
+                        "note": "note",
+                        "submit": "book.send",
+                        "done": "book.done"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "padding": "l"
+                  },
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Good to know",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-first",
+                      "kind": "disclosure",
+                      "summary": "faq.first.q",
+                      "children": [
+                        {
+                          "id": "faq-first-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.first.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-cancel",
+                      "kind": "disclosure",
+                      "summary": "faq.cancel.q",
+                      "children": [
+                        {
+                          "id": "faq-cancel-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.cancel.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-kids",
+                      "kind": "disclosure",
+                      "summary": "faq.kids.q",
+                      "children": [
+                        {
+                          "id": "faq-kids-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.kids.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Comb & Clover",
+      "home.title": "Home",
+      "home.description": "A small hair studio: cuts, colour and care, by appointment.",
+      "hero.title": "Good hair, without the hurry",
+      "hero.lead": "A small studio with two chairs. We take our time over every cut and colour, and tell you plainly what suits your hair.",
+      "hero.book": "Ask for an appointment",
+      "hero.prices": "See our prices",
+      "hero.alt": "A chin-length dark bob seen from behind, by a green door",
+      "what.cut.title": "Cuts",
+      "what.cut.text": "For every length and every age, finished with a wash and a blow-dry.",
+      "what.colour.title": "Colour",
+      "what.colour.text": "Full colour, highlights and toners, mixed for your hair and checked as it develops.",
+      "what.care.title": "Care",
+      "what.care.text": "Treatments for dry or tired hair, and advice you can follow at home.",
+      "visit.title": "Visit us",
+      "visit.hours.title": "Opening hours",
+      "visit.where.text": "4 Linden Row, Your Town. On the ground floor, with a step-free door.",
+      "visit.book": "Ask for an appointment",
+      "prices.title": "Prices",
+      "prices.description": "What a cut, colour or care costs at Comb & Clover.",
+      "prices.heading": "Prices",
+      "prices.lead": "Clear prices for a first visit. If your hair needs more time, we tell you before we begin.",
+      "prices.note": "Prices in euros, with washing and styling included.",
+      "book.title": "Book",
+      "book.description": "Ask for an appointment at Comb & Clover.",
+      "book.heading": "Ask for an appointment",
+      "book.lead": "Tell us the day and time you would like and what you have in mind. We answer within a day to confirm it or suggest another time.",
+      "booking.name": "Your name",
+      "booking.contact": "Your e-mail address",
+      "booking.date": "Day",
+      "booking.time": "Time",
+      "booking.note": "What would you like? A cut, colour, care…",
+      "book.send": "Send the request",
+      "book.done": "Thank you. We have your request and will answer within a day.",
+      "faq.title": "Good to know",
+      "faq.first.q": "Your first visit?",
+      "faq.first.a": "Come five minutes early. We start with a short talk about your hair and what you would like.",
+      "faq.cancel.q": "Can I change or cancel?",
+      "faq.cancel.a": "Yes. Tell us a day ahead by e-mail and we will find another time.",
+      "faq.kids.q": "Do you cut children’s hair?",
+      "faq.kids.a": "Yes, at every age. A cut for a child under twelve is on the price list.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "This page does not exist",
+      "missing.text": "It may have moved, or the address has a typo.",
+      "missing.home": "Back to the home page",
+      "visit.hours.1.day": "Tuesday to Friday",
+      "visit.hours.1.time": "9:00–19:00",
+      "visit.hours.2.day": "Saturday",
+      "visit.hours.2.time": "9:00–15:00",
+      "visit.hours.3.day": "Sunday and Monday",
+      "visit.hours.3.time": "Closed",
+      "footer.line.b": "4 Linden Row, Your Town",
+      "plain.title": "We tell you plainly what suits your hair",
+      "footer.credits": "Photographs made with ChatGPT for this template.",
+      "curls.alt": "A woman with copper curls looking towards the window",
+      "silver.alt": "A man with short silver hair, in profile",
+      "room.alt": "The studio: two leather chairs, two round mirrors and a tall window",
+      "colour.alt": "A bowl of hair colour, a brush and foils on a shelf",
+      "waves.alt": "Long wavy brown hair seen from behind",
+      "hands.alt": "Hands cutting wet hair with scissors and a comb",
+      "rows.cuts": "Cuts",
+      "rows.colour": "Colour",
+      "rows.care": "Care",
+      "rows.cut-and-blow-dry": "Cut and blow-dry",
+      "rows.a-wash-a-cut-and-a-blow-dry": "A wash, a cut and a blow-dry, about 45 minutes",
+      "rows.short-cut": "Short cut",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "For short hair and clipper cuts, about 30 minutes",
+      "rows.child-s-cut": "Child’s cut",
+      "rows.under-twelve-about-20-minutes": "Under twelve, about 20 minutes",
+      "rows.fringe-trim": "Fringe trim",
+      "rows.between-cuts-about-10-minutes": "Between cuts, about 10 minutes",
+      "rows.full-colour": "Full colour",
+      "rows.one-colour-from-the-roots-to-the-ends": "One colour from the roots to the ends",
+      "rows.highlights": "Highlights",
+      "rows.half-a-head-of-fine-highlights": "Half a head of fine highlights",
+      "rows.toner": "Toner",
+      "rows.to-freshen-a-colour-between-visits": "To freshen a colour between visits",
+      "rows.deep-treatment": "Deep treatment",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "For dry or tired hair, with a scalp massage",
+      "rows.blow-dry-and-style": "Blow-dry and style",
+      "rows.for-an-evening-out-about-30-minutes": "For an evening out, about 30 minutes"
+    },
+    "de": {
+      "site.name": "Comb & Clover",
+      "home.title": "Start",
+      "home.description": "Ein kleines Friseurstudio: Schnitt, Farbe und Pflege, nach Termin.",
+      "hero.title": "Schönes Haar, ganz ohne Eile",
+      "hero.lead": "Ein kleines Studio mit zwei Stühlen. Wir nehmen uns Zeit für jeden Schnitt und jede Farbe und sagen dir ehrlich, was zu deinem Haar passt.",
+      "hero.book": "Termin anfragen",
+      "hero.prices": "Unsere Preise",
+      "hero.alt": "Ein kinnlanger dunkler Bob von hinten, neben einer grünen Tür",
+      "what.cut.title": "Schnitt",
+      "what.cut.text": "Für jede Länge und jedes Alter, mit Waschen und Föhnen.",
+      "what.colour.title": "Farbe",
+      "what.colour.text": "Färben, Strähnen und Tönungen, für dein Haar gemischt und beim Einwirken geprüft.",
+      "what.care.title": "Pflege",
+      "what.care.text": "Behandlungen für trockenes oder müdes Haar und Tipps für zu Hause.",
+      "visit.title": "Besuch uns",
+      "visit.hours.title": "Öffnungszeiten",
+      "visit.where.text": "Lindenreihe 4, Deine Stadt. Im Erdgeschoss, mit stufenlosem Eingang.",
+      "visit.book": "Termin anfragen",
+      "prices.title": "Preise",
+      "prices.description": "Was Schnitt, Farbe oder Pflege bei Comb & Clover kosten.",
+      "prices.heading": "Preise",
+      "prices.lead": "Klare Preise für den ersten Besuch. Braucht dein Haar mehr Zeit, sagen wir es dir vorher.",
+      "prices.note": "Preise in Euro, Waschen und Styling inklusive.",
+      "book.title": "Termin",
+      "book.description": "Einen Termin bei Comb & Clover anfragen.",
+      "book.heading": "Termin anfragen",
+      "book.lead": "Sag uns, an welchem Tag und zu welcher Uhrzeit du kommen möchtest und was du dir vorstellst. Wir antworten innerhalb eines Tages und bestätigen oder schlagen eine andere Zeit vor.",
+      "booking.name": "Dein Name",
+      "booking.contact": "Deine E-Mail-Adresse",
+      "booking.date": "Tag",
+      "booking.time": "Uhrzeit",
+      "booking.note": "Was möchtest du? Schnitt, Farbe, Pflege…",
+      "book.send": "Anfrage senden",
+      "book.done": "Danke. Wir haben deine Anfrage und antworten innerhalb eines Tages.",
+      "faq.title": "Gut zu wissen",
+      "faq.first.q": "Dein erster Besuch?",
+      "faq.first.a": "Komm fünf Minuten früher. Wir beginnen mit einem kurzen Gespräch über dein Haar und deine Wünsche.",
+      "faq.cancel.q": "Kann ich verschieben oder absagen?",
+      "faq.cancel.a": "Ja. Sag uns einen Tag vorher per E-Mail Bescheid, dann finden wir eine andere Zeit.",
+      "faq.kids.q": "Schneidet ihr auch Kindern die Haare?",
+      "faq.kids.a": "Ja, in jedem Alter. Der Kinderschnitt bis zwölf Jahre steht in der Preisliste.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Diese Seite gibt es nicht",
+      "missing.text": "Vielleicht ist sie umgezogen, oder in der Adresse steckt ein Tippfehler.",
+      "missing.home": "Zurück zur Startseite",
+      "visit.hours.1.day": "Dienstag bis Freitag",
+      "visit.hours.1.time": "9:00–19:00",
+      "visit.hours.2.day": "Samstag",
+      "visit.hours.2.time": "9:00–15:00",
+      "visit.hours.3.day": "Sonntag und Montag",
+      "visit.hours.3.time": "Geschlossen",
+      "footer.line.b": "Lindenreihe 4, Deine Stadt",
+      "plain.title": "Wir sagen Ihnen ehrlich, was zu Ihrem Haar passt",
+      "curls.alt": "Eine Frau mit kupferroten Locken blickt zum Fenster",
+      "silver.alt": "Ein Mann mit kurzem silbernem Haar im Profil",
+      "room.alt": "Das Studio: zwei Ledersessel, zwei runde Spiegel und ein hohes Fenster",
+      "colour.alt": "Eine Schale Haarfarbe, ein Pinsel und Folien auf einem Regal",
+      "waves.alt": "Langes welliges braunes Haar von hinten",
+      "hands.alt": "Hände schneiden nasses Haar mit Schere und Kamm",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt.",
+      "rows.cuts": "Schnitte",
+      "rows.colour": "Farbe",
+      "rows.care": "Pflege",
+      "rows.cut-and-blow-dry": "Schneiden und Föhnen",
+      "rows.a-wash-a-cut-and-a-blow-dry": "Waschen, schneiden und föhnen, etwa 45 Minuten",
+      "rows.short-cut": "Kurzhaarschnitt",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "Für kurzes Haar und Maschinenschnitte, etwa 30 Minuten",
+      "rows.child-s-cut": "Kinderschnitt",
+      "rows.under-twelve-about-20-minutes": "Unter zwölf Jahren, etwa 20 Minuten",
+      "rows.fringe-trim": "Pony nachschneiden",
+      "rows.between-cuts-about-10-minutes": "Zwischen zwei Schnitten, etwa 10 Minuten",
+      "rows.full-colour": "Komplettfarbe",
+      "rows.one-colour-from-the-roots-to-the-ends": "Eine Farbe vom Ansatz bis in die Spitzen",
+      "rows.highlights": "Strähnen",
+      "rows.half-a-head-of-fine-highlights": "Feine Strähnen auf dem halben Kopf",
+      "rows.toner": "Tönung",
+      "rows.to-freshen-a-colour-between-visits": "Frischt die Farbe zwischen zwei Terminen auf",
+      "rows.deep-treatment": "Intensivpflege",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "Für trockenes oder müdes Haar, mit Kopfmassage",
+      "rows.blow-dry-and-style": "Föhnen und Stylen",
+      "rows.for-an-evening-out-about-30-minutes": "Für einen schönen Abend, etwa 30 Minuten"
+    },
+    "fr": {
+      "site.name": "Comb & Clover",
+      "home.title": "Accueil",
+      "home.description": "Un petit salon de coiffure : coupe, couleur et soins, sur rendez-vous.",
+      "hero.title": "De beaux cheveux, sans se presser",
+      "hero.lead": "Un petit salon de deux fauteuils. Nous prenons le temps pour chaque coupe et chaque couleur, et nous vous disons franchement ce qui va à vos cheveux.",
+      "hero.book": "Demander un rendez-vous",
+      "hero.prices": "Voir nos tarifs",
+      "hero.alt": "Un carré brun au menton vu de dos, près d’une porte verte",
+      "what.cut.title": "Coupes",
+      "what.cut.text": "Pour toutes les longueurs et tous les âges, avec shampooing et brushing.",
+      "what.colour.title": "Couleur",
+      "what.colour.text": "Couleur, mèches et patines, préparées pour vos cheveux et surveillées pendant la pose.",
+      "what.care.title": "Soins",
+      "what.care.text": "Des soins pour les cheveux secs ou fatigués, et des conseils à suivre chez vous.",
+      "visit.title": "Venir nous voir",
+      "visit.hours.title": "Horaires",
+      "visit.where.text": "4 allée des Tilleuls, Votre Ville. Au rez-de-chaussée, entrée sans marche.",
+      "visit.book": "Demander un rendez-vous",
+      "prices.title": "Tarifs",
+      "prices.description": "Ce que coûtent une coupe, une couleur ou un soin chez Comb & Clover.",
+      "prices.heading": "Tarifs",
+      "prices.lead": "Des prix clairs pour une première visite. Si vos cheveux demandent plus de temps, nous vous le disons avant de commencer.",
+      "prices.note": "Prix en euros, shampooing et coiffage compris.",
+      "book.title": "Rendez-vous",
+      "book.description": "Demander un rendez-vous chez Comb & Clover.",
+      "book.heading": "Demander un rendez-vous",
+      "book.lead": "Dites-nous le jour et l’heure qui vous conviennent et ce que vous aimeriez. Nous répondons sous un jour pour confirmer ou proposer un autre horaire.",
+      "booking.name": "Votre nom",
+      "booking.contact": "Votre adresse e-mail",
+      "booking.date": "Jour",
+      "booking.time": "Heure",
+      "booking.note": "Que souhaitez-vous ? Coupe, couleur, soin…",
+      "book.send": "Envoyer la demande",
+      "book.done": "Merci. Nous avons bien reçu votre demande et répondons sous un jour.",
+      "faq.title": "Bon à savoir",
+      "faq.first.q": "C’est votre première visite ?",
+      "faq.first.a": "Venez cinq minutes en avance. Nous commençons par parler un peu de vos cheveux et de vos envies.",
+      "faq.cancel.q": "Puis-je déplacer ou annuler ?",
+      "faq.cancel.a": "Oui. Prévenez-nous la veille par e-mail et nous trouverons un autre horaire.",
+      "faq.kids.q": "Coiffez-vous les enfants ?",
+      "faq.kids.a": "Oui, à tout âge. La coupe enfant (moins de douze ans) figure dans les tarifs.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Cette page n’existe pas",
+      "missing.text": "Elle a peut-être déménagé, ou l’adresse contient une faute de frappe.",
+      "missing.home": "Retour à l’accueil",
+      "visit.hours.1.day": "Du mardi au vendredi",
+      "visit.hours.1.time": "9 h – 19 h",
+      "visit.hours.2.day": "Samedi",
+      "visit.hours.2.time": "9 h – 15 h",
+      "visit.hours.3.day": "Dimanche et lundi",
+      "visit.hours.3.time": "Fermé",
+      "footer.line.b": "4 allée des Tilleuls, Votre Ville",
+      "plain.title": "Nous vous disons franchement ce qui va à vos cheveux",
+      "curls.alt": "Une femme aux boucles cuivrées regarde vers la fenêtre",
+      "silver.alt": "Un homme aux cheveux argentés courts, de profil",
+      "room.alt": "Le studio : deux fauteuils en cuir, deux miroirs ronds et une haute fenêtre",
+      "colour.alt": "Un bol de couleur, un pinceau et des feuilles d’aluminium sur une étagère",
+      "waves.alt": "De longs cheveux bruns ondulés, vus de dos",
+      "hands.alt": "Des mains coupent des cheveux mouillés avec des ciseaux et un peigne",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle.",
+      "rows.cuts": "Coupes",
+      "rows.colour": "Couleur",
+      "rows.care": "Soins",
+      "rows.cut-and-blow-dry": "Coupe et brushing",
+      "rows.a-wash-a-cut-and-a-blow-dry": "Shampooing, coupe et brushing, environ 45 minutes",
+      "rows.short-cut": "Coupe courte",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "Cheveux courts et coupes à la tondeuse, environ 30 minutes",
+      "rows.child-s-cut": "Coupe enfant",
+      "rows.under-twelve-about-20-minutes": "Moins de douze ans, environ 20 minutes",
+      "rows.fringe-trim": "Retouche de frange",
+      "rows.between-cuts-about-10-minutes": "Entre deux coupes, environ 10 minutes",
+      "rows.full-colour": "Couleur complète",
+      "rows.one-colour-from-the-roots-to-the-ends": "Une seule couleur, des racines aux pointes",
+      "rows.highlights": "Mèches",
+      "rows.half-a-head-of-fine-highlights": "Mèches fines sur une demi-tête",
+      "rows.toner": "Patine",
+      "rows.to-freshen-a-colour-between-visits": "Pour raviver la couleur entre deux visites",
+      "rows.deep-treatment": "Soin profond",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "Cheveux secs ou fatigués, avec massage du cuir chevelu",
+      "rows.blow-dry-and-style": "Brushing et coiffage",
+      "rows.for-an-evening-out-about-30-minutes": "Pour une soirée, environ 30 minutes"
+    },
+    "cs": {
+      "site.name": "Comb & Clover",
+      "home.title": "Úvod",
+      "home.description": "Malé kadeřnické studio: střih, barva a péče, na objednání.",
+      "hero.title": "Krásné vlasy, bez spěchu",
+      "hero.lead": "Malé studio se dvěma křesly. Na každý střih i barvu si dáváme čas a na rovinu vám řekneme, co vašim vlasům sluší.",
+      "hero.book": "Požádat o termín",
+      "hero.prices": "Naše ceny",
+      "hero.alt": "Tmavé mikádo po bradu zezadu, u zelených dveří",
+      "what.cut.title": "Střihy",
+      "what.cut.text": "Pro každou délku i věk, s mytím a foukáním.",
+      "what.colour.title": "Barva",
+      "what.colour.text": "Barvení, melír a tónování, namíchané pro vaše vlasy a hlídané během působení.",
+      "what.care.title": "Péče",
+      "what.care.text": "Kúry pro suché nebo unavené vlasy a rady, které zvládnete doma.",
+      "visit.title": "Přijďte k nám",
+      "visit.hours.title": "Otevírací doba",
+      "visit.where.text": "Lipová řada 4, Vaše Město. V přízemí, vchod bez schodů.",
+      "visit.book": "Požádat o termín",
+      "prices.title": "Ceník",
+      "prices.description": "Kolik stojí střih, barva nebo péče v Comb & Clover.",
+      "prices.heading": "Ceník",
+      "prices.lead": "Jasné ceny pro první návštěvu. Když vaše vlasy potřebují víc času, řekneme vám to předem.",
+      "prices.note": "Ceny v eurech, mytí a úprava jsou v ceně.",
+      "book.title": "Objednání",
+      "book.description": "Požádejte o termín v Comb & Clover.",
+      "book.heading": "Požádat o termín",
+      "book.lead": "Napište nám, který den a v kolik byste chtěli přijít a co máte na mysli. Do druhého dne odpovíme a termín potvrdíme, nebo navrhneme jiný.",
+      "booking.name": "Vaše jméno",
+      "booking.contact": "Váš e-mail",
+      "booking.date": "Den",
+      "booking.time": "Čas",
+      "booking.note": "Co byste si přáli? Střih, barvu, péči…",
+      "book.send": "Odeslat žádost",
+      "book.done": "Děkujeme. Vaši žádost máme a do druhého dne odpovíme.",
+      "faq.title": "Dobré vědět",
+      "faq.first.q": "Jdete k nám poprvé?",
+      "faq.first.a": "Přijďte o pět minut dřív. Začneme krátkým rozhovorem o vašich vlasech a o tom, co byste chtěli.",
+      "faq.cancel.q": "Můžu termín změnit nebo zrušit?",
+      "faq.cancel.a": "Ano. Dejte nám vědět den předem e-mailem a najdeme jiný čas.",
+      "faq.kids.q": "Stříháte i děti?",
+      "faq.kids.a": "Ano, v každém věku. Dětský střih do dvanácti let najdete v ceníku.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Tato stránka neexistuje",
+      "missing.text": "Možná se přestěhovala, nebo je v adrese překlep.",
+      "missing.home": "Zpět na úvod",
+      "visit.hours.1.day": "Úterý až pátek",
+      "visit.hours.1.time": "9:00–19:00",
+      "visit.hours.2.day": "Sobota",
+      "visit.hours.2.time": "9:00–15:00",
+      "visit.hours.3.day": "Neděle a pondělí",
+      "visit.hours.3.time": "Zavřeno",
+      "footer.line.b": "Lipová řada 4, Vaše Město",
+      "plain.title": "Řekneme vám na rovinu, co vašim vlasům sluší",
+      "curls.alt": "Žena s měděnými kudrnami se dívá k oknu",
+      "silver.alt": "Muž s krátkými stříbrnými vlasy z profilu",
+      "room.alt": "Studio: dvě kožená křesla, dvě kulatá zrcadla a vysoké okno",
+      "colour.alt": "Miska s barvou, štětec a fólie na polici",
+      "waves.alt": "Dlouhé vlnité hnědé vlasy zezadu",
+      "hands.alt": "Ruce stříhají mokré vlasy nůžkami s hřebenem",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu.",
+      "rows.cuts": "Střihy",
+      "rows.colour": "Barva",
+      "rows.care": "Péče",
+      "rows.cut-and-blow-dry": "Střih a foukání",
+      "rows.a-wash-a-cut-and-a-blow-dry": "Mytí, střih a foukání, asi 45 minut",
+      "rows.short-cut": "Krátký střih",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "Pro krátké vlasy a střih strojkem, asi 30 minut",
+      "rows.child-s-cut": "Dětský střih",
+      "rows.under-twelve-about-20-minutes": "Do dvanácti let, asi 20 minut",
+      "rows.fringe-trim": "Zastřižení ofiny",
+      "rows.between-cuts-about-10-minutes": "Mezi dvěma střihy, asi 10 minut",
+      "rows.full-colour": "Celková barva",
+      "rows.one-colour-from-the-roots-to-the-ends": "Jedna barva od kořínků ke konečkům",
+      "rows.highlights": "Melír",
+      "rows.half-a-head-of-fine-highlights": "Jemný melír na polovině hlavy",
+      "rows.toner": "Tónování",
+      "rows.to-freshen-a-colour-between-visits": "Oživí barvu mezi návštěvami",
+      "rows.deep-treatment": "Hloubková péče",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "Pro suché nebo unavené vlasy, s masáží hlavy",
+      "rows.blow-dry-and-style": "Foukání a styling",
+      "rows.for-an-evening-out-about-30-minutes": "Na večer ve městě, asi 30 minut"
+    },
+    "da": {
+      "site.name": "Comb & Clover",
+      "home.title": "Forside",
+      "home.description": "En lille frisørsalon: klip, farve og pleje efter aftale.",
+      "hero.title": "Godt hår, uden hast",
+      "hero.lead": "En lille salon med to stole. Vi tager os tid til hver klipning og hver farve og siger ærligt, hvad der klæder dit hår.",
+      "hero.book": "Bed om en tid",
+      "hero.prices": "Se vores priser",
+      "hero.alt": "En mørk page til hagen set bagfra, ved en grøn dør",
+      "what.cut.title": "Klip",
+      "what.cut.text": "Til alle længder og alle aldre, med vask og føn.",
+      "what.colour.title": "Farve",
+      "what.colour.text": "Hel farve, striber og toning, blandet til dit hår og fulgt undervejs.",
+      "what.care.title": "Pleje",
+      "what.care.text": "Kure til tørt eller træt hår og råd, du kan følge derhjemme.",
+      "visit.title": "Besøg os",
+      "visit.hours.title": "Åbningstider",
+      "visit.where.text": "Linderækken 4, Din By. I stueetagen, med niveaufri indgang.",
+      "visit.book": "Bed om en tid",
+      "prices.title": "Priser",
+      "prices.description": "Hvad klip, farve eller pleje koster hos Comb & Clover.",
+      "prices.heading": "Priser",
+      "prices.lead": "Klare priser til første besøg. Hvis dit hår kræver mere tid, siger vi det, før vi begynder.",
+      "prices.note": "Priser i euro, vask og styling er med.",
+      "book.title": "Bestil tid",
+      "book.description": "Bed om en tid hos Comb & Clover.",
+      "book.heading": "Bed om en tid",
+      "book.lead": "Fortæl os, hvilken dag og hvilket tidspunkt du ønsker, og hvad du har i tankerne. Vi svarer inden for en dag og bekræfter eller foreslår en anden tid.",
+      "booking.name": "Dit navn",
+      "booking.contact": "Din e-mailadresse",
+      "booking.date": "Dag",
+      "booking.time": "Tidspunkt",
+      "booking.note": "Hvad ønsker du? Klip, farve, pleje…",
+      "book.send": "Send forespørgslen",
+      "book.done": "Tak. Vi har fået din forespørgsel og svarer inden for en dag.",
+      "faq.title": "Godt at vide",
+      "faq.first.q": "Første besøg?",
+      "faq.first.a": "Kom fem minutter før. Vi starter med en kort snak om dit hår og dine ønsker.",
+      "faq.cancel.q": "Kan jeg flytte eller aflyse?",
+      "faq.cancel.a": "Ja. Giv os besked dagen før på e-mail, så finder vi en anden tid.",
+      "faq.kids.q": "Klipper I børn?",
+      "faq.kids.a": "Ja, i alle aldre. Børneklip under tolv år står på prislisten.",
+      "missing.title": "Siden findes ikke",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Denne side findes ikke",
+      "missing.text": "Den er måske flyttet, eller der er en tastefejl i adressen.",
+      "missing.home": "Tilbage til forsiden",
+      "visit.hours.1.day": "Tirsdag til fredag",
+      "visit.hours.1.time": "9.00–19.00",
+      "visit.hours.2.day": "Lørdag",
+      "visit.hours.2.time": "9.00–15.00",
+      "visit.hours.3.day": "Søndag og mandag",
+      "visit.hours.3.time": "Lukket",
+      "footer.line.b": "Linderækken 4, Din By",
+      "plain.title": "Vi siger ærligt, hvad der klæder dit hår",
+      "curls.alt": "En kvinde med kobberrøde krøller ser mod vinduet",
+      "silver.alt": "En mand med kort sølvgråt hår i profil",
+      "room.alt": "Studiet: to læderstole, to runde spejle og et højt vindue",
+      "colour.alt": "En skål hårfarve, en pensel og folier på en hylde",
+      "waves.alt": "Langt bølget brunt hår set bagfra",
+      "hands.alt": "Hænder klipper vådt hår med saks og kam",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon.",
+      "rows.cuts": "Klip",
+      "rows.colour": "Farve",
+      "rows.care": "Pleje",
+      "rows.cut-and-blow-dry": "Klip og føn",
+      "rows.a-wash-a-cut-and-a-blow-dry": "Vask, klip og føn, cirka 45 minutter",
+      "rows.short-cut": "Kort klip",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "Til kort hår og maskinklip, cirka 30 minutter",
+      "rows.child-s-cut": "Børneklip",
+      "rows.under-twelve-about-20-minutes": "Under tolv år, cirka 20 minutter",
+      "rows.fringe-trim": "Klip af pandehår",
+      "rows.between-cuts-about-10-minutes": "Mellem to klip, cirka 10 minutter",
+      "rows.full-colour": "Helfarve",
+      "rows.one-colour-from-the-roots-to-the-ends": "Én farve fra rod til spids",
+      "rows.highlights": "Highlights",
+      "rows.half-a-head-of-fine-highlights": "Fine highlights på det halve hoved",
+      "rows.toner": "Toner",
+      "rows.to-freshen-a-colour-between-visits": "Frisker farven op mellem besøgene",
+      "rows.deep-treatment": "Dybdegående kur",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "Til tørt eller træt hår, med hovedbundsmassage",
+      "rows.blow-dry-and-style": "Føn og styling",
+      "rows.for-an-evening-out-about-30-minutes": "Til en aften i byen, cirka 30 minutter"
+    },
+    "ar": {
+      "site.name": "Comb & Clover",
+      "home.title": "الرئيسية",
+      "home.description": "صالون شعر صغير: قصّ وصبغ وعناية، بموعد مسبق.",
+      "hero.title": "شعر جميل، بلا عجلة",
+      "hero.lead": "صالون صغير بكرسيين. نأخذ وقتنا مع كل قصّة وكل صبغة، ونقول لك بصراحة ما يناسب شعرك.",
+      "hero.book": "اطلب موعدًا",
+      "hero.prices": "اطّلع على أسعارنا",
+      "hero.alt": "قصّة بوب داكنة بطول الذقن من الخلف، قرب باب أخضر",
+      "what.cut.title": "القصّ",
+      "what.cut.text": "لكل طول ولكل عمر، مع الغسل والتجفيف.",
+      "what.colour.title": "الصبغ",
+      "what.colour.text": "صبغ كامل وخصل وتلوين خفيف، يُحضَّر لشعرك ويُراقَب أثناء العمل.",
+      "what.care.title": "العناية",
+      "what.care.text": "علاجات للشعر الجاف أو المتعب، ونصائح تتّبعها في البيت.",
+      "visit.title": "زورونا",
+      "visit.hours.title": "ساعات العمل",
+      "visit.where.text": "4 صفّ الزيزفون، مدينتك. في الطابق الأرضي، بمدخل بلا درج.",
+      "visit.book": "اطلب موعدًا",
+      "prices.title": "الأسعار",
+      "prices.description": "كم يكلّف القصّ أو الصبغ أو العناية في Comb & Clover.",
+      "prices.heading": "الأسعار",
+      "prices.lead": "أسعار واضحة للزيارة الأولى. إن احتاج شعرك وقتًا أطول أخبرناك قبل أن نبدأ.",
+      "prices.note": "الأسعار باليورو، وتشمل الغسل والتصفيف.",
+      "book.title": "الحجز",
+      "book.description": "اطلب موعدًا في Comb & Clover.",
+      "book.heading": "اطلب موعدًا",
+      "book.lead": "أخبرنا باليوم والوقت اللذين يناسبانك وبما تفكّر فيه. نردّ خلال يوم لنؤكّد الموعد أو نقترح وقتًا آخر.",
+      "booking.name": "اسمك",
+      "booking.contact": "بريدك الإلكتروني",
+      "booking.date": "اليوم",
+      "booking.time": "الوقت",
+      "booking.note": "ماذا تريد؟ قصّ، صبغ، عناية…",
+      "book.send": "أرسل الطلب",
+      "book.done": "شكرًا لك. وصلنا طلبك وسنردّ خلال يوم.",
+      "faq.title": "معلومات مفيدة",
+      "faq.first.q": "زيارتك الأولى؟",
+      "faq.first.a": "تعال قبل الموعد بخمس دقائق. نبدأ بحديث قصير عن شعرك وما تريده.",
+      "faq.cancel.q": "هل يمكنني تغيير الموعد أو إلغاؤه؟",
+      "faq.cancel.a": "نعم. أخبرنا قبل يوم بالبريد الإلكتروني وسنجد وقتًا آخر.",
+      "faq.kids.q": "هل تقصّون شعر الأطفال؟",
+      "faq.kids.a": "نعم، في كل الأعمار. قصّة الأطفال دون الثانية عشرة موجودة في قائمة الأسعار.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "هذه الصفحة غير موجودة",
+      "missing.text": "ربما نُقلت، أو في العنوان خطأ مطبعي.",
+      "missing.home": "العودة إلى الصفحة الرئيسية",
+      "visit.hours.1.day": "من الثلاثاء إلى الجمعة",
+      "visit.hours.1.time": "9:00–19:00",
+      "visit.hours.2.day": "السبت",
+      "visit.hours.2.time": "9:00–15:00",
+      "visit.hours.3.day": "الأحد والاثنين",
+      "visit.hours.3.time": "مغلق",
+      "footer.line.b": "4 صفّ الزيزفون، مدينتك",
+      "plain.title": "نقول لك بصراحة ما يناسب شعرك",
+      "curls.alt": "امرأة بشعر نحاسي مجعد تنظر نحو النافذة",
+      "silver.alt": "رجل بشعر فضي قصير من الجانب",
+      "room.alt": "الاستوديو: كرسيان من الجلد ومرآتان مستديرتان ونافذة عالية",
+      "colour.alt": "وعاء صبغة شعر وفرشاة ورقائق على رف",
+      "waves.alt": "شعر بني طويل مموج من الخلف",
+      "hands.alt": "يدان تقصان شعرًا مبللًا بمقص ومشط",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب.",
+      "rows.cuts": "القصّات",
+      "rows.colour": "اللون",
+      "rows.care": "العناية",
+      "rows.cut-and-blow-dry": "قص وتجفيف",
+      "rows.a-wash-a-cut-and-a-blow-dry": "غسل وقص وتجفيف، نحو 45 دقيقة",
+      "rows.short-cut": "قصة قصيرة",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "للشعر القصير والقص بالماكينة، نحو 30 دقيقة",
+      "rows.child-s-cut": "قصة أطفال",
+      "rows.under-twelve-about-20-minutes": "دون الثانية عشرة، نحو 20 دقيقة",
+      "rows.fringe-trim": "تشذيب الغرّة",
+      "rows.between-cuts-about-10-minutes": "بين قصّتين، نحو 10 دقائق",
+      "rows.full-colour": "صبغة كاملة",
+      "rows.one-colour-from-the-roots-to-the-ends": "لون واحد من الجذور إلى الأطراف",
+      "rows.highlights": "خصلات",
+      "rows.half-a-head-of-fine-highlights": "خصلات رفيعة لنصف الرأس",
+      "rows.toner": "تونر",
+      "rows.to-freshen-a-colour-between-visits": "لتجديد اللون بين الزيارات",
+      "rows.deep-treatment": "علاج عميق",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "للشعر الجاف أو المتعب مع تدليك لفروة الرأس",
+      "rows.blow-dry-and-style": "تجفيف وتصفيف",
+      "rows.for-an-evening-out-about-30-minutes": "لسهرة مسائية، نحو 30 دقيقة"
+    },
+    "zh-CN": {
+      "site.name": "Comb & Clover",
+      "home.title": "首页",
+      "home.description": "一家小小的美发工作室：剪发、染发和护理，需预约。",
+      "hero.title": "好发型，不必匆忙",
+      "hero.lead": "一间只有两把椅子的小工作室。每一次剪发和染发我们都慢慢来，并坦诚告诉你什么最适合你的头发。",
+      "hero.book": "预约时间",
+      "hero.prices": "查看价格",
+      "hero.alt": "绿色门边，齐下巴的深色短发背影",
+      "what.cut.title": "剪发",
+      "what.cut.text": "适合各种长度和各个年龄，含洗发和吹干。",
+      "what.colour.title": "染发",
+      "what.colour.text": "全头染、挑染和调色，按你的发质调配，并在过程中随时查看。",
+      "what.care.title": "护理",
+      "what.care.text": "为干燥或疲惫的头发做护理，并给你在家也能照做的建议。",
+      "visit.title": "欢迎光临",
+      "visit.hours.title": "营业时间",
+      "visit.where.text": "你的城市，椴树巷4号。位于一楼，入口无台阶。",
+      "visit.book": "预约时间",
+      "prices.title": "价格",
+      "prices.description": "在 Comb & Clover 剪发、染发或护理的价格。",
+      "prices.heading": "价格",
+      "prices.lead": "首次到店的价格一目了然。如果你的头发需要更多时间，我们会在开始前告诉你。",
+      "prices.note": "价格以欧元计，含洗发和造型。",
+      "book.title": "预约",
+      "book.description": "在 Comb & Clover 预约时间。",
+      "book.heading": "预约时间",
+      "book.lead": "告诉我们你希望的日期、时间和想做的项目。我们会在一天内回复，确认时间或建议另一个时间。",
+      "booking.name": "你的名字",
+      "booking.contact": "你的电子邮件地址",
+      "booking.date": "日期",
+      "booking.time": "时间",
+      "booking.note": "你想做什么？剪发、染发、护理……",
+      "book.send": "发送请求",
+      "book.done": "谢谢。我们已收到你的请求，会在一天内回复。",
+      "faq.title": "须知",
+      "faq.first.q": "第一次来？",
+      "faq.first.a": "请提前五分钟到。我们会先简单聊聊你的头发和你想要的效果。",
+      "faq.cancel.q": "可以改期或取消吗？",
+      "faq.cancel.a": "可以。请提前一天发电子邮件告诉我们，我们会另找时间。",
+      "faq.kids.q": "给孩子剪发吗？",
+      "faq.kids.a": "剪，各个年龄都可以。十二岁以下儿童剪发列在价目表上。",
+      "missing.title": "找不到页面",
+      "missing.description": "这个页面不存在。",
+      "missing.heading": "这个页面不存在",
+      "missing.text": "它可能已经搬走了，或者网址有误。",
+      "missing.home": "返回首页",
+      "visit.hours.1.day": "周二至周五",
+      "visit.hours.1.time": "9:00–19:00",
+      "visit.hours.2.day": "周六",
+      "visit.hours.2.time": "9:00–15:00",
+      "visit.hours.3.day": "周日和周一",
+      "visit.hours.3.time": "休息",
+      "footer.line.b": "你的城市，椴树巷4号",
+      "plain.title": "坦率告诉您什么适合您的头发",
+      "curls.alt": "一位铜色卷发的女士望向窗外",
+      "silver.alt": "一位银色短发男士的侧面",
+      "room.alt": "工作室：两张皮椅、两面圆镜和一扇高窗",
+      "colour.alt": "架子上的染发碗、刷子和锡纸",
+      "waves.alt": "棕色长卷发的背影",
+      "hands.alt": "双手用剪刀和梳子修剪湿发",
+      "footer.credits": "照片由 ChatGPT 为此模板制作。",
+      "rows.cuts": "剪发",
+      "rows.colour": "染发",
+      "rows.care": "护理",
+      "rows.cut-and-blow-dry": "剪发吹干",
+      "rows.a-wash-a-cut-and-a-blow-dry": "洗、剪、吹，约 45 分钟",
+      "rows.short-cut": "短发修剪",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "适合短发和推剪，约 30 分钟",
+      "rows.child-s-cut": "儿童剪发",
+      "rows.under-twelve-about-20-minutes": "十二岁以下，约 20 分钟",
+      "rows.fringe-trim": "修剪刘海",
+      "rows.between-cuts-about-10-minutes": "两次剪发之间，约 10 分钟",
+      "rows.full-colour": "全头染发",
+      "rows.one-colour-from-the-roots-to-the-ends": "从发根到发梢同一颜色",
+      "rows.highlights": "挑染",
+      "rows.half-a-head-of-fine-highlights": "半头细挑染",
+      "rows.toner": "调色护理",
+      "rows.to-freshen-a-colour-between-visits": "两次到店之间让颜色恢复光彩",
+      "rows.deep-treatment": "深层护理",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "适合干燥或疲惫的头发，含头皮按摩",
+      "rows.blow-dry-and-style": "吹干造型",
+      "rows.for-an-evening-out-about-30-minutes": "适合晚间外出，约 30 分钟"
+    },
+    "zh-TW": {
+      "site.name": "Comb & Clover",
+      "home.title": "首頁",
+      "home.description": "一家小小的美髮工作室：剪髮、染髮和護理，需預約。",
+      "hero.title": "好髮型，不必匆忙",
+      "hero.lead": "一間只有兩張椅子的小工作室。每一次剪髮和染髮我們都慢慢來，並坦白告訴你什麼最適合你的頭髮。",
+      "hero.book": "預約時間",
+      "hero.prices": "查看價格",
+      "hero.alt": "綠色門邊，齊下巴的深色短髮背影",
+      "what.cut.title": "剪髮",
+      "what.cut.text": "適合各種長度和各個年齡，含洗髮和吹乾。",
+      "what.colour.title": "染髮",
+      "what.colour.text": "全頭染、挑染和調色，依你的髮質調配，並在過程中隨時查看。",
+      "what.care.title": "護理",
+      "what.care.text": "為乾燥或疲憊的頭髮做護理，並給你在家也能照做的建議。",
+      "visit.title": "歡迎光臨",
+      "visit.hours.title": "營業時間",
+      "visit.where.text": "你的城市，椴樹巷4號。位於一樓，入口無台階。",
+      "visit.book": "預約時間",
+      "prices.title": "價格",
+      "prices.description": "在 Comb & Clover 剪髮、染髮或護理的價格。",
+      "prices.heading": "價格",
+      "prices.lead": "首次到店的價格一目了然。如果你的頭髮需要更多時間，我們會在開始前告訴你。",
+      "prices.note": "價格以歐元計，含洗髮和造型。",
+      "book.title": "預約",
+      "book.description": "在 Comb & Clover 預約時間。",
+      "book.heading": "預約時間",
+      "book.lead": "告訴我們你希望的日期、時間和想做的項目。我們會在一天內回覆，確認時間或建議另一個時間。",
+      "booking.name": "你的名字",
+      "booking.contact": "你的電子郵件地址",
+      "booking.date": "日期",
+      "booking.time": "時間",
+      "booking.note": "你想做什麼？剪髮、染髮、護理……",
+      "book.send": "送出請求",
+      "book.done": "謝謝。我們已收到你的請求，會在一天內回覆。",
+      "faq.title": "須知",
+      "faq.first.q": "第一次來？",
+      "faq.first.a": "請提前五分鐘到。我們會先簡單聊聊你的頭髮和你想要的效果。",
+      "faq.cancel.q": "可以改期或取消嗎？",
+      "faq.cancel.a": "可以。請提前一天寄電子郵件告訴我們，我們會另找時間。",
+      "faq.kids.q": "幫孩子剪髮嗎？",
+      "faq.kids.a": "剪，各個年齡都可以。十二歲以下兒童剪髮列在價目表上。",
+      "missing.title": "找不到頁面",
+      "missing.description": "這個頁面不存在。",
+      "missing.heading": "這個頁面不存在",
+      "missing.text": "它可能已經搬走了，或者網址有誤。",
+      "missing.home": "回到首頁",
+      "visit.hours.1.day": "週二至週五",
+      "visit.hours.1.time": "9:00–19:00",
+      "visit.hours.2.day": "週六",
+      "visit.hours.2.time": "9:00–15:00",
+      "visit.hours.3.day": "週日和週一",
+      "visit.hours.3.time": "休息",
+      "footer.line.b": "你的城市，椴樹巷4號",
+      "plain.title": "坦率告訴您什麼適合您的頭髮",
+      "curls.alt": "一位銅色捲髮的女士望向窗外",
+      "silver.alt": "一位銀色短髮男士的側面",
+      "room.alt": "工作室：兩張皮椅、兩面圓鏡和一扇高窗",
+      "colour.alt": "架子上的染髮碗、刷子和錫箔紙",
+      "waves.alt": "棕色長捲髮的背影",
+      "hands.alt": "雙手用剪刀和梳子修剪濕髮",
+      "footer.credits": "照片由 ChatGPT 為此範本製作。",
+      "rows.cuts": "剪髮",
+      "rows.colour": "染髮",
+      "rows.care": "護理",
+      "rows.cut-and-blow-dry": "剪髮吹乾",
+      "rows.a-wash-a-cut-and-a-blow-dry": "洗、剪、吹，約 45 分鐘",
+      "rows.short-cut": "短髮修剪",
+      "rows.for-short-hair-and-clipper-cuts-about-30": "適合短髮和推剪，約 30 分鐘",
+      "rows.child-s-cut": "兒童剪髮",
+      "rows.under-twelve-about-20-minutes": "十二歲以下，約 20 分鐘",
+      "rows.fringe-trim": "修剪瀏海",
+      "rows.between-cuts-about-10-minutes": "兩次剪髮之間，約 10 分鐘",
+      "rows.full-colour": "全頭染髮",
+      "rows.one-colour-from-the-roots-to-the-ends": "從髮根到髮尾同一顏色",
+      "rows.highlights": "挑染",
+      "rows.half-a-head-of-fine-highlights": "半頭細挑染",
+      "rows.toner": "調色護理",
+      "rows.to-freshen-a-colour-between-visits": "兩次到店之間讓顏色恢復光彩",
+      "rows.deep-treatment": "深層護理",
+      "rows.for-dry-or-tired-hair-with-a-scalp": "適合乾燥或疲憊的頭髮，含頭皮按摩",
+      "rows.blow-dry-and-style": "吹乾造型",
+      "rows.for-an-evening-out-about-30-minutes": "適合晚間外出，約 30 分鐘"
+    }
+  }
+}

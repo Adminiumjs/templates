@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "comb-clover",
+  "name": "Comb & Clover",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "comb-clover.description",
+    "fallback": "Comb & Clover, a hair studio’s site."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.24"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Comb & Clover"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

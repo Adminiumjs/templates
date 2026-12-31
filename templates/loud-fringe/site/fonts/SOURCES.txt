@@ -1,0 +1,2 @@
+bricolage-grotesque-400.woff2 https://raw.githubusercontent.com/ateliertriay/bricolage/main/fonts/webfonts/BricolageGrotesque-Regular.woff2
+bricolage-grotesque-700.woff2 https://raw.githubusercontent.com/ateliertriay/bricolage/main/fonts/webfonts/BricolageGrotesque-Bold.woff2

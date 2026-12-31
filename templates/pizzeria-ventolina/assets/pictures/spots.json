@@ -1,0 +1,101 @@
+{
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-4f3128d6.webp",
+    "alt": "The logo: a wind god blowing a flame, and the name Pizzeria Ventolina",
+    "decorative": false
+  },
+  "logo-dark": {
+    "label": "Logo-dark",
+    "shape": "wide",
+    "shows": "the logo for a dark page",
+    "search": "",
+    "file": "logo-dark-9c3f1307.webp",
+    "alt": "The logo: a wind god blowing a flame, and the name Pizzeria Ventolina",
+    "decorative": false
+  },
+  "logo-white": {
+    "label": "Logo-white",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-white-90f717bb.webp",
+    "alt": "The logo: a wind god blowing a flame, and the name Pizzeria Ventolina",
+    "decorative": false
+  },
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "pizza from the oven",
+    "search": "wood fired pizza oven",
+    "file": "hero-4fb9c9f7.webp",
+    "alt": "A pizza margherita on a metal peel at the mouth of a brick oven, flames behind it",
+    "decorative": false
+  },
+  "hands": {
+    "label": "Hands",
+    "shape": "tall",
+    "shows": "hands stretching dough",
+    "search": "pizza dough hands",
+    "file": "hands-70fcaabc.webp",
+    "alt": "A cook’s floury hands stretching a round of dough on a green tiled counter",
+    "decorative": false
+  },
+  "table": {
+    "label": "Table",
+    "shape": "wide",
+    "shows": "a pizza from above",
+    "search": "pizza from above",
+    "file": "table-ea12bbc6.webp",
+    "alt": "A pizza margherita from above, one slice pulled away, beside a glass of water",
+    "decorative": false
+  },
+  "dough": {
+    "label": "Dough",
+    "shape": "tall",
+    "shows": "balls of dough",
+    "search": "pizza dough balls",
+    "file": "dough-e5014738.webp",
+    "alt": "Balls of pizza dough resting in a floured wooden tray",
+    "decorative": false
+  },
+  "tomatoes": {
+    "label": "Tomatoes",
+    "shape": "tall",
+    "shows": "tomatoes and basil",
+    "search": "tomatoes basil",
+    "file": "tomatoes-1ade8b80.webp",
+    "alt": "Ripe tomatoes and basil in a wooden crate",
+    "decorative": false
+  },
+  "room": {
+    "label": "Room",
+    "shape": "wide",
+    "shows": "the dining room",
+    "search": "pizzeria interior",
+    "file": "room-65552b71.webp",
+    "alt": "The small dining room in the evening, the oven glowing at the back",
+    "decorative": false
+  },
+  "bianca": {
+    "label": "Bianca",
+    "shape": "square",
+    "shows": "a white pizza",
+    "search": "pizza bianca",
+    "file": "bianca-7fe649ef.webp",
+    "alt": "A white pizza with courgette and ricotta on a white plate",
+    "decorative": false
+  },
+  "tiramisu": {
+    "label": "Tiramisu",
+    "shape": "square",
+    "shows": "a dessert",
+    "search": "tiramisu",
+    "file": "tiramisu-a7798309.webp",
+    "alt": "A glass dish of tiramisu with a spoon on a wooden table",
+    "decorative": false
+  }
+}

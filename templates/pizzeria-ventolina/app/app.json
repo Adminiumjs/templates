@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "pizzeria-ventolina",
+  "name": "Pizzeria Ventolina",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "pizzeria-ventolina.description",
+    "fallback": "Pizzeria Ventolina, made with Adminium."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.23"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Pizzeria Ventolina"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

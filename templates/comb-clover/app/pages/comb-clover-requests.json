@@ -1,0 +1,16 @@
+{
+  "ref": "comb-clover-requests",
+  "template": "page-crud",
+  "title": {
+    "key": "comb-clover.requests",
+    "fallback": "Appointment requests"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "requests"
+  }
+}
