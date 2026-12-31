@@ -1,0 +1,16 @@
+{
+  "ref": "second-pitch-kits",
+  "template": "page-crud",
+  "title": {
+    "key": "second-pitch.kits",
+    "fallback": "Kits"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "package",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "kits"
+  }
+}

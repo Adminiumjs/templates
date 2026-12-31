@@ -1,0 +1,93 @@
+{
+  "ref": "reservations",
+  "label": {
+    "en-US": "Reservation"
+  },
+  "labelPlural": {
+    "en-US": "Reservations"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "length",
+      "type": "enum",
+      "enum": [
+        "One evening",
+        "One weekend",
+        "One winter",
+        "I know which one"
+      ],
+      "label": {
+        "en-US": "How long"
+      }
+    },
+    {
+      "ref": "pickup",
+      "type": "date",
+      "label": {
+        "en-US": "Picked up on"
+      }
+    },
+    {
+      "ref": "gift",
+      "type": "enum",
+      "enum": [
+        "Just the book",
+        "Wrapped in red"
+      ],
+      "label": {
+        "en-US": "Wrapped"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Which book, or for whom"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

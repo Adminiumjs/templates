@@ -1,0 +1,16 @@
+{
+  "ref": "long-shelf-seats",
+  "template": "page-crud",
+  "title": {
+    "key": "long-shelf.seats",
+    "fallback": "Seats"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "users",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "seats"
+  }
+}

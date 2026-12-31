@@ -1,0 +1,16 @@
+{
+  "ref": "sleeve-notes-coffees",
+  "template": "page-crud",
+  "title": {
+    "key": "sleeve-notes.coffees",
+    "fallback": "Coffees"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "coffee",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "coffees"
+  }
+}

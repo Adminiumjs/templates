@@ -1,0 +1,4916 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#e6f3fc",
+        "surface-2": "#d5eaf9",
+        "fg": "#24110b",
+        "fg-muted": "#5d4b45",
+        "border": "#24110b",
+        "accent": "#24110b",
+        "accent-fg": "#ffffff",
+        "accent-2": "#6fbdf0",
+        "accent-2-fg": "#24110b"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#e6f3fc",
+        "surface-2": "#d5eaf9",
+        "fg": "#24110b",
+        "fg-muted": "#5d4b45",
+        "border": "#24110b",
+        "accent": "#24110b",
+        "accent-fg": "#ffffff",
+        "accent-2": "#6fbdf0",
+        "accent-2-fg": "#24110b"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Special Gothic Expanded",
+          "weights": [
+            500
+          ]
+        },
+        {
+          "family": "Special Gothic",
+          "weights": [
+            400,
+            600
+          ]
+        }
+      ],
+      "heading": "Special Gothic Expanded",
+      "body": "Special Gothic"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "layer": "front"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "2xl"
+        },
+        "phone": {
+          "textSize": "xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "coffees",
+          "bar",
+          "order",
+          "table"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "5xl"
+            },
+            "phone": {
+              "textSize": "4xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "coffees",
+                  "bar",
+                  "order",
+                  "table"
+                ]
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          }
+        ],
+        "phone": {
+          "direction": "column",
+          "align": "start"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Put one on",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "center",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "hero-table",
+              "kind": "picture",
+              "picture": {
+                "src": "table",
+                "alt": "table.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far",
+                "idle": "breathe"
+              }
+            },
+            {
+              "id": "hero-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "hero-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "hero.title",
+                      "style": {
+                        "textSize": "6xl"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "hero-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.text",
+                      "style": {
+                        "textSize": "l"
+                      },
+                      "motion": {
+                        "appear": "fade"
+                      }
+                    },
+                    {
+                      "id": "hero-buttons",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "hero-order",
+                          "kind": "button",
+                          "label": "hero.order",
+                          "link": {
+                            "kind": "page",
+                            "page": "order"
+                          }
+                        },
+                        {
+                          "id": "hero-tab",
+                          "kind": "button",
+                          "label": "hero.table",
+                          "link": {
+                            "kind": "page",
+                            "page": "table"
+                          },
+                          "look": "secondary"
+                        }
+                      ],
+                      "motion": {
+                        "appear": "slide-up"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hero-disc",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-in",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "hero-record",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "record",
+                            "alt": "record.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "background": "none",
+                            "radius": "none"
+                          },
+                          "motion": {
+                            "idle": "spin"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "appear": "scale-in"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "order": "first"
+                  },
+                  "motion": {
+                    "pointer": "near"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ],
+          "phone": {
+            "justify": "end",
+            "paddingBlock": "2xl"
+          }
+        },
+        {
+          "id": "notes",
+          "kind": "section",
+          "name": "Tasting notes",
+          "style": {
+            "content": "full",
+            "paddingBlock": "l",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "run",
+              "kind": "stack",
+              "style": {
+                "textSize": "5xl",
+                "font": "heading"
+              },
+              "children": [
+                {
+                  "id": "run-0",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.0",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-1",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.1",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading",
+                    "color": "accent-2"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-2",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.2",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-3",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.3",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading",
+                    "color": "accent-2"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-4",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.4",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-5",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.5",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading",
+                    "color": "accent-2"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-6",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.6",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-7",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.7",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading",
+                    "color": "accent-2"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-8",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.8",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                },
+                {
+                  "id": "run-9",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "note.9",
+                  "style": {
+                    "textSize": "5xl",
+                    "font": "heading",
+                    "color": "accent-2"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  }
+                }
+              ],
+              "phone": {
+                "textSize": "4xl"
+              },
+              "motion": {
+                "ticker": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "shelf",
+          "kind": "section",
+          "name": "The shelf",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "shelf-all",
+              "kind": "stack",
+              "style": {
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "shelf-head",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-1",
+                    "align": "end",
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "shelf-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "shelf.title",
+                      "style": {
+                        "textSize": "6xl"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "shelf-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "shelf.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "m"
+                  }
+                },
+                {
+                  "id": "shelf-grid",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 3,
+                    "gap": "2xl"
+                  },
+                  "children": [
+                    {
+                      "id": "s-ceiling",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-ceiling-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-ceiling-d",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "disc",
+                                "decorative": true
+                              },
+                              "style": {
+                                "layer": "behind",
+                                "background": "none",
+                                "fit": "contain"
+                              }
+                            },
+                            {
+                              "id": "s-ceiling-p",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "ceiling",
+                                "alt": "ceiling.alt"
+                              },
+                              "style": {
+                                "ratio": "square",
+                                "radius": "none"
+                              }
+                            }
+                          ],
+                          "motion": {
+                            "hover": "pull"
+                          }
+                        },
+                        {
+                          "id": "s-ceiling-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-ceiling-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "ceiling.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "s-ceiling-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "ceiling.notes",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "s-window",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-window-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-window-d",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "disc",
+                                "decorative": true
+                              },
+                              "style": {
+                                "layer": "behind",
+                                "background": "none",
+                                "fit": "contain"
+                              }
+                            },
+                            {
+                              "id": "s-window-p",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "window",
+                                "alt": "window.alt"
+                              },
+                              "style": {
+                                "ratio": "square",
+                                "radius": "none"
+                              }
+                            }
+                          ],
+                          "motion": {
+                            "hover": "pull"
+                          }
+                        },
+                        {
+                          "id": "s-window-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-window-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "window.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "s-window-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "window.notes",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "s-rain",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-rain-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-rain-d",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "disc",
+                                "decorative": true
+                              },
+                              "style": {
+                                "layer": "behind",
+                                "background": "none",
+                                "fit": "contain"
+                              }
+                            },
+                            {
+                              "id": "s-rain-p",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "rain",
+                                "alt": "rain.alt"
+                              },
+                              "style": {
+                                "ratio": "square",
+                                "radius": "none"
+                              }
+                            }
+                          ],
+                          "motion": {
+                            "hover": "pull"
+                          }
+                        },
+                        {
+                          "id": "s-rain-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-rain-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "rain.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "s-rain-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "rain.notes",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "s-long",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-long-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-long-d",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "disc",
+                                "decorative": true
+                              },
+                              "style": {
+                                "layer": "behind",
+                                "background": "none",
+                                "fit": "contain"
+                              }
+                            },
+                            {
+                              "id": "s-long-p",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "long",
+                                "alt": "long.alt"
+                              },
+                              "style": {
+                                "ratio": "square",
+                                "radius": "none"
+                              }
+                            }
+                          ],
+                          "motion": {
+                            "hover": "pull"
+                          }
+                        },
+                        {
+                          "id": "s-long-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-long-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "long.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "s-long-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "long.notes",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "s-tall",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-tall-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-tall-d",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "disc",
+                                "decorative": true
+                              },
+                              "style": {
+                                "layer": "behind",
+                                "background": "none",
+                                "fit": "contain"
+                              }
+                            },
+                            {
+                              "id": "s-tall-p",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "tall",
+                                "alt": "tall.alt"
+                              },
+                              "style": {
+                                "ratio": "square",
+                                "radius": "none"
+                              }
+                            }
+                          ],
+                          "motion": {
+                            "hover": "pull"
+                          }
+                        },
+                        {
+                          "id": "s-tall-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-tall-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "tall.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "s-tall-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "tall.notes",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "s-sunday",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "s-sunday-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-sunday-d",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "disc",
+                                "decorative": true
+                              },
+                              "style": {
+                                "layer": "behind",
+                                "background": "none",
+                                "fit": "contain"
+                              }
+                            },
+                            {
+                              "id": "s-sunday-p",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "sunday",
+                                "alt": "sunday.alt"
+                              },
+                              "style": {
+                                "ratio": "square",
+                                "radius": "none"
+                              }
+                            }
+                          ],
+                          "motion": {
+                            "hover": "pull"
+                          }
+                        },
+                        {
+                          "id": "s-sunday-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "s-sunday-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "sunday.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "s-sunday-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "sunday.notes",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "tablet": {
+                    "columns": 3,
+                    "gap": "l"
+                  },
+                  "phone": {
+                    "columns": 2,
+                    "gap": "l"
+                  },
+                  "motion": {
+                    "stagger": true
+                  }
+                },
+                {
+                  "id": "shelf-link",
+                  "kind": "button",
+                  "label": "shelf.link",
+                  "link": {
+                    "kind": "page",
+                    "page": "coffees"
+                  },
+                  "look": "secondary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roast",
+          "kind": "section",
+          "name": "Roasting day",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "roast-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "roast-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "tray",
+                    "alt": "tray.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "background": "none",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "turn"
+                  }
+                },
+                {
+                  "id": "roast-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "roast-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "roast.title",
+                      "style": {
+                        "textSize": "5xl"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "roast-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "roast.text",
+                      "style": {
+                        "textSize": "xl"
+                      },
+                      "tablet": {
+                        "textSize": "l"
+                      },
+                      "phone": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "roast-link",
+                      "kind": "button",
+                      "label": "roast.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "order"
+                      },
+                      "look": "secondary"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "room",
+          "kind": "section",
+          "name": "The room",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "room-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "room",
+                "alt": "room.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              },
+              "motion": {
+                "scroll": "grow"
+              }
+            },
+            {
+              "id": "room-words",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "2xl",
+                "align": "end",
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "room-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "room.title",
+                  "style": {
+                    "textSize": "6xl"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "room-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "room-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "room.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "room-link",
+                      "kind": "button",
+                      "label": "room.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "bar"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "padding": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "back",
+          "kind": "section",
+          "name": "The back of the sleeve",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "back-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "back-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "back-head",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "back-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "back.title",
+                          "style": {
+                            "textSize": "5xl"
+                          },
+                          "tablet": {
+                            "textSize": "2xl"
+                          },
+                          "phone": {
+                            "textSize": "3xl"
+                          },
+                          "motion": {
+                            "appear": "words"
+                          }
+                        },
+                        {
+                          "id": "back-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "back.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "back-steps",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "b-1",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "b-1-r",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "b-1-g",
+                              "kind": "grid",
+                              "style": {
+                                "columns": 2,
+                                "gap": "m",
+                                "align": "center"
+                              },
+                              "children": [
+                                {
+                                  "id": "b-1-n",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "step.1.n",
+                                  "style": {
+                                    "textSize": "4xl",
+                                    "font": "heading"
+                                  },
+                                  "tablet": {
+                                    "textSize": "2xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "b-1-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "step.1.t",
+                                  "style": {
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "b-2",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "b-2-r",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "b-2-g",
+                              "kind": "grid",
+                              "style": {
+                                "columns": 2,
+                                "gap": "m",
+                                "align": "center"
+                              },
+                              "children": [
+                                {
+                                  "id": "b-2-n",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "step.2.n",
+                                  "style": {
+                                    "textSize": "4xl",
+                                    "font": "heading"
+                                  },
+                                  "tablet": {
+                                    "textSize": "2xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "b-2-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "step.2.t",
+                                  "style": {
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "b-3",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "b-3-r",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "b-3-g",
+                              "kind": "grid",
+                              "style": {
+                                "columns": 2,
+                                "gap": "m",
+                                "align": "center"
+                              },
+                              "children": [
+                                {
+                                  "id": "b-3-n",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "step.3.n",
+                                  "style": {
+                                    "textSize": "4xl",
+                                    "font": "heading"
+                                  },
+                                  "tablet": {
+                                    "textSize": "2xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "b-3-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "step.3.t",
+                                  "style": {
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "stagger": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "back-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "swirl",
+                    "alt": "swirl.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "background": "none",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "idle": "spin"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "last",
+          "kind": "section",
+          "name": "A table",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "last-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "last-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "friends",
+                    "alt": "friends.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                },
+                {
+                  "id": "last-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "last-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "last.title",
+                      "style": {
+                        "textSize": "4xl"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "last-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "last.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "last-link",
+                      "kind": "button",
+                      "label": "last.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "table"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 1
+              },
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffees",
+      "address": "coffees",
+      "title": "coffees.title",
+      "description": "coffees.description",
+      "sections": [
+        {
+          "id": "coffees-top",
+          "kind": "section",
+          "name": "Top",
+          "style": {
+            "content": "wide",
+            "height": "half",
+            "justify": "end",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "coffees-table",
+              "kind": "picture",
+              "picture": {
+                "src": "table",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "coffees-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "coffees-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "coffees.heading",
+                  "style": {
+                    "textSize": "6xl"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "coffees-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "coffees.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "all",
+          "kind": "section",
+          "name": "The shelf",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "all-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "a-ceiling",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "a-ceiling-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-ceiling-d",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "disc",
+                            "decorative": true
+                          },
+                          "style": {
+                            "layer": "behind",
+                            "background": "none",
+                            "fit": "contain"
+                          }
+                        },
+                        {
+                          "id": "a-ceiling-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "ceiling",
+                            "alt": "ceiling.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "pull"
+                      }
+                    },
+                    {
+                      "id": "a-ceiling-w",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-ceiling-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "ceiling.name",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "a-ceiling-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "ceiling.notes",
+                          "style": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "a-window",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "a-window-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-window-d",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "disc",
+                            "decorative": true
+                          },
+                          "style": {
+                            "layer": "behind",
+                            "background": "none",
+                            "fit": "contain"
+                          }
+                        },
+                        {
+                          "id": "a-window-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "window",
+                            "alt": "window.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "pull"
+                      }
+                    },
+                    {
+                      "id": "a-window-w",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-window-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "window.name",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "a-window-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "window.notes",
+                          "style": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "a-rain",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "a-rain-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-rain-d",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "disc",
+                            "decorative": true
+                          },
+                          "style": {
+                            "layer": "behind",
+                            "background": "none",
+                            "fit": "contain"
+                          }
+                        },
+                        {
+                          "id": "a-rain-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "rain",
+                            "alt": "rain.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "pull"
+                      }
+                    },
+                    {
+                      "id": "a-rain-w",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-rain-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "rain.name",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "a-rain-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "rain.notes",
+                          "style": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "a-long",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "a-long-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-long-d",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "disc",
+                            "decorative": true
+                          },
+                          "style": {
+                            "layer": "behind",
+                            "background": "none",
+                            "fit": "contain"
+                          }
+                        },
+                        {
+                          "id": "a-long-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "long",
+                            "alt": "long.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "pull"
+                      }
+                    },
+                    {
+                      "id": "a-long-w",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-long-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "long.name",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "a-long-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "long.notes",
+                          "style": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "a-tall",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "a-tall-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-tall-d",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "disc",
+                            "decorative": true
+                          },
+                          "style": {
+                            "layer": "behind",
+                            "background": "none",
+                            "fit": "contain"
+                          }
+                        },
+                        {
+                          "id": "a-tall-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "tall",
+                            "alt": "tall.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "pull"
+                      }
+                    },
+                    {
+                      "id": "a-tall-w",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-tall-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "tall.name",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "a-tall-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "tall.notes",
+                          "style": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "a-sunday",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "a-sunday-s",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-sunday-d",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "disc",
+                            "decorative": true
+                          },
+                          "style": {
+                            "layer": "behind",
+                            "background": "none",
+                            "fit": "contain"
+                          }
+                        },
+                        {
+                          "id": "a-sunday-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "sunday",
+                            "alt": "sunday.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "pull"
+                      }
+                    },
+                    {
+                      "id": "a-sunday-w",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "a-sunday-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "sunday.name",
+                          "style": {
+                            "textSize": "2xl"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "a-sunday-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "sunday.notes",
+                          "style": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "tablet": {
+                "columns": 3,
+                "gap": "l"
+              },
+              "phone": {
+                "columns": 2,
+                "gap": "l"
+              },
+              "motion": {
+                "stagger": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "leaf",
+          "kind": "section",
+          "name": "Leafing",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "leaf-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "leafing",
+                "alt": "leafing.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              },
+              "motion": {
+                "scroll": "drift"
+              }
+            }
+          ]
+        },
+        {
+          "id": "list",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "list-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "list-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "list-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "list.title",
+                      "style": {
+                        "textSize": "4xl"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "list-note",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "list.note",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "list-link",
+                      "kind": "button",
+                      "label": "list.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "order"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "list-rows",
+                  "kind": "rows",
+                  "entry": "coffees",
+                  "style": {
+                    "columns": 1,
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "list-rows-i",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "list-rows-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "list-rows-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "xl",
+                                "font": "heading"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "list-rows-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "list-rows-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "medium",
+                            "textAlign": "end"
+                          },
+                          "tablet": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 1,
+                "gap": "l"
+              },
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "keep",
+          "kind": "section",
+          "name": "Resting",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "keep-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "keep-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "keep-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "keep.title",
+                      "style": {
+                        "textSize": "5xl"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "keep-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "keep.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "keep-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "drip",
+                    "alt": "drip.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "background": "none",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "pointer": "tilt"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "address": "bar",
+      "title": "bar.title",
+      "description": "bar.description",
+      "sections": [
+        {
+          "id": "bar-top",
+          "kind": "section",
+          "name": "Top",
+          "style": {
+            "content": "wide",
+            "height": "half",
+            "justify": "end",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "bar-table",
+              "kind": "picture",
+              "picture": {
+                "src": "table",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "bar-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "bar-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "bar.heading",
+                  "style": {
+                    "textSize": "6xl"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "bar-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "bar.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "kind": "section",
+          "name": "Menu",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "menu-all",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "menu-board",
+                  "kind": "board",
+                  "entry": "menu",
+                  "by": "side",
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "mb-i",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "mb-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "mb-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "xl",
+                                "font": "heading"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "mb-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "mb-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "medium",
+                            "textAlign": "end"
+                          },
+                          "tablet": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "visible": false
+                  }
+                },
+                {
+                  "id": "menu-list",
+                  "kind": "groups",
+                  "entry": "menu",
+                  "by": "side",
+                  "style": {
+                    "visible": false,
+                    "columns": 1
+                  },
+                  "children": [
+                    {
+                      "id": "ml-i",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "ml-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "ml-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "xl",
+                                "font": "heading"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "ml-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ml-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "medium",
+                            "textAlign": "end"
+                          },
+                          "tablet": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "visible": true
+                  }
+                },
+                {
+                  "id": "menu-note",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "menu.note",
+                  "style": {
+                    "color": "fg-muted"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "kind": "section",
+          "name": "The room",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "house-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "house-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "barista",
+                    "alt": "barista.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                },
+                {
+                  "id": "house-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "xl",
+                    "justify": "between"
+                  },
+                  "children": [
+                    {
+                      "id": "house-head",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "house-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "house.title",
+                          "style": {
+                            "textSize": "5xl"
+                          },
+                          "tablet": {
+                            "textSize": "2xl"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          },
+                          "motion": {
+                            "appear": "words"
+                          }
+                        },
+                        {
+                          "id": "house-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "house.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "open",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "open-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "open.title",
+                          "style": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "open-list",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-1",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "open-list-1-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.day"
+                                },
+                                {
+                                  "id": "open-list-1-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "open-list-r1",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "open-list-2",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "open-list-2-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.day"
+                                },
+                                {
+                                  "id": "open-list-2-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "open-list-r2",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "open-list-3",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "open-list-3-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.day"
+                                },
+                                {
+                                  "id": "open-list-3-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "address": "order-beans",
+      "title": "order.title",
+      "description": "order.description",
+      "sections": [
+        {
+          "id": "order-top",
+          "kind": "section",
+          "name": "Top",
+          "style": {
+            "content": "wide",
+            "height": "half",
+            "justify": "end",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "order-table",
+              "kind": "picture",
+              "picture": {
+                "src": "table",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "order-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "order-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "order.heading",
+                  "style": {
+                    "textSize": "6xl"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "order-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "order.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "order-form",
+          "kind": "section",
+          "name": "The order",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "order-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "order-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "bean",
+                      "kind": "form",
+                      "entry": "orders",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "bean.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "bean.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "coffee",
+                          "label": "bean.coffee",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "size",
+                          "label": "bean.size",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "grind",
+                          "label": "bean.grind",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "bean.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "bean.send",
+                      "done": "bean.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "order-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "leafing",
+                    "alt": "leafing.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo",
+                    "order": "first"
+                  },
+                  "motion": {
+                    "hover": "zoom"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "3xl"
+                  },
+                  "tablet": {
+                    "textSize": "xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-first",
+                      "kind": "disclosure",
+                      "summary": "faq.first.q",
+                      "children": [
+                        {
+                          "id": "faq-first-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.first.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-sub",
+                      "kind": "disclosure",
+                      "summary": "faq.sub.q",
+                      "children": [
+                        {
+                          "id": "faq-sub-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.sub.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-bag",
+                      "kind": "disclosure",
+                      "summary": "faq.bag.q",
+                      "children": [
+                        {
+                          "id": "faq-bag-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.bag.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "address": "reserve",
+      "title": "table.title",
+      "description": "table.description",
+      "sections": [
+        {
+          "id": "table-top",
+          "kind": "section",
+          "name": "Top",
+          "style": {
+            "content": "wide",
+            "height": "half",
+            "justify": "end",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "table-table",
+              "kind": "picture",
+              "picture": {
+                "src": "table",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "table-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "table-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "table.heading",
+                  "style": {
+                    "textSize": "6xl"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "table-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "table.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "table-form",
+          "kind": "section",
+          "name": "The table",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "table-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "table-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "friends",
+                    "alt": "friends.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  },
+                  "motion": {
+                    "hover": "zoom"
+                  }
+                },
+                {
+                  "id": "table-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "seat",
+                      "kind": "form",
+                      "entry": "reservations",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "seat.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "seat.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "guests",
+                          "label": "seat.guests",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "date",
+                          "label": "seat.date",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "time",
+                          "label": "seat.time",
+                          "kind": "time",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "seat.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "seat.send",
+                      "done": "seat.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "screen",
+            "justify": "center",
+            "content": "wide",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "missing-table",
+              "kind": "picture",
+              "picture": {
+                "src": "table",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "6xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Sleeve Notes",
+      "home.title": "Home",
+      "home.description": "Coffee roasted on Tuesdays, packed in square sleeves you can leaf through, and a bar where we play it first.",
+      "hero.title": "Put one on.",
+      "hero.text": "Coffee roasted on Tuesdays, in sleeves you can leaf through. Pick one, and we play it for you at the bar.",
+      "hero.order": "Order beans",
+      "hero.table": "Reserve a table",
+      "note.0": "Hazelnut",
+      "note.1": "Dark chocolate",
+      "note.2": "Peach",
+      "note.3": "Bergamot",
+      "note.4": "Plum",
+      "note.5": "Black tea",
+      "note.6": "Red apple",
+      "note.7": "Brown sugar",
+      "note.8": "Cane sugar",
+      "note.9": "Honey",
+      "shelf.title": "Filed by taste",
+      "shelf.text": "Six coffees this winter. The picture on the front is what you will taste.",
+      "shelf.link": "All coffees and prices",
+      "ceiling.name": "Low Ceiling",
+      "ceiling.notes": "Hazelnut, dark chocolate",
+      "window.name": "Window Seat",
+      "window.notes": "Peach, bergamot",
+      "rain.name": "Rain on Slate",
+      "rain.notes": "Plum, black tea",
+      "long.name": "Long Way Home",
+      "long.notes": "Red apple, brown sugar",
+      "tall.name": "Tall Order",
+      "tall.notes": "Cane sugar, no caffeine",
+      "sunday.name": "Slow Sunday",
+      "sunday.notes": "Honey, orange blossom",
+      "roast.title": "Tuesday is roasting day",
+      "roast.text": "Twelve kilos at a time, about twelve minutes each. What you buy on Wednesday was still green on Monday.",
+      "roast.link": "Order beans",
+      "room.title": "We play it here first",
+      "room.text": "Every coffee on the shelf is also on the bar. Bring a sleeve to the counter, and we brew a cup before you decide.",
+      "room.link": "See the menu",
+      "back.title": "Read the back",
+      "back.text": "Every sleeve has its recipe on the back. This one is for Window Seat.",
+      "step.1.n": "15 g",
+      "step.1.t": "coffee, ground like coarse sand",
+      "step.2.n": "250 ml",
+      "step.2.t": "water, just off the boil",
+      "step.3.n": "3 min",
+      "step.3.t": "in slow circles, like a record",
+      "last.title": "The window table is free",
+      "last.text": "At least now and then. Tell us when you are coming, and it is yours for two hours.",
+      "last.link": "Reserve a table",
+      "coffees.title": "Coffees",
+      "coffees.description": "Six coffees from Sleeve Notes: where they come from, what they taste of and what they cost.",
+      "coffees.heading": "Six on the shelf",
+      "coffees.lead": "Three for espresso, three for filter. All of them work in a pot on the stove.",
+      "list.title": "What a sleeve costs",
+      "list.note": "Prices for 250 g, with tax. 500 g and 1 kg are cheaper by weight.",
+      "list.link": "Order beans",
+      "keep.title": "Best between day five and day fifty",
+      "keep.text": "Coffee needs a few days of rest after roasting. The date is written on the sleeve by hand.",
+      "bar.title": "Bar",
+      "bar.description": "The menu, the opening hours and the way to the Sleeve Notes bar.",
+      "bar.heading": "Two sides, one bar",
+      "bar.lead": "Side A comes in a cup, side B on a plate.",
+      "menu.note": "All prices with tax. Oat milk costs nothing extra.",
+      "house.title": "Turntable Lane 3",
+      "house.text": "Behind the old cinema. The long wall is the shelf, the long table is for everyone.",
+      "open.title": "Open",
+      "hours.1.day": "Tuesday to Friday",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "Saturday and Sunday",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "Monday",
+      "hours.3.time": "Closed",
+      "order.title": "Order",
+      "order.description": "Order coffee beans from Sleeve Notes.",
+      "order.heading": "Order beans",
+      "order.lead": "We write back the same day with the total and how to pay. Orders before Monday evening go out with Tuesday’s roast.",
+      "bean.name": "Your name",
+      "bean.contact": "Your e-mail address",
+      "bean.coffee": "Coffee",
+      "bean.size": "Sleeve",
+      "bean.grind": "Ground for",
+      "bean.note": "Your address, or “I pick it up”",
+      "bean.send": "Send my order",
+      "bean.done": "Thank you. We write to you today with the total.",
+      "faq.title": "Often asked",
+      "faq.first.q": "I do not know which one. What now?",
+      "faq.first.a": "Take Low Ceiling if you drink your coffee with milk, and Window Seat if you drink it black.",
+      "faq.sub.q": "Can I get a new sleeve every month?",
+      "faq.sub.a": "Yes. Write “every month” in the note, and stop whenever you like.",
+      "faq.bag.q": "Where does the sleeve go when it is empty?",
+      "faq.bag.a": "In the paper bin, or back to us. For ten empty ones you get a full one.",
+      "table.title": "Table",
+      "table.description": "Reserve a table at the Sleeve Notes bar.",
+      "table.heading": "Reserve a table",
+      "table.lead": "For up to six people, for two hours. The bar itself is always free for whoever comes.",
+      "seat.name": "Your name",
+      "seat.contact": "Your e-mail address",
+      "seat.guests": "How many are you?",
+      "seat.date": "Day",
+      "seat.time": "Time",
+      "seat.note": "Anything we should know?",
+      "seat.send": "Reserve the table",
+      "seat.done": "Thank you. We write to you today to confirm.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Empty sleeve",
+      "missing.text": "There is no page at this address.",
+      "missing.home": "Back to the start",
+      "footer.line": "Turntable Lane 3, Cinema Quarter",
+      "footer.credits": "Photographs made with ChatGPT for this template. The people are invented.",
+      "table.alt": "A sky blue table in the morning sun, with the shadows of a window and a few leaves",
+      "record.alt": "A black record, and in its middle, where the label would be, a white cup of coffee",
+      "ceiling.alt": "Hazelnuts and broken dark chocolate in low light",
+      "window.alt": "Half a peach and half a bergamot in the light of a window",
+      "rain.alt": "Three dark plums covered in rain",
+      "long.alt": "A red apple on a white line of a road, with a long shadow",
+      "tall.alt": "A crooked tower of sugar cubes in front of a blue sky",
+      "sunday.alt": "Honey runs in a thin thread from a wooden dipper",
+      "tray.alt": "Freshly roasted beans in a round steel tray, seen from above",
+      "room.alt": "The cafe in the morning: a long shelf of square coffee bags, a blue counter and a long table by the window",
+      "swirl.alt": "A white cup of coffee from above, with a spiral of milk like the groove of a record",
+      "friends.alt": "Two friends at the window with two cups, one reads the back of a square coffee bag, and both laugh",
+      "leafing.alt": "Hands leaf through flat square coffee bags in a dark wooden bin",
+      "drip.alt": "Water runs in a circle over wet coffee in a white paper filter",
+      "barista.alt": "A barista with white hair pours water into a dripper on the blue counter",
+      "rows.low-ceiling": "Low Ceiling",
+      "rows.window-seat": "Window Seat",
+      "rows.rain-on-slate": "Rain on Slate",
+      "rows.long-way-home": "Long Way Home",
+      "rows.tall-order": "Tall Order",
+      "rows.slow-sunday": "Slow Sunday",
+      "rows.brazil-for-espresso-and-with-milk": "Brazil, for espresso and with milk",
+      "rows.ethiopia-for-filter": "Ethiopia, for filter",
+      "rows.kenya-for-filter": "Kenya, for filter",
+      "rows.colombia-for-espresso": "Colombia, for espresso",
+      "rows.mexico-without-caffeine": "Mexico, without caffeine",
+      "rows.costa-rica-for-filter": "Costa Rica, for filter",
+      "rows.side-a": "Side A",
+      "rows.side-b": "Side B",
+      "rows.espresso": "Espresso",
+      "rows.what-is-playing-today": "What is playing today",
+      "rows.flat-white": "Flat white",
+      "rows.two-shots-not-much-milk": "Two shots, not much milk",
+      "rows.filter-by-hand": "Filter, by hand",
+      "rows.any-coffee-on-the-shelf": "Any coffee on the shelf",
+      "rows.cold-brew": "Cold brew",
+      "rows.steeped-for-a-night": "Steeped for a night",
+      "rows.hot-chocolate": "Hot chocolate",
+      "rows.from-a-real-bar-of-chocolate": "From a real bar of chocolate",
+      "rows.toast-and-jam": "Toast and jam",
+      "rows.sourdough-salted-butter-plum-jam": "Sourdough, salted butter, plum jam",
+      "rows.eggs-on-toast": "Eggs on toast",
+      "rows.two-eggs-chives": "Two eggs, chives",
+      "rows.cardamom-bun": "Cardamom bun",
+      "rows.warm-until-it-is-gone": "Warm until it is gone",
+      "rows.banana-bread": "Banana bread",
+      "rows.toasted-with-butter": "Toasted, with butter",
+      "rows.cheese-sandwich": "Cheese sandwich",
+      "rows.pressed-until-it-drips": "Pressed until it drips",
+      "rows.one": "One",
+      "rows.two": "Two",
+      "rows.three": "Three",
+      "rows.four": "Four",
+      "rows.five-or-six": "Five or six",
+      "rows.250-g": "250 g",
+      "rows.500-g": "500 g",
+      "rows.1-kg": "1 kg",
+      "rows.whole-beans": "Whole beans",
+      "rows.filter": "Filter",
+      "rows.french-press": "French press",
+      "rows.moka-pot": "Moka pot"
+    },
+    "de": {
+      "site.name": "Sleeve Notes",
+      "home.title": "Startseite",
+      "home.description": "Kaffee, dienstags geröstet, in quadratischen Hüllen zum Durchblättern, und eine Bar, an der wir ihn zuerst auflegen.",
+      "hero.title": "Leg eine auf.",
+      "hero.text": "Kaffee, dienstags geröstet, in Hüllen zum Durchblättern. Such dir eine aus, und wir legen sie an der Bar für dich auf.",
+      "hero.order": "Bohnen bestellen",
+      "hero.table": "Tisch reservieren",
+      "note.0": "Haselnuss",
+      "note.1": "Dunkle Schokolade",
+      "note.2": "Pfirsich",
+      "note.3": "Bergamotte",
+      "note.4": "Pflaume",
+      "note.5": "Schwarztee",
+      "note.6": "Roter Apfel",
+      "note.7": "Brauner Zucker",
+      "note.8": "Rohrzucker",
+      "note.9": "Honig",
+      "shelf.title": "Sortiert nach Aroma",
+      "shelf.text": "Sechs Kaffees in diesem Winter. Das Bild vorn ist das, was du schmecken wirst.",
+      "shelf.link": "Alle Kaffees und Preise",
+      "ceiling.name": "Niedrige Decke",
+      "ceiling.notes": "Haselnuss, dunkle Schokolade",
+      "window.name": "Am Fenster",
+      "window.notes": "Pfirsich, Bergamotte",
+      "rain.name": "Regen auf Schiefer",
+      "rain.notes": "Pflaume, Schwarztee",
+      "long.name": "Langer Heimweg",
+      "long.notes": "Roter Apfel, brauner Zucker",
+      "tall.name": "Hoch gestapelt",
+      "tall.notes": "Rohrzucker, ohne Koffein",
+      "sunday.name": "Ruhiger Sonntag",
+      "sunday.notes": "Honig, Orangenblüte",
+      "roast.title": "Dienstag ist Rösttag",
+      "roast.text": "Zwölf Kilo auf einmal, jeweils etwa zwölf Minuten. Was du am Mittwoch kaufst, war am Montag noch grün.",
+      "roast.link": "Bohnen bestellen",
+      "room.title": "Hier läuft sie zuerst",
+      "room.text": "Jeden Kaffee aus dem Regal gibt es auch an der Bar. Bring eine Hülle an den Tresen, und wir brühen dir eine Tasse, bevor du dich entscheidest.",
+      "room.link": "Zur Karte",
+      "back.title": "Lies die Rückseite",
+      "back.text": "Jede Hülle trägt ihr Rezept auf der Rückseite. Dieses gehört zu „Am Fenster“.",
+      "step.1.n": "15 g",
+      "step.1.t": "Kaffee, gemahlen wie grober Sand",
+      "step.2.n": "250 ml",
+      "step.2.t": "Wasser, kurz nach dem Kochen",
+      "step.3.n": "3 Min.",
+      "step.3.t": "in langsamen Kreisen, wie eine Platte",
+      "last.title": "Am Fenster ist was frei",
+      "last.text": "Zumindest hin und wieder. Sag uns, wann du kommst, und der Tisch gehört dir für zwei Stunden.",
+      "last.link": "Tisch reservieren",
+      "coffees.title": "Kaffees",
+      "coffees.description": "Sechs Kaffees von Sleeve Notes: woher sie kommen, wonach sie schmecken und was sie kosten.",
+      "coffees.heading": "Sechs im Regal",
+      "coffees.lead": "Drei für Espresso, drei für Filter. In der Herdkanne gelingen sie alle.",
+      "list.title": "Was eine Hülle kostet",
+      "list.note": "Preise für 250 g, mit Steuer. 500 g und 1 kg sind im Verhältnis günstiger.",
+      "list.link": "Bohnen bestellen",
+      "keep.title": "Am besten zwischen Tag fünf und Tag fünfzig",
+      "keep.text": "Nach dem Rösten braucht Kaffee ein paar Tage Ruhe. Das Datum schreiben wir von Hand auf die Hülle.",
+      "bar.title": "Bar",
+      "bar.description": "Die Karte, die Öffnungszeiten und der Weg zur Bar von Sleeve Notes.",
+      "bar.heading": "Zwei Seiten, eine Bar",
+      "bar.lead": "Seite A kommt in der Tasse, Seite B auf dem Teller.",
+      "menu.note": "Alle Preise mit Steuer. Hafermilch kostet nichts extra.",
+      "house.title": "Turntable Lane 3",
+      "house.text": "Hinter dem alten Kino. Die lange Wand ist das Regal, der lange Tisch ist für alle da.",
+      "open.title": "Geöffnet",
+      "hours.1.day": "Dienstag bis Freitag",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "Samstag und Sonntag",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "Montag",
+      "hours.3.time": "Geschlossen",
+      "order.title": "Bestellen",
+      "order.description": "Kaffeebohnen bei Sleeve Notes bestellen.",
+      "order.heading": "Bohnen bestellen",
+      "order.lead": "Wir schreiben dir am selben Tag, was es kostet und wie du bezahlst. Bestellungen bis Montagabend kommen aus der Röstung vom Dienstag.",
+      "bean.name": "Dein Name",
+      "bean.contact": "Deine E-Mail-Adresse",
+      "bean.coffee": "Kaffee",
+      "bean.size": "Hülle",
+      "bean.grind": "Gemahlen für",
+      "bean.note": "Deine Adresse, oder „Ich hole es ab“",
+      "bean.send": "Bestellung senden",
+      "bean.done": "Danke. Wir schreiben dir heute noch, was es kostet.",
+      "faq.title": "Oft gefragt",
+      "faq.first.q": "Ich weiß nicht, welchen. Was nun?",
+      "faq.first.a": "Nimm „Niedrige Decke“, wenn du deinen Kaffee mit Milch trinkst, und „Am Fenster“, wenn du ihn schwarz trinkst.",
+      "faq.sub.q": "Kann ich jeden Monat eine neue Hülle bekommen?",
+      "faq.sub.a": "Ja. Schreib „jeden Monat“ in die Notiz, und hör auf, wann du willst.",
+      "faq.bag.q": "Wohin mit der leeren Hülle?",
+      "faq.bag.a": "Ins Altpapier, oder zurück zu uns. Für zehn leere bekommst du eine volle.",
+      "table.title": "Tisch",
+      "table.description": "Einen Tisch in der Bar von Sleeve Notes reservieren.",
+      "table.heading": "Ein Tisch für euch",
+      "table.lead": "Für bis zu sechs Personen, für zwei Stunden. Die Bar selbst ist immer frei für alle, die kommen.",
+      "seat.name": "Dein Name",
+      "seat.contact": "Deine E-Mail-Adresse",
+      "seat.guests": "Wie viele seid ihr?",
+      "seat.date": "Tag",
+      "seat.time": "Uhrzeit",
+      "seat.note": "Sollten wir etwas wissen?",
+      "seat.send": "Tisch reservieren",
+      "seat.done": "Danke. Wir schreiben dir heute noch zur Bestätigung.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Leere Hülle",
+      "missing.text": "Unter dieser Adresse gibt es keine Seite.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.line": "Turntable Lane 3, Kinoviertel",
+      "footer.credits": "Fotos mit ChatGPT für diese Vorlage erstellt. Die Menschen sind erfunden.",
+      "table.alt": "Ein himmelblauer Tisch in der Morgensonne, mit den Schatten eines Fensters und einiger Blätter",
+      "record.alt": "Eine schwarze Schallplatte, und in ihrer Mitte, wo das Etikett wäre, eine weiße Tasse Kaffee",
+      "ceiling.alt": "Haselnüsse und gebrochene dunkle Schokolade in schwachem Licht",
+      "window.alt": "Ein halber Pfirsich und eine halbe Bergamotte im Licht eines Fensters",
+      "rain.alt": "Drei dunkle Pflaumen voller Regentropfen",
+      "long.alt": "Ein roter Apfel auf der weißen Linie einer Straße, mit langem Schatten",
+      "tall.alt": "Ein schiefer Turm aus Zuckerwürfeln vor blauem Himmel",
+      "sunday.alt": "Honig läuft in einem dünnen Faden von einem Holzlöffel",
+      "tray.alt": "Frisch geröstete Bohnen in einer runden Stahlwanne, von oben gesehen",
+      "room.alt": "Das Café am Morgen: ein langes Regal mit quadratischen Kaffeetüten, ein blauer Tresen und ein langer Tisch am Fenster",
+      "swirl.alt": "Eine weiße Tasse Kaffee von oben, mit einer Spirale aus Milch wie die Rille einer Platte",
+      "friends.alt": "Zwei Freunde am Fenster mit zwei Tassen, einer liest die Rückseite einer quadratischen Kaffeetüte, und beide lachen",
+      "leafing.alt": "Hände blättern durch flache quadratische Kaffeetüten in einer dunklen Holzkiste",
+      "drip.alt": "Wasser läuft im Kreis über nassen Kaffee in einem weißen Papierfilter",
+      "barista.alt": "Eine Barista mit weißen Haaren gießt am blauen Tresen Wasser in einen Filter",
+      "rows.low-ceiling": "Niedrige Decke",
+      "rows.window-seat": "Am Fenster",
+      "rows.rain-on-slate": "Regen auf Schiefer",
+      "rows.long-way-home": "Langer Heimweg",
+      "rows.tall-order": "Hoch gestapelt",
+      "rows.slow-sunday": "Ruhiger Sonntag",
+      "rows.brazil-for-espresso-and-with-milk": "Brasilien, für Espresso und mit Milch",
+      "rows.ethiopia-for-filter": "Äthiopien, für Filter",
+      "rows.kenya-for-filter": "Kenia, für Filter",
+      "rows.colombia-for-espresso": "Kolumbien, für Espresso",
+      "rows.mexico-without-caffeine": "Mexiko, ohne Koffein",
+      "rows.costa-rica-for-filter": "Costa Rica, für Filter",
+      "rows.side-a": "Seite A",
+      "rows.side-b": "Seite B",
+      "rows.espresso": "Espresso",
+      "rows.what-is-playing-today": "Was heute läuft",
+      "rows.flat-white": "Flat White",
+      "rows.two-shots-not-much-milk": "Zwei Shots, wenig Milch",
+      "rows.filter-by-hand": "Filter, von Hand",
+      "rows.any-coffee-on-the-shelf": "Jeder Kaffee aus dem Regal",
+      "rows.cold-brew": "Cold Brew",
+      "rows.steeped-for-a-night": "Eine Nacht lang gezogen",
+      "rows.hot-chocolate": "Heiße Schokolade",
+      "rows.from-a-real-bar-of-chocolate": "Aus einer echten Tafel Schokolade",
+      "rows.toast-and-jam": "Toast mit Marmelade",
+      "rows.sourdough-salted-butter-plum-jam": "Sauerteigbrot, gesalzene Butter, Pflaumenmarmelade",
+      "rows.eggs-on-toast": "Eier auf Toast",
+      "rows.two-eggs-chives": "Zwei Eier, Schnittlauch",
+      "rows.cardamom-bun": "Kardamomknoten",
+      "rows.warm-until-it-is-gone": "Warm, bis sie weg sind",
+      "rows.banana-bread": "Bananenbrot",
+      "rows.toasted-with-butter": "Getoastet, mit Butter",
+      "rows.cheese-sandwich": "Käsesandwich",
+      "rows.pressed-until-it-drips": "Gepresst, bis er läuft",
+      "rows.one": "Eine Person",
+      "rows.two": "Zwei",
+      "rows.three": "Drei",
+      "rows.four": "Vier",
+      "rows.five-or-six": "Fünf oder sechs",
+      "rows.250-g": "250 g",
+      "rows.500-g": "500 g",
+      "rows.1-kg": "1 kg",
+      "rows.whole-beans": "Ganze Bohnen",
+      "rows.filter": "Filter",
+      "rows.french-press": "French Press",
+      "rows.moka-pot": "Herdkanne"
+    },
+    "fr": {
+      "site.name": "Sleeve Notes",
+      "home.title": "Accueil",
+      "home.description": "Du café torréfié le mardi, dans des pochettes carrées à feuilleter, et un bar où on le passe d’abord pour vous.",
+      "hero.title": "On en met un ?",
+      "hero.text": "Du café torréfié le mardi, dans des pochettes à feuilleter. Choisissez-en une, et on la passe pour vous au bar.",
+      "hero.order": "Commander du café",
+      "hero.table": "Réserver une table",
+      "note.0": "Noisette",
+      "note.1": "Chocolat noir",
+      "note.2": "Pêche",
+      "note.3": "Bergamote",
+      "note.4": "Prune",
+      "note.5": "Thé noir",
+      "note.6": "Pomme rouge",
+      "note.7": "Sucre brun",
+      "note.8": "Sucre de canne",
+      "note.9": "Miel",
+      "shelf.title": "Classés par goût",
+      "shelf.text": "Six cafés cet hiver. L’image sur la pochette, c’est le goût du café.",
+      "shelf.link": "Tous les cafés et les prix",
+      "ceiling.name": "Plafond bas",
+      "ceiling.notes": "Noisette, chocolat noir",
+      "window.name": "Côté fenêtre",
+      "window.notes": "Pêche, bergamote",
+      "rain.name": "Pluie sur l’ardoise",
+      "rain.notes": "Prune, thé noir",
+      "long.name": "Le long retour",
+      "long.notes": "Pomme rouge, sucre brun",
+      "tall.name": "Haut perché",
+      "tall.notes": "Sucre de canne, sans caféine",
+      "sunday.name": "Dimanche au ralenti",
+      "sunday.notes": "Miel, fleur d’oranger",
+      "roast.title": "Le mardi, on torréfie",
+      "roast.text": "Douze kilos à la fois, environ douze minutes chacun. Le café acheté le mercredi était encore vert le lundi.",
+      "roast.link": "Commander du café",
+      "room.title": "Ici, on le passe d’abord",
+      "room.text": "Chaque café du rayon est aussi servi au bar. Apportez une pochette au comptoir, et on vous prépare une tasse avant que vous choisissiez.",
+      "room.link": "Voir la carte",
+      "back.title": "Lisez le verso",
+      "back.text": "Chaque pochette porte sa recette au dos. Celle-ci est pour Côté fenêtre.",
+      "step.1.n": "15 g",
+      "step.1.t": "de café, moulu comme du gros sable",
+      "step.2.n": "250 ml",
+      "step.2.t": "d’eau, juste après l’ébullition",
+      "step.3.n": "3 min",
+      "step.3.t": "en cercles lents, comme un disque",
+      "last.title": "La table près de la fenêtre est libre",
+      "last.text": "Du moins de temps en temps. Dites-nous quand vous venez, et elle est à vous pour deux heures.",
+      "last.link": "Réserver une table",
+      "coffees.title": "Cafés",
+      "coffees.description": "Six cafés de Sleeve Notes : d’où ils viennent, leur goût et leur prix.",
+      "coffees.heading": "Six en rayon",
+      "coffees.lead": "Trois pour l’espresso, trois pour le filtre. Tous vont bien dans une cafetière italienne.",
+      "list.title": "Ce que ça coûte",
+      "list.note": "Prix pour 250 g, taxes comprises. 500 g et 1 kg reviennent moins cher au poids.",
+      "list.link": "Commander du café",
+      "keep.title": "Meilleur du jour 5 au jour 50",
+      "keep.text": "Après la torréfaction, le café a besoin de quelques jours de repos. La date est écrite à la main sur la pochette.",
+      "bar.title": "Bar",
+      "bar.description": "La carte, les horaires et l’adresse du bar Sleeve Notes.",
+      "bar.heading": "Deux faces, un bar",
+      "bar.lead": "La face A arrive en tasse, la face B sur une assiette.",
+      "menu.note": "Prix taxes comprises. Le lait d’avoine est sans supplément.",
+      "house.title": "Turntable Lane 3",
+      "house.text": "Derrière l’ancien cinéma. Le long mur, c’est le rayon ; la longue table est pour tout le monde.",
+      "open.title": "Horaires",
+      "hours.1.day": "Du mardi au vendredi",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "Samedi et dimanche",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "Lundi",
+      "hours.3.time": "Fermé",
+      "order.title": "Commander",
+      "order.description": "Commandez du café en grains chez Sleeve Notes.",
+      "order.heading": "Du café en grains",
+      "order.lead": "On vous répond le jour même avec le total et le moyen de payer. Les commandes passées avant lundi soir partent avec la torréfaction du mardi.",
+      "bean.name": "Votre nom",
+      "bean.contact": "Votre adresse e-mail",
+      "bean.coffee": "Café",
+      "bean.size": "Pochette",
+      "bean.grind": "Mouture pour",
+      "bean.note": "Votre adresse, ou « Je viens le chercher »",
+      "bean.send": "Envoyer ma commande",
+      "bean.done": "Merci. On vous écrit aujourd’hui avec le total.",
+      "faq.title": "Souvent demandé",
+      "faq.first.q": "Je ne sais pas lequel prendre. Que faire ?",
+      "faq.first.a": "Prenez Plafond bas si vous buvez votre café avec du lait, et Côté fenêtre si vous le buvez noir.",
+      "faq.sub.q": "Puis-je recevoir une nouvelle pochette chaque mois ?",
+      "faq.sub.a": "Oui. Écrivez « chaque mois » dans la note, et arrêtez quand vous voulez.",
+      "faq.bag.q": "Que faire de la pochette vide ?",
+      "faq.bag.a": "Au recyclage du papier, ou chez nous. Dix vides contre une pleine.",
+      "table.title": "Table",
+      "table.description": "Réservez une table au bar Sleeve Notes.",
+      "table.heading": "Réserver une table",
+      "table.lead": "Jusqu’à six personnes, pour deux heures. Au bar même, les places restent toujours libres pour ceux qui passent.",
+      "seat.name": "Votre nom",
+      "seat.contact": "Votre adresse e-mail",
+      "seat.guests": "Combien serez-vous ?",
+      "seat.date": "Jour",
+      "seat.time": "Heure",
+      "seat.note": "Devrions-nous savoir quelque chose ?",
+      "seat.send": "Réserver la table",
+      "seat.done": "Merci. On vous écrit aujourd’hui pour confirmer.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Pochette vide",
+      "missing.text": "Il n’y a pas de page à cette adresse.",
+      "missing.home": "Retour au début",
+      "footer.line": "Turntable Lane 3, quartier du Cinéma",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle. Les personnes sont inventées.",
+      "table.alt": "Une table bleu ciel au soleil du matin, avec les ombres d’une fenêtre et de quelques feuilles",
+      "record.alt": "Un disque noir et, au milieu, à la place de l’étiquette, une tasse de café blanche",
+      "ceiling.alt": "Des noisettes et du chocolat noir cassé dans une lumière tamisée",
+      "window.alt": "Une demi-pêche et une demi-bergamote dans la lumière d’une fenêtre",
+      "rain.alt": "Trois prunes sombres couvertes de pluie",
+      "long.alt": "Une pomme rouge sur la ligne blanche d’une route, avec une longue ombre",
+      "tall.alt": "Une tour bancale de morceaux de sucre devant un ciel bleu",
+      "sunday.alt": "Du miel coule en fil fin d’une cuillère en bois",
+      "tray.alt": "Des grains fraîchement torréfiés dans un bac rond en acier, vus d’en haut",
+      "room.alt": "Le café au matin : un long rayon de sachets carrés, un comptoir bleu et une longue table près de la fenêtre",
+      "swirl.alt": "Une tasse de café blanche vue d’en haut, avec une spirale de lait comme le sillon d’un disque",
+      "friends.alt": "Deux amis près de la fenêtre avec deux tasses ; l’un lit le dos d’un sachet de café carré, et tous deux rient",
+      "leafing.alt": "Des mains feuillettent des sachets de café plats et carrés dans un bac en bois sombre",
+      "drip.alt": "De l’eau coule en cercle sur le café mouillé dans un filtre en papier blanc",
+      "barista.alt": "Une barista aux cheveux blancs verse de l’eau dans un filtre au comptoir bleu",
+      "rows.low-ceiling": "Plafond bas",
+      "rows.window-seat": "Côté fenêtre",
+      "rows.rain-on-slate": "Pluie sur l’ardoise",
+      "rows.long-way-home": "Le long retour",
+      "rows.tall-order": "Haut perché",
+      "rows.slow-sunday": "Dimanche au ralenti",
+      "rows.brazil-for-espresso-and-with-milk": "Brésil, pour l’espresso et avec du lait",
+      "rows.ethiopia-for-filter": "Éthiopie, pour le filtre",
+      "rows.kenya-for-filter": "Kenya, pour le filtre",
+      "rows.colombia-for-espresso": "Colombie, pour l’espresso",
+      "rows.mexico-without-caffeine": "Mexique, sans caféine",
+      "rows.costa-rica-for-filter": "Costa Rica, pour le filtre",
+      "rows.side-a": "Face A",
+      "rows.side-b": "Face B",
+      "rows.espresso": "Espresso",
+      "rows.what-is-playing-today": "Celui qui passe aujourd’hui",
+      "rows.flat-white": "Flat white",
+      "rows.two-shots-not-much-milk": "Deux shots, peu de lait",
+      "rows.filter-by-hand": "Filtre, à la main",
+      "rows.any-coffee-on-the-shelf": "N’importe quel café du rayon",
+      "rows.cold-brew": "Cold brew",
+      "rows.steeped-for-a-night": "Infusé toute une nuit",
+      "rows.hot-chocolate": "Chocolat chaud",
+      "rows.from-a-real-bar-of-chocolate": "Avec une vraie tablette de chocolat",
+      "rows.toast-and-jam": "Tartine et confiture",
+      "rows.sourdough-salted-butter-plum-jam": "Pain au levain, beurre salé, confiture de prunes",
+      "rows.eggs-on-toast": "Œufs sur tartine",
+      "rows.two-eggs-chives": "Deux œufs, ciboulette",
+      "rows.cardamom-bun": "Brioche à la cardamome",
+      "rows.warm-until-it-is-gone": "Tiède, jusqu’à épuisement",
+      "rows.banana-bread": "Banana bread",
+      "rows.toasted-with-butter": "Grillé, avec du beurre",
+      "rows.cheese-sandwich": "Sandwich au fromage",
+      "rows.pressed-until-it-drips": "Pressé jusqu’à ce qu’il coule",
+      "rows.one": "Une",
+      "rows.two": "Deux",
+      "rows.three": "Trois",
+      "rows.four": "Quatre",
+      "rows.five-or-six": "Cinq ou six",
+      "rows.250-g": "250 g",
+      "rows.500-g": "500 g",
+      "rows.1-kg": "1 kg",
+      "rows.whole-beans": "Grains entiers",
+      "rows.filter": "Filtre",
+      "rows.french-press": "Piston",
+      "rows.moka-pot": "Cafetière italienne"
+    },
+    "cs": {
+      "site.name": "Sleeve Notes",
+      "home.title": "Domů",
+      "home.description": "Káva pražená v úterý, ve čtvercových obalech, kterými můžete listovat, a bar, kde ji nejdřív pustíme.",
+      "hero.title": "Pusťte si jednu.",
+      "hero.text": "Káva pražená v úterý, v obalech, kterými můžete listovat. Vyberte si a my vám ji pustíme na baru.",
+      "hero.order": "Objednat kávu",
+      "hero.table": "Rezervovat stůl",
+      "note.0": "Lískový ořech",
+      "note.1": "Hořká čokoláda",
+      "note.2": "Broskev",
+      "note.3": "Bergamot",
+      "note.4": "Švestka",
+      "note.5": "Černý čaj",
+      "note.6": "Červené jablko",
+      "note.7": "Hnědý cukr",
+      "note.8": "Třtinový cukr",
+      "note.9": "Med",
+      "shelf.title": "Seřazeno podle chuti",
+      "shelf.text": "Šest káv na tuto zimu. Obrázek na přední straně je to, co ucítíte.",
+      "shelf.link": "Všechny kávy a ceny",
+      "ceiling.name": "Nízký strop",
+      "ceiling.notes": "Lískový ořech, hořká čokoláda",
+      "window.name": "Místo u okna",
+      "window.notes": "Broskev, bergamot",
+      "rain.name": "Déšť na břidlici",
+      "rain.notes": "Švestka, černý čaj",
+      "long.name": "Dlouhá cesta domů",
+      "long.notes": "Červené jablko, hnědý cukr",
+      "tall.name": "Až do nebe",
+      "tall.notes": "Třtinový cukr, bez kofeinu",
+      "sunday.name": "Líná neděle",
+      "sunday.notes": "Med, pomerančový květ",
+      "roast.title": "V úterý se praží",
+      "roast.text": "Dvanáct kilo najednou, každá várka asi dvanáct minut. Co si koupíte ve středu, bylo v pondělí ještě zelené.",
+      "roast.link": "Objednat kávu",
+      "room.title": "Nejdřív hraje tady",
+      "room.text": "Každou kávu z regálu máme i na baru. Přineste obal k pultu a uvaříme vám šálek, než se rozhodnete.",
+      "room.link": "Zobrazit nabídku",
+      "back.title": "Přečtěte si zadní stranu",
+      "back.text": "Každý obal má na zadní straně recept. Tento patří ke kávě Místo u okna.",
+      "step.1.n": "15 g",
+      "step.1.t": "kávy, namleté jako hrubý písek",
+      "step.2.n": "250 ml",
+      "step.2.t": "vody, těsně po varu",
+      "step.3.n": "3 min",
+      "step.3.t": "v pomalých kruzích, jako deska",
+      "last.title": "Stůl u okna je volný",
+      "last.text": "Aspoň občas. Napište nám, kdy přijdete, a na dvě hodiny je váš.",
+      "last.link": "Rezervovat stůl",
+      "coffees.title": "Kávy",
+      "coffees.description": "Šest káv od Sleeve Notes: odkud jsou, jak chutnají a kolik stojí.",
+      "coffees.heading": "Šest v regálu",
+      "coffees.lead": "Tři na espresso, tři na filtr. V moka konvičce se povedou všechny.",
+      "list.title": "Kolik stojí jeden obal",
+      "list.note": "Ceny za 250 g včetně daně. 500 g a 1 kg vyjdou v přepočtu levněji.",
+      "list.link": "Objednat kávu",
+      "keep.title": "Nejlepší od 5. do 50. dne",
+      "keep.text": "Po pražení potřebuje káva pár dní odpočinku. Datum píšeme na obal ručně.",
+      "bar.title": "Bar",
+      "bar.description": "Nabídka, otevírací doba a cesta do baru Sleeve Notes.",
+      "bar.heading": "Dvě strany, jeden bar",
+      "bar.lead": "Strana A je v šálku, strana B na talíři.",
+      "menu.note": "Všechny ceny včetně daně. Ovesné mléko je bez příplatku.",
+      "house.title": "Turntable Lane 3",
+      "house.text": "Za starým kinem. Dlouhá stěna je regál, dlouhý stůl je pro všechny.",
+      "open.title": "Otevřeno",
+      "hours.1.day": "Úterý až pátek",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "Sobota a neděle",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "Pondělí",
+      "hours.3.time": "Zavřeno",
+      "order.title": "Objednat",
+      "order.description": "Objednejte si zrnkovou kávu od Sleeve Notes.",
+      "order.heading": "Objednat kávu",
+      "order.lead": "Ještě týž den vám napíšeme celkovou cenu a jak zaplatit. Objednávky do pondělního večera odejdou s úterním pražením.",
+      "bean.name": "Vaše jméno",
+      "bean.contact": "Vaše e-mailová adresa",
+      "bean.coffee": "Káva",
+      "bean.size": "Obal",
+      "bean.grind": "Namlít na",
+      "bean.note": "Vaše adresa, nebo „Vyzvednu si ji“",
+      "bean.send": "Odeslat objednávku",
+      "bean.done": "Děkujeme. Ještě dnes vám napíšeme celkovou cenu.",
+      "faq.title": "Často se ptáte",
+      "faq.first.q": "Nevím, kterou si vybrat. Co teď?",
+      "faq.first.a": "Pokud pijete kávu s mlékem, vezměte si Nízký strop. Pokud černou, Místo u okna.",
+      "faq.sub.q": "Můžu dostávat nový obal každý měsíc?",
+      "faq.sub.a": "Ano. Napište do poznámky „každý měsíc“ a skončete, kdy budete chtít.",
+      "faq.bag.q": "Kam s prázdným obalem?",
+      "faq.bag.a": "Do papíru, nebo zpátky k nám. Za deset prázdných dostanete jeden plný.",
+      "table.title": "Stůl",
+      "table.description": "Rezervujte si stůl v baru Sleeve Notes.",
+      "table.heading": "Stůl pro vás",
+      "table.lead": "Až pro šest lidí na dvě hodiny. U samotného baru je vždy volno pro každého, kdo přijde.",
+      "seat.name": "Vaše jméno",
+      "seat.contact": "Vaše e-mailová adresa",
+      "seat.guests": "Kolik vás bude?",
+      "seat.date": "Den",
+      "seat.time": "Čas",
+      "seat.note": "Máme o něčem vědět?",
+      "seat.send": "Rezervovat stůl",
+      "seat.done": "Děkujeme. Ještě dnes vám napíšeme potvrzení.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Prázdný obal",
+      "missing.text": "Na této adrese žádná stránka není.",
+      "missing.home": "Zpět na začátek",
+      "footer.line": "Turntable Lane 3, čtvrť u kina",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu. Lidé na nich jsou smyšlení.",
+      "table.alt": "Nebesky modrý stůl v ranním slunci se stíny okna a několika listů",
+      "record.alt": "Černá gramofonová deska a uprostřed, kde bývá etiketa, bílý šálek kávy",
+      "ceiling.alt": "Lískové ořechy a nalámaná hořká čokoláda v tlumeném světle",
+      "window.alt": "Půlka broskve a půlka bergamotu ve světle z okna",
+      "rain.alt": "Tři tmavé švestky pokryté deštěm",
+      "long.alt": "Červené jablko na bílé čáře silnice s dlouhým stínem",
+      "tall.alt": "Křivá věž z kostek cukru před modrou oblohou",
+      "sunday.alt": "Med stéká tenkým pramínkem z dřevěné naběračky",
+      "tray.alt": "Čerstvě pražená zrna v kulaté ocelové míse, pohled shora",
+      "room.alt": "Kavárna ráno: dlouhý regál se čtvercovými sáčky kávy, modrý pult a dlouhý stůl u okna",
+      "swirl.alt": "Bílý šálek kávy shora se spirálou mléka jako drážka desky",
+      "friends.alt": "Dva přátelé u okna se dvěma šálky, jeden čte zadní stranu čtvercového sáčku kávy a oba se smějí",
+      "leafing.alt": "Ruce listují plochými čtvercovými sáčky kávy v tmavé dřevěné přihrádce",
+      "drip.alt": "Voda teče v kruhu na mokrou kávu v bílém papírovém filtru",
+      "barista.alt": "Bělovlasá baristka nalévá na modrém pultu vodu do filtru",
+      "rows.low-ceiling": "Nízký strop",
+      "rows.window-seat": "Místo u okna",
+      "rows.rain-on-slate": "Déšť na břidlici",
+      "rows.long-way-home": "Dlouhá cesta domů",
+      "rows.tall-order": "Až do nebe",
+      "rows.slow-sunday": "Líná neděle",
+      "rows.brazil-for-espresso-and-with-milk": "Brazílie, na espresso a s mlékem",
+      "rows.ethiopia-for-filter": "Etiopie, na filtr",
+      "rows.kenya-for-filter": "Keňa, na filtr",
+      "rows.colombia-for-espresso": "Kolumbie, na espresso",
+      "rows.mexico-without-caffeine": "Mexiko, bez kofeinu",
+      "rows.costa-rica-for-filter": "Kostarika, na filtr",
+      "rows.side-a": "Strana A",
+      "rows.side-b": "Strana B",
+      "rows.espresso": "Espresso",
+      "rows.what-is-playing-today": "Co dnes hraje",
+      "rows.flat-white": "Flat white",
+      "rows.two-shots-not-much-milk": "Dvě espressa, málo mléka",
+      "rows.filter-by-hand": "Filtr, ručně",
+      "rows.any-coffee-on-the-shelf": "Kterákoli káva z regálu",
+      "rows.cold-brew": "Cold brew",
+      "rows.steeped-for-a-night": "Louhovaná přes noc",
+      "rows.hot-chocolate": "Horká čokoláda",
+      "rows.from-a-real-bar-of-chocolate": "Z opravdové tabulky čokolády",
+      "rows.toast-and-jam": "Toast s džemem",
+      "rows.sourdough-salted-butter-plum-jam": "Kváskový chléb, slané máslo, švestkový džem",
+      "rows.eggs-on-toast": "Vejce na toastu",
+      "rows.two-eggs-chives": "Dvě vejce, pažitka",
+      "rows.cardamom-bun": "Kardamomový šnek",
+      "rows.warm-until-it-is-gone": "Teplý, dokud nedojde",
+      "rows.banana-bread": "Banánový chléb",
+      "rows.toasted-with-butter": "Opečený, s máslem",
+      "rows.cheese-sandwich": "Sýrový sendvič",
+      "rows.pressed-until-it-drips": "Zapečený, až sýr teče",
+      "rows.one": "Jeden",
+      "rows.two": "Dva",
+      "rows.three": "Tři",
+      "rows.four": "Čtyři",
+      "rows.five-or-six": "Pět nebo šest",
+      "rows.250-g": "250 g",
+      "rows.500-g": "500 g",
+      "rows.1-kg": "1 kg",
+      "rows.whole-beans": "Celá zrna",
+      "rows.filter": "Filtr",
+      "rows.french-press": "French press",
+      "rows.moka-pot": "Moka konvička"
+    },
+    "da": {
+      "site.name": "Sleeve Notes",
+      "home.title": "Forside",
+      "home.description": "Kaffe ristet om tirsdagen, i firkantede covers, du kan bladre i, og en bar, hvor vi spiller den først.",
+      "hero.title": "Sæt en på.",
+      "hero.text": "Kaffe ristet om tirsdagen, i covers, du kan bladre i. Vælg et, så spiller vi det for dig i baren.",
+      "hero.order": "Bestil bønner",
+      "hero.table": "Reservér et bord",
+      "note.0": "Hasselnød",
+      "note.1": "Mørk chokolade",
+      "note.2": "Fersken",
+      "note.3": "Bergamot",
+      "note.4": "Blomme",
+      "note.5": "Sort te",
+      "note.6": "Rødt æble",
+      "note.7": "Brun farin",
+      "note.8": "Rørsukker",
+      "note.9": "Honning",
+      "shelf.title": "Sorteret efter smag",
+      "shelf.text": "Seks kaffer denne vinter. Billedet på forsiden er det, du kommer til at smage.",
+      "shelf.link": "Alle kaffer og priser",
+      "ceiling.name": "Lavt til loftet",
+      "ceiling.notes": "Hasselnød, mørk chokolade",
+      "window.name": "Ved vinduet",
+      "window.notes": "Fersken, bergamot",
+      "rain.name": "Regn på skifer",
+      "rain.notes": "Blomme, sort te",
+      "long.name": "Den lange vej hjem",
+      "long.notes": "Rødt æble, brun farin",
+      "tall.name": "Stablet højt",
+      "tall.notes": "Rørsukker, uden koffein",
+      "sunday.name": "Langsom søndag",
+      "sunday.notes": "Honning, appelsinblomst",
+      "roast.title": "Tirsdag er ristedag",
+      "roast.text": "Tolv kilo ad gangen, omkring tolv minutter hver. Det, du køber onsdag, var stadig grønt mandag.",
+      "roast.link": "Bestil bønner",
+      "room.title": "Vi spiller den her først",
+      "room.text": "Alle kaffer på hylden fås også i baren. Tag et cover med op til disken, så brygger vi en kop, før du bestemmer dig.",
+      "room.link": "Se menukortet",
+      "back.title": "Læs bagsiden",
+      "back.text": "Hvert cover har sin opskrift på bagsiden. Denne hører til “Ved vinduet”.",
+      "step.1.n": "15 g",
+      "step.1.t": "kaffe, malet som groft sand",
+      "step.2.n": "250 ml",
+      "step.2.t": "vand, lige af kog",
+      "step.3.n": "3 min.",
+      "step.3.t": "i langsomme cirkler, som en plade",
+      "last.title": "Bordet ved vinduet er frit",
+      "last.text": "I hvert fald en gang imellem. Sig til, hvornår du kommer, så er det dit i to timer.",
+      "last.link": "Reservér et bord",
+      "coffees.title": "Kaffer",
+      "coffees.description": "Seks kaffer fra Sleeve Notes: hvor de kommer fra, hvad de smager af, og hvad de koster.",
+      "coffees.heading": "Seks på hylden",
+      "coffees.lead": "Tre til espresso, tre til filter. De virker alle i en kande på komfuret.",
+      "list.title": "Hvad et cover koster",
+      "list.note": "Priser for 250 g, inklusive moms. 500 g og 1 kg er billigere efter vægt.",
+      "list.link": "Bestil bønner",
+      "keep.title": "Bedst mellem dag fem og dag halvtreds",
+      "keep.text": "Kaffe skal hvile et par dage efter ristningen. Datoen står på coveret, skrevet i hånden.",
+      "bar.title": "Bar",
+      "bar.description": "Menukortet, åbningstiderne og vejen til Sleeve Notes’ bar.",
+      "bar.heading": "To sider, én bar",
+      "bar.lead": "Side A kommer i en kop, side B på en tallerken.",
+      "menu.note": "Alle priser er inklusive moms. Havremælk koster ikke ekstra.",
+      "house.title": "Turntable Lane 3",
+      "house.text": "Bag den gamle biograf. Den lange væg er hylden, det lange bord er for alle.",
+      "open.title": "Åbent",
+      "hours.1.day": "Tirsdag til fredag",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "Lørdag og søndag",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "Mandag",
+      "hours.3.time": "Lukket",
+      "order.title": "Bestil",
+      "order.description": "Bestil kaffebønner hos Sleeve Notes.",
+      "order.heading": "Bestil bønner",
+      "order.lead": "Vi skriver tilbage samme dag med prisen, og hvordan du betaler. Bestillinger før mandag aften kommer med tirsdagens ristning.",
+      "bean.name": "Dit navn",
+      "bean.contact": "Din e-mailadresse",
+      "bean.coffee": "Kaffe",
+      "bean.size": "Cover",
+      "bean.grind": "Malet til",
+      "bean.note": "Din adresse, eller “Jeg henter selv”",
+      "bean.send": "Send min bestilling",
+      "bean.done": "Tak. Vi skriver til dig i dag med prisen.",
+      "faq.title": "Ofte stillede spørgsmål",
+      "faq.first.q": "Jeg ved ikke, hvilken jeg skal vælge. Hvad nu?",
+      "faq.first.a": "Tag “Lavt til loftet”, hvis du drikker kaffe med mælk, og “Ved vinduet”, hvis du drikker den sort.",
+      "faq.sub.q": "Kan jeg få et nyt cover hver måned?",
+      "faq.sub.a": "Ja. Skriv “hver måned” i noten, og stop, når du vil.",
+      "faq.bag.q": "Hvor skal coveret hen, når det er tomt?",
+      "faq.bag.a": "I papiraffaldet eller tilbage til os. For ti tomme får du et fuldt.",
+      "table.title": "Bord",
+      "table.description": "Reservér et bord i Sleeve Notes’ bar.",
+      "table.heading": "Reservér et bord",
+      "table.lead": "Op til seks personer i to timer. Selve baren er altid fri for dem, der kommer forbi.",
+      "seat.name": "Dit navn",
+      "seat.contact": "Din e-mailadresse",
+      "seat.guests": "Hvor mange er I?",
+      "seat.date": "Dag",
+      "seat.time": "Tidspunkt",
+      "seat.note": "Er der noget, vi skal vide?",
+      "seat.send": "Reservér bordet",
+      "seat.done": "Tak. Vi skriver til dig i dag og bekræfter.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Tomt cover",
+      "missing.text": "Der er ingen side på denne adresse.",
+      "missing.home": "Tilbage til start",
+      "footer.line": "Turntable Lane 3, biografkvarteret",
+      "footer.credits": "Fotos lavet med ChatGPT til denne skabelon. Menneskene er opdigtede.",
+      "table.alt": "Et himmelblåt bord i morgensolen med skygger af et vindue og et par blade",
+      "record.alt": "En sort grammofonplade, og i midten, hvor etiketten ville være, en hvid kop kaffe",
+      "ceiling.alt": "Hasselnødder og brækket mørk chokolade i dæmpet lys",
+      "window.alt": "En halv fersken og en halv bergamot i lyset fra et vindue",
+      "rain.alt": "Tre mørke blommer dækket af regn",
+      "long.alt": "Et rødt æble på den hvide stribe på en vej med en lang skygge",
+      "tall.alt": "Et skævt tårn af sukkerknalder foran en blå himmel",
+      "sunday.alt": "Honning løber i en tynd stråle fra en honningske af træ",
+      "tray.alt": "Friskristede bønner i en rund stålbakke, set ovenfra",
+      "room.alt": "Caféen om morgenen: en lang hylde med firkantede kaffeposer, en blå disk og et langt bord ved vinduet",
+      "swirl.alt": "En hvid kop kaffe ovenfra med en spiral af mælk som rillen i en plade",
+      "friends.alt": "To venner ved vinduet med to kopper, den ene læser bagsiden af en firkantet kaffepose, og begge griner",
+      "leafing.alt": "Hænder bladrer i flade firkantede kaffeposer i en mørk trækasse",
+      "drip.alt": "Vand løber i en cirkel over våd kaffe i et hvidt papirfilter",
+      "barista.alt": "En barista med hvidt hår hælder vand i et filter ved den blå disk",
+      "rows.low-ceiling": "Lavt til loftet",
+      "rows.window-seat": "Ved vinduet",
+      "rows.rain-on-slate": "Regn på skifer",
+      "rows.long-way-home": "Den lange vej hjem",
+      "rows.tall-order": "Stablet højt",
+      "rows.slow-sunday": "Langsom søndag",
+      "rows.brazil-for-espresso-and-with-milk": "Brasilien, til espresso og med mælk",
+      "rows.ethiopia-for-filter": "Etiopien, til filter",
+      "rows.kenya-for-filter": "Kenya, til filter",
+      "rows.colombia-for-espresso": "Colombia, til espresso",
+      "rows.mexico-without-caffeine": "Mexico, uden koffein",
+      "rows.costa-rica-for-filter": "Costa Rica, til filter",
+      "rows.side-a": "Side A",
+      "rows.side-b": "Side B",
+      "rows.espresso": "Espresso",
+      "rows.what-is-playing-today": "Det, der spiller i dag",
+      "rows.flat-white": "Flat white",
+      "rows.two-shots-not-much-milk": "To shots, ikke meget mælk",
+      "rows.filter-by-hand": "Filter, i hånden",
+      "rows.any-coffee-on-the-shelf": "En hvilken som helst kaffe fra hylden",
+      "rows.cold-brew": "Cold brew",
+      "rows.steeped-for-a-night": "Trukket en nat over",
+      "rows.hot-chocolate": "Varm chokolade",
+      "rows.from-a-real-bar-of-chocolate": "Af en rigtig plade chokolade",
+      "rows.toast-and-jam": "Ristet brød med marmelade",
+      "rows.sourdough-salted-butter-plum-jam": "Surdejsbrød, saltet smør, blommemarmelade",
+      "rows.eggs-on-toast": "Æg på ristet brød",
+      "rows.two-eggs-chives": "To æg, purløg",
+      "rows.cardamom-bun": "Kardemommesnurre",
+      "rows.warm-until-it-is-gone": "Lun, til der ikke er flere",
+      "rows.banana-bread": "Bananbrød",
+      "rows.toasted-with-butter": "Ristet, med smør",
+      "rows.cheese-sandwich": "Ostesandwich",
+      "rows.pressed-until-it-drips": "Presset, til osten løber",
+      "rows.one": "Én",
+      "rows.two": "To",
+      "rows.three": "Tre",
+      "rows.four": "Fire",
+      "rows.five-or-six": "Fem eller seks",
+      "rows.250-g": "250 g",
+      "rows.500-g": "500 g",
+      "rows.1-kg": "1 kg",
+      "rows.whole-beans": "Hele bønner",
+      "rows.filter": "Filter",
+      "rows.french-press": "Stempelkande",
+      "rows.moka-pot": "Mokkakande"
+    },
+    "ar": {
+      "site.name": "Sleeve Notes",
+      "home.title": "الرئيسية",
+      "home.description": "قهوة تُحمَّص كل ثلاثاء في أغلفة مربعة تتصفحها بيدك، وبار نشغّلها لك فيه أولًا.",
+      "hero.title": "شغّل واحدة.",
+      "hero.text": "قهوة تُحمَّص كل ثلاثاء في أغلفة تتصفحها بيدك. اختر واحدة ونشغّلها لك على البار.",
+      "hero.order": "اطلب البن",
+      "hero.table": "احجز طاولة",
+      "note.0": "بندق",
+      "note.1": "شوكولاتة داكنة",
+      "note.2": "خوخ",
+      "note.3": "برغموت",
+      "note.4": "برقوق",
+      "note.5": "شاي أسود",
+      "note.6": "تفاح أحمر",
+      "note.7": "سكر بني",
+      "note.8": "سكر القصب",
+      "note.9": "عسل",
+      "shelf.title": "مرتّبة حسب المذاق",
+      "shelf.text": "ست قهوات هذا الشتاء. والصورة على الغلاف هي ما ستتذوقه.",
+      "shelf.link": "كل أنواع القهوة والأسعار",
+      "ceiling.name": "سقف منخفض",
+      "ceiling.notes": "بندق وشوكولاتة داكنة",
+      "window.name": "مقعد بجانب النافذة",
+      "window.notes": "خوخ وبرغموت",
+      "rain.name": "مطر على الحجر",
+      "rain.notes": "برقوق وشاي أسود",
+      "long.name": "الطريق الطويل إلى البيت",
+      "long.notes": "تفاح أحمر وسكر بني",
+      "tall.name": "برج مائل",
+      "tall.notes": "سكر القصب، بلا كافيين",
+      "sunday.name": "يوم أحد هادئ",
+      "sunday.notes": "عسل وزهر البرتقال",
+      "roast.title": "الثلاثاء يوم التحميص",
+      "roast.text": "اثنا عشر كيلوغرامًا في المرة، ونحو اثنتي عشرة دقيقة لكل دفعة. ما تشتريه يوم الأربعاء كان أخضر يوم الاثنين.",
+      "roast.link": "اطلب البن",
+      "room.title": "نشغّلها هنا أولًا",
+      "room.text": "كل قهوة على الرف موجودة أيضًا على البار. أحضر الغلاف إلى المنضدة ونحضّر لك فنجانًا قبل أن تقرر.",
+      "room.link": "شاهد القائمة",
+      "back.title": "اقرأ ظهر الغلاف",
+      "back.text": "على ظهر كل غلاف وصفته. وهذه وصفة «مقعد بجانب النافذة».",
+      "step.1.n": "15 غ",
+      "step.1.t": "قهوة مطحونة كالرمل الخشن",
+      "step.2.n": "250 مل",
+      "step.2.t": "ماء بعد الغليان بقليل",
+      "step.3.n": "3 دقائق",
+      "step.3.t": "في دوائر بطيئة، كالأسطوانة",
+      "last.title": "طاولة النافذة شاغرة",
+      "last.text": "من حين إلى آخر على الأقل. أخبرنا متى ستأتي، وهي لك لمدة ساعتين.",
+      "last.link": "احجز طاولة",
+      "coffees.title": "القهوة",
+      "coffees.description": "ست قهوات من Sleeve Notes: من أين تأتي وما مذاقها وكم سعرها.",
+      "coffees.heading": "ست على الرف",
+      "coffees.lead": "ثلاث للإسبريسو وثلاث للترشيح. وكلها تصلح لإبريق الموقد.",
+      "list.title": "سعر الغلاف الواحد",
+      "list.note": "الأسعار لكل 250 غ شاملة الضريبة. و500 غ و1 كغ أرخص قياسًا بالوزن.",
+      "list.link": "اطلب البن",
+      "keep.title": "الأفضل بين اليوم الخامس واليوم الخمسين",
+      "keep.text": "تحتاج القهوة إلى بضعة أيام من الراحة بعد التحميص. ونكتب التاريخ على الغلاف بخط اليد.",
+      "bar.title": "البار",
+      "bar.description": "القائمة ومواعيد العمل والطريق إلى بار Sleeve Notes.",
+      "bar.heading": "وجهان وبار واحد",
+      "bar.lead": "الوجه الأول في فنجان، والوجه الثاني في طبق.",
+      "menu.note": "كل الأسعار شاملة الضريبة. حليب الشوفان بلا تكلفة إضافية.",
+      "house.title": "شارع تيرنتيبل 3",
+      "house.text": "خلف السينما القديمة. الجدار الطويل هو الرف، والطاولة الطويلة للجميع.",
+      "open.title": "مواعيد العمل",
+      "hours.1.day": "الثلاثاء إلى الجمعة",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "السبت والأحد",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "الاثنين",
+      "hours.3.time": "مغلق",
+      "order.title": "اطلب",
+      "order.description": "اطلب حبوب القهوة من Sleeve Notes.",
+      "order.heading": "اطلب البن",
+      "order.lead": "نرد عليك في اليوم نفسه بالمبلغ وطريقة الدفع. الطلبات قبل مساء الاثنين تخرج مع تحميص الثلاثاء.",
+      "bean.name": "اسمك",
+      "bean.contact": "بريدك الإلكتروني",
+      "bean.coffee": "القهوة",
+      "bean.size": "الغلاف",
+      "bean.grind": "الطحن من أجل",
+      "bean.note": "عنوانك، أو «سأستلمها بنفسي»",
+      "bean.send": "أرسل طلبي",
+      "bean.done": "شكرًا لك. سنكتب إليك اليوم بالمبلغ الإجمالي.",
+      "faq.title": "أسئلة متكررة",
+      "faq.first.q": "لا أعرف أيها أختار. ماذا أفعل؟",
+      "faq.first.a": "خذ «سقف منخفض» إن كنت تشرب قهوتك بالحليب، و«مقعد بجانب النافذة» إن كنت تشربها سوداء.",
+      "faq.sub.q": "هل يمكنني الحصول على غلاف جديد كل شهر؟",
+      "faq.sub.a": "نعم. اكتب «كل شهر» في الملاحظة، وتوقّف متى شئت.",
+      "faq.bag.q": "أين أضع الغلاف الفارغ؟",
+      "faq.bag.a": "في سلة الورق، أو أعده إلينا. مقابل عشرة أغلفة فارغة تحصل على واحد ممتلئ.",
+      "table.title": "الطاولة",
+      "table.description": "احجز طاولة في بار Sleeve Notes.",
+      "table.heading": "احجز طاولة",
+      "table.lead": "حتى ستة أشخاص ولمدة ساعتين. أما البار نفسه فمتاح دائمًا لمن يأتي.",
+      "seat.name": "اسمك",
+      "seat.contact": "بريدك الإلكتروني",
+      "seat.guests": "كم عددكم؟",
+      "seat.date": "اليوم",
+      "seat.time": "الوقت",
+      "seat.note": "هل هناك ما ينبغي أن نعرفه؟",
+      "seat.send": "احجز الطاولة",
+      "seat.done": "شكرًا لك. سنكتب إليك اليوم للتأكيد.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "غلاف فارغ",
+      "missing.text": "لا توجد صفحة على هذا العنوان.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "شارع تيرنتيبل 3، حي السينما",
+      "footer.credits": "الصور أُنشئت باستخدام ChatGPT لهذا القالب. والأشخاص فيها من نسج الخيال.",
+      "table.alt": "طاولة بلون السماء في شمس الصباح، عليها ظلال نافذة وبعض الأوراق",
+      "record.alt": "أسطوانة سوداء، وفي وسطها مكان الملصق فنجان قهوة أبيض",
+      "ceiling.alt": "بندق وقطع شوكولاتة داكنة في ضوء خافت",
+      "window.alt": "نصف خوخة ونصف برغموتة في ضوء نافذة",
+      "rain.alt": "ثلاث حبات برقوق داكنة يغطيها المطر",
+      "long.alt": "تفاحة حمراء على خط أبيض في طريق، ولها ظل طويل",
+      "tall.alt": "برج مائل من مكعبات السكر أمام سماء زرقاء",
+      "sunday.alt": "عسل يسيل خيطًا رفيعًا من ملعقة خشبية",
+      "tray.alt": "حبوب محمّصة حديثًا في صينية فولاذية مستديرة من الأعلى",
+      "room.alt": "المقهى في الصباح: رف طويل من أكياس القهوة المربعة ومنضدة زرقاء وطاولة طويلة بجانب النافذة",
+      "swirl.alt": "فنجان قهوة أبيض من الأعلى، فيه لولب من الحليب كأخدود الأسطوانة",
+      "friends.alt": "صديقان بجانب النافذة أمامهما فنجانان، يقرأ أحدهما ظهر كيس قهوة مربع، وكلاهما يضحك",
+      "leafing.alt": "يدان تتصفحان أكياس قهوة مربعة مسطحة في صندوق خشبي داكن",
+      "drip.alt": "ماء يُصب في دائرة فوق قهوة مبللة في مرشح ورقي أبيض",
+      "barista.alt": "باريستا بشعر أبيض تصب الماء في مرشح على المنضدة الزرقاء",
+      "rows.low-ceiling": "سقف منخفض",
+      "rows.window-seat": "مقعد بجانب النافذة",
+      "rows.rain-on-slate": "مطر على الحجر",
+      "rows.long-way-home": "الطريق الطويل إلى البيت",
+      "rows.tall-order": "برج مائل",
+      "rows.slow-sunday": "يوم أحد هادئ",
+      "rows.brazil-for-espresso-and-with-milk": "البرازيل، للإسبريسو ومع الحليب",
+      "rows.ethiopia-for-filter": "إثيوبيا، للترشيح",
+      "rows.kenya-for-filter": "كينيا، للترشيح",
+      "rows.colombia-for-espresso": "كولومبيا، للإسبريسو",
+      "rows.mexico-without-caffeine": "المكسيك، بلا كافيين",
+      "rows.costa-rica-for-filter": "كوستاريكا، للترشيح",
+      "rows.side-a": "الوجه الأول",
+      "rows.side-b": "الوجه الثاني",
+      "rows.espresso": "إسبريسو",
+      "rows.what-is-playing-today": "ما نشغّله اليوم",
+      "rows.flat-white": "فلات وايت",
+      "rows.two-shots-not-much-milk": "جرعتان وقليل من الحليب",
+      "rows.filter-by-hand": "قهوة مرشّحة باليد",
+      "rows.any-coffee-on-the-shelf": "أي قهوة على الرف",
+      "rows.cold-brew": "قهوة باردة",
+      "rows.steeped-for-a-night": "منقوعة ليلة كاملة",
+      "rows.hot-chocolate": "شوكولاتة ساخنة",
+      "rows.from-a-real-bar-of-chocolate": "من لوح شوكولاتة حقيقي",
+      "rows.toast-and-jam": "خبز محمّص ومربى",
+      "rows.sourdough-salted-butter-plum-jam": "خبز العجين المخمّر وزبدة مملّحة ومربى البرقوق",
+      "rows.eggs-on-toast": "بيض على خبز محمّص",
+      "rows.two-eggs-chives": "بيضتان وثوم معمّر",
+      "rows.cardamom-bun": "كعكة الهيل",
+      "rows.warm-until-it-is-gone": "دافئة حتى تنفد",
+      "rows.banana-bread": "خبز الموز",
+      "rows.toasted-with-butter": "محمّص مع الزبدة",
+      "rows.cheese-sandwich": "شطيرة جبن",
+      "rows.pressed-until-it-drips": "مضغوطة حتى يسيل الجبن",
+      "rows.one": "شخص واحد",
+      "rows.two": "اثنان",
+      "rows.three": "ثلاثة",
+      "rows.four": "أربعة",
+      "rows.five-or-six": "خمسة أو ستة",
+      "rows.250-g": "250 غ",
+      "rows.500-g": "500 غ",
+      "rows.1-kg": "1 كغ",
+      "rows.whole-beans": "حبوب كاملة",
+      "rows.filter": "ترشيح",
+      "rows.french-press": "مكبس فرنسي",
+      "rows.moka-pot": "إبريق موكا"
+    },
+    "zh-CN": {
+      "site.name": "Sleeve Notes",
+      "home.title": "首页",
+      "home.description": "每周二烘焙的咖啡，装在可以一张张翻看的方形封套里，还有一个先放给您听的吧台。",
+      "hero.title": "放一张，喝一杯。",
+      "hero.text": "每周二烘焙的咖啡，装在可以翻看的封套里。挑一张，我们在吧台放给您。",
+      "hero.order": "订购咖啡豆",
+      "hero.table": "预订座位",
+      "note.0": "榛子",
+      "note.1": "黑巧克力",
+      "note.2": "桃子",
+      "note.3": "佛手柑",
+      "note.4": "李子",
+      "note.5": "红茶",
+      "note.6": "红苹果",
+      "note.7": "红糖",
+      "note.8": "蔗糖",
+      "note.9": "蜂蜜",
+      "shelf.title": "按味道归类",
+      "shelf.text": "今年冬天有六款咖啡。封面上的画面，就是您会喝到的味道。",
+      "shelf.link": "全部咖啡与价格",
+      "ceiling.name": "低天花板",
+      "ceiling.notes": "榛子、黑巧克力",
+      "window.name": "靠窗的座位",
+      "window.notes": "桃子、佛手柑",
+      "rain.name": "石板上的雨",
+      "rain.notes": "李子、红茶",
+      "long.name": "漫长的归途",
+      "long.notes": "红苹果、红糖",
+      "tall.name": "高高叠起",
+      "tall.notes": "蔗糖，不含咖啡因",
+      "sunday.name": "慢慢的星期天",
+      "sunday.notes": "蜂蜜、橙花",
+      "roast.title": "星期二是烘焙日",
+      "roast.text": "每锅十二公斤，大约十二分钟。您周三买到的豆子，周一还是生豆。",
+      "roast.link": "订购咖啡豆",
+      "room.title": "这里先放一遍",
+      "room.text": "架上的每款咖啡，吧台都能喝到。拿一张封套来，我们先冲一杯，您再决定。",
+      "room.link": "查看菜单",
+      "back.title": "看看封底",
+      "back.text": "每张封套背面都印着冲煮方法。这一份是“靠窗的座位”。",
+      "step.1.n": "15g",
+      "step.1.t": "咖啡，磨成粗砂状",
+      "step.2.n": "250ml",
+      "step.2.t": "刚离火的开水",
+      "step.3.n": "3 分钟",
+      "step.3.t": "慢慢画圈，像唱片一样",
+      "last.title": "靠窗的桌子空着",
+      "last.text": "至少偶尔如此。告诉我们您什么时候来，它就归您两小时。",
+      "last.link": "预订座位",
+      "coffees.title": "咖啡",
+      "coffees.description": "Sleeve Notes 的六款咖啡：产地、味道和价格。",
+      "coffees.heading": "架上六款",
+      "coffees.lead": "三款适合意式浓缩，三款适合滤泡。用摩卡壶煮也都好喝。",
+      "list.title": "一张封套的价格",
+      "list.note": "价格为 250 克含税价。500 克和 1 公斤装折算下来更便宜。",
+      "list.link": "订购咖啡豆",
+      "keep.title": "第五天到第五十天最好喝",
+      "keep.text": "咖啡烘焙后要静置几天。日期手写在封套上。",
+      "bar.title": "吧台",
+      "bar.description": "Sleeve Notes 吧台的菜单、营业时间和地址。",
+      "bar.heading": "两面，一个吧台",
+      "bar.lead": "A 面装在杯里，B 面装在盘里。",
+      "menu.note": "所有价格均含税。换燕麦奶不加价。",
+      "house.title": "Turntable Lane 3",
+      "house.text": "在老电影院后面。长长的墙是架子，长长的桌子谁都能坐。",
+      "open.title": "营业时间",
+      "hours.1.day": "周二至周五",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "周六和周日",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "周一",
+      "hours.3.time": "休息",
+      "order.title": "订购",
+      "order.description": "向 Sleeve Notes 订购咖啡豆。",
+      "order.heading": "订购咖啡豆",
+      "order.lead": "我们当天回信，告诉您总价和付款方式。周一晚上前的订单，随周二的烘焙一起寄出。",
+      "bean.name": "您的姓名",
+      "bean.contact": "您的邮箱地址",
+      "bean.coffee": "咖啡",
+      "bean.size": "封套",
+      "bean.grind": "研磨方式",
+      "bean.note": "您的地址，或写“自取”",
+      "bean.send": "提交订单",
+      "bean.done": "谢谢。我们今天就写信告诉您总价。",
+      "faq.title": "常见问题",
+      "faq.first.q": "不知道选哪一款，怎么办？",
+      "faq.first.a": "加牛奶喝，就选“低天花板”；喝黑咖啡，就选“靠窗的座位”。",
+      "faq.sub.q": "可以每个月收到一张新封套吗？",
+      "faq.sub.a": "可以。在备注里写“每个月”，想停随时停。",
+      "faq.bag.q": "空封套怎么处理？",
+      "faq.bag.a": "丢进废纸回收，或者还给我们。十张空的换一张满的。",
+      "table.title": "订座",
+      "table.description": "预订 Sleeve Notes 吧台的座位。",
+      "table.heading": "预订座位",
+      "table.lead": "最多六人，两小时。吧台位不接受预订，来了就能坐。",
+      "seat.name": "您的姓名",
+      "seat.contact": "您的邮箱地址",
+      "seat.guests": "几位？",
+      "seat.date": "日期",
+      "seat.time": "时间",
+      "seat.note": "有什么需要我们知道的吗？",
+      "seat.send": "提交预订",
+      "seat.done": "谢谢。我们今天就写信跟您确认。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "空封套",
+      "missing.text": "这个地址没有页面。",
+      "missing.home": "回到开头",
+      "footer.line": "影院区 Turntable Lane 3",
+      "footer.credits": "照片由 ChatGPT 为此模板生成，人物均为虚构。",
+      "table.alt": "晨光里的天蓝色桌面，映着窗框和几片叶子的影子",
+      "record.alt": "一张黑胶唱片，正中贴标签的位置放着一杯白瓷杯装的咖啡",
+      "ceiling.alt": "昏暗光线下的榛子和碎黑巧克力",
+      "window.alt": "窗光下的半个桃子和半个佛手柑",
+      "rain.alt": "三颗沾满雨水的深色李子",
+      "long.alt": "马路白线上的一个红苹果，拖着长长的影子",
+      "tall.alt": "蓝天前一座歪歪扭扭的方糖塔",
+      "sunday.alt": "蜂蜜从木质蜜棒上细细地流下来",
+      "tray.alt": "圆形钢盘里刚烘好的咖啡豆，俯视",
+      "room.alt": "清晨的咖啡馆：一长排方形咖啡袋、蓝色吧台和窗边的长桌",
+      "swirl.alt": "俯视一杯白瓷杯咖啡，牛奶画出唱片纹路般的螺旋",
+      "friends.alt": "两位朋友坐在窗边，桌上两杯咖啡，一人在看方形咖啡袋的背面，两人都笑了",
+      "leafing.alt": "一双手在深色木箱里翻看扁平的方形咖啡袋",
+      "drip.alt": "水绕着圈注入白色滤纸里湿润的咖啡粉",
+      "barista.alt": "一位白发咖啡师在蓝色吧台上往滤杯里注水",
+      "rows.low-ceiling": "低天花板",
+      "rows.window-seat": "靠窗的座位",
+      "rows.rain-on-slate": "石板上的雨",
+      "rows.long-way-home": "漫长的归途",
+      "rows.tall-order": "高高叠起",
+      "rows.slow-sunday": "慢慢的星期天",
+      "rows.brazil-for-espresso-and-with-milk": "巴西，适合意式浓缩和加奶",
+      "rows.ethiopia-for-filter": "埃塞俄比亚，适合滤泡",
+      "rows.kenya-for-filter": "肯尼亚，适合滤泡",
+      "rows.colombia-for-espresso": "哥伦比亚，适合意式浓缩",
+      "rows.mexico-without-caffeine": "墨西哥，不含咖啡因",
+      "rows.costa-rica-for-filter": "哥斯达黎加，适合滤泡",
+      "rows.side-a": "A 面",
+      "rows.side-b": "B 面",
+      "rows.espresso": "意式浓缩",
+      "rows.what-is-playing-today": "今天正在放的那款",
+      "rows.flat-white": "馥芮白",
+      "rows.two-shots-not-much-milk": "双份浓缩，少许牛奶",
+      "rows.filter-by-hand": "手冲咖啡",
+      "rows.any-coffee-on-the-shelf": "架上任选一款",
+      "rows.cold-brew": "冷萃咖啡",
+      "rows.steeped-for-a-night": "浸泡一整夜",
+      "rows.hot-chocolate": "热巧克力",
+      "rows.from-a-real-bar-of-chocolate": "用整块巧克力融化而成",
+      "rows.toast-and-jam": "吐司配果酱",
+      "rows.sourdough-salted-butter-plum-jam": "酸种面包、咸黄油、李子酱",
+      "rows.eggs-on-toast": "吐司配蛋",
+      "rows.two-eggs-chives": "两个蛋，细香葱",
+      "rows.cardamom-bun": "豆蔻面包卷",
+      "rows.warm-until-it-is-gone": "热乎乎的，售完为止",
+      "rows.banana-bread": "香蕉面包",
+      "rows.toasted-with-butter": "烤过，配黄油",
+      "rows.cheese-sandwich": "芝士三明治",
+      "rows.pressed-until-it-drips": "压烤到芝士流出来",
+      "rows.one": "一位",
+      "rows.two": "两位",
+      "rows.three": "三位",
+      "rows.four": "四位",
+      "rows.five-or-six": "五到六位",
+      "rows.250-g": "250 克",
+      "rows.500-g": "500 克",
+      "rows.1-kg": "1 公斤",
+      "rows.whole-beans": "整豆",
+      "rows.filter": "滤泡",
+      "rows.french-press": "法压壶",
+      "rows.moka-pot": "摩卡壶"
+    },
+    "zh-TW": {
+      "site.name": "Sleeve Notes",
+      "home.title": "首頁",
+      "home.description": "每週二烘焙的咖啡，裝在可以一張張翻看的方形封套裡，還有一個先放給您聽的吧台。",
+      "hero.title": "放一張，喝一杯。",
+      "hero.text": "每週二烘焙的咖啡，裝在可以翻看的封套裡。挑一張，我們在吧台放給您。",
+      "hero.order": "訂購咖啡豆",
+      "hero.table": "預訂座位",
+      "note.0": "榛果",
+      "note.1": "黑巧克力",
+      "note.2": "桃子",
+      "note.3": "佛手柑",
+      "note.4": "李子",
+      "note.5": "紅茶",
+      "note.6": "紅蘋果",
+      "note.7": "紅糖",
+      "note.8": "蔗糖",
+      "note.9": "蜂蜜",
+      "shelf.title": "按味道歸類",
+      "shelf.text": "今年冬天有六款咖啡。封面上的畫面，就是您會喝到的味道。",
+      "shelf.link": "全部咖啡與價格",
+      "ceiling.name": "低天花板",
+      "ceiling.notes": "榛果、黑巧克力",
+      "window.name": "靠窗的座位",
+      "window.notes": "桃子、佛手柑",
+      "rain.name": "石板上的雨",
+      "rain.notes": "李子、紅茶",
+      "long.name": "漫長的歸途",
+      "long.notes": "紅蘋果、紅糖",
+      "tall.name": "高高疊起",
+      "tall.notes": "蔗糖，不含咖啡因",
+      "sunday.name": "慢慢的星期天",
+      "sunday.notes": "蜂蜜、橙花",
+      "roast.title": "星期二是烘焙日",
+      "roast.text": "每鍋十二公斤，大約十二分鐘。您週三買到的豆子，週一還是生豆。",
+      "roast.link": "訂購咖啡豆",
+      "room.title": "這裡先放一遍",
+      "room.text": "架上的每款咖啡，吧台都能喝到。拿一張封套來，我們先沖一杯，您再決定。",
+      "room.link": "查看菜單",
+      "back.title": "看看封底",
+      "back.text": "每張封套背面都印著沖煮方法。這一份是「靠窗的座位」。",
+      "step.1.n": "15g",
+      "step.1.t": "咖啡，磨成粗砂狀",
+      "step.2.n": "250ml",
+      "step.2.t": "剛離火的開水",
+      "step.3.n": "3 分鐘",
+      "step.3.t": "慢慢畫圈，像唱片一樣",
+      "last.title": "靠窗的桌子空著",
+      "last.text": "至少偶爾如此。告訴我們您什麼時候來，它就歸您兩小時。",
+      "last.link": "預訂座位",
+      "coffees.title": "咖啡",
+      "coffees.description": "Sleeve Notes 的六款咖啡：產地、味道和價格。",
+      "coffees.heading": "架上六款",
+      "coffees.lead": "三款適合義式濃縮，三款適合濾泡。用摩卡壺煮也都好喝。",
+      "list.title": "一張封套的價格",
+      "list.note": "價格為 250 克含稅價。500 克和 1 公斤裝折算下來更便宜。",
+      "list.link": "訂購咖啡豆",
+      "keep.title": "第五天到第五十天最好喝",
+      "keep.text": "咖啡烘焙後要靜置幾天。日期手寫在封套上。",
+      "bar.title": "吧台",
+      "bar.description": "Sleeve Notes 吧台的菜單、營業時間和地址。",
+      "bar.heading": "兩面，一個吧台",
+      "bar.lead": "A 面裝在杯裡，B 面裝在盤裡。",
+      "menu.note": "所有價格均含稅。換燕麥奶不加價。",
+      "house.title": "Turntable Lane 3",
+      "house.text": "在老電影院後面。長長的牆是架子，長長的桌子誰都能坐。",
+      "open.title": "營業時間",
+      "hours.1.day": "週二至週五",
+      "hours.1.time": "7:30–18:00",
+      "hours.2.day": "週六和週日",
+      "hours.2.time": "9:00–18:00",
+      "hours.3.day": "週一",
+      "hours.3.time": "休息",
+      "order.title": "訂購",
+      "order.description": "向 Sleeve Notes 訂購咖啡豆。",
+      "order.heading": "訂購咖啡豆",
+      "order.lead": "我們當天回信，告訴您總價和付款方式。週一晚上前的訂單，隨週二的烘焙一起寄出。",
+      "bean.name": "您的姓名",
+      "bean.contact": "您的電子郵件地址",
+      "bean.coffee": "咖啡",
+      "bean.size": "封套",
+      "bean.grind": "研磨方式",
+      "bean.note": "您的地址，或寫「自取」",
+      "bean.send": "送出訂單",
+      "bean.done": "謝謝。我們今天就寫信告訴您總價。",
+      "faq.title": "常見問題",
+      "faq.first.q": "不知道選哪一款，怎麼辦？",
+      "faq.first.a": "加牛奶喝，就選「低天花板」；喝黑咖啡，就選「靠窗的座位」。",
+      "faq.sub.q": "可以每個月收到一張新封套嗎？",
+      "faq.sub.a": "可以。在備註裡寫「每個月」，想停隨時停。",
+      "faq.bag.q": "空封套怎麼處理？",
+      "faq.bag.a": "丟進廢紙回收，或者還給我們。十張空的換一張滿的。",
+      "table.title": "訂位",
+      "table.description": "預訂 Sleeve Notes 吧台的座位。",
+      "table.heading": "預訂座位",
+      "table.lead": "最多六人，兩小時。吧台位不接受預訂，來了就能坐。",
+      "seat.name": "您的姓名",
+      "seat.contact": "您的電子郵件地址",
+      "seat.guests": "幾位？",
+      "seat.date": "日期",
+      "seat.time": "時間",
+      "seat.note": "有什麼需要我們知道的嗎？",
+      "seat.send": "送出預訂",
+      "seat.done": "謝謝。我們今天就寫信跟您確認。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "空封套",
+      "missing.text": "這個地址沒有頁面。",
+      "missing.home": "回到開頭",
+      "footer.line": "影院區 Turntable Lane 3",
+      "footer.credits": "照片由 ChatGPT 為此範本生成，人物均為虛構。",
+      "table.alt": "晨光裡的天藍色桌面，映著窗框和幾片葉子的影子",
+      "record.alt": "一張黑膠唱片，正中貼標籤的位置放著一杯白瓷杯裝的咖啡",
+      "ceiling.alt": "昏暗光線下的榛果和碎黑巧克力",
+      "window.alt": "窗光下的半個桃子和半個佛手柑",
+      "rain.alt": "三顆沾滿雨水的深色李子",
+      "long.alt": "馬路白線上的一顆紅蘋果，拖著長長的影子",
+      "tall.alt": "藍天前一座歪歪扭扭的方糖塔",
+      "sunday.alt": "蜂蜜從木質蜜棒上細細地流下來",
+      "tray.alt": "圓形鋼盤裡剛烘好的咖啡豆，俯視",
+      "room.alt": "清晨的咖啡館：一長排方形咖啡袋、藍色吧台和窗邊的長桌",
+      "swirl.alt": "俯視一杯白瓷杯咖啡，牛奶畫出唱片紋路般的螺旋",
+      "friends.alt": "兩位朋友坐在窗邊，桌上兩杯咖啡，一人在看方形咖啡袋的背面，兩人都笑了",
+      "leafing.alt": "一雙手在深色木箱裡翻看扁平的方形咖啡袋",
+      "drip.alt": "水繞著圈注入白色濾紙裡濕潤的咖啡粉",
+      "barista.alt": "一位白髮咖啡師在藍色吧台上往濾杯裡注水",
+      "rows.low-ceiling": "低天花板",
+      "rows.window-seat": "靠窗的座位",
+      "rows.rain-on-slate": "石板上的雨",
+      "rows.long-way-home": "漫長的歸途",
+      "rows.tall-order": "高高疊起",
+      "rows.slow-sunday": "慢慢的星期天",
+      "rows.brazil-for-espresso-and-with-milk": "巴西，適合義式濃縮和加奶",
+      "rows.ethiopia-for-filter": "衣索比亞，適合濾泡",
+      "rows.kenya-for-filter": "肯亞，適合濾泡",
+      "rows.colombia-for-espresso": "哥倫比亞，適合義式濃縮",
+      "rows.mexico-without-caffeine": "墨西哥，不含咖啡因",
+      "rows.costa-rica-for-filter": "哥斯大黎加，適合濾泡",
+      "rows.side-a": "A 面",
+      "rows.side-b": "B 面",
+      "rows.espresso": "義式濃縮",
+      "rows.what-is-playing-today": "今天正在放的那款",
+      "rows.flat-white": "馥芮白",
+      "rows.two-shots-not-much-milk": "雙份濃縮，少許牛奶",
+      "rows.filter-by-hand": "手沖咖啡",
+      "rows.any-coffee-on-the-shelf": "架上任選一款",
+      "rows.cold-brew": "冷萃咖啡",
+      "rows.steeped-for-a-night": "浸泡一整夜",
+      "rows.hot-chocolate": "熱巧克力",
+      "rows.from-a-real-bar-of-chocolate": "用整塊巧克力融化而成",
+      "rows.toast-and-jam": "吐司配果醬",
+      "rows.sourdough-salted-butter-plum-jam": "酸種麵包、鹹奶油、李子醬",
+      "rows.eggs-on-toast": "吐司配蛋",
+      "rows.two-eggs-chives": "兩顆蛋，細香蔥",
+      "rows.cardamom-bun": "豆蔻麵包捲",
+      "rows.warm-until-it-is-gone": "熱騰騰的，售完為止",
+      "rows.banana-bread": "香蕉麵包",
+      "rows.toasted-with-butter": "烤過，配奶油",
+      "rows.cheese-sandwich": "起司三明治",
+      "rows.pressed-until-it-drips": "壓烤到起司流出來",
+      "rows.one": "一位",
+      "rows.two": "兩位",
+      "rows.three": "三位",
+      "rows.four": "四位",
+      "rows.five-or-six": "五到六位",
+      "rows.250-g": "250 克",
+      "rows.500-g": "500 克",
+      "rows.1-kg": "1 公斤",
+      "rows.whole-beans": "整豆",
+      "rows.filter": "濾泡",
+      "rows.french-press": "法式濾壓壺",
+      "rows.moka-pot": "摩卡壺"
+    }
+  }
+}

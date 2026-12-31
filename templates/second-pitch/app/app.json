@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "second-pitch",
+  "name": "Second Pitch",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "second-pitch.description",
+    "fallback": "A shop that rents mountain gear: complete kits by height, single pieces by the day, and rental requests."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.26"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Second Pitch"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

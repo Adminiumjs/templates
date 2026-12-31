@@ -1,0 +1,103 @@
+{
+  "ref": "orders",
+  "label": {
+    "en-US": "Bean order"
+  },
+  "labelPlural": {
+    "en-US": "Bean orders"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "coffee",
+      "type": "enum",
+      "enum": [
+        "Low Ceiling",
+        "Window Seat",
+        "Rain on Slate",
+        "Long Way Home",
+        "Tall Order",
+        "Slow Sunday"
+      ],
+      "label": {
+        "en-US": "Coffee"
+      }
+    },
+    {
+      "ref": "size",
+      "type": "enum",
+      "enum": [
+        "250 g",
+        "500 g",
+        "1 kg"
+      ],
+      "label": {
+        "en-US": "Sleeve"
+      }
+    },
+    {
+      "ref": "grind",
+      "type": "enum",
+      "enum": [
+        "Whole beans",
+        "Espresso",
+        "Filter",
+        "French press",
+        "Moka pot"
+      ],
+      "label": {
+        "en-US": "Ground for"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Note"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

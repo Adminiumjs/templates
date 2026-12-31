@@ -1,0 +1,107 @@
+{
+  "publicAccess": [
+    {
+      "table": "sessions",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "night",
+        "start",
+        "people",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "night",
+        "start",
+        "people"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "samples",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "scent",
+        "address",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "scent",
+        "address"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "address",
+            "max": 160,
+            "digits": 4
+          },
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "scents",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "rank",
+        "name",
+        "notes",
+        "size",
+        "price"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "rank.asc"
+      }
+    }
+  ]
+}

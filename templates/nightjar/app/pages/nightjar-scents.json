@@ -1,0 +1,16 @@
+{
+  "ref": "nightjar-scents",
+  "template": "page-crud",
+  "title": {
+    "key": "nightjar.scents",
+    "fallback": "Scents"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "droplet",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "scents"
+  }
+}

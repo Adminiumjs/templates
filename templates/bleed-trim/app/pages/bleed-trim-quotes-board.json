@@ -1,0 +1,22 @@
+{
+  "ref": "bleed-trim-quotes-board",
+  "template": "page-board",
+  "title": {
+    "key": "bleed-trim.quotes-board",
+    "fallback": "Quotes"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "printer",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "quotes"
+  },
+  "config": {
+    "board": {
+      "column": "state",
+      "title": "name"
+    }
+  }
+}

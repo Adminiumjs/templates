@@ -1,0 +1,16 @@
+{
+  "ref": "bleed-trim-papers",
+  "template": "page-crud",
+  "title": {
+    "key": "bleed-trim.papers",
+    "fallback": "Papers"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "layers",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "papers"
+  }
+}

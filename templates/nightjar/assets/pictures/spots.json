@@ -1,0 +1,155 @@
+{
+  "bottle-2": {
+    "label": "Bottle-2",
+    "shape": "tall",
+    "shows": "the same bottle, part 2",
+    "search": "",
+    "file": "bottle-2-f9ef7181.webp",
+    "alt": "The bottle goes on turning",
+    "decorative": false
+  },
+  "bottle-3": {
+    "label": "Bottle-3",
+    "shape": "tall",
+    "shows": "the same bottle, part 3",
+    "search": "",
+    "file": "bottle-3-f9e677fe.webp",
+    "alt": "The bottle goes on turning",
+    "decorative": false
+  },
+  "bottle-4": {
+    "label": "Bottle-4",
+    "shape": "tall",
+    "shows": "the same bottle, part 4",
+    "search": "",
+    "file": "bottle-4-e1c7a8ab.webp",
+    "alt": "The bottle goes on turning",
+    "decorative": false
+  },
+  "bottle-moves": {
+    "label": "Bottle-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "bottle-moves-d89ff911.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "bottle-2-moves": {
+    "label": "Bottle-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "bottle-2-moves-a2cef379.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "bottle-3-moves": {
+    "label": "Bottle-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "bottle-3-moves-7cea6517.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "bottle-4-moves": {
+    "label": "Bottle-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "bottle-4-moves-79c9eaba.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "bottle": {
+    "label": "Bottle",
+    "shape": "tall",
+    "shows": "the bottle that turns",
+    "search": "",
+    "file": "bottle-f9083a1e.webp",
+    "alt": "A six-sided glass bottle with a black cap and amber perfume, turning in the dark",
+    "decorative": false
+  },
+  "harbour": {
+    "label": "Harbour",
+    "shape": "tall",
+    "shows": "23:40",
+    "search": "",
+    "file": "harbour-38836588.webp",
+    "alt": "A harbour quay at night after rain, with coiled ropes and one lamp",
+    "decorative": false
+  },
+  "tram": {
+    "label": "Tram",
+    "shape": "tall",
+    "shows": "00:52",
+    "search": "",
+    "file": "tram-8f10bb95.webp",
+    "alt": "The inside of an empty old tram at night",
+    "decorative": false
+  },
+  "bakery": {
+    "label": "Bakery",
+    "shape": "tall",
+    "shows": "03:30",
+    "search": "",
+    "file": "bakery-e148e7b4.webp",
+    "alt": "Warm light falls from a bakery’s back door into a dark lane",
+    "decorative": false
+  },
+  "garden": {
+    "label": "Garden",
+    "shape": "tall",
+    "shows": "04:50",
+    "search": "",
+    "file": "garden-e92c4c8a.webp",
+    "alt": "A garden wall with jasmine in the last dark before dawn",
+    "decorative": false
+  },
+  "session": {
+    "label": "Session",
+    "shape": "wide",
+    "shows": "a session",
+    "search": "",
+    "file": "session-e6c0d1e4.webp",
+    "alt": "Four people smell paper strips at a black table under one low lamp",
+    "decorative": false
+  },
+  "pipette": {
+    "label": "Pipette",
+    "shape": "wide",
+    "shows": "the mixer",
+    "search": "",
+    "file": "pipette-292e9b54.webp",
+    "alt": "A perfumer lets a drop fall from a pipette by lamplight",
+    "decorative": false
+  },
+  "shop": {
+    "label": "Shop",
+    "shape": "wide",
+    "shows": "the shop",
+    "search": "",
+    "file": "shop-6a1bf03c.webp",
+    "alt": "A small dark shop with one lamp and a row of amber bottles",
+    "decorative": false
+  },
+  "vials": {
+    "label": "Vials",
+    "shape": "tall",
+    "shows": "the samples",
+    "search": "",
+    "file": "vials-05688754.webp",
+    "alt": "Four small amber vials in an open black envelope",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-2b5f4a1d.webp",
+    "alt": "The logo: a nightjar flying past the moon, and the name",
+    "decorative": false
+  }
+}

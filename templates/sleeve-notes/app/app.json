@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "sleeve-notes",
+  "name": "Sleeve Notes",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "sleeve-notes.description",
+    "fallback": "A coffee roastery with a cafe: its coffees, its menu, bean orders and table reservations."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.26"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Sleeve Notes"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

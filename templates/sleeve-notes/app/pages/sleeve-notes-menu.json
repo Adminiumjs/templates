@@ -1,0 +1,16 @@
+{
+  "ref": "sleeve-notes-menu",
+  "template": "page-crud",
+  "title": {
+    "key": "sleeve-notes.menu",
+    "fallback": "Menu"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "tag",
+    "order": 3
+  },
+  "bindings": {
+    "rows": "menu"
+  }
+}

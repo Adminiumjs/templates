@@ -1,0 +1,49 @@
+{
+  "ref": "kits",
+  "label": {
+    "en-US": "Kit"
+  },
+  "labelPlural": {
+    "en-US": "Kits"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 240,
+      "default": "",
+      "label": {
+        "en-US": "What is in it"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price a day"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

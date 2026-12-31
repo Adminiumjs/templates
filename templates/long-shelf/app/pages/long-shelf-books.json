@@ -1,0 +1,16 @@
+{
+  "ref": "long-shelf-books",
+  "template": "page-crud",
+  "title": {
+    "key": "long-shelf.books",
+    "fallback": "Books"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "book-open",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "books"
+  }
+}

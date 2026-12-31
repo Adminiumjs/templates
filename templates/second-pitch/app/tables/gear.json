@@ -1,0 +1,49 @@
+{
+  "ref": "gear",
+  "label": {
+    "en-US": "Piece of gear"
+  },
+  "labelPlural": {
+    "en-US": "Gear"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Description"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price a day"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

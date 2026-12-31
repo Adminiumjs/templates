@@ -1,0 +1,344 @@
+{
+  "book-ferry": {
+    "label": "Book-ferry",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-ferry-06320acc.webp",
+    "alt": "The Ferry Timetable, a thin red book",
+    "decorative": false
+  },
+  "book-ferry-moves": {
+    "label": "Book-ferry-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-ferry-moves-985ee1ef.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-salt": {
+    "label": "Book-salt",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-salt-45dc4781.webp",
+    "alt": "Salt on the Window Sill, a thin green book",
+    "decorative": false
+  },
+  "book-salt-moves": {
+    "label": "Book-salt-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-salt-moves-49fd7379.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "turn-salt": {
+    "label": "Turn-salt",
+    "shape": "tall",
+    "shows": "a book that turns round, large",
+    "search": "",
+    "file": "turn-salt-3ad2c348.webp",
+    "alt": "Salt on the Window Sill, a thin green book",
+    "decorative": false
+  },
+  "turn-salt-moves": {
+    "label": "Turn-salt-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "turn-salt-moves-7aca4c4b.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-eleven": {
+    "label": "Book-eleven",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-eleven-00965389.webp",
+    "alt": "Eleven Small Rooms, a white book",
+    "decorative": false
+  },
+  "book-eleven-moves": {
+    "label": "Book-eleven-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-eleven-moves-96d3f8b5.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-second": {
+    "label": "Book-second",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-second-9896d93a.webp",
+    "alt": "The Second Mrs Lund, a sky blue book",
+    "decorative": false
+  },
+  "book-second-moves": {
+    "label": "Book-second-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-second-moves-59247a92.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-orchard": {
+    "label": "Book-orchard",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-orchard-07ca0dd4.webp",
+    "alt": "An Orchard in the Fog, a yellow book",
+    "decorative": false
+  },
+  "book-orchard-moves": {
+    "label": "Book-orchard-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-orchard-moves-c421a0ff.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-night": {
+    "label": "Book-night",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-night-6bbf9492.webp",
+    "alt": "Night Shift at the Zoo, a black book",
+    "decorative": false
+  },
+  "book-night-moves": {
+    "label": "Book-night-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-night-moves-1d2a45c2.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "turn-night": {
+    "label": "Turn-night",
+    "shape": "tall",
+    "shows": "a book that turns round, large",
+    "search": "",
+    "file": "turn-night-6b52c967.webp",
+    "alt": "Night Shift at the Zoo, a black book",
+    "decorative": false
+  },
+  "turn-night-moves": {
+    "label": "Turn-night-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "turn-night-moves-22a388da.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-north": {
+    "label": "Book-north",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-north-fc1b0abd.webp",
+    "alt": "North of Nearly, a pink book",
+    "decorative": false
+  },
+  "book-north-moves": {
+    "label": "Book-north-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-north-moves-5c4c08dd.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-bridge": {
+    "label": "Book-bridge",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-bridge-c321041e.webp",
+    "alt": "Nine Bridges to Cross, a blue book",
+    "decorative": false
+  },
+  "book-bridge-moves": {
+    "label": "Book-bridge-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-bridge-moves-06bc6399.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "turn-bridge": {
+    "label": "Turn-bridge",
+    "shape": "tall",
+    "shows": "a book that turns round, large",
+    "search": "",
+    "file": "turn-bridge-1af7e4d9.webp",
+    "alt": "Nine Bridges to Cross, a blue book",
+    "decorative": false
+  },
+  "turn-bridge-moves": {
+    "label": "Turn-bridge-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "turn-bridge-moves-754ec776.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-winter": {
+    "label": "Book-winter",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-winter-8a6522d0.webp",
+    "alt": "The Long Winter Table, a thick green book",
+    "decorative": false
+  },
+  "book-winter-moves": {
+    "label": "Book-winter-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-winter-moves-fa0a286e.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "book-tide": {
+    "label": "Book-tide",
+    "shape": "tall",
+    "shows": "a book that turns round",
+    "search": "",
+    "file": "book-tide-d769ed81.webp",
+    "alt": "Everything the Tide Took, a very thick red book",
+    "decorative": false
+  },
+  "book-tide-moves": {
+    "label": "Book-tide-moves",
+    "shape": "tall",
+    "shows": "how it turns",
+    "search": "",
+    "file": "book-tide-moves-d9d4e246.webp",
+    "alt": "For the page only: how the book moves",
+    "decorative": false
+  },
+  "wall": {
+    "label": "Wall",
+    "shape": "wide",
+    "shows": "a wall with sunlight",
+    "search": "",
+    "file": "wall-96f78ee7.webp",
+    "alt": "A pale wall with the light of a tall window and the shadows of leaves on it",
+    "decorative": false
+  },
+  "room": {
+    "label": "Room",
+    "shape": "wide",
+    "shows": "the shop",
+    "search": "",
+    "file": "room-cb09fb20.webp",
+    "alt": "One long green shelf of coloured books runs along a white wall, and a woman in a red coat walks along it",
+    "decorative": false
+  },
+  "evening": {
+    "label": "Evening",
+    "shape": "tall",
+    "shows": "a short book",
+    "search": "",
+    "file": "evening-ed08aa14.webp",
+    "alt": "A man with grey curls reads a thin red book on the window sill in the evening",
+    "decorative": false
+  },
+  "weekend": {
+    "label": "Weekend",
+    "shape": "tall",
+    "shows": "a weekend",
+    "search": "",
+    "file": "weekend-db49fed1.webp",
+    "alt": "A woman lies in the grass and reads a blue book",
+    "decorative": false
+  },
+  "winter": {
+    "label": "Winter",
+    "shape": "wide",
+    "shows": "a long book",
+    "search": "",
+    "file": "winter-14243910.webp",
+    "alt": "A woman in a green armchair reads an enormous book while it snows outside",
+    "decorative": false
+  },
+  "reading": {
+    "label": "Reading",
+    "shape": "wide",
+    "shows": "an evening reading",
+    "search": "",
+    "file": "reading-e207151b.webp",
+    "alt": "A woman reads aloud in front of the long shelf, and people on green chairs listen and laugh",
+    "decorative": false
+  },
+  "hand": {
+    "label": "Hand",
+    "shape": "wide",
+    "shows": "a book is taken out",
+    "search": "",
+    "file": "hand-92ee6d23.webp",
+    "alt": "A hand takes a red book out of the shelf",
+    "decorative": false
+  },
+  "parcels": {
+    "label": "Parcels",
+    "shape": "wide",
+    "shows": "books as presents",
+    "search": "",
+    "file": "parcels-87b419dc.webp",
+    "alt": "Three books wrapped in red paper with white string",
+    "decorative": false
+  },
+  "dog": {
+    "label": "Dog",
+    "shape": "tall",
+    "shows": "the bookseller and the dog",
+    "search": "",
+    "file": "dog-ebf7c9d2.webp",
+    "alt": "The bookseller reads on a low stool, and a very long dachshund sleeps along the shelf",
+    "decorative": false
+  },
+  "slips": {
+    "label": "Slips",
+    "shape": "tall",
+    "shows": "reserved books",
+    "search": "",
+    "file": "slips-4cd72656.webp",
+    "alt": "Nine books on a small shelf, each with a white paper slip in it",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-ddfba379.webp",
+    "alt": "The logo: a dachshund with books for a body, and the name on two lines",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-8b5480d5.webp",
+    "alt": "The logo: a dachshund with books for a body, and the name on two lines",
+    "decorative": false
+  }
+}

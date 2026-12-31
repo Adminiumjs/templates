@@ -1,0 +1,245 @@
+{
+  "box-2": {
+    "label": "Box-2",
+    "shape": "wide",
+    "shows": "the same box, part 2",
+    "search": "",
+    "file": "box-2-02682eb4.webp",
+    "alt": "The box goes on folding",
+    "decorative": false
+  },
+  "box-3": {
+    "label": "Box-3",
+    "shape": "wide",
+    "shows": "the same box, part 3",
+    "search": "",
+    "file": "box-3-eec46bb6.webp",
+    "alt": "The box goes on folding",
+    "decorative": false
+  },
+  "box-4": {
+    "label": "Box-4",
+    "shape": "wide",
+    "shows": "the same box, part 4",
+    "search": "",
+    "file": "box-4-e9a4dfe9.webp",
+    "alt": "The box goes on folding",
+    "decorative": false
+  },
+  "box-5": {
+    "label": "Box-5",
+    "shape": "wide",
+    "shows": "the same box, part 5",
+    "search": "",
+    "file": "box-5-0922084b.webp",
+    "alt": "The box goes on folding",
+    "decorative": false
+  },
+  "box-6": {
+    "label": "Box-6",
+    "shape": "wide",
+    "shows": "the same box, part 6",
+    "search": "",
+    "file": "box-6-e0747e61.webp",
+    "alt": "The box goes on folding",
+    "decorative": false
+  },
+  "box-7": {
+    "label": "Box-7",
+    "shape": "wide",
+    "shows": "the same box, part 7",
+    "search": "",
+    "file": "box-7-2f9bc10e.webp",
+    "alt": "The box goes on folding",
+    "decorative": false
+  },
+  "box-8": {
+    "label": "Box-8",
+    "shape": "wide",
+    "shows": "the same box, part 8",
+    "search": "",
+    "file": "box-8-acaf3506.webp",
+    "alt": "The box goes on folding",
+    "decorative": false
+  },
+  "box-moves": {
+    "label": "Box-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-moves-b936c010.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box-2-moves": {
+    "label": "Box-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-2-moves-7db30853.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box-3-moves": {
+    "label": "Box-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-3-moves-41dc9575.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box-4-moves": {
+    "label": "Box-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-4-moves-76970fac.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box-5-moves": {
+    "label": "Box-5-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-5-moves-537c7c54.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box-6-moves": {
+    "label": "Box-6-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-6-moves-8055ddc9.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box-7-moves": {
+    "label": "Box-7-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-7-moves-0c13aec9.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box-8-moves": {
+    "label": "Box-8-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "box-8-moves-d0c7d1dc.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "box": {
+    "label": "Box",
+    "shape": "wide",
+    "shows": "the box that folds",
+    "search": "",
+    "file": "box-a518bc49.webp",
+    "alt": "A flat printed sheet, yellow inside, that folds itself into a cyan box",
+    "decorative": false
+  },
+  "press": {
+    "label": "Press",
+    "shape": "wide",
+    "shows": "the press",
+    "search": "",
+    "file": "press-a94a17e0.webp",
+    "alt": "A long four-colour printing press in a bright hall, with printed sheets flying into the stack",
+    "decorative": false
+  },
+  "press-light": {
+    "label": "Press-light",
+    "shape": "wide",
+    "shows": "the press, lighter at the top",
+    "search": "",
+    "file": "press-light-abfe448d.webp",
+    "alt": "A long four-colour printing press in a bright hall, with printed sheets flying into the stack",
+    "decorative": false
+  },
+  "loupe": {
+    "label": "Loupe",
+    "shape": "tall",
+    "shows": "the loupe",
+    "search": "",
+    "file": "loupe-a4511023.webp",
+    "alt": "A loupe on a printed sheet",
+    "decorative": false
+  },
+  "stack": {
+    "label": "Stack",
+    "shape": "wide",
+    "shows": "paper",
+    "search": "",
+    "file": "stack-a1aebf8c.webp",
+    "alt": "The coloured edges of thick stacks of paper",
+    "decorative": false
+  },
+  "printer": {
+    "label": "Printer",
+    "shape": "tall",
+    "shows": "the printer",
+    "search": "",
+    "file": "printer-39c4d2c7.webp",
+    "alt": "A printer holds a fresh proof sheet up to the light",
+    "decorative": false
+  },
+  "ink": {
+    "label": "Ink",
+    "shape": "tall",
+    "shows": "ink",
+    "search": "",
+    "file": "ink-a157c5e3.webp",
+    "alt": "A spatula lifts thick cyan ink from an open tin beside yellow and black",
+    "decorative": false
+  },
+  "cutter": {
+    "label": "Cutter",
+    "shape": "tall",
+    "shows": "the cutter",
+    "search": "",
+    "file": "cutter-c468c4cb.webp",
+    "alt": "A large paper cutter with a clean stack of printed sheets under its blade",
+    "decorative": false
+  },
+  "goods": {
+    "label": "Goods",
+    "shape": "wide",
+    "shows": "what we print",
+    "search": "",
+    "file": "goods-acbd9ea1.webp",
+    "alt": "A box, books, cards, a poster and labels in cyan, yellow and black on white",
+    "decorative": false
+  },
+  "wall": {
+    "label": "Wall",
+    "shape": "tall",
+    "shows": "the wall",
+    "search": "",
+    "file": "wall-eeaae65b.webp",
+    "alt": "A man looks at a wall full of posters",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-42dfedb2.webp",
+    "alt": "The logo: a square with crop marks at its corners, and the name",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-9f4b2779.webp",
+    "alt": "The logo: a square with crop marks at its corners, and the name",
+    "decorative": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "bleed-trim",
+  "name": "Bleed & Trim",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "bleed-trim.description",
+    "fallback": "A printing house: what it prints with prices, papers, and quotes with sizes, numbers and dates."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.27"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Bleed & Trim"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

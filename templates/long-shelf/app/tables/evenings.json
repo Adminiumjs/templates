@@ -1,0 +1,49 @@
+{
+  "ref": "evenings",
+  "label": {
+    "en-US": "Evening"
+  },
+  "labelPlural": {
+    "en-US": "Evenings"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Who reads what"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Description"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Day and time"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "ref": "reservations",
+  "label": {
+    "en-US": "Reservation"
+  },
+  "labelPlural": {
+    "en-US": "Reservations"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "guests",
+      "type": "enum",
+      "enum": [
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "Five or six"
+      ],
+      "label": {
+        "en-US": "People"
+      }
+    },
+    {
+      "ref": "date",
+      "type": "date",
+      "label": {
+        "en-US": "Day"
+      }
+    },
+    {
+      "ref": "time",
+      "type": "time",
+      "label": {
+        "en-US": "Time"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Note"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

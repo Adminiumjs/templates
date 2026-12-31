@@ -1,0 +1,16 @@
+{
+  "ref": "nightjar-samples",
+  "template": "page-crud",
+  "title": {
+    "key": "nightjar.samples",
+    "fallback": "Sample orders"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "package",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "samples"
+  }
+}

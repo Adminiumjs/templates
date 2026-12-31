@@ -1,0 +1,49 @@
+{
+  "ref": "products",
+  "label": {
+    "en-US": "Product"
+  },
+  "labelPlural": {
+    "en-US": "Products"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Product"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "What is in the price"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

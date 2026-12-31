@@ -1,0 +1,79 @@
+{
+  "format": "adminium.sample/1",
+  "app": "nightjar",
+  "tables": [
+    {
+      "ref": "sessions",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "night": "2027-01-15",
+          "start": "20:30",
+          "people": "Two",
+          "note": "I wear something with vetiver. My sister can’t stand vanilla."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "night": "2027-01-16",
+          "start": "22:00",
+          "people": "One",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "ref": "samples",
+      "rows": [
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "scent": "All four",
+          "address": "Mill Road, Riverside",
+          "note": ""
+        },
+        {
+          "name": "Dan Example",
+          "contact": "dan@example.com",
+          "scent": "Last Tram",
+          "address": "Linden Street, Old Town",
+          "note": "You left your scarf in the tram. This is the next best thing."
+        }
+      ]
+    },
+    {
+      "ref": "scents",
+      "rows": [
+        {
+          "name": "After Rain",
+          "notes": "23:40. Wet rope, orange peel, sea salt, a little diesel",
+          "size": "50 ml",
+          "price": 118,
+          "rank": 10
+        },
+        {
+          "name": "Last Tram",
+          "notes": "00:52. Warm dust, old leather, violets from somebody’s coat",
+          "size": "50 ml",
+          "price": 118,
+          "rank": 20
+        },
+        {
+          "name": "Back Door",
+          "notes": "03:30. Bread crust, cardamom, cold air, smoke",
+          "size": "50 ml",
+          "price": 118,
+          "rank": 30
+        },
+        {
+          "name": "Before the Birds",
+          "notes": "04:50. Tomato leaf, wet stone, jasmine closing for the day",
+          "size": "50 ml",
+          "price": 124,
+          "rank": 40
+        }
+      ]
+    }
+  ]
+}

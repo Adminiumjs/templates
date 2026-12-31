@@ -1,0 +1,3364 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#08090b",
+        "surface": "#111418",
+        "surface-2": "#1b2026",
+        "fg": "#eef1f3",
+        "fg-muted": "#a3acb4",
+        "border": "#39414a",
+        "accent": "#f39a35",
+        "accent-fg": "#0b0a08",
+        "accent-2": "#1b2026",
+        "accent-2-fg": "#eef1f3"
+      },
+      "dark": {
+        "bg": "#08090b",
+        "surface": "#111418",
+        "surface-2": "#1b2026",
+        "fg": "#eef1f3",
+        "fg-muted": "#a3acb4",
+        "border": "#39414a",
+        "accent": "#f39a35",
+        "accent-fg": "#0b0a08",
+        "accent-2": "#1b2026",
+        "accent-2-fg": "#eef1f3"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Tenor Sans",
+          "weights": [
+            400
+          ]
+        },
+        {
+          "family": "Commissioner",
+          "weights": [
+            400,
+            600
+          ]
+        }
+      ],
+      "heading": "Tenor Sans",
+      "body": "Commissioner"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "layer": "front",
+      "background": "bg"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "l"
+        },
+        "phone": {
+          "textSize": "m"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "scents",
+          "samples",
+          "session",
+          "shop"
+        ],
+        "phone": {
+          "visible": false
+        }
+      },
+      {
+        "id": "header-nav-phone",
+        "kind": "nav",
+        "pages": [
+          "scents",
+          "samples"
+        ],
+        "style": {
+          "visible": false
+        },
+        "phone": {
+          "visible": true
+        }
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-all",
+        "kind": "stack",
+        "style": {
+          "gap": "xl",
+          "align": "center"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo"
+            },
+            "style": {
+              "textSize": "6xl"
+            },
+            "phone": {
+              "textSize": "4xl"
+            }
+          },
+          {
+            "id": "footer-nav",
+            "kind": "nav",
+            "pages": [
+              "home",
+              "scents",
+              "samples",
+              "session",
+              "shop"
+            ]
+          },
+          {
+            "id": "footer-line",
+            "kind": "text",
+            "as": "paragraph",
+            "text": "footer.line",
+            "style": {
+              "textAlign": "center"
+            }
+          },
+          {
+            "id": "footer-credits",
+            "kind": "text",
+            "as": "paragraph",
+            "text": "footer.credits",
+            "style": {
+              "textSize": "s",
+              "textAlign": "center",
+              "color": "fg-muted"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "The bottle",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "l"
+          },
+          "children": [
+            {
+              "id": "hero-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "none",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "hero-words",
+                  "kind": "stack",
+                  "style": {
+                    "paddingBlock": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "hero.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "hero-stage",
+                  "kind": "stack",
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "hero-film",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "bottle",
+                        "alt": "bottle.alt"
+                      },
+                      "style": {
+                        "background": "none",
+                        "radius": "none",
+                        "ratio": "tall"
+                      },
+                      "film": {
+                        "columns": 6,
+                        "count": 96,
+                        "sheets": [
+                          "bottle-2",
+                          "bottle-3",
+                          "bottle-4"
+                        ],
+                        "moves": {
+                          "pictures": [
+                            "bottle-moves",
+                            "bottle-2-moves",
+                            "bottle-3-moves",
+                            "bottle-4-moves"
+                          ],
+                          "reach": 0.004
+                        }
+                      },
+                      "motion": {
+                        "pointer": "play"
+                      }
+                    }
+                  ],
+                  "motion": {
+                    "appear": "fade"
+                  }
+                },
+                {
+                  "id": "hero-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start",
+                    "paddingBlock": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.text",
+                      "style": {
+                        "textSize": "l"
+                      },
+                      "tablet": {
+                        "textSize": "m"
+                      },
+                      "motion": {
+                        "appear": "fade"
+                      }
+                    },
+                    {
+                      "id": "hero-buttons",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "hero-samples",
+                          "kind": "button",
+                          "label": "hero.samples",
+                          "link": {
+                            "kind": "page",
+                            "page": "samples"
+                          }
+                        },
+                        {
+                          "id": "hero-scents",
+                          "kind": "button",
+                          "label": "hero.scents",
+                          "link": {
+                            "kind": "page",
+                            "page": "scents"
+                          },
+                          "look": "secondary"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "places",
+          "kind": "section",
+          "name": "Four places",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "places-all",
+              "kind": "stack",
+              "style": {
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "places-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "places.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "places-grid",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 4,
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "p-harbour",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "p-harbour-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "harbour",
+                            "alt": "harbour.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          },
+                          "phone": {
+                            "ratio": "photo"
+                          },
+                          "motion": {
+                            "hover": "zoom"
+                          }
+                        },
+                        {
+                          "id": "p-harbour-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "p-harbour-h",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "harbour.hour",
+                              "style": {
+                                "textSize": "l",
+                                "color": "accent"
+                              }
+                            },
+                            {
+                              "id": "p-harbour-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "harbour.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "p-harbour-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "harbour.notes",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p-tram",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "p-tram-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "tram",
+                            "alt": "tram.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          },
+                          "phone": {
+                            "ratio": "photo"
+                          },
+                          "motion": {
+                            "hover": "zoom"
+                          }
+                        },
+                        {
+                          "id": "p-tram-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "p-tram-h",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "tram.hour",
+                              "style": {
+                                "textSize": "l",
+                                "color": "accent"
+                              }
+                            },
+                            {
+                              "id": "p-tram-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "tram.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "p-tram-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "tram.notes",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p-bakery",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "p-bakery-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "bakery",
+                            "alt": "bakery.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          },
+                          "phone": {
+                            "ratio": "photo"
+                          },
+                          "motion": {
+                            "hover": "zoom"
+                          }
+                        },
+                        {
+                          "id": "p-bakery-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "p-bakery-h",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "bakery.hour",
+                              "style": {
+                                "textSize": "l",
+                                "color": "accent"
+                              }
+                            },
+                            {
+                              "id": "p-bakery-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "bakery.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "p-bakery-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "bakery.notes",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p-garden",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "p-garden-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "garden",
+                            "alt": "garden.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          },
+                          "phone": {
+                            "ratio": "photo"
+                          },
+                          "motion": {
+                            "hover": "zoom"
+                          }
+                        },
+                        {
+                          "id": "p-garden-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "p-garden-h",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "garden.hour",
+                              "style": {
+                                "textSize": "l",
+                                "color": "accent"
+                              }
+                            },
+                            {
+                              "id": "p-garden-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "garden.name",
+                              "style": {
+                                "textSize": "2xl"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "p-garden-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "garden.notes",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "tablet": {
+                    "columns": 2
+                  },
+                  "phone": {
+                    "columns": 1,
+                    "gap": "xl"
+                  },
+                  "motion": {
+                    "stagger": true,
+                    "appear": "unveil"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skin",
+          "kind": "section",
+          "name": "On your skin",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "skin-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "none",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "skin-stage",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "skin-film",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "bottle",
+                        "alt": "bottle.alt"
+                      },
+                      "style": {
+                        "background": "none",
+                        "radius": "none",
+                        "ratio": "tall"
+                      },
+                      "film": {
+                        "columns": 6,
+                        "count": 96,
+                        "sheets": [
+                          "bottle-2",
+                          "bottle-3",
+                          "bottle-4"
+                        ],
+                        "moves": {
+                          "pictures": [
+                            "bottle-moves",
+                            "bottle-2-moves",
+                            "bottle-3-moves",
+                            "bottle-4-moves"
+                          ],
+                          "reach": 0.004
+                        }
+                      },
+                      "motion": {
+                        "scroll": "play"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "2xl",
+                    "paddingBlock": "m"
+                  }
+                },
+                {
+                  "id": "skin-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "2xl",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "skin-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "skin.title",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular",
+                        "color": "fg-muted"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "skin-steps",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "skin-0",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "skin-0-h",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "skin.0.when",
+                              "style": {
+                                "color": "accent",
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "skin-0-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "skin.0.name",
+                              "style": {
+                                "textSize": "4xl"
+                              },
+                              "tablet": {
+                                "textSize": "2xl"
+                              },
+                              "phone": {
+                                "textSize": "3xl"
+                              }
+                            },
+                            {
+                              "id": "skin-0-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "skin.0.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "skin-1",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "skin-1-h",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "skin.1.when",
+                              "style": {
+                                "color": "accent",
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "skin-1-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "skin.1.name",
+                              "style": {
+                                "textSize": "4xl"
+                              },
+                              "tablet": {
+                                "textSize": "2xl"
+                              },
+                              "phone": {
+                                "textSize": "3xl"
+                              }
+                            },
+                            {
+                              "id": "skin-1-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "skin.1.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "skin-2",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "skin-2-h",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "skin.2.when",
+                              "style": {
+                                "color": "accent",
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "skin-2-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "skin.2.name",
+                              "style": {
+                                "textSize": "4xl"
+                              },
+                              "tablet": {
+                                "textSize": "2xl"
+                              },
+                              "phone": {
+                                "textSize": "3xl"
+                              }
+                            },
+                            {
+                              "id": "skin-2-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "skin.2.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "scroll": "steps"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "gap": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "none"
+              }
+            }
+          ],
+          "motion": {
+            "scroll": "hold"
+          }
+        },
+        {
+          "id": "hand",
+          "kind": "section",
+          "name": "Who mixes it",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "hand-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "hand-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "pipette",
+                    "alt": "pipette.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                },
+                {
+                  "id": "hand-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "hand-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "hand.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "hand-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hand.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "hand-link",
+                      "kind": "button",
+                      "label": "hand.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "session"
+                      },
+                      "look": "secondary"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "night",
+          "kind": "section",
+          "name": "A session",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end"
+          },
+          "children": [
+            {
+              "id": "night-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "session",
+                "alt": "session.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far",
+                "idle": "breathe"
+              }
+            },
+            {
+              "id": "night-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "night-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "night.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "night-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "night-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "night.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "night-link",
+                      "kind": "button",
+                      "label": "night.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "session"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vials",
+          "kind": "section",
+          "name": "Samples",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "vials-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "vials-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "vials-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "vials.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "vials-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "vials.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "vials-link",
+                      "kind": "button",
+                      "label": "vials.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "samples"
+                      },
+                      "style": {
+                        "background": "bg",
+                        "color": "fg"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "vials-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "vials",
+                    "alt": "vials.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scents",
+      "address": "scents",
+      "title": "scents.title",
+      "description": "scents.description",
+      "sections": [
+        {
+          "id": "scents-top",
+          "kind": "section",
+          "name": "Scents",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "center",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "scents-head",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "scents-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "scents-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "scents.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "scents-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "scents.lead",
+                      "style": {
+                        "textSize": "l"
+                      },
+                      "motion": {
+                        "appear": "fade"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "scents-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bottle",
+                    "alt": "bottle.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "tall"
+                  },
+                  "film": {
+                    "columns": 6,
+                    "count": 96,
+                    "sheets": [
+                      "bottle-2",
+                      "bottle-3",
+                      "bottle-4"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "bottle-moves",
+                        "bottle-2-moves",
+                        "bottle-3-moves",
+                        "bottle-4-moves"
+                      ],
+                      "reach": 0.004
+                    }
+                  },
+                  "motion": {
+                    "pointer": "play"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "scents-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "scents-rows",
+              "kind": "rows",
+              "entry": "scents",
+              "style": {
+                "columns": 1,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "scents-rows-i",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "scents-rows-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "scents-rows-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "l",
+                        "align": "center",
+                        "paddingBlock": "xl"
+                      },
+                      "children": [
+                        {
+                          "id": "scents-rows-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "scents-rows-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "4xl",
+                                "font": "heading"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "scents-rows-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "textSize": "l",
+                                "color": "fg-muted"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "scents-rows-e",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s",
+                            "align": "end"
+                          },
+                          "children": [
+                            {
+                              "id": "scents-rows-p",
+                              "kind": "field",
+                              "column": "price",
+                              "as": "money",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "color": "accent"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "scents-rows-s",
+                              "kind": "field",
+                              "column": "size",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "refill",
+          "kind": "section",
+          "name": "Refill",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "refill-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "refill-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "refill-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "refill.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "refill-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "refill.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "refill-link",
+                      "kind": "button",
+                      "label": "hero.samples",
+                      "link": {
+                        "kind": "page",
+                        "page": "samples"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "refill-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "shop",
+                    "alt": "shop.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "samples",
+      "address": "samples",
+      "title": "samples.title",
+      "description": "samples.description",
+      "sections": [
+        {
+          "id": "samples-form",
+          "kind": "section",
+          "name": "Samples",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "samples-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "samples-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "vials",
+                    "alt": "vials.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  },
+                  "motion": {
+                    "hover": "zoom"
+                  }
+                },
+                {
+                  "id": "samples-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xl",
+                    "padding": "xl",
+                    "paddingBlock": "2xl"
+                  },
+                  "children": [
+                    {
+                      "id": "samples-pad",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "samples-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 1,
+                          "text": "samples.heading",
+                          "style": {
+                            "textSize": "5xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "3xl"
+                          },
+                          "phone": {
+                            "textSize": "4xl"
+                          },
+                          "motion": {
+                            "appear": "words"
+                          }
+                        },
+                        {
+                          "id": "samples-lead",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "samples.lead",
+                          "style": {
+                            "textSize": "l"
+                          },
+                          "motion": {
+                            "appear": "fade"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "order",
+                      "kind": "form",
+                      "entry": "samples",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "order.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "order.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "scent",
+                          "label": "order.scent",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "address",
+                          "label": "order.address",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "order.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "order.send",
+                      "done": "order.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "address": "session",
+      "title": "session.title",
+      "description": "session.description",
+      "sections": [
+        {
+          "id": "session-top",
+          "kind": "section",
+          "name": "A session",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end"
+          },
+          "children": [
+            {
+              "id": "session-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "session",
+                "alt": "session.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "session-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "session-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "session.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "session-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "session.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "session-form",
+          "kind": "section",
+          "name": "Book",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "session-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "session-book",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "night.link",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "2xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "ask",
+                  "kind": "form",
+                  "entry": "sessions",
+                  "fields": [
+                    {
+                      "column": "name",
+                      "label": "ask.name",
+                      "kind": "text",
+                      "required": true
+                    },
+                    {
+                      "column": "contact",
+                      "label": "ask.contact",
+                      "kind": "email",
+                      "required": true
+                    },
+                    {
+                      "column": "night",
+                      "label": "ask.night",
+                      "kind": "date",
+                      "required": true
+                    },
+                    {
+                      "column": "start",
+                      "label": "ask.start",
+                      "kind": "choice",
+                      "required": true
+                    },
+                    {
+                      "column": "people",
+                      "label": "ask.people",
+                      "kind": "choice",
+                      "required": true
+                    },
+                    {
+                      "column": "note",
+                      "label": "ask.note",
+                      "kind": "long"
+                    }
+                  ],
+                  "submit": "ask.send",
+                  "done": "ask.done"
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "address": "shop",
+      "title": "shop.title",
+      "description": "shop.description",
+      "sections": [
+        {
+          "id": "shop-top",
+          "kind": "section",
+          "name": "The shop",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "shop-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "shop-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "shop",
+                    "alt": "shop.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "hover": "zoom"
+                  },
+                  "tablet": {
+                    "ratio": "tall"
+                  }
+                },
+                {
+                  "id": "shop-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "end",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "shop-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "shop.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "shop-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "shop.lead",
+                      "style": {
+                        "textSize": "l"
+                      },
+                      "motion": {
+                        "appear": "fade"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  },
+                  "tablet": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              },
+              "tablet": {
+                "split": "2-3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "open",
+          "kind": "section",
+          "name": "Open",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "open-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "open-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "open.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "open-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "open-list-1",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-1-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.day"
+                        },
+                        {
+                          "id": "open-list-1-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "open-list-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "open-list-2",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-2-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.day"
+                        },
+                        {
+                          "id": "open-list-2-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "open-list-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "open-list-3",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-3-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.day"
+                        },
+                        {
+                          "id": "open-list-3-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "textSize": "m"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "2xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-long",
+                      "kind": "disclosure",
+                      "summary": "faq.long.q",
+                      "children": [
+                        {
+                          "id": "faq-long-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.long.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-who",
+                      "kind": "disclosure",
+                      "summary": "faq.who.q",
+                      "children": [
+                        {
+                          "id": "faq-who-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.who.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-skin",
+                      "kind": "disclosure",
+                      "summary": "faq.skin.q",
+                      "children": [
+                        {
+                          "id": "faq-skin-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.skin.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "center"
+          },
+          "children": [
+            {
+              "id": "missing-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "missing-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "missing-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "missing.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "missing-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "missing.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "missing-home",
+                      "kind": "button",
+                      "label": "missing.home",
+                      "link": {
+                        "kind": "page",
+                        "page": "home"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "missing-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bottle",
+                    "alt": "bottle.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "tall"
+                  },
+                  "film": {
+                    "columns": 6,
+                    "count": 96,
+                    "sheets": [
+                      "bottle-2",
+                      "bottle-3",
+                      "bottle-4"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "bottle-moves",
+                        "bottle-2-moves",
+                        "bottle-3-moves",
+                        "bottle-4-moves"
+                      ],
+                      "reach": 0.004
+                    }
+                  },
+                  "motion": {
+                    "pointer": "play"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Nightjar",
+      "home.title": "Home",
+      "home.description": "Nightjar makes four perfumes, each of them a place at a certain hour of the night.",
+      "hero.title": "Perfume for people who stay up",
+      "hero.text": "Four scents. Each one is a real place at one real hour of the night. We stood there and wrote down what it smelled of.",
+      "hero.samples": "Try all four",
+      "hero.scents": "The scents",
+      "places.title": "We were there. It was dark.",
+      "harbour.hour": "23:40",
+      "harbour.name": "After Rain",
+      "harbour.notes": "Wet rope, orange peel, a little diesel",
+      "tram.hour": "00:52",
+      "tram.name": "Last Tram",
+      "tram.notes": "Warm dust, leather, somebody’s violets",
+      "bakery.hour": "03:30",
+      "bakery.name": "Back Door",
+      "bakery.notes": "Crust, cold air, cardamom",
+      "garden.hour": "04:50",
+      "garden.name": "Before the Birds",
+      "garden.notes": "Tomato leaf, wet stone, jasmine closing",
+      "skin.title": "What it does on you",
+      "skin.0.when": "The first ten minutes",
+      "skin.0.name": "It says hello, loudly",
+      "skin.0.text": "Peel, pepper, salt. Don’t judge it now. Put on your shoes.",
+      "skin.1.when": "The next four hours",
+      "skin.1.name": "Then it is the place",
+      "skin.1.text": "Rope, leather, bread. People lean in and ask where you have been.",
+      "skin.2.when": "The next morning",
+      "skin.2.name": "And the scarf remembers",
+      "skin.2.text": "Wood, smoke and you. This is the part we work on longest.",
+      "hand.title": "41 tries, one bottle",
+      "hand.text": "Mira Voss mixes everything herself, at night, with the window open. Last Tram took her forty-one versions. Number forty smelled of the bus.",
+      "hand.link": "Meet her at a session",
+      "night.title": "We open when it gets dark",
+      "night.text": "A session is an hour with the four scents, no music and very little light. You notice more when there is nothing to look at.",
+      "night.link": "Book a session",
+      "vials.title": "Four nights in the post",
+      "vials.text": "Four small vials for 12 euros. Wear each for a whole evening before you decide. Whoever then buys a bottle gets the 12 back.",
+      "vials.link": "Order the samples",
+      "scents.title": "Scents",
+      "scents.description": "The four perfumes of Nightjar, with sizes and prices.",
+      "scents.heading": "Four, and no fifth",
+      "scents.lead": "We are asked for a day scent about once a week. No.",
+      "refill.title": "Bring the bottle back",
+      "refill.text": "It is heavy because it is meant to stay. A refill costs little more than half, and we polish the glass while you wait.",
+      "samples.title": "Samples",
+      "samples.description": "Order the four Nightjar samples by post.",
+      "samples.heading": "Four nights, 12 euros",
+      "samples.lead": "They leave on the day you order, in an envelope that fits through the door.",
+      "order.name": "Your name",
+      "order.contact": "Your e-mail address",
+      "order.scent": "Which one?",
+      "order.address": "Street, house number and town",
+      "order.note": "A line for the card, if it is a present",
+      "order.send": "Order the samples",
+      "order.done": "Thank you. We write to you for the postcode, and the envelope leaves the same day.",
+      "session.title": "Session",
+      "session.description": "Book an hour with the four scents at Nightjar, after dark.",
+      "session.heading": "One hour, almost no light",
+      "session.lead": "Please come without perfume. Coffee before is fine, garlic is not.",
+      "ask.name": "Your name",
+      "ask.contact": "Your e-mail address",
+      "ask.night": "Which night?",
+      "ask.start": "When shall we start?",
+      "ask.people": "How many are you?",
+      "ask.note": "What do you wear now? What can’t you stand?",
+      "ask.send": "Book the session",
+      "ask.done": "Thank you. We confirm by e-mail. The door has no sign, look for the lamp.",
+      "shop.title": "Shop",
+      "shop.description": "The Nightjar shop: hours, the way there and what people ask.",
+      "shop.heading": "Look for the lamp",
+      "shop.lead": "Chandler’s Steps, halfway down. There is no sign. If the lamp is lit, we are there.",
+      "open.title": "From dusk",
+      "hours.1.day": "Tuesday to Thursday",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "Friday and Saturday",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "Sunday and Monday",
+      "hours.3.time": "Closed, we sleep",
+      "faq.title": "Often asked",
+      "faq.long.q": "How long does it last?",
+      "faq.long.a": "On skin until the morning, on wool for about a week. Before the Birds is the shortest of the four. So is the hour.",
+      "faq.who.q": "Is it for women or for men?",
+      "faq.who.a": "It is for the evening.",
+      "faq.skin.q": "I have sensitive skin. Can I wear it?",
+      "faq.skin.a": "Every bottle and every vial has the full list of what is in it. Try one drop on the inside of the elbow and wait a day.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Too dark to find",
+      "missing.text": "We looked for this page with a lamp. It isn’t here.",
+      "missing.home": "Back to the start",
+      "footer.line": "Chandler’s Steps, Old Harbour",
+      "footer.credits": "Photographs made with ChatGPT for this template, the bottle drawn in Blender. The people and the scents are invented.",
+      "bottle.alt": "A six-sided glass bottle with a black cap and amber perfume, turning in the dark",
+      "harbour.alt": "A harbour quay at night after rain, with coiled ropes and one lamp",
+      "tram.alt": "The inside of an empty old tram at night",
+      "bakery.alt": "Warm light falls from a bakery’s back door into a dark lane",
+      "garden.alt": "A garden wall with jasmine in the last dark before dawn",
+      "pipette.alt": "A perfumer lets a drop fall from a pipette by lamplight",
+      "session.alt": "Four people smell paper strips at a black table under one low lamp",
+      "vials.alt": "Four small amber vials in an open black envelope",
+      "shop.alt": "A small dark shop with one lamp and a row of amber bottles",
+      "rows.after-rain": "After Rain",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40. Wet rope, orange peel, sea salt, a little diesel",
+      "rows.50-ml": "50 ml",
+      "rows.last-tram": "Last Tram",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52. Warm dust, old leather, violets from somebody’s coat",
+      "rows.back-door": "Back Door",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30. Bread crust, cardamom, cold air, smoke",
+      "rows.before-the-birds": "Before the Birds",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50. Tomato leaf, wet stone, jasmine closing for the day",
+      "rows.all-four": "All four",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "One",
+      "rows.two": "Two",
+      "rows.three": "Three",
+      "rows.four": "Four",
+      "rows.asked": "Asked",
+      "rows.confirmed": "Confirmed",
+      "rows.been-here": "Been here",
+      "rows.like-a-stamp": "Like a stamp",
+      "rows.like-a-postcard": "Like a postcard",
+      "rows.like-a-magazine": "Like a magazine",
+      "rows.like-a-shoebox": "Like a shoebox",
+      "rows.like-a-door": "Like a door",
+      "rows.not-sure-yet": "Not sure yet"
+    },
+    "de": {
+      "site.name": "Nightjar",
+      "home.title": "Startseite",
+      "home.description": "Nightjar macht vier Parfums, jedes davon ein Ort zu einer bestimmten Stunde der Nacht.",
+      "hero.title": "Parfum für alle, die noch wach sind",
+      "hero.text": "Vier Düfte. Jeder ist ein echter Ort zu einer echten Stunde der Nacht. Wir standen dort und haben aufgeschrieben, wonach es roch.",
+      "hero.samples": "Alle vier testen",
+      "hero.scents": "Die Düfte",
+      "places.title": "Wir waren da. Es war dunkel.",
+      "harbour.hour": "23:40",
+      "harbour.name": "Nach dem Regen",
+      "harbour.notes": "Nasses Tauwerk, Orangenschale, ein wenig Diesel",
+      "tram.hour": "00:52",
+      "tram.name": "Letzte Tram",
+      "tram.notes": "Warmer Staub, Leder, Veilchen von irgendwem",
+      "bakery.hour": "03:30",
+      "bakery.name": "Hintertür",
+      "bakery.notes": "Kruste, kalte Luft, Kardamom",
+      "garden.hour": "04:50",
+      "garden.name": "Vor den Vögeln",
+      "garden.notes": "Tomatenblatt, nasser Stein, Jasmin, der sich schließt",
+      "skin.title": "Was auf der Haut passiert",
+      "skin.0.when": "Die ersten zehn Minuten",
+      "skin.0.name": "Er sagt Hallo, und zwar laut",
+      "skin.0.text": "Schale, Pfeffer, Salz. Urteilen Sie noch nicht. Ziehen Sie erst einmal Schuhe an.",
+      "skin.1.when": "Die nächsten vier Stunden",
+      "skin.1.name": "Dann wird er zum Ort",
+      "skin.1.text": "Tauwerk, Leder, Brot. Man beugt sich zu Ihnen und fragt, wo Sie gewesen sind.",
+      "skin.2.when": "Am nächsten Morgen",
+      "skin.2.name": "Und der Schal erinnert sich",
+      "skin.2.text": "Holz, Rauch und Sie. An diesem Teil arbeiten wir am längsten.",
+      "hand.title": "41 Ver­suche, ein Flakon",
+      "hand.text": "Mira Voss mischt alles selbst, nachts, bei offenem Fenster. Für „Letzte Tram“ brauchte sie einundvierzig Versionen. Nummer vierzig roch nach Bus.",
+      "hand.link": "Zur Duft­stunde mit Mira",
+      "night.title": "Wir öffnen, wenn es dunkel wird",
+      "night.text": "Eine Duftstunde, das sind sechzig Minuten mit den vier Düften, ohne Musik und mit sehr wenig Licht. Man merkt mehr, wenn es nichts zu sehen gibt.",
+      "night.link": "Duft­stunde buchen",
+      "vials.title": "Vier Nächte per Post",
+      "vials.text": "Vier kleine Proben für 12 Euro. Tragen Sie jede einen ganzen Abend lang, bevor Sie sich entscheiden. Wer danach einen Flakon kauft, bekommt die 12 Euro zurück.",
+      "vials.link": "Proben bestellen",
+      "scents.title": "Düfte",
+      "scents.description": "Die vier Parfums von Nightjar, mit Größen und Preisen.",
+      "scents.heading": "Vier, und kein fünfter",
+      "scents.lead": "Etwa einmal pro Woche fragt jemand nach einem Duft für den Tag. Nein.",
+      "refill.title": "Bringen Sie den Flakon zurück",
+      "refill.text": "Er ist schwer, weil er bleiben soll. Eine Nachfüllung kostet kaum mehr als die Hälfte, und während Sie warten, polieren wir das Glas.",
+      "samples.title": "Proben",
+      "samples.description": "Bestellen Sie die vier Duftproben von Nightjar per Post.",
+      "samples.heading": "Vier Nächte, 12 Euro",
+      "samples.lead": "Sie gehen noch am Tag Ihrer Bestellung raus, in einem Umschlag, der durch den Briefschlitz passt.",
+      "order.name": "Ihr Name",
+      "order.contact": "Ihre E-Mail-Adresse",
+      "order.scent": "Welcher Duft?",
+      "order.address": "Straße, Hausnummer und Ort",
+      "order.note": "Eine Zeile für die Karte, falls es ein Geschenk ist",
+      "order.send": "Proben bestellen",
+      "order.done": "Vielen Dank. Wir fragen Sie per E-Mail nach der Postleitzahl, und der Umschlag geht am selben Tag raus.",
+      "session.title": "Duft­stunde",
+      "session.description": "Buchen Sie bei Nightjar eine Stunde mit den vier Düften, wenn es dunkel ist.",
+      "session.heading": "Eine Stunde, fast kein Licht",
+      "session.lead": "Kommen Sie bitte ohne Parfum. Kaffee vorher ist in Ordnung, Knoblauch nicht.",
+      "ask.name": "Ihr Name",
+      "ask.contact": "Ihre E-Mail-Adresse",
+      "ask.night": "Welcher Abend?",
+      "ask.start": "Wann sollen wir anfangen?",
+      "ask.people": "Zu wievielt kommen Sie?",
+      "ask.note": "Welchen Duft tragen Sie zurzeit? Welchen ertragen Sie nicht?",
+      "ask.send": "Duft­stunde buchen",
+      "ask.done": "Vielen Dank. Wir bestätigen per E-Mail. An der Tür hängt kein Schild, achten Sie auf die Lampe.",
+      "shop.title": "Laden",
+      "shop.description": "Der Laden von Nightjar: Öffnungszeiten, der Weg dorthin und was oft gefragt wird.",
+      "shop.heading": "Achten Sie auf die Lampe",
+      "shop.lead": "Chandler’s Steps, auf halber Treppe. Ein Schild gibt es nicht. Brennt die Lampe, sind wir da.",
+      "open.title": "Ab der Dämme­rung",
+      "hours.1.day": "Dienstag bis Donnerstag",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "Freitag und Samstag",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "Sonntag und Montag",
+      "hours.3.time": "Geschlossen, wir schlafen",
+      "faq.title": "Oft gefragt",
+      "faq.long.q": "Wie lange hält der Duft?",
+      "faq.long.a": "Auf der Haut bis zum Morgen, auf Wolle etwa eine Woche. „Vor den Vögeln“ ist der kürzeste der vier. Die Stunde ist es auch.",
+      "faq.who.q": "Ist das für Damen oder für Herren?",
+      "faq.who.a": "Für den Abend.",
+      "faq.skin.q": "Ich habe empfindliche Haut. Kann ich Ihre Düfte tragen?",
+      "faq.skin.a": "Auf jedem Flakon und jeder Probe steht vollständig, was darin ist. Geben Sie einen Tropfen in die Armbeuge und warten Sie einen Tag.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Im Dunkeln nicht zu finden",
+      "missing.text": "Wir haben diese Seite mit einer Lampe gesucht. Hier ist sie nicht.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.line": "Chandler’s Steps, Alter Hafen",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt, der Flakon in Blender gezeichnet. Die Menschen und die Düfte sind erfunden.",
+      "bottle.alt": "Ein sechseckiger Glasflakon mit schwarzer Kappe und bernsteinfarbenem Parfum dreht sich im Dunkeln",
+      "harbour.alt": "Ein Hafenkai nachts nach dem Regen, mit aufgerollten Tauen und einer einzelnen Lampe",
+      "tram.alt": "Das Innere einer leeren alten Straßenbahn bei Nacht",
+      "bakery.alt": "Warmes Licht fällt aus der Hintertür einer Bäckerei in eine dunkle Gasse",
+      "garden.alt": "Eine Gartenmauer mit Jasmin im letzten Dunkel vor der Morgendämmerung",
+      "pipette.alt": "Eine Parfümeurin lässt im Lampenlicht einen Tropfen aus einer Pipette fallen",
+      "session.alt": "Vier Menschen riechen an Papierstreifen, an einem schwarzen Tisch unter einer niedrig hängenden Lampe",
+      "vials.alt": "Vier kleine bernsteinfarbene Glasröhrchen in einem offenen schwarzen Umschlag",
+      "shop.alt": "Ein kleiner dunkler Laden mit einer Lampe und einer Reihe bernsteinfarbener Flakons",
+      "rows.after-rain": "Nach dem Regen",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40. Nasses Tauwerk, Orangenschale, Meersalz, ein wenig Diesel",
+      "rows.50-ml": "50 ml",
+      "rows.last-tram": "Letzte Tram",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52. Warmer Staub, altes Leder, Veilchen von irgendeinem Mantel",
+      "rows.back-door": "Hintertür",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30. Brotkruste, Kardamom, kalte Luft, Rauch",
+      "rows.before-the-birds": "Vor den Vögeln",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50. Tomatenblatt, nasser Stein, Jasmin, der sich für den Tag schließt",
+      "rows.all-four": "Alle vier",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "Eine Person",
+      "rows.two": "Zwei",
+      "rows.three": "Drei",
+      "rows.four": "Vier",
+      "rows.asked": "Angefragt",
+      "rows.confirmed": "Bestätigt",
+      "rows.been-here": "War da",
+      "rows.like-a-stamp": "Wie eine Briefmarke",
+      "rows.like-a-postcard": "Wie eine Postkarte",
+      "rows.like-a-magazine": "Wie eine Zeitschrift",
+      "rows.like-a-shoebox": "Wie ein Schuhkarton",
+      "rows.like-a-door": "Wie eine Tür",
+      "rows.not-sure-yet": "Weiß ich noch nicht"
+    },
+    "fr": {
+      "site.name": "Nightjar",
+      "home.title": "Accueil",
+      "home.description": "Nightjar crée quatre parfums. Chacun est un lieu, à une certaine heure de la nuit.",
+      "hero.title": "Des parfums pour les couche-tard",
+      "hero.text": "Quatre parfums. Chacun est un vrai lieu, à une vraie heure de la nuit. Nous y sommes allés et nous avons noté ce que ça sentait.",
+      "hero.samples": "Essayer les quatre",
+      "hero.scents": "Les parfums",
+      "places.title": "Nous y étions. Il faisait noir.",
+      "harbour.hour": "23:40",
+      "harbour.name": "Après la pluie",
+      "harbour.notes": "Cordage mouillé, écorce d’orange, un peu de gazole",
+      "tram.hour": "00:52",
+      "tram.name": "Dernier tram",
+      "tram.notes": "Poussière tiède, cuir, les violettes de quelqu’un",
+      "bakery.hour": "03:30",
+      "bakery.name": "Porte de service",
+      "bakery.notes": "Croûte de pain, air froid, cardamome",
+      "garden.hour": "04:50",
+      "garden.name": "Avant les oiseaux",
+      "garden.notes": "Feuille de tomate, pierre mouillée, jasmin qui se referme",
+      "skin.title": "Ce qu’il devient sur vous",
+      "skin.0.when": "Les dix premières minutes",
+      "skin.0.name": "Il dit bonjour, très fort",
+      "skin.0.text": "Zeste, poivre, sel. Ne le jugez pas tout de suite. Mettez vos chaussures.",
+      "skin.1.when": "Les quatre heures suivantes",
+      "skin.1.name": "Puis il devient le lieu",
+      "skin.1.text": "Cordage, cuir, pain. On se penche vers vous et on vous demande où vous étiez.",
+      "skin.2.when": "Le lendemain matin",
+      "skin.2.name": "Et l’écharpe se souvient",
+      "skin.2.text": "Du bois, de la fumée et vous. C’est la partie qui nous prend le plus de temps.",
+      "hand.title": "41 essais, un flacon",
+      "hand.text": "Mira Voss compose tout elle-même, la nuit, la fenêtre ouverte. « Dernier tram » lui a demandé quarante et une versions. La quarantième sentait le bus.",
+      "hand.link": "La rencontrer en séance",
+      "night.title": "Nous ouvrons à la nuit tombée",
+      "night.text": "Une séance, c’est une heure avec les quatre parfums, sans musique et avec très peu de lumière. On remarque plus de choses quand il n’y a rien à regarder.",
+      "night.link": "Réserver une séance",
+      "vials.title": "Quatre nuits par la poste",
+      "vials.text": "Quatre petites fioles pour 12 euros. Portez chacune toute une soirée avant de vous décider. Si vous achetez ensuite un flacon, nous vous rendons les 12 euros.",
+      "vials.link": "Commander les fioles",
+      "scents.title": "Parfums",
+      "scents.description": "Les quatre parfums de Nightjar, avec contenances et prix.",
+      "scents.heading": "Quatre, et pas un de plus",
+      "scents.lead": "Environ une fois par semaine, on nous demande un parfum de jour. Non.",
+      "refill.title": "Rap­portez le flacon",
+      "refill.text": "Il est lourd parce qu’il est fait pour rester. Une recharge coûte à peine plus de la moitié, et nous polissons le verre pendant que vous attendez.",
+      "samples.title": "Échantillons",
+      "samples.description": "Commandez les quatre échantillons de Nightjar par la poste.",
+      "samples.heading": "Quatre nuits, 12 euros",
+      "samples.lead": "Ils partent le jour de votre commande, dans une enveloppe qui passe par la fente de la porte.",
+      "order.name": "Votre nom",
+      "order.contact": "Votre adresse e-mail",
+      "order.scent": "Lequel ?",
+      "order.address": "Rue, numéro et ville",
+      "order.note": "Un mot pour la carte, si c’est un cadeau",
+      "order.send": "Commander les fioles",
+      "order.done": "Merci. Nous vous écrivons pour le code postal, et l’enveloppe part le jour même.",
+      "session.title": "Séance",
+      "session.description": "Réservez une heure avec les quatre parfums chez Nightjar, à la nuit tombée.",
+      "session.heading": "Une heure, presque pas de lumière",
+      "session.lead": "Venez sans parfum, s’il vous plaît. Un café avant, d’accord. De l’ail, non.",
+      "ask.name": "Votre nom",
+      "ask.contact": "Votre adresse e-mail",
+      "ask.night": "Quel soir ?",
+      "ask.start": "À quelle heure commençons-nous ?",
+      "ask.people": "Combien serez-vous ?",
+      "ask.note": "Quel parfum portez-vous ? Lequel supportez-vous mal ?",
+      "ask.send": "Réserver la séance",
+      "ask.done": "Merci. Nous confirmons par e-mail. Il n’y a pas d’enseigne sur la porte, cherchez la lampe.",
+      "shop.title": "Boutique",
+      "shop.description": "La boutique Nightjar : les horaires, le chemin et les questions qu’on nous pose.",
+      "shop.heading": "Cher­chez la lampe",
+      "shop.lead": "Chandler’s Steps, à mi-chemin des marches. Il n’y a pas d’enseigne. Si la lampe est allumée, nous sommes là.",
+      "open.title": "Dès le crépus­cule",
+      "hours.1.day": "Du mardi au jeudi",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "Vendredi et samedi",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "Dimanche et lundi",
+      "hours.3.time": "Fermé, nous dormons",
+      "faq.title": "Ques­tions fré­quentes",
+      "faq.long.q": "Combien de temps tient-il ?",
+      "faq.long.a": "Sur la peau jusqu’au matin, sur la laine environ une semaine. « Avant les oiseaux » est le plus court des quatre. Cette heure-là aussi.",
+      "faq.who.q": "C’est pour femme ou pour homme ?",
+      "faq.who.a": "C’est pour le soir.",
+      "faq.skin.q": "J’ai la peau sensible. Puis-je en porter ?",
+      "faq.skin.a": "Chaque flacon et chaque fiole porte la liste complète de ce qu’il y a dedans. Essayez une goutte au creux du coude et attendez un jour.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Trop sombre pour la trouver",
+      "missing.text": "Nous avons cherché cette page avec une lampe. Elle n’est pas ici.",
+      "missing.home": "Retour au début",
+      "footer.line": "Chandler’s Steps, Vieux-Port",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle, flacon dessiné dans Blender. Les personnes et les parfums sont inventés.",
+      "bottle.alt": "Un flacon de verre à six faces, au bouchon noir et au parfum ambré, tourne dans l’obscurité",
+      "harbour.alt": "Un quai du port, la nuit après la pluie, avec des cordages enroulés et une seule lampe",
+      "tram.alt": "L’intérieur d’un vieux tram vide, la nuit",
+      "bakery.alt": "Une lumière chaude sort par la porte de service d’une boulangerie dans une ruelle sombre",
+      "garden.alt": "Un mur de jardin couvert de jasmin, dans la dernière obscurité avant l’aube",
+      "pipette.alt": "Une parfumeuse laisse tomber une goutte d’une pipette à la lumière d’une lampe",
+      "session.alt": "Quatre personnes sentent des bandes de papier à une table noire, sous une seule lampe basse",
+      "vials.alt": "Quatre petites fioles ambrées dans une enveloppe noire ouverte",
+      "shop.alt": "Une petite boutique sombre avec une lampe et une rangée de flacons ambrés",
+      "rows.after-rain": "Après la pluie",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40. Cordage mouillé, écorce d’orange, sel marin, un peu de gazole",
+      "rows.50-ml": "50 ml",
+      "rows.last-tram": "Dernier tram",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52. Poussière tiède, vieux cuir, violettes du manteau de quelqu’un",
+      "rows.back-door": "Porte de service",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30. Croûte de pain, cardamome, air froid, fumée",
+      "rows.before-the-birds": "Avant les oiseaux",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50. Feuille de tomate, pierre mouillée, jasmin qui se referme pour la journée",
+      "rows.all-four": "Les quatre",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "Une personne",
+      "rows.two": "Deux",
+      "rows.three": "Trois",
+      "rows.four": "Quatre",
+      "rows.asked": "Demandé",
+      "rows.confirmed": "Confirmé",
+      "rows.been-here": "Déjà venu",
+      "rows.like-a-stamp": "Comme un timbre",
+      "rows.like-a-postcard": "Comme une carte postale",
+      "rows.like-a-magazine": "Comme un magazine",
+      "rows.like-a-shoebox": "Comme une boîte à chaussures",
+      "rows.like-a-door": "Comme une porte",
+      "rows.not-sure-yet": "Je ne sais pas encore"
+    },
+    "cs": {
+      "site.name": "Nightjar",
+      "home.title": "Domů",
+      "home.description": "Nightjar vyrábí čtyři parfémy. Každý z nich je jedno místo v určitou noční hodinu.",
+      "hero.title": "Parfémy pro ty, kdo ještě nespí",
+      "hero.text": "Čtyři vůně. Každá je skutečné místo v jednu skutečnou noční hodinu. Stáli jsme tam a zapsali si, co jsme cítili.",
+      "hero.samples": "Zkusit všechny",
+      "hero.scents": "Naše vůně",
+      "places.title": "Byli jsme tam. Byla tma.",
+      "harbour.hour": "23:40",
+      "harbour.name": "Po dešti",
+      "harbour.notes": "Mokré lano, pomerančová kůra, trocha nafty",
+      "tram.hour": "00:52",
+      "tram.name": "Poslední tramvaj",
+      "tram.notes": "Teplý prach, kůže, něčí fialky",
+      "bakery.hour": "03:30",
+      "bakery.name": "Zadní vchod",
+      "bakery.notes": "Kůrka, studený vzduch, kardamom",
+      "garden.hour": "04:50",
+      "garden.name": "Dřív než ptáci",
+      "garden.notes": "Rajčatový list, mokrý kámen, jasmín, který se zavírá",
+      "skin.title": "Co se děje na kůži",
+      "skin.0.when": "Prvních deset minut",
+      "skin.0.name": "Pozdraví, a pořádně nahlas",
+      "skin.0.text": "Kůra, pepř, sůl. Zatím nesuďte. Obujte se.",
+      "skin.1.when": "Další čtyři hodiny",
+      "skin.1.name": "Pak se z ní stane to místo",
+      "skin.1.text": "Lano, kůže, chleba. Lidé se k vám nakloní a ptají se, kde jste byli.",
+      "skin.2.when": "Druhý den ráno",
+      "skin.2.name": "A šála si pamatuje",
+      "skin.2.text": "Dřevo, kouř a vy. Na téhle části pracujeme nejdéle.",
+      "hand.title": "41 pokusů, jeden flakon",
+      "hand.text": "Mira Voss všechno míchá sama, v noci, u otevřeného okna. „Poslední tramvaj“ jí vyšla až na jednačtyřicátý pokus. Čtyřicátá verze byla cítit autobusem.",
+      "hand.link": "Potkejte ji na sezení",
+      "night.title": "Otevíráme, když se setmí",
+      "night.text": "Sezení je hodina se čtyřmi vůněmi, bez hudby a jen s trochou světla. Když se není na co dívat, všimnete si víc.",
+      "night.link": "Rezer­vovat sezení",
+      "vials.title": "Čtyři noci poštou",
+      "vials.text": "Čtyři malé vzorky za 12 eur. Než se rozhodnete, noste každý z nich celý večer. Kdo si pak koupí flakon, dostane těch 12 eur zpátky.",
+      "vials.link": "Objednat vzorky",
+      "scents.title": "Vůně",
+      "scents.description": "Čtyři parfémy Nightjar, s velikostmi a cenami.",
+      "scents.heading": "Čtyři, a pátá nebude",
+      "scents.lead": "Zhruba jednou týdně se někdo zeptá na vůni na den. Ne.",
+      "refill.title": "Flakon přineste zpátky",
+      "refill.text": "Je těžký, protože má zůstat. Nová náplň stojí jen o málo víc než polovinu a sklo vám na počkání vyleštíme.",
+      "samples.title": "Vzorky",
+      "samples.description": "Objednejte si čtyři vzorky vůní Nightjar poštou.",
+      "samples.heading": "Čtyři noci, 12 eur",
+      "samples.lead": "Odcházejí v den objednávky, v obálce, která se vejde do schránky.",
+      "order.name": "Vaše jméno",
+      "order.contact": "Vaše e-mailová adresa",
+      "order.scent": "Kterou vůni?",
+      "order.address": "Ulice, číslo domu a město",
+      "order.note": "Pár slov na kartičku, pokud je to dárek",
+      "order.send": "Objednat vzorky",
+      "order.done": "Děkujeme. Napíšeme si o PSČ a obálka odejde ještě ten den.",
+      "session.title": "Sezení",
+      "session.description": "Rezervujte si v Nightjar hodinu se čtyřmi vůněmi, po setmění.",
+      "session.heading": "Hodina skoro bez světla",
+      "session.lead": "Přijďte prosím bez parfému. Káva předtím nevadí, česnek ano.",
+      "ask.name": "Vaše jméno",
+      "ask.contact": "Vaše e-mailová adresa",
+      "ask.night": "Který večer?",
+      "ask.start": "V kolik začneme?",
+      "ask.people": "Kolik vás bude?",
+      "ask.note": "Jakou vůni teď nosíte? A jakou nesnesete?",
+      "ask.send": "Rezer­vovat sezení",
+      "ask.done": "Děkujeme. Potvrdíme vám to e-mailem. Na dveřích není žádná cedule, hledejte lampu.",
+      "shop.title": "Obchod",
+      "shop.description": "Obchod Nightjar: otevírací doba, cesta k nám a na co se lidé ptají.",
+      "shop.heading": "Hle­dejte lampu",
+      "shop.lead": "Chandler’s Steps, v půlce schodů. Cedule tu není. Když svítí lampa, jsme tady.",
+      "open.title": "Od soumraku",
+      "hours.1.day": "Úterý až čtvrtek",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "Pátek a sobota",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "Neděle a pondělí",
+      "hours.3.time": "Zavřeno, spíme",
+      "faq.title": "Na co se ptáte",
+      "faq.long.q": "Jak dlouho vůně vydrží?",
+      "faq.long.a": "Na kůži do rána, na vlně asi týden. „Dřív než ptáci“ je z těch čtyř nejkratší. Ta hodina taky.",
+      "faq.who.q": "Je to pro ženy, nebo pro muže?",
+      "faq.who.a": "Je to na večer.",
+      "faq.skin.q": "Mám citlivou pokožku. Můžu vaše vůně nosit?",
+      "faq.skin.a": "Na každém flakonu i vzorku je úplný seznam všeho, co obsahuje. Zkuste jednu kapku do loketní jamky a den počkejte.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Ve tmě k nena­lezení",
+      "missing.text": "Hledali jsme tuhle stránku s lampou. Tady není.",
+      "missing.home": "Zpět na začátek",
+      "footer.line": "Chandler’s Steps, Starý přístav",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu, flakon nakreslený v Blenderu. Lidé i vůně jsou vymyšlení.",
+      "bottle.alt": "Šestiboký skleněný flakon s černým víčkem a jantarovým parfémem se otáčí ve tmě",
+      "harbour.alt": "Přístavní molo v noci po dešti, se stočenými lany a jedinou lampou",
+      "tram.alt": "Interiér prázdné staré tramvaje v noci",
+      "bakery.alt": "Teplé světlo dopadá ze zadního vchodu pekárny do tmavé uličky",
+      "garden.alt": "Zahradní zeď s jasmínem v poslední tmě před úsvitem",
+      "pipette.alt": "Parfumérka nechává ve světle lampy skápnout kapku z pipety",
+      "session.alt": "Čtyři lidé čichají k papírovým proužkům u černého stolu pod jednou nízkou lampou",
+      "vials.alt": "Čtyři malé jantarové lahvičky v otevřené černé obálce",
+      "shop.alt": "Malý tmavý obchod s jednou lampou a řadou jantarových flakonů",
+      "rows.after-rain": "Po dešti",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40. Mokré lano, pomerančová kůra, mořská sůl, trocha nafty",
+      "rows.50-ml": "50 ml",
+      "rows.last-tram": "Poslední tramvaj",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52. Teplý prach, stará kůže, fialky z něčího kabátu",
+      "rows.back-door": "Zadní vchod",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30. Chlebová kůrka, kardamom, studený vzduch, kouř",
+      "rows.before-the-birds": "Dřív než ptáci",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50. Rajčatový list, mokrý kámen, jasmín, který se na den zavírá",
+      "rows.all-four": "Všechny čtyři",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "Jeden",
+      "rows.two": "Dva",
+      "rows.three": "Tři",
+      "rows.four": "Čtyři",
+      "rows.asked": "Poptáno",
+      "rows.confirmed": "Potvrzeno",
+      "rows.been-here": "Proběhlo",
+      "rows.like-a-stamp": "Jako známka",
+      "rows.like-a-postcard": "Jako pohlednice",
+      "rows.like-a-magazine": "Jako časopis",
+      "rows.like-a-shoebox": "Jako krabice od bot",
+      "rows.like-a-door": "Jako dveře",
+      "rows.not-sure-yet": "Ještě nevím"
+    },
+    "da": {
+      "site.name": "Nightjar",
+      "home.title": "Forside",
+      "home.description": "Nightjar laver fire parfumer, og hver af dem er et sted på et bestemt tidspunkt af natten.",
+      "hero.title": "Parfume til dem, der bliver oppe",
+      "hero.text": "Fire dufte. Hver af dem er et rigtigt sted på et rigtigt tidspunkt af natten. Vi stod der og skrev ned, hvad der lugtede af.",
+      "hero.samples": "Prøv alle fire",
+      "hero.scents": "Duftene",
+      "places.title": "Vi var der. Det var mørkt.",
+      "harbour.hour": "23:40",
+      "harbour.name": "Efter regnen",
+      "harbour.notes": "Vådt tovværk, appelsinskal, en smule diesel",
+      "tram.hour": "00:52",
+      "tram.name": "Sidste sporvogn",
+      "tram.notes": "Varmt støv, læder, en fremmeds violer",
+      "bakery.hour": "03:30",
+      "bakery.name": "Bagdøren",
+      "bakery.notes": "Skorpe, kold luft, kardemomme",
+      "garden.hour": "04:50",
+      "garden.name": "Før fuglene",
+      "garden.notes": "Tomatblad, våd sten, jasmin, der lukker sig",
+      "skin.title": "Hvad der sker på huden",
+      "skin.0.when": "De første ti minutter",
+      "skin.0.name": "Den siger hej, og det højt",
+      "skin.0.text": "Skal, peber, salt. Døm den ikke endnu. Tag sko på.",
+      "skin.1.when": "De næste fire timer",
+      "skin.1.name": "Så bliver den til stedet",
+      "skin.1.text": "Tovværk, læder, brød. Folk læner sig ind mod dig og spørger, hvor du har været.",
+      "skin.2.when": "Næste morgen",
+      "skin.2.name": "Og halstør­klædet husker det",
+      "skin.2.text": "Træ, røg og dig. Det er den del, vi arbejder længst på.",
+      "hand.title": "41 forsøg, én flakon",
+      "hand.text": "Mira Voss blander alting selv, om natten, med åbent vindue. »Sidste sporvogn« krævede enogfyrre versioner. Nummer fyrre lugtede af bus.",
+      "hand.link": "Mød hende til en duftaften",
+      "night.title": "Vi åbner, når det bliver mørkt",
+      "night.text": "En duftaften er en time med de fire dufte, uden musik og med meget lidt lys. Du lægger mærke til mere, når der ikke er noget at se på.",
+      "night.link": "Book en duftaften",
+      "vials.title": "Fire nætter med posten",
+      "vials.text": "Fire små prøver for 12 euro. Gå med hver af dem en hel aften, før du bestemmer dig. Køber du så en flakon, får du de 12 euro tilbage.",
+      "vials.link": "Bestil prøverne",
+      "scents.title": "Dufte",
+      "scents.description": "De fire parfumer fra Nightjar, med størrelser og priser.",
+      "scents.heading": "Fire, og ingen femte",
+      "scents.lead": "Cirka en gang om ugen er der en, der spørger efter en dagduft. Nej.",
+      "refill.title": "Kom tilbage med flakonen",
+      "refill.text": "Den er tung, fordi det er meningen, at den skal blive. En genopfyldning koster lidt mere end det halve, og vi pudser glasset, mens du venter.",
+      "samples.title": "Prøver",
+      "samples.description": "Bestil de fire duftprøver fra Nightjar med posten.",
+      "samples.heading": "Fire nætter, 12 euro",
+      "samples.lead": "De bliver sendt samme dag, du bestiller, i en kuvert, der kan komme ind ad brevsprækken.",
+      "order.name": "Dit navn",
+      "order.contact": "Din e-mailadresse",
+      "order.scent": "Hvilken?",
+      "order.address": "Gade, husnummer og by",
+      "order.note": "En linje til kortet, hvis det er en gave",
+      "order.send": "Bestil prøverne",
+      "order.done": "Tak. Vi skriver til dig og spørger om postnummeret, og kuverten bliver sendt samme dag.",
+      "session.title": "Duftaften",
+      "session.description": "Book en time med de fire dufte hos Nightjar, når det er blevet mørkt.",
+      "session.heading": "En time, næsten intet lys",
+      "session.lead": "Kom venligst uden parfume. Kaffe inden er fint, hvidløg er ikke.",
+      "ask.name": "Dit navn",
+      "ask.contact": "Din e-mailadresse",
+      "ask.night": "Hvilken aften?",
+      "ask.start": "Hvornår skal vi begynde?",
+      "ask.people": "Hvor mange er I?",
+      "ask.note": "Hvilken duft går du med nu? Hvilken kan du ikke holde ud?",
+      "ask.send": "Book duftaftenen",
+      "ask.done": "Tak. Vi bekræfter på e-mail. Der er intet skilt på døren, så kig efter lampen.",
+      "shop.title": "Butik",
+      "shop.description": "Nightjars butik: åbningstider, vejen dertil, og hvad folk spørger om.",
+      "shop.heading": "Kig efter lampen",
+      "shop.lead": "Chandler’s Steps, halvvejs nede ad trappen. Der er intet skilt. Er lampen tændt, er vi der.",
+      "open.title": "Fra skum­ringen",
+      "hours.1.day": "Tirsdag til torsdag",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "Fredag og lørdag",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "Søndag og mandag",
+      "hours.3.time": "Lukket, vi sover",
+      "faq.title": "Ofte stillede spørgs­mål",
+      "faq.long.q": "Hvor længe holder den?",
+      "faq.long.a": "På huden til om morgenen, på uld i cirka en uge. »Før fuglene« er den korteste af de fire. Det er timen også.",
+      "faq.who.q": "Er det til kvinder eller til mænd?",
+      "faq.who.a": "Det er til aftenen.",
+      "faq.skin.q": "Jeg har sart hud. Kan jeg bruge jeres dufte?",
+      "faq.skin.a": "På hver flakon og hver prøve står der præcis, hvad der er i. Prøv en dråbe på indersiden af albuen, og vent en dag.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "For mørkt til at finde den",
+      "missing.text": "Vi har ledt efter siden med en lampe. Den er her ikke.",
+      "missing.home": "Tilbage til start",
+      "footer.line": "Chandler’s Steps, Gamle Havn",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon, flakonen er tegnet i Blender. Personerne og duftene er opdigtede.",
+      "bottle.alt": "En sekskantet glasflakon med sort låg og ravgylden parfume drejer rundt i mørket",
+      "harbour.alt": "En havnekaj om natten efter regn, med oprullet tovværk og en enkelt lampe",
+      "tram.alt": "En tom gammel sporvogn indefra om natten",
+      "bakery.alt": "Varmt lys falder fra bagdøren til et bageri ud i en mørk gyde",
+      "garden.alt": "En havemur med jasmin i det sidste mørke før daggry",
+      "pipette.alt": "En parfumør lader en dråbe falde fra en pipette i lampelys",
+      "session.alt": "Fire mennesker dufter til papirstrimler ved et sort bord under en enkelt lavthængende lampe",
+      "vials.alt": "Fire små ravgule glas i en åben sort kuvert",
+      "shop.alt": "En lille mørk butik med en enkelt lampe og en række ravgule flakoner",
+      "rows.after-rain": "Efter regnen",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40. Vådt tovværk, appelsinskal, havsalt, en smule diesel",
+      "rows.50-ml": "50 ml",
+      "rows.last-tram": "Sidste sporvogn",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52. Varmt støv, gammelt læder, violer fra en fremmed frakke",
+      "rows.back-door": "Bagdøren",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30. Brødskorpe, kardemomme, kold luft, røg",
+      "rows.before-the-birds": "Før fuglene",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50. Tomatblad, våd sten, jasmin, der lukker sig for dagen",
+      "rows.all-four": "Alle fire",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "Én",
+      "rows.two": "To",
+      "rows.three": "Tre",
+      "rows.four": "Fire",
+      "rows.asked": "Forespurgt",
+      "rows.confirmed": "Bekræftet",
+      "rows.been-here": "Har været her",
+      "rows.like-a-stamp": "Som et frimærke",
+      "rows.like-a-postcard": "Som et postkort",
+      "rows.like-a-magazine": "Som et magasin",
+      "rows.like-a-shoebox": "Som en skotøjsæske",
+      "rows.like-a-door": "Som en dør",
+      "rows.not-sure-yet": "Ved det ikke endnu"
+    },
+    "ar": {
+      "site.name": "Nightjar",
+      "home.title": "الرئيسية",
+      "home.description": "تصنع Nightjar أربعة عطور، كل واحد منها مكان في ساعة معيّنة من الليل.",
+      "hero.title": "عطور لمن يسهرون",
+      "hero.text": "أربعة عطور. كل واحد منها مكان حقيقي في ساعة حقيقية من الليل. وقفنا هناك ودوّنّا ما شممناه.",
+      "hero.samples": "جرّب الأربعة",
+      "hero.scents": "العطور",
+      "places.title": "كنا هناك. وكان الليل حالكًا.",
+      "harbour.hour": "23:40",
+      "harbour.name": "بعد المطر",
+      "harbour.notes": "حبال مبللة، قشر برتقال، قليل من الديزل",
+      "tram.hour": "00:52",
+      "tram.name": "آخر ترام",
+      "tram.notes": "غبار دافئ، جلد، بنفسج شخص ما",
+      "bakery.hour": "03:30",
+      "bakery.name": "الباب الخلفي",
+      "bakery.notes": "قشرة خبز، هواء بارد، هيل",
+      "garden.hour": "04:50",
+      "garden.name": "قبل العصافير",
+      "garden.notes": "ورق طماطم، حجر مبلل، ياسمين يُغلق أزهاره",
+      "skin.title": "ما يفعله على بشرتك",
+      "skin.0.when": "أول عشر دقائق",
+      "skin.0.name": "يلقي التحية بصوت عالٍ",
+      "skin.0.text": "قشر وفلفل وملح. لا تحكم عليه الآن. البس حذاءك.",
+      "skin.1.when": "الساعات الأربع التالية",
+      "skin.1.name": "ثم يصير هو المكان",
+      "skin.1.text": "حبال وجلد وخبز. يميل الناس نحوك ويسألونك أين كنت.",
+      "skin.2.when": "صباح اليوم التالي",
+      "skin.2.name": "والوشاح يتذكّر",
+      "skin.2.text": "خشب ودخان حطب وأنت. هذا هو الجزء الذي نعمل عليه أطول وقت.",
+      "hand.title": "41 محاولة، وزجاجة واحدة",
+      "hand.text": "تمزج Mira Voss كل شيء بنفسها، ليلًا، والنافذة مفتوحة. احتاج «آخر ترام» منها إلى إحدى وأربعين نسخة. أما النسخة الأربعون فكانت لها رائحة حافلة.",
+      "hand.link": "قابلها في إحدى الجلسات",
+      "night.title": "نفتح حين يحلّ الظلام",
+      "night.text": "الجلسة ساعة مع العطور الأربعة، بلا موسيقى وبضوء خافت جدًا. ننتبه أكثر حين لا يكون هناك ما ننظر إليه.",
+      "night.link": "احجز جلسة",
+      "vials.title": "أربع ليالٍ بالبريد",
+      "vials.text": "أربع قوارير صغيرة مقابل 12 يورو. جرّب كل واحدة أمسية كاملة قبل أن تقرّر. وإن اشتريت زجاجة بعدها، أعدنا إليك الـ12 يورو.",
+      "vials.link": "اطلب العينات",
+      "scents.title": "العطور",
+      "scents.description": "عطور Nightjar الأربعة، مع الأحجام والأسعار.",
+      "scents.heading": "أربعة، ولا خامس لها",
+      "scents.lead": "مرة في الأسبوع تقريبًا يسألنا أحدهم عن عطر للنهار. لا.",
+      "refill.title": "أعد إلينا الزجاجة",
+      "refill.text": "هي ثقيلة لأنها صُنعت لتبقى. إعادة التعبئة تكلّف أكثر من النصف بقليل، ونلمّع الزجاج وأنت تنتظر.",
+      "samples.title": "العينات",
+      "samples.description": "اطلب عينات Nightjar الأربع بالبريد.",
+      "samples.heading": "أربع ليالٍ، 12 يورو",
+      "samples.lead": "نرسلها في يوم طلبك، في ظرف يمرّ من فتحة البريد في الباب.",
+      "order.name": "اسمك",
+      "order.contact": "بريدك الإلكتروني",
+      "order.scent": "أيّ عطر؟",
+      "order.address": "الشارع ورقم المنزل والمدينة",
+      "order.note": "سطر للبطاقة إن كانت هدية",
+      "order.send": "اطلب العينات",
+      "order.done": "شكرًا لك. نراسلك لمعرفة الرمز البريدي، ويخرج الظرف في اليوم نفسه.",
+      "session.title": "الجلسة",
+      "session.description": "احجز ساعة مع العطور الأربعة في Nightjar بعد حلول الظلام.",
+      "session.heading": "ساعة واحدة، وضوء يكاد لا يُرى",
+      "session.lead": "نرجو أن تأتي بلا عطر. القهوة قبل الجلسة لا بأس بها، أما الثوم فلا.",
+      "ask.name": "اسمك",
+      "ask.contact": "بريدك الإلكتروني",
+      "ask.night": "أيّ ليلة؟",
+      "ask.start": "متى نبدأ؟",
+      "ask.people": "كم عددكم؟",
+      "ask.note": "ما عطرك الحالي؟ وما الرائحة التي لا تطيقها؟",
+      "ask.send": "احجز الجلسة",
+      "ask.done": "شكرًا لك. سنؤكد لك الحجز بالبريد الإلكتروني. لا لافتة على الباب، ابحث عن المصباح.",
+      "shop.title": "المتجر",
+      "shop.description": "متجر Nightjar: مواعيد العمل والطريق إلينا وما يسأل عنه الناس.",
+      "shop.heading": "ابحث عن المصباح",
+      "shop.lead": "Chandler’s Steps، في منتصف الدرج نزولًا. لا توجد لافتة. إن كان المصباح مضاءً فنحن هنا.",
+      "open.title": "من الغسق",
+      "hours.1.day": "من الثلاثاء إلى الخميس",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "الجمعة والسبت",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "الأحد والاثنين",
+      "hours.3.time": "مغلق، نحن نائمون",
+      "faq.title": "أسئلة متكررة",
+      "faq.long.q": "كم يدوم العطر؟",
+      "faq.long.a": "على البشرة حتى الصباح، وعلى الصوف نحو أسبوع. «قبل العصافير» أقصر الأربعة عمرًا، وكذلك ساعته.",
+      "faq.who.q": "هل هو للنساء أم للرجال؟",
+      "faq.who.a": "هو للمساء.",
+      "faq.skin.q": "بشرتي حساسة. هل تناسبني عطوركم؟",
+      "faq.skin.a": "على كل زجاجة وكل قارورة قائمة كاملة بما فيها. جرّب قطرة واحدة على باطن المرفق وانتظر يومًا.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "ضاعت في الظلام",
+      "missing.text": "بحثنا عن هذه الصفحة بالمصباح. ليست هنا.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "Chandler’s Steps، الميناء القديم",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب، والزجاجة مرسومة في Blender. الأشخاص والعطور من وحي الخيال.",
+      "bottle.alt": "زجاجة عطر سداسية الأضلاع بغطاء أسود وعطر كهرماني اللون تدور في الظلام",
+      "harbour.alt": "رصيف ميناء ليلًا بعد المطر، عليه حبال ملفوفة ومصباح واحد",
+      "tram.alt": "داخل ترام قديم فارغ ليلًا",
+      "bakery.alt": "ضوء دافئ ينسكب من الباب الخلفي لمخبز على زقاق مظلم",
+      "garden.alt": "جدار حديقة عليه ياسمين في آخر الظلام قبل الفجر",
+      "pipette.alt": "صانعة عطور تُسقط قطرة من ماصّة في ضوء مصباح",
+      "session.alt": "أربعة أشخاص يشمّون شرائط ورقية حول طاولة سوداء تحت مصباح واحد منخفض",
+      "vials.alt": "أربع قوارير صغيرة كهرمانية اللون في ظرف أسود مفتوح",
+      "shop.alt": "متجر صغير معتم فيه مصباح واحد وصف من الزجاجات الكهرمانية",
+      "rows.after-rain": "بعد المطر",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40. حبال مبللة، قشر برتقال، ملح بحر، قليل من الديزل",
+      "rows.50-ml": "50 مل",
+      "rows.last-tram": "آخر ترام",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52. غبار دافئ، جلد قديم، بنفسج من معطف شخص ما",
+      "rows.back-door": "الباب الخلفي",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30. قشرة خبز، هيل، هواء بارد، دخان حطب",
+      "rows.before-the-birds": "قبل العصافير",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50. ورق طماطم، حجر مبلل، ياسمين يُغلق أزهاره مع طلوع النهار",
+      "rows.all-four": "الأربعة كلها",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "شخص واحد",
+      "rows.two": "اثنان",
+      "rows.three": "ثلاثة",
+      "rows.four": "أربعة",
+      "rows.asked": "بانتظار التأكيد",
+      "rows.confirmed": "مؤكَّد",
+      "rows.been-here": "تمّت الزيارة",
+      "rows.like-a-stamp": "بحجم طابع بريد",
+      "rows.like-a-postcard": "بحجم بطاقة بريدية",
+      "rows.like-a-magazine": "بحجم مجلة",
+      "rows.like-a-shoebox": "بحجم علبة أحذية",
+      "rows.like-a-door": "بحجم باب",
+      "rows.not-sure-yet": "لا أعرف بعد"
+    },
+    "zh-CN": {
+      "site.name": "Nightjar",
+      "home.title": "首页",
+      "home.description": "Nightjar 只做四款香水，每一款都是夜里某个钟点的某个地方。",
+      "hero.title": "为晚睡的人调的香水",
+      "hero.text": "四款香水。每一款都是真实的地方，真实的深夜钟点。我们站在那里，把闻到的一一记下。",
+      "hero.samples": "四款都试试",
+      "hero.scents": "看看香水",
+      "places.title": "我们去了。天很黑。",
+      "harbour.hour": "23:40",
+      "harbour.name": "雨后",
+      "harbour.notes": "湿缆绳、橙皮、一点柴油",
+      "tram.hour": "00:52",
+      "tram.name": "末班电车",
+      "tram.notes": "温热的灰尘、皮革、不知谁的紫罗兰",
+      "bakery.hour": "03:30",
+      "bakery.name": "后巷的门",
+      "bakery.notes": "面包皮、冷空气、小豆蔻",
+      "garden.hour": "04:50",
+      "garden.name": "鸟鸣之前",
+      "garden.notes": "番茄叶、湿石头、正在合拢的茉莉",
+      "skin.title": "上身之后",
+      "skin.0.when": "最初十分钟",
+      "skin.0.name": "先大声打个招呼",
+      "skin.0.text": "果皮、胡椒、盐。您先别下结论，去把鞋穿上。",
+      "skin.1.when": "接下来四小时",
+      "skin.1.name": "然后，它就是那个地方",
+      "skin.1.text": "缆绳、皮革、面包。有人凑近，问您刚才去了哪里。",
+      "skin.2.when": "第二天早上",
+      "skin.2.name": "围巾还记得",
+      "skin.2.text": "木头、烟熏味，还有您。这一段，我们花的时间最长。",
+      "hand.title": "试了 41 次，才有这一瓶",
+      "hand.text": "所有香水都由 Mira Voss 亲手调制，在夜里，开着窗。“末班电车”她调了四十一版。第四十版闻起来像公交车。",
+      "hand.link": "来闻香，见见她",
+      "night.title": "天黑了，我们才开门",
+      "night.text": "一场闻香一小时：四款香水，没有音乐，灯光很暗。没什么可看的时候，您会察觉到更多。",
+      "night.link": "预约闻香",
+      "vials.title": "寄给您四个夜晚",
+      "vials.text": "四小支，12 欧元。每支用上一整晚，您再决定。之后若买整瓶，这 12 欧元退还给您。",
+      "vials.link": "订购小样",
+      "scents.title": "香水",
+      "scents.description": "Nightjar 的四款香水，附容量和价格。",
+      "scents.heading": "四款，没有第五款",
+      "scents.lead": "差不多每周都有人来问，有没有白天用的香水。没有。",
+      "refill.title": "把瓶子带回来",
+      "refill.text": "瓶子很重，因为它本来就该留下。重新灌装只比半价贵一点，您等的时候，我们把玻璃擦亮。",
+      "samples.title": "小样",
+      "samples.description": "邮购 Nightjar 的四支香水小样。",
+      "samples.heading": "四个夜晚，12 欧元",
+      "samples.lead": "您下单当天就寄出，信封塞得进门上的投信口。",
+      "order.name": "您的姓名",
+      "order.contact": "您的邮箱地址",
+      "order.scent": "哪一款？",
+      "order.address": "街道、门牌号和城市",
+      "order.note": "若是送人，卡片上写句什么？",
+      "order.send": "订购小样",
+      "order.done": "谢谢您。我们会写信问您邮编，信封当天就寄出。",
+      "session.title": "闻香",
+      "session.description": "天黑以后，在 Nightjar 预约一小时，闻遍四款香水。",
+      "session.heading": "一小时，几乎没有光",
+      "session.lead": "请您来时不要喷香水。先喝杯咖啡没关系，吃蒜不行。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的邮箱地址",
+      "ask.night": "哪天晚上？",
+      "ask.start": "几点开始？",
+      "ask.people": "一共几位？",
+      "ask.note": "您现在用什么香水？受不了什么气味？",
+      "ask.send": "预约闻香",
+      "ask.done": "谢谢您。我们会用邮件确认。门上没有招牌，请找那盏灯。",
+      "shop.title": "门店",
+      "shop.description": "Nightjar 门店：营业时间、怎么来，以及大家常问的问题。",
+      "shop.heading": "请找那盏灯",
+      "shop.lead": "Chandler’s Steps，沿台阶往下走一半。没有招牌。灯亮着，我们就在。",
+      "open.title": "从黄昏开始",
+      "hours.1.day": "周二至周四",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "周五和周六",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "周日和周一",
+      "hours.3.time": "休息，我们在睡觉",
+      "faq.title": "常见问题",
+      "faq.long.q": "香味能留多久？",
+      "faq.long.a": "在皮肤上留到早晨，在羊毛上大约一周。“鸟鸣之前”是四款里最短的。那个时刻也一样短。",
+      "faq.who.q": "这是女香还是男香？",
+      "faq.who.a": "是给夜晚的。",
+      "faq.skin.q": "我是敏感皮肤，可以用吗？",
+      "faq.skin.a": "每一瓶、每一支小样都附有完整的成分表。请您先在肘弯内侧滴一滴，等一天看看。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "太黑了，找不到",
+      "missing.text": "我们提着灯找过这个页面。它不在这里。",
+      "missing.home": "回到首页",
+      "footer.line": "老港区 Chandler’s Steps",
+      "footer.credits": "照片由 ChatGPT 为此模板制作，香水瓶用 Blender 绘制。人物和香水均为虚构。",
+      "bottle.alt": "黑暗中转动的六面玻璃香水瓶，黑色瓶盖，琥珀色香水",
+      "harbour.alt": "雨后夜晚的港口码头，盘好的缆绳和一盏灯",
+      "tram.alt": "夜里空无一人的老式电车车厢",
+      "bakery.alt": "暖光从面包房的后门照进漆黑的小巷",
+      "garden.alt": "黎明前最后的夜色里，爬着茉莉的花园围墙",
+      "pipette.alt": "灯光下，调香师让一滴香水从滴管落下",
+      "session.alt": "四个人围坐黑色桌边，在一盏低垂的灯下闻试香纸",
+      "vials.alt": "打开的黑色信封里装着四支琥珀色小瓶",
+      "shop.alt": "昏暗的小店，一盏灯，一排琥珀色香水瓶",
+      "rows.after-rain": "雨后",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40。湿缆绳、橙皮、海盐、一点柴油",
+      "rows.50-ml": "50 毫升",
+      "rows.last-tram": "末班电车",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52。温热的灰尘、旧皮革、不知谁大衣上的紫罗兰",
+      "rows.back-door": "后巷的门",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30。面包皮、小豆蔻、冷空气、烟熏味",
+      "rows.before-the-birds": "鸟鸣之前",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50。番茄叶、湿石头、天亮前合拢的茉莉",
+      "rows.all-four": "四款全要",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "一位",
+      "rows.two": "两位",
+      "rows.three": "三位",
+      "rows.four": "四位",
+      "rows.asked": "已申请",
+      "rows.confirmed": "已确认",
+      "rows.been-here": "已到访",
+      "rows.like-a-stamp": "邮票那么大",
+      "rows.like-a-postcard": "明信片那么大",
+      "rows.like-a-magazine": "杂志那么大",
+      "rows.like-a-shoebox": "鞋盒那么大",
+      "rows.like-a-door": "门那么大",
+      "rows.not-sure-yet": "还没想好"
+    },
+    "zh-TW": {
+      "site.name": "Nightjar",
+      "home.title": "首頁",
+      "home.description": "Nightjar 只做四款香水，每一款都是夜裡某個時刻的某個地方。",
+      "hero.title": "為晚睡的人調的香水",
+      "hero.text": "四款香水。每一款都是真實的地方、真實的深夜時刻。我們站在那裡，把聞到的一一記下。",
+      "hero.samples": "四款都試試",
+      "hero.scents": "看看香水",
+      "places.title": "我們去了。天很黑。",
+      "harbour.hour": "23:40",
+      "harbour.name": "雨後",
+      "harbour.notes": "濕纜繩、橙皮、一點柴油",
+      "tram.hour": "00:52",
+      "tram.name": "末班電車",
+      "tram.notes": "溫熱的灰塵、皮革、不知誰的紫羅蘭",
+      "bakery.hour": "03:30",
+      "bakery.name": "後巷的門",
+      "bakery.notes": "麵包皮、冷空氣、小豆蔻",
+      "garden.hour": "04:50",
+      "garden.name": "鳥鳴之前",
+      "garden.notes": "番茄葉、濕石頭、正在闔上的茉莉",
+      "skin.title": "上身之後",
+      "skin.0.when": "最初十分鐘",
+      "skin.0.name": "先大聲打個招呼",
+      "skin.0.text": "果皮、胡椒、鹽。您先別下定論，去把鞋穿上。",
+      "skin.1.when": "接下來四小時",
+      "skin.1.name": "然後，它就是那個地方",
+      "skin.1.text": "纜繩、皮革、麵包。有人湊近，問您剛才去了哪裡。",
+      "skin.2.when": "隔天早上",
+      "skin.2.name": "圍巾還記得",
+      "skin.2.text": "木頭、煙燻味，還有您。這一段，我們花的時間最長。",
+      "hand.title": "試了 41 次，才有這一瓶",
+      "hand.text": "所有香水都由 Mira Voss 親手調製，在夜裡，開著窗。「末班電車」她調了四十一版。第四十版聞起來像公車。",
+      "hand.link": "來聞香，見見她",
+      "night.title": "天黑了，我們才開門",
+      "night.text": "一場聞香一小時：四款香水，沒有音樂，燈光很暗。沒什麼可看的時候，您會察覺到更多。",
+      "night.link": "預約聞香",
+      "vials.title": "寄給您四個夜晚",
+      "vials.text": "四小支，12 歐元。每支用上一整晚，您再決定。之後若買整瓶，這 12 歐元退還給您。",
+      "vials.link": "訂購試用組",
+      "scents.title": "香水",
+      "scents.description": "Nightjar 的四款香水，附容量與價格。",
+      "scents.heading": "四款，沒有第五款",
+      "scents.lead": "差不多每週都有人來問，有沒有白天用的香水。沒有。",
+      "refill.title": "把瓶子帶回來",
+      "refill.text": "瓶子很重，因為它本來就該留下。補充一次只比半價貴一點，您等的時候，我們把玻璃擦亮。",
+      "samples.title": "試用組",
+      "samples.description": "郵購 Nightjar 的四支試用香水。",
+      "samples.heading": "四個夜晚，12 歐元",
+      "samples.lead": "您下單當天就寄出，信封塞得進門上的投信口。",
+      "order.name": "您的姓名",
+      "order.contact": "您的電子郵件地址",
+      "order.scent": "哪一款？",
+      "order.address": "街道、門牌號碼和城市",
+      "order.note": "若是送人，卡片上寫句什麼？",
+      "order.send": "訂購試用組",
+      "order.done": "謝謝您。我們會寫信問您郵遞區號，信封當天就寄出。",
+      "session.title": "聞香",
+      "session.description": "天黑以後，在 Nightjar 預約一小時，聞遍四款香水。",
+      "session.heading": "一小時，幾乎沒有光",
+      "session.lead": "請您來時不要噴香水。先喝杯咖啡沒關係，吃大蒜不行。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的電子郵件地址",
+      "ask.night": "哪天晚上？",
+      "ask.start": "幾點開始？",
+      "ask.people": "一共幾位？",
+      "ask.note": "您現在用什麼香水？受不了什麼氣味？",
+      "ask.send": "預約聞香",
+      "ask.done": "謝謝您。我們會用電子郵件確認。門上沒有招牌，請找那盞燈。",
+      "shop.title": "門市",
+      "shop.description": "Nightjar 門市：營業時間、怎麼來，以及大家常問的問題。",
+      "shop.heading": "請找那盞燈",
+      "shop.lead": "Chandler’s Steps，沿階梯往下走一半。沒有招牌。燈亮著，我們就在。",
+      "open.title": "從黃昏開始",
+      "hours.1.day": "週二至週四",
+      "hours.1.time": "18:00–23:00",
+      "hours.2.day": "週五和週六",
+      "hours.2.time": "18:00–1:00",
+      "hours.3.day": "週日和週一",
+      "hours.3.time": "休息，我們在睡覺",
+      "faq.title": "常見問題",
+      "faq.long.q": "香味能留多久？",
+      "faq.long.a": "在皮膚上留到早晨，在羊毛上大約一週。「鳥鳴之前」是四款裡最短的。那個時刻也一樣短。",
+      "faq.who.q": "這是女香還是男香？",
+      "faq.who.a": "是給夜晚的。",
+      "faq.skin.q": "我是敏感肌，可以用嗎？",
+      "faq.skin.a": "每一瓶、每一支試用香水都附有完整的成分表。請您先在手肘內側滴一滴，等一天看看。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "太黑了，找不到",
+      "missing.text": "我們提著燈找過這個頁面。它不在這裡。",
+      "missing.home": "回到首頁",
+      "footer.line": "舊港區 Chandler’s Steps",
+      "footer.credits": "照片由 ChatGPT 為此範本製作，香水瓶以 Blender 繪製。人物與香水均為虛構。",
+      "bottle.alt": "黑暗中轉動的六面玻璃香水瓶，黑色瓶蓋，琥珀色香水",
+      "harbour.alt": "雨後夜晚的港口碼頭，盤好的纜繩和一盞燈",
+      "tram.alt": "夜裡空無一人的老式電車車廂",
+      "bakery.alt": "暖光從麵包店的後門照進漆黑的小巷",
+      "garden.alt": "黎明前最後的夜色裡，爬著茉莉的花園圍牆",
+      "pipette.alt": "燈光下，調香師讓一滴香水從滴管落下",
+      "session.alt": "四個人圍坐在黑色桌邊，在一盞低垂的燈下聞試香紙",
+      "vials.alt": "打開的黑色信封裡裝著四支琥珀色小瓶",
+      "shop.alt": "昏暗的小店，一盞燈，一排琥珀色香水瓶",
+      "rows.after-rain": "雨後",
+      "rows.23-40-wet-rope-orange-peel-sea-salt": "23:40。濕纜繩、橙皮、海鹽、一點柴油",
+      "rows.50-ml": "50 毫升",
+      "rows.last-tram": "末班電車",
+      "rows.00-52-warm-dust-old-leather-violets-from": "00:52。溫熱的灰塵、舊皮革、不知誰大衣上的紫羅蘭",
+      "rows.back-door": "後巷的門",
+      "rows.03-30-bread-crust-cardamom-cold-air-smoke": "03:30。麵包皮、小豆蔻、冷空氣、煙燻味",
+      "rows.before-the-birds": "鳥鳴之前",
+      "rows.04-50-tomato-leaf-wet-stone-jasmine-closing": "04:50。番茄葉、濕石頭、天亮前闔上的茉莉",
+      "rows.all-four": "四款全要",
+      "rows.19-00": "19:00",
+      "rows.20-30": "20:30",
+      "rows.22-00": "22:00",
+      "rows.one": "一位",
+      "rows.two": "兩位",
+      "rows.three": "三位",
+      "rows.four": "四位",
+      "rows.asked": "已申請",
+      "rows.confirmed": "已確認",
+      "rows.been-here": "已到訪",
+      "rows.like-a-stamp": "郵票那麼大",
+      "rows.like-a-postcard": "明信片那麼大",
+      "rows.like-a-magazine": "雜誌那麼大",
+      "rows.like-a-shoebox": "鞋盒那麼大",
+      "rows.like-a-door": "門那麼大",
+      "rows.not-sure-yet": "還沒想好"
+    }
+  }
+}

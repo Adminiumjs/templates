@@ -1,0 +1,16 @@
+{
+  "ref": "long-shelf-evenings",
+  "template": "page-crud",
+  "title": {
+    "key": "long-shelf.evenings",
+    "fallback": "Evenings"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 3
+  },
+  "bindings": {
+    "rows": "evenings"
+  }
+}

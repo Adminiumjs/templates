@@ -1,0 +1,61 @@
+{
+  "ref": "books",
+  "label": {
+    "en-US": "Book"
+  },
+  "labelPlural": {
+    "en-US": "Books"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Title"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Writer, and what it is about"
+      }
+    },
+    {
+      "ref": "length",
+      "type": "enum",
+      "enum": [
+        "One evening",
+        "One weekend",
+        "One winter"
+      ],
+      "label": {
+        "en-US": "How long it takes"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place on the shelf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "format": "adminium.sample/1",
+  "app": "second-pitch",
+  "tables": [
+    {
+      "ref": "rentals",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "kit": "Glacier kit",
+          "date": "2027-07-08",
+          "length": "A weekend",
+          "people": "Two",
+          "note": "Boots 39 and 44, 168 and 186 cm."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "kit": "Forest kit",
+          "date": "2027-06-18",
+          "length": "One week",
+          "people": "Four",
+          "note": "Two of us are children, 8 and 11."
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "kit": "Single pieces",
+          "date": "2027-06-25",
+          "length": "One day",
+          "people": "One",
+          "note": "Crampons for my own boots."
+        }
+      ]
+    },
+    {
+      "ref": "kits",
+      "rows": [
+        {
+          "name": "Glacier kit",
+          "notes": "Rope, two axes, crampons, harness, helmet, ice screws, glasses, boots",
+          "price": 48,
+          "rank": 10
+        },
+        {
+          "name": "Ridge kit",
+          "notes": "Helmet, harness, via ferrata set, gloves, approach shoes, short rope, small pack",
+          "price": 26,
+          "rank": 20
+        },
+        {
+          "name": "Hut kit",
+          "notes": "40 litre pack, boots, poles, rain jacket, liner, head torch, map",
+          "price": 29,
+          "rank": 30
+        },
+        {
+          "name": "Forest kit",
+          "notes": "Tent for two, two mats, two sleeping bags, stove, pot, mugs, head torch",
+          "price": 34,
+          "rank": 40
+        }
+      ]
+    },
+    {
+      "ref": "gear",
+      "rows": [
+        {
+          "name": "Mountain boots",
+          "notes": "Size 35 to 49, stiff enough for crampons",
+          "price": 12,
+          "rank": 10
+        },
+        {
+          "name": "Crampons",
+          "notes": "Fitted to your boots at the counter",
+          "price": 8,
+          "rank": 20
+        },
+        {
+          "name": "Ice axe",
+          "notes": "50, 60 or 70 cm",
+          "price": 6,
+          "rank": 30
+        },
+        {
+          "name": "Climbing rope",
+          "notes": "60 m, single",
+          "price": 11,
+          "rank": 40
+        },
+        {
+          "name": "Harness",
+          "notes": "Five sizes, with a belay device",
+          "price": 6,
+          "rank": 50
+        },
+        {
+          "name": "Helmet",
+          "notes": "Three sizes",
+          "price": 4,
+          "rank": 60
+        },
+        {
+          "name": "Via ferrata set",
+          "notes": "With a swivel, for 40 to 120 kg",
+          "price": 9,
+          "rank": 70
+        },
+        {
+          "name": "Rucksack",
+          "notes": "25, 40 or 60 litres",
+          "price": 7,
+          "rank": 80
+        },
+        {
+          "name": "Trekking poles",
+          "notes": "A pair, three sections",
+          "price": 4,
+          "rank": 90
+        },
+        {
+          "name": "Tent for two",
+          "notes": "2.1 kg, pegs counted",
+          "price": 16,
+          "rank": 100
+        },
+        {
+          "name": "Sleeping bag",
+          "notes": "Comfortable down to 0 °C, freshly washed",
+          "price": 9,
+          "rank": 110
+        },
+        {
+          "name": "Stove and pot",
+          "notes": "Gas from the shop, you pay what you burn",
+          "price": 5,
+          "rank": 120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+tenor-sans-400.woff2 https://raw.githubusercontent.com/google/fonts/main/ofl/tenorsans/TenorSans-Regular.ttf
+commissioner-400.woff2 https://raw.githubusercontent.com/kosbarts/Commissioner/master/fonts/webfonts/Commissioner-Regular.woff2
+commissioner-600.woff2 https://raw.githubusercontent.com/kosbarts/Commissioner/master/fonts/webfonts/Commissioner-SemiBold.woff2

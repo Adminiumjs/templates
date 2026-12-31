@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "long-shelf",
+  "name": "Long Shelf",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "long-shelf.description",
+    "fallback": "A bookshop with one long shelf: its books by how long they take, reservations, and evening readings with seats."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.27"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Long Shelf"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

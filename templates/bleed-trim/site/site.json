@@ -1,0 +1,3484 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#eef1f2",
+        "surface-2": "#00a5e3",
+        "fg": "#111111",
+        "fg-muted": "#54595c",
+        "border": "#111111",
+        "accent": "#111111",
+        "accent-fg": "#ffffff",
+        "accent-2": "#ffe100",
+        "accent-2-fg": "#111111"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#eef1f2",
+        "surface-2": "#00a5e3",
+        "fg": "#111111",
+        "fg-muted": "#54595c",
+        "border": "#111111",
+        "accent": "#111111",
+        "accent-fg": "#ffffff",
+        "accent-2": "#ffe100",
+        "accent-2-fg": "#111111"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Host Grotesk",
+          "weights": [
+            400,
+            500,
+            600
+          ]
+        }
+      ],
+      "heading": "Host Grotesk",
+      "body": "Host Grotesk"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "layer": "front",
+      "background": "bg"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "l"
+        },
+        "phone": {
+          "textSize": "m"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "prices",
+          "paper",
+          "house",
+          "quote"
+        ],
+        "phone": {
+          "visible": false
+        }
+      },
+      {
+        "id": "header-nav-phone",
+        "kind": "nav",
+        "pages": [
+          "prices",
+          "quote"
+        ],
+        "style": {
+          "visible": false
+        },
+        "phone": {
+          "visible": true
+        }
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-all",
+        "kind": "stack",
+        "style": {
+          "gap": "2xl"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "6xl"
+            },
+            "phone": {
+              "textSize": "4xl"
+            }
+          },
+          {
+            "id": "footer-grid",
+            "kind": "grid",
+            "style": {
+              "split": "2-1",
+              "gap": "xl",
+              "align": "end"
+            },
+            "children": [
+              {
+                "id": "footer-where",
+                "kind": "stack",
+                "style": {
+                  "gap": "s"
+                },
+                "children": [
+                  {
+                    "id": "footer-nav",
+                    "kind": "nav",
+                    "pages": [
+                      "home",
+                      "prices",
+                      "paper",
+                      "quote",
+                      "house"
+                    ]
+                  },
+                  {
+                    "id": "footer-line",
+                    "kind": "text",
+                    "as": "paragraph",
+                    "text": "footer.line"
+                  }
+                ]
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ],
+            "phone": {
+              "columns": 1,
+              "gap": "l"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "fold",
+          "kind": "section",
+          "name": "A sheet becomes a box",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "fold-all",
+              "kind": "stack",
+              "style": {
+                "gap": "none",
+                "padding": "xl",
+                "paddingBlock": "m"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "5xl"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "fold-grid",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-3",
+                    "gap": "none",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "fold-side",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "xl",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "fold-steps",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "l"
+                          },
+                          "children": [
+                            {
+                              "id": "fold-0",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fold-0-n",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fold.0.size",
+                                  "style": {
+                                    "font": "heading",
+                                    "textSize": "xl",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "fold-0-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fold.0.text",
+                                  "style": {
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "fold-1",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fold-1-n",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fold.1.size",
+                                  "style": {
+                                    "font": "heading",
+                                    "textSize": "xl",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "fold-1-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fold.1.text",
+                                  "style": {
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "fold-2",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fold-2-n",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fold.2.size",
+                                  "style": {
+                                    "font": "heading",
+                                    "textSize": "xl",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "fold-2-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fold.2.text",
+                                  "style": {
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "motion": {
+                            "scroll": "steps"
+                          }
+                        },
+                        {
+                          "id": "hero-quote",
+                          "kind": "button",
+                          "label": "hero.quote",
+                          "link": {
+                            "kind": "page",
+                            "page": "quote"
+                          },
+                          "phone": {
+                            "visible": false
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "gap": "l"
+                      }
+                    },
+                    {
+                      "id": "fold-film",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "box",
+                        "alt": "box.alt"
+                      },
+                      "style": {
+                        "background": "none",
+                        "radius": "none",
+                        "ratio": "photo"
+                      },
+                      "film": {
+                        "columns": 4,
+                        "count": 61,
+                        "sheets": [
+                          "box-2",
+                          "box-3",
+                          "box-4",
+                          "box-5",
+                          "box-6",
+                          "box-7",
+                          "box-8"
+                        ],
+                        "moves": {
+                          "pictures": [
+                            "box-moves",
+                            "box-2-moves",
+                            "box-3-moves",
+                            "box-4-moves",
+                            "box-5-moves",
+                            "box-6-moves",
+                            "box-7-moves",
+                            "box-8-moves"
+                          ],
+                          "reach": 0.027
+                        }
+                      },
+                      "motion": {
+                        "scroll": "play"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "s",
+                "gap": "s"
+              }
+            }
+          ],
+          "phone": {
+            "paddingBlock": "2xl"
+          },
+          "motion": {
+            "scroll": "hold"
+          }
+        },
+        {
+          "id": "goods",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "goods-all",
+              "kind": "stack",
+              "style": {
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "goods-head",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-1",
+                    "gap": "xl",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "goods-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "goods.title",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "goods-side",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "goods-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "goods.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "goods-link",
+                          "kind": "button",
+                          "label": "goods.link",
+                          "link": {
+                            "kind": "page",
+                            "page": "prices"
+                          },
+                          "look": "secondary"
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "m"
+                  }
+                },
+                {
+                  "id": "goods-rows",
+                  "kind": "rows",
+                  "entry": "products",
+                  "limit": 4,
+                  "style": {
+                    "columns": 2,
+                    "gap": "xl"
+                  },
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "goods-rows-i",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "goods-rows-t",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "goods-rows-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "goods-rows-p",
+                              "kind": "field",
+                              "column": "price",
+                              "as": "money",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "textAlign": "end"
+                              },
+                              "phone": {
+                                "textSize": "xl",
+                                "textAlign": "start"
+                              }
+                            }
+                          ],
+                          "phone": {
+                            "direction": "column",
+                            "gap": "s"
+                          }
+                        },
+                        {
+                          "id": "goods-rows-d",
+                          "kind": "field",
+                          "column": "notes",
+                          "style": {
+                            "textSize": "l",
+                            "color": "fg-muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "press",
+          "kind": "section",
+          "name": "The press",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "press-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "press",
+                "alt": "press.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "press-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "press-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "press.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "press-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "press.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "slips",
+          "kind": "section",
+          "name": "What we check",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "slips-all",
+              "kind": "stack",
+              "style": {
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "slips-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "slip.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "slips-grid",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 3,
+                    "gap": "xl",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "slip-0",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "slip-0-k",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "slip.0.no",
+                          "style": {
+                            "textSize": "6xl",
+                            "font": "heading",
+                            "weight": "medium",
+                            "color": "surface-2"
+                          }
+                        },
+                        {
+                          "id": "slip-0-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "slip.0.name",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "medium"
+                          },
+                          "tablet": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "slip-0-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "slip.0.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "slip-1",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "slip-1-k",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "slip.1.no",
+                          "style": {
+                            "textSize": "6xl",
+                            "font": "heading",
+                            "weight": "medium",
+                            "color": "surface-2"
+                          }
+                        },
+                        {
+                          "id": "slip-1-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "slip.1.name",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "medium"
+                          },
+                          "tablet": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "slip-1-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "slip.1.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "slip-2",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "slip-2-k",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "slip.2.no",
+                          "style": {
+                            "textSize": "6xl",
+                            "font": "heading",
+                            "weight": "medium",
+                            "color": "surface-2"
+                          }
+                        },
+                        {
+                          "id": "slip-2-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "slip.2.name",
+                          "style": {
+                            "textSize": "2xl",
+                            "weight": "medium"
+                          },
+                          "tablet": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "slip-2-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "slip.2.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1
+                  },
+                  "motion": {
+                    "stagger": true,
+                    "appear": "slide-up"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "proof",
+          "kind": "section",
+          "name": "proof",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface-2"
+          },
+          "children": [
+            {
+              "id": "proof-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "proof-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "printer",
+                    "alt": "printer.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                },
+                {
+                  "id": "proof-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "between",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "proof-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "proof.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "proof-more",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "proof-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "proof.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "proof-link",
+                          "kind": "button",
+                          "label": "proof.link",
+                          "link": {
+                            "kind": "page",
+                            "page": "quote"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "wall",
+          "kind": "section",
+          "name": "wall",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "wall-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "wall-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "between",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "wall-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "wall.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "wall-more",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "wall-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "wall.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "wall-link",
+                          "kind": "button",
+                          "label": "wall.link",
+                          "link": {
+                            "kind": "page",
+                            "page": "house"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "wall-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "wall",
+                    "alt": "wall.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prices",
+      "address": "prices",
+      "title": "prices.title",
+      "description": "prices.description",
+      "sections": [
+        {
+          "id": "prices-top",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "prices-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "prices-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "prices.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "prices-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "prices.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "padding": "l",
+                "paddingBlock": "2xl"
+              }
+            },
+            {
+              "id": "prices-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "goods",
+                "alt": "goods.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              },
+              "motion": {
+                "scroll": "drift"
+              }
+            }
+          ]
+        },
+        {
+          "id": "prices-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "prices-rows",
+              "kind": "rows",
+              "entry": "products",
+              "style": {
+                "columns": 2,
+                "gap": "xl"
+              },
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "prices-rows-i",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "prices-rows-t",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "prices-rows-n",
+                          "kind": "field",
+                          "column": "name",
+                          "style": {
+                            "textSize": "3xl",
+                            "font": "heading",
+                            "weight": "medium"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "prices-rows-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "2xl",
+                            "font": "heading",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textSize": "xl",
+                            "textAlign": "start"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "direction": "column",
+                        "gap": "s"
+                      }
+                    },
+                    {
+                      "id": "prices-rows-d",
+                      "kind": "field",
+                      "column": "notes",
+                      "style": {
+                        "textSize": "l",
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prices-more",
+          "kind": "section",
+          "name": "Something else",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "prices-more-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "prices-more-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "prices.more",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "prices-more-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "prices-more-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "prices.more.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "prices-more-link",
+                      "kind": "button",
+                      "label": "hero.quote",
+                      "link": {
+                        "kind": "page",
+                        "page": "quote"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "address": "paper",
+      "title": "paper.title",
+      "description": "paper.description",
+      "sections": [
+        {
+          "id": "paper-top",
+          "kind": "section",
+          "name": "Paper",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end"
+          },
+          "children": [
+            {
+              "id": "paper-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "stack",
+                "alt": "stack.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "paper-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "paper-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "paper.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "paper-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "paper.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "paper-list",
+          "kind": "section",
+          "name": "The five",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "papers",
+              "kind": "rows",
+              "entry": "papers",
+              "style": {
+                "columns": 1,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "papers-i",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "papers-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "papers-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "l",
+                        "align": "center",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "papers-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "papers-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "papers-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "textSize": "l",
+                                "color": "fg-muted"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "papers-p",
+                          "kind": "field",
+                          "column": "weight",
+                          "style": {
+                            "textSize": "3xl",
+                            "font": "heading",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cut",
+          "kind": "section",
+          "name": "cut",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface-2"
+          },
+          "children": [
+            {
+              "id": "cut-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "cut-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "cutter",
+                    "alt": "cutter.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                },
+                {
+                  "id": "cut-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "between",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "cut-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "paper.cut",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "cut-more",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "cut-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "paper.cut.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "kind": "section",
+          "name": "ink",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "ink-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "ink-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "between",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "ink-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "paper.ink",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "ink-more",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "ink-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "paper.ink.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "ink-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "ink",
+                    "alt": "ink.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quote",
+      "address": "quote",
+      "title": "quote.title",
+      "description": "quote.description",
+      "sections": [
+        {
+          "id": "quote-form",
+          "kind": "section",
+          "name": "A price",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "quote-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "quote-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "paddingBlock": "2xl",
+                    "gap": "xl",
+                    "justify": "start",
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "quote-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "quote.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "quote-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "quote.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "quote-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "loupe",
+                        "alt": "loupe.alt"
+                      },
+                      "style": {
+                        "ratio": "square",
+                        "radius": "none"
+                      },
+                      "phone": {
+                        "ratio": "photo"
+                      },
+                      "motion": {
+                        "hover": "zoom"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "paddingBlock": "2xl",
+                    "gap": "l"
+                  }
+                },
+                {
+                  "id": "quote-side",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "paddingBlock": "2xl"
+                  },
+                  "children": [
+                    {
+                      "id": "ask",
+                      "kind": "form",
+                      "entry": "quotes",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "ask.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "ask.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "what",
+                          "label": "ask.what",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "copies",
+                          "label": "ask.copies",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "size",
+                          "label": "ask.size",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "paper",
+                          "label": "ask.paper",
+                          "kind": "choice"
+                        },
+                        {
+                          "column": "day",
+                          "label": "ask.day",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "ask.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "ask.send",
+                      "done": "ask.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "address": "house",
+      "title": "house.title",
+      "description": "house.description",
+      "sections": [
+        {
+          "id": "house-top",
+          "kind": "section",
+          "name": "The house",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "house-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "press-light",
+                "alt": "press.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "house-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "house-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "house.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "house-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "house.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "open",
+          "kind": "section",
+          "name": "Open",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface-2"
+          },
+          "children": [
+            {
+              "id": "open-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "open-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "open.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "open-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "open-list-1",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-1-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.day"
+                        },
+                        {
+                          "id": "open-list-1-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "open-list-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "open-list-2",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-2-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.day"
+                        },
+                        {
+                          "id": "open-list-2-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "open-list-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "open-list-3",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-3-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.day"
+                        },
+                        {
+                          "id": "open-list-3-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "2xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-file",
+                      "kind": "disclosure",
+                      "summary": "faq.file.q",
+                      "children": [
+                        {
+                          "id": "faq-file-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.file.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-few",
+                      "kind": "disclosure",
+                      "summary": "faq.few.q",
+                      "children": [
+                        {
+                          "id": "faq-few-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.few.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-fast",
+                      "kind": "disclosure",
+                      "summary": "faq.fast.q",
+                      "children": [
+                        {
+                          "id": "faq-fast-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.fast.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "center",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "missing-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "missing-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "missing-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "missing.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "missing-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "missing.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "missing-home",
+                      "kind": "button",
+                      "label": "missing.home",
+                      "link": {
+                        "kind": "page",
+                        "page": "home"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "missing-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "box",
+                    "alt": "box.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "photo"
+                  },
+                  "film": {
+                    "columns": 4,
+                    "count": 61,
+                    "sheets": [
+                      "box-2",
+                      "box-3",
+                      "box-4",
+                      "box-5",
+                      "box-6",
+                      "box-7",
+                      "box-8"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "box-moves",
+                        "box-2-moves",
+                        "box-3-moves",
+                        "box-4-moves",
+                        "box-5-moves",
+                        "box-6-moves",
+                        "box-7-moves",
+                        "box-8-moves"
+                      ],
+                      "reach": 0.027
+                    }
+                  },
+                  "motion": {
+                    "pointer": "play"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Bleed & Trim",
+      "home.title": "Home",
+      "home.description": "Bleed & Trim is a printing house for boxes, books, posters, cards and labels, from fifty copies.",
+      "hero.title": "Everything starts flat",
+      "hero.quote": "Ask for a price",
+      "fold.0.size": "One sheet, 1,130 mm long",
+      "fold.0.text": "Printed on both sides, cut in one go. You could send it as a letter.",
+      "fold.1.size": "Four walls up",
+      "fold.1.text": "No glue yet. If it does not stand here, we change the drawing, not your order.",
+      "fold.2.size": "240 × 180 × 130 mm",
+      "fold.2.text": "And that is a box. From fifty pieces, in eight working days.",
+      "goods.title": "What it costs",
+      "goods.text": "Printed prices, for a printing house. Paper, cutting and the proof are in them.",
+      "goods.link": "All prices",
+      "press.title": "Her name is Ingrid",
+      "press.text": "Eleven metres, four colours, eight thousand sheets an hour. She starts at six, and she likes the window shut.",
+      "slip.title": "Three things we check before Ingrid starts",
+      "slip.0.no": "3 mm",
+      "slip.0.name": "The bleed",
+      "slip.0.text": "Colour has to run past the edge, or a white line looks at you. Yours is too short? We add it.",
+      "slip.1.no": "300",
+      "slip.1.name": "The dots",
+      "slip.1.text": "A picture from a chat is fine for a stamp and bad for a poster. We tell you before you pay.",
+      "slip.2.no": "1",
+      "slip.2.name": "The one typo",
+      "slip.2.text": "There is always one. We are not proofreaders, but we do read what we print.",
+      "proof.title": "Nothing runs before you say yes",
+      "proof.text": "You get a proof on the real paper, by post or on our counter. Hold it, bend it, show it to your mother.",
+      "proof.link": "Start with a price",
+      "wall.title": "We keep one of every­thing",
+      "wall.text": "The wall goes back eleven years. Come and point at something, that is the fastest order there is.",
+      "wall.link": "Come to the house",
+      "prices.title": "Prices",
+      "prices.description": "Prices of Bleed & Trim for boxes, books, posters, cards and labels.",
+      "prices.heading": "Prices, printed",
+      "prices.lead": "For the number in the line. Twice as many never costs twice as much: the first sheet is the expensive one.",
+      "prices.more": "Not in the list?",
+      "prices.more.text": "We have printed on wood, on felt and once on a pancake. Ask.",
+      "paper.title": "Paper",
+      "paper.description": "The papers Bleed & Trim prints on, and what each is good for.",
+      "paper.heading": "Five papers, all of them here",
+      "paper.lead": "We could offer three hundred. Then you would wait three weeks. These five lie in our hall today.",
+      "paper.cut": "Trimmed in one stroke",
+      "paper.cut.text": "Four hundred sheets, one knife, half a second. That is why every edge of your book is the same edge.",
+      "paper.ink": "Four tins make every colour",
+      "paper.ink.text": "And two more for the ones they can’t: a real orange, and a black you can fall into.",
+      "quote.title": "Quote",
+      "quote.description": "Ask Bleed & Trim for a price: what, how many, how big and by when.",
+      "quote.heading": "What, how many, by when?",
+      "quote.lead": "You get one price by tomorrow evening. No basket, no account, no eleven delivery options.",
+      "ask.name": "Your name",
+      "ask.contact": "Your e-mail address",
+      "ask.what": "What shall we print?",
+      "ask.copies": "How many?",
+      "ask.size": "How big, when it is finished?",
+      "ask.paper": "Which paper?",
+      "ask.day": "When do you need it?",
+      "ask.note": "Anything we should know?",
+      "ask.send": "Ask for the price",
+      "ask.done": "Thank you. Your price is with you by tomorrow evening.",
+      "house.title": "House",
+      "house.description": "The printing house of Bleed & Trim: hours, the way there and what people ask.",
+      "house.heading": "You can hear us from the street",
+      "house.lead": "Foundry Row, the third gate. Ring, wait, ring again. The press is loud.",
+      "open.title": "Open",
+      "hours.1.day": "Monday to Thursday",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "Friday",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "Saturday and Sunday",
+      "hours.3.time": "Closed, the ink dries",
+      "faq.title": "Often asked",
+      "faq.file.q": "What kind of file do you need?",
+      "faq.file.a": "A PDF is best. A photo of a napkin has worked too, but it takes a day longer.",
+      "faq.few.q": "Do you print ten pieces?",
+      "faq.few.a": "We do, and they cost nearly as much as fifty. Take the fifty.",
+      "faq.fast.q": "Can it be faster?",
+      "faq.fast.a": "Cards and posters in two days, if the file is right. Boxes never. Glue has its own opinion.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Trimmed off",
+      "missing.text": "This page was outside the crop marks. Here is a box instead.",
+      "missing.home": "Back to the start",
+      "footer.line": "Foundry Row, third gate",
+      "footer.credits": "Photographs made with ChatGPT for this template, the folding box drawn in Blender. The people and the prints are invented.",
+      "box.alt": "A flat printed sheet, yellow inside, that folds itself into a cyan box",
+      "press.alt": "A long four-colour printing press in a bright hall, with printed sheets flying into the stack",
+      "printer.alt": "A printer holds a fresh proof sheet up to the light",
+      "wall.alt": "A man looks at a wall full of posters",
+      "goods.alt": "A box, books, cards, a poster and labels in cyan, yellow and black on white",
+      "stack.alt": "The coloured edges of thick stacks of paper",
+      "cutter.alt": "A large paper cutter with a clean stack of printed sheets under its blade",
+      "ink.alt": "A spatula lifts thick cyan ink from an open tin beside yellow and black",
+      "loupe.alt": "A loupe on a printed sheet",
+      "rows.100-folding-boxes": "100 folding boxes",
+      "rows.printed-inside-and-out-delivered-flat": "Printed inside and out, delivered flat",
+      "rows.100-books": "100 books",
+      "rows.a5-96-pages-sewn-with-thread": "A5, 96 pages, sewn with thread",
+      "rows.50-posters": "50 posters",
+      "rows.a2-on-rough-paper": "A2, on rough paper",
+      "rows.250-cards": "250 cards",
+      "rows.one-side-black-one-side-yours": "One side black, one side yours",
+      "rows.500-labels": "500 labels",
+      "rows.any-shape-we-have-a-knife-for-on": "Any shape we have a knife for, on a roll",
+      "rows.100-booklets": "100 booklets",
+      "rows.a5-24-pages-two-staples": "A5, 24 pages, two staples",
+      "rows.smooth-white": "Smooth white",
+      "rows.photographs-and-small-type-in-light-grey": "Photographs, and small type in light grey",
+      "rows.115-g": "115 g",
+      "rows.rough-white": "Rough white",
+      "rows.posters-letters-anything-one-touches": "Posters, letters, anything one touches",
+      "rows.140-g": "140 g",
+      "rows.recycled-grey": "Recycled grey",
+      "rows.menus-it-has-already-seen-worse": "Menus. It has already seen worse",
+      "rows.120-g": "120 g",
+      "rows.board": "Board",
+      "rows.boxes-and-covers-it-folds-without-cracking": "Boxes and covers. It folds without cracking",
+      "rows.350-g": "350 g",
+      "rows.thin": "Thin",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "Bibles, and the notes that come with medicine",
+      "rows.40-g": "40 g",
+      "rows.boxes": "Boxes",
+      "rows.books-and-booklets": "Books and booklets",
+      "rows.posters": "Posters",
+      "rows.cards": "Cards",
+      "rows.labels": "Labels",
+      "rows.something-else": "Something else",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1000",
+      "rows.5000-or-more": "5000 or more",
+      "rows.smooth": "Smooth",
+      "rows.rough": "Rough",
+      "rows.recycled": "Recycled",
+      "rows.you-choose": "You choose",
+      "rows.asked": "Asked",
+      "rows.price-sent": "Price sent",
+      "rows.proof-sent": "Proof sent",
+      "rows.printing": "Printing",
+      "rows.collected": "Collected"
+    },
+    "de": {
+      "site.name": "Bleed & Trim",
+      "home.title": "Startseite",
+      "home.description": "Bleed & Trim ist eine Druckerei für Schachteln, Bücher, Plakate, Karten und Etiketten, ab fünfzig Stück.",
+      "hero.title": "Alles beginnt flach",
+      "hero.quote": "Preis anfragen",
+      "fold.0.size": "Ein Bogen, 1.130 mm lang",
+      "fold.0.text": "Beidseitig bedruckt, in einem Zug gestanzt. So könnten Sie ihn als Brief verschicken.",
+      "fold.1.size": "Vier Wände stehen",
+      "fold.1.text": "Noch kein Leim. Wenn hier etwas wackelt, ändern wir die Zeichnung, nicht Ihren Auftrag.",
+      "fold.2.size": "240 × 180 × 130 mm",
+      "fold.2.text": "Und das ist eine Schachtel. Ab fünfzig Stück, in acht Arbeitstagen.",
+      "goods.title": "Was es kostet",
+      "goods.text": "Eine Druckerei mit gedruckten Preisen. Papier, Schnitt und Andruck sind drin.",
+      "goods.link": "Alle Preise",
+      "press.title": "Sie heißt Ingrid",
+      "press.text": "Elf Meter, vier Farben, achttausend Bogen die Stunde. Sie fängt um sechs an und mag es, wenn das Fenster zu ist.",
+      "slip.title": "Drei Dinge prüfen wir, bevor Ingrid anläuft",
+      "slip.0.no": "3 mm",
+      "slip.0.name": "Der Anschnitt",
+      "slip.0.text": "Die Farbe muss über den Rand hinauslaufen, sonst schaut Sie eine weiße Linie an. Ihr Anschnitt ist zu knapp? Wir ergänzen ihn.",
+      "slip.1.no": "300",
+      "slip.1.name": "Die Punkte",
+      "slip.1.text": "Ein Bild aus dem Chat reicht für eine Briefmarke, aber nicht für ein Plakat. Das sagen wir Ihnen, bevor Sie zahlen.",
+      "slip.2.no": "1",
+      "slip.2.name": "Ein Tipp­fehler",
+      "slip.2.text": "Einer ist immer drin. Wir sind kein Korrektorat, aber wir lesen, was wir drucken.",
+      "proof.title": "Ohne Ihr Ja läuft hier nichts",
+      "proof.text": "Sie bekommen einen Andruck auf dem echten Papier, per Post oder bei uns am Tresen. Nehmen Sie ihn in die Hand, biegen Sie ihn, zeigen Sie ihn Ihrer Mutter.",
+      "proof.link": "Mit einem Preis anfangen",
+      "wall.title": "Von allem behalten wir eins",
+      "wall.text": "Die Wand reicht elf Jahre zurück. Kommen Sie vorbei und zeigen Sie auf etwas, schneller lässt sich nicht bestellen.",
+      "wall.link": "Besuchen Sie uns",
+      "prices.title": "Preise",
+      "prices.description": "Preise von Bleed & Trim für Schachteln, Bücher, Plakate, Karten und Etiketten.",
+      "prices.heading": "Preise, gedruckt",
+      "prices.lead": "Für die Menge, die in der Zeile steht. Doppelt so viele kosten nie doppelt so viel: Teuer ist der erste Bogen.",
+      "prices.more": "Nicht dabei?",
+      "prices.more.text": "Wir haben schon auf Holz gedruckt, auf Filz und einmal auf einen Pfannkuchen. Fragen Sie.",
+      "paper.title": "Papier",
+      "paper.description": "Die Papiere, auf denen Bleed & Trim druckt, und wofür jedes gut ist.",
+      "paper.heading": "Fünf Papiere, alle im Haus",
+      "paper.lead": "Wir könnten dreihundert anbieten. Dann würden Sie drei Wochen warten. Diese fünf liegen heute in unserer Halle.",
+      "paper.cut": "Mit einem einzigen Schnitt",
+      "paper.cut.text": "Vierhundert Bogen, ein Messer, eine halbe Sekunde. Darum hat in Ihrem Buch jede Seite dieselbe Kante.",
+      "paper.ink": "Vier Dosen für alle Farben",
+      "paper.ink.text": "Und zwei weitere für das, was sie nicht können: ein echtes Orange und ein Schwarz, in das man hineinfallen kann.",
+      "quote.title": "Angebot",
+      "quote.description": "Fragen Sie Bleed & Trim nach einem Preis: was, wie viele, wie groß und bis wann.",
+      "quote.heading": "Was, wie viele, bis wann?",
+      "quote.lead": "Bis morgen Abend bekommen Sie einen Preis. Kein Warenkorb, kein Konto, keine elf Versandarten.",
+      "ask.name": "Ihr Name",
+      "ask.contact": "Ihre E-Mail-Adresse",
+      "ask.what": "Was sollen wir drucken?",
+      "ask.copies": "Wie viele?",
+      "ask.size": "Wie groß, wenn es fertig ist?",
+      "ask.paper": "Welches Papier?",
+      "ask.day": "Bis wann brauchen Sie es?",
+      "ask.note": "Sollten wir noch etwas wissen?",
+      "ask.send": "Preis anfragen",
+      "ask.done": "Danke. Bis morgen Abend haben Sie Ihren Preis.",
+      "house.title": "Haus",
+      "house.description": "Die Druckerei Bleed & Trim: Öffnungszeiten, der Weg zu uns und was oft gefragt wird.",
+      "house.heading": "Man hört uns bis auf die Straße",
+      "house.lead": "Foundry Row, drittes Tor. Klingeln, warten, noch einmal klingeln. Die Maschine ist laut.",
+      "open.title": "Ge­öffnet",
+      "hours.1.day": "Montag bis Donnerstag",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "Freitag",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "Samstag und Sonntag",
+      "hours.3.time": "Zu, die Farbe trocknet",
+      "faq.title": "Oft gefragt",
+      "faq.file.q": "Was für eine Datei brauchen Sie?",
+      "faq.file.a": "Am besten ein PDF. Ein Foto von einer Serviette ging auch schon, dauert aber einen Tag länger.",
+      "faq.few.q": "Drucken Sie auch zehn Stück?",
+      "faq.few.a": "Ja, und sie kosten fast so viel wie fünfzig. Nehmen Sie die fünfzig.",
+      "faq.fast.q": "Geht es auch schneller?",
+      "faq.fast.a": "Karten und Plakate in zwei Tagen, wenn die Datei stimmt. Schachteln nie. Leim hat seinen eigenen Kopf.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Weg­geschnitten",
+      "missing.text": "Diese Seite lag außerhalb der Schnittmarken. Dafür gibt es hier eine Schachtel.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.line": "Foundry Row, drittes Tor",
+      "footer.credits": "Fotos mit ChatGPT für diese Vorlage erstellt, die Faltschachtel in Blender gezeichnet. Menschen und Drucksachen sind erfunden.",
+      "box.alt": "Ein flacher bedruckter Bogen, innen gelb, der sich selbst zu einer cyanfarbenen Schachtel faltet",
+      "press.alt": "Eine lange Vierfarben-Druckmaschine in einer hellen Halle, bedruckte Bogen fliegen auf den Stapel",
+      "printer.alt": "Ein Drucker hält einen frischen Andruck gegen das Licht",
+      "wall.alt": "Ein Mann betrachtet eine Wand voller Plakate",
+      "goods.alt": "Eine Schachtel, Bücher, Karten, ein Plakat und Etiketten in Cyan, Gelb und Schwarz auf Weiß",
+      "stack.alt": "Die farbigen Kanten dicker Papierstapel",
+      "cutter.alt": "Eine große Schneidemaschine mit einem sauberen Stapel bedruckter Bogen unter dem Messer",
+      "ink.alt": "Ein Spachtel hebt dicke Cyanfarbe aus einer offenen Dose, daneben Gelb und Schwarz",
+      "loupe.alt": "Eine Lupe auf einem bedruckten Bogen",
+      "rows.100-folding-boxes": "100 Faltschachteln",
+      "rows.printed-inside-and-out-delivered-flat": "Innen und außen bedruckt, flach geliefert",
+      "rows.100-books": "100 Bücher",
+      "rows.a5-96-pages-sewn-with-thread": "A5, 96 Seiten, fadengeheftet",
+      "rows.50-posters": "50 Plakate",
+      "rows.a2-on-rough-paper": "A2, auf rauem Papier",
+      "rows.250-cards": "250 Karten",
+      "rows.one-side-black-one-side-yours": "Eine Seite schwarz, die andere gehört Ihnen",
+      "rows.500-labels": "500 Etiketten",
+      "rows.any-shape-we-have-a-knife-for-on": "Jede Form, für die wir ein Stanzmesser haben, auf der Rolle",
+      "rows.100-booklets": "100 Broschüren",
+      "rows.a5-24-pages-two-staples": "A5, 24 Seiten, zwei Heftklammern",
+      "rows.smooth-white": "Glattes Weiß",
+      "rows.photographs-and-small-type-in-light-grey": "Fotos und kleine Schrift in hellem Grau",
+      "rows.115-g": "115 g",
+      "rows.rough-white": "Raues Weiß",
+      "rows.posters-letters-anything-one-touches": "Plakate, Briefe, alles, was man anfasst",
+      "rows.140-g": "140 g",
+      "rows.recycled-grey": "Recyclinggrau",
+      "rows.menus-it-has-already-seen-worse": "Speisekarten. Es hat schon Schlimmeres gesehen",
+      "rows.120-g": "120 g",
+      "rows.board": "Karton",
+      "rows.boxes-and-covers-it-folds-without-cracking": "Schachteln und Umschläge. Lässt sich falten, ohne zu brechen",
+      "rows.350-g": "350 g",
+      "rows.thin": "Dünn",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "Bibeln und Beipackzettel",
+      "rows.40-g": "40 g",
+      "rows.boxes": "Schachteln",
+      "rows.books-and-booklets": "Bücher und Broschüren",
+      "rows.posters": "Plakate",
+      "rows.cards": "Karten",
+      "rows.labels": "Etiketten",
+      "rows.something-else": "Etwas anderes",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1.000",
+      "rows.5000-or-more": "5.000 oder mehr",
+      "rows.smooth": "Glatt",
+      "rows.rough": "Rau",
+      "rows.recycled": "Recycling",
+      "rows.you-choose": "Suchen Sie aus",
+      "rows.asked": "Angefragt",
+      "rows.price-sent": "Preis gesendet",
+      "rows.proof-sent": "Andruck gesendet",
+      "rows.printing": "Im Druck",
+      "rows.collected": "Abgeholt"
+    },
+    "fr": {
+      "site.name": "Bleed & Trim",
+      "home.title": "Accueil",
+      "home.description": "Bleed & Trim est une imprimerie : boîtes, livres, affiches, cartes et étiquettes, dès cinquante exemplaires.",
+      "hero.title": "Tout naît à plat",
+      "hero.quote": "Demander un prix",
+      "fold.0.size": "Une feuille, 1 130 mm de long",
+      "fold.0.text": "Imprimée recto verso, découpée d’un seul coup. Vous pourriez l’envoyer comme une lettre.",
+      "fold.1.size": "Quatre murs debout",
+      "fold.1.text": "Toujours pas de colle. Si ça ne tient pas debout ici, nous changeons le plan, pas votre commande.",
+      "fold.2.size": "240 × 180 × 130 mm",
+      "fold.2.text": "Et voilà une boîte. Dès cinquante pièces, en huit jours ouvrés.",
+      "goods.title": "Ce que ça coûte",
+      "goods.text": "Une imprimerie aux prix imprimés. Papier, coupe et épreuve compris.",
+      "goods.link": "Tous les prix",
+      "press.title": "Elle s’appelle Ingrid",
+      "press.text": "Onze mètres, quatre couleurs, huit mille feuilles à l’heure. Elle commence à six heures et préfère la fenêtre fermée.",
+      "slip.title": "Trois choses que nous vérifions avant de lancer Ingrid",
+      "slip.0.no": "3 mm",
+      "slip.0.name": "Le fond perdu",
+      "slip.0.text": "La couleur doit dépasser le bord, sinon un filet blanc vous regarde. Le fond perdu est trop court ? Nous l’ajoutons.",
+      "slip.1.no": "300",
+      "slip.1.name": "Les points",
+      "slip.1.text": "Une image reçue par messagerie suffit pour un timbre, pas pour une affiche. Nous vous le disons avant que vous ne payiez.",
+      "slip.2.no": "1",
+      "slip.2.name": "La coquille",
+      "slip.2.text": "Il y en a toujours une. Nous ne sommes pas correcteurs, mais nous lisons ce que nous imprimons.",
+      "proof.title": "Rien ne tourne avant votre oui",
+      "proof.text": "Vous recevez une épreuve sur le vrai papier, par la poste ou à notre comptoir. Touchez-la, pliez-la, montrez-la à votre mère.",
+      "proof.link": "Commencer par un prix",
+      "wall.title": "Nous gardons un exem­plaire de tout",
+      "wall.text": "Le mur remonte à onze ans. Venez montrer quelque chose du doigt, il n’y a pas de commande plus rapide.",
+      "wall.link": "Venez nous voir",
+      "prices.title": "Prix",
+      "prices.description": "Les prix de Bleed & Trim pour les boîtes, livres, affiches, cartes et étiquettes.",
+      "prices.heading": "Les prix, imprimés",
+      "prices.lead": "Pour la quantité indiquée sur la ligne. Le double ne coûte jamais le double : c’est la première feuille qui est chère.",
+      "prices.more": "Pas dans la liste ?",
+      "prices.more.text": "Nous avons imprimé sur du bois, sur du feutre et une fois sur une crêpe. Demandez.",
+      "paper.title": "Papier",
+      "paper.description": "Les papiers sur lesquels Bleed & Trim imprime, et à quoi sert chacun.",
+      "paper.heading": "Cinq papiers, tous ici",
+      "paper.lead": "Nous pourrions en proposer trois cents. Vous attendriez alors trois semaines. Ces cinq-là sont dans notre atelier aujourd’hui.",
+      "paper.cut": "Rogné d’un seul coup",
+      "paper.cut.text": "Quatre cents feuilles, une lame, une demi-seconde. Voilà pourquoi toutes les pages de votre livre ont le même bord.",
+      "paper.ink": "Quatre pots font toutes les couleurs",
+      "paper.ink.text": "Et deux de plus pour celles qu’ils ne savent pas faire : un vrai orange, et un noir où l’on pourrait tomber.",
+      "quote.title": "Devis",
+      "quote.description": "Demandez un prix à Bleed & Trim : quoi, combien, quelle taille et pour quand.",
+      "quote.heading": "Quoi, combien, pour quand ?",
+      "quote.lead": "Vous recevez un prix, un seul, d’ici demain soir. Pas de panier, pas de compte, pas onze modes de livraison.",
+      "ask.name": "Votre nom",
+      "ask.contact": "Votre adresse e-mail",
+      "ask.what": "Que faut-il imprimer ?",
+      "ask.copies": "Combien ?",
+      "ask.size": "Quelle taille, une fois fini ?",
+      "ask.paper": "Quel papier ?",
+      "ask.day": "Pour quand vous le faut-il ?",
+      "ask.note": "Autre chose à savoir ?",
+      "ask.send": "Demander le prix",
+      "ask.done": "Merci. Vous aurez votre prix d’ici demain soir.",
+      "house.title": "Maison",
+      "house.description": "L’imprimerie Bleed & Trim : horaires, accès et questions fréquentes.",
+      "house.heading": "On nous entend depuis la rue",
+      "house.lead": "Foundry Row, troisième portail. Sonnez, attendez, sonnez encore. La presse est bruyante.",
+      "open.title": "Horaires",
+      "hours.1.day": "Du lundi au jeudi",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "Vendredi",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "Samedi et dimanche",
+      "hours.3.time": "Fermé, l’encre sèche",
+      "faq.title": "Questions fré­quentes",
+      "faq.file.q": "Quel type de fichier vous faut-il ?",
+      "faq.file.a": "Un PDF, c’est le mieux. Une photo de serviette en papier a déjà fait l’affaire, mais il faut un jour de plus.",
+      "faq.few.q": "Imprimez-vous dix exem­plaires ?",
+      "faq.few.a": "Oui, et ils coûtent presque autant que cinquante. Prenez-en cinquante.",
+      "faq.fast.q": "Et plus vite ?",
+      "faq.fast.a": "Cartes et affiches en deux jours, si le fichier est bon. Les boîtes, jamais. La colle n’en fait qu’à sa tête.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Rognée",
+      "missing.text": "Cette page était hors des traits de coupe. Voici une boîte à la place.",
+      "missing.home": "Retour à l’accueil",
+      "footer.line": "Foundry Row, troisième portail",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle, boîte pliante dessinée dans Blender. Les personnes et les imprimés sont fictifs.",
+      "box.alt": "Une feuille imprimée à plat, jaune à l’intérieur, qui se plie toute seule en boîte cyan",
+      "press.alt": "Une longue presse quatre couleurs dans un atelier lumineux, des feuilles imprimées volent vers la pile",
+      "printer.alt": "Un imprimeur tient une épreuve toute fraîche à la lumière",
+      "wall.alt": "Un homme regarde un mur couvert d’affiches",
+      "goods.alt": "Une boîte, des livres, des cartes, une affiche et des étiquettes en cyan, jaune et noir sur fond blanc",
+      "stack.alt": "Les tranches colorées d’épaisses piles de papier",
+      "cutter.alt": "Un grand massicot avec une pile bien nette de feuilles imprimées sous la lame",
+      "ink.alt": "Une spatule soulève une épaisse encre cyan d’un pot ouvert, à côté du jaune et du noir",
+      "loupe.alt": "Un compte-fils sur une feuille imprimée",
+      "rows.100-folding-boxes": "100 boîtes pliantes",
+      "rows.printed-inside-and-out-delivered-flat": "Imprimées dedans et dehors, livrées à plat",
+      "rows.100-books": "100 livres",
+      "rows.a5-96-pages-sewn-with-thread": "A5, 96 pages, cousus au fil",
+      "rows.50-posters": "50 affiches",
+      "rows.a2-on-rough-paper": "A2, sur papier grainé",
+      "rows.250-cards": "250 cartes",
+      "rows.one-side-black-one-side-yours": "Un côté noir, un côté à vous",
+      "rows.500-labels": "500 étiquettes",
+      "rows.any-shape-we-have-a-knife-for-on": "Toutes les formes dont nous avons la lame, en rouleau",
+      "rows.100-booklets": "100 brochures",
+      "rows.a5-24-pages-two-staples": "A5, 24 pages, deux agrafes",
+      "rows.smooth-white": "Blanc lisse",
+      "rows.photographs-and-small-type-in-light-grey": "Photographies et petits caractères gris clair",
+      "rows.115-g": "115 g",
+      "rows.rough-white": "Blanc grainé",
+      "rows.posters-letters-anything-one-touches": "Affiches, lettres, tout ce qu’on touche",
+      "rows.140-g": "140 g",
+      "rows.recycled-grey": "Gris recyclé",
+      "rows.menus-it-has-already-seen-worse": "Menus. Il en a vu d’autres",
+      "rows.120-g": "120 g",
+      "rows.board": "Carton",
+      "rows.boxes-and-covers-it-folds-without-cracking": "Boîtes et couvertures. Il se plie sans casser",
+      "rows.350-g": "350 g",
+      "rows.thin": "Fin",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "Bibles et notices de médicaments",
+      "rows.40-g": "40 g",
+      "rows.boxes": "Boîtes",
+      "rows.books-and-booklets": "Livres et brochures",
+      "rows.posters": "Affiches",
+      "rows.cards": "Cartes",
+      "rows.labels": "Étiquettes",
+      "rows.something-else": "Autre chose",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1 000",
+      "rows.5000-or-more": "5 000 ou plus",
+      "rows.smooth": "Lisse",
+      "rows.rough": "Grainé",
+      "rows.recycled": "Recyclé",
+      "rows.you-choose": "Choisissez pour moi",
+      "rows.asked": "Demandé",
+      "rows.price-sent": "Prix envoyé",
+      "rows.proof-sent": "Épreuve envoyée",
+      "rows.printing": "Sous presse",
+      "rows.collected": "Retiré"
+    },
+    "cs": {
+      "site.name": "Bleed & Trim",
+      "home.title": "Domů",
+      "home.description": "Bleed & Trim je tiskárna na krabičky, knihy, plakáty, kartičky a etikety, od padesáti kusů.",
+      "hero.title": "Vše začíná v ploše",
+      "hero.quote": "Zeptat se na cenu",
+      "fold.0.size": "Jeden arch, 1 130 mm na délku",
+      "fold.0.text": "Potištěný z obou stran, vyseknutý na jeden ráz. Klidně byste ho mohli poslat jako dopis.",
+      "fold.1.size": "Čtyři stěny stojí",
+      "fold.1.text": "Zatím bez lepidla. Když to nestojí už tady, měníme výkres, ne vaši zakázku.",
+      "fold.2.size": "240 × 180 × 130 mm",
+      "fold.2.text": "A je z toho krabička. Od padesáti kusů, za osm pracovních dnů.",
+      "goods.title": "Kolik to stojí",
+      "goods.text": "Tištěné ceny, jak se na tiskárnu sluší. Papír, řezání i nátisk jsou v nich.",
+      "goods.link": "Všechny ceny",
+      "press.title": "Jmenuje se Ingrid",
+      "press.text": "Jedenáct metrů, čtyři barvy, osm tisíc archů za hodinu. Začíná v šest a má ráda zavřené okno.",
+      "slip.title": "Tři věci, které zkontro­lujeme, než se Ingrid rozjede",
+      "slip.0.no": "3 mm",
+      "slip.0.name": "Spadávka",
+      "slip.0.text": "Barva musí přesahovat přes okraj, jinak na vás kouká bílá linka. Máte spadávku moc malou? Doplníme ji.",
+      "slip.1.no": "300",
+      "slip.1.name": "Body",
+      "slip.1.text": "Obrázek z chatu stačí na známku, ale ne na plakát. Řekneme vám to dřív, než zaplatíte.",
+      "slip.2.no": "1",
+      "slip.2.name": "Ten jeden překlep",
+      "slip.2.text": "Vždycky tam jeden je. Nejsme korektoři, ale co tiskneme, to čteme.",
+      "proof.title": "Bez vašeho ano se nic neroz­jede",
+      "proof.text": "Dostanete nátisk na skutečném papíru, poštou nebo u nás na pultu. Vezměte ho do ruky, ohněte ho, ukažte ho mamince.",
+      "proof.link": "Začněte cenou",
+      "wall.title": "Od všeho si jeden kus nechá­váme",
+      "wall.text": "Stěna sahá jedenáct let zpátky. Přijďte a na něco ukažte, rychleji se objednat nedá.",
+      "wall.link": "Přijďte k nám",
+      "prices.title": "Ceny",
+      "prices.description": "Ceny v tiskárně Bleed & Trim: krabičky, knihy, plakáty, kartičky a etikety.",
+      "prices.heading": "Ceny, černé na bílém",
+      "prices.lead": "Platí pro počet uvedený na řádku. Dvojnásobek nikdy nestojí dvakrát tolik: drahý je ten první arch.",
+      "prices.more": "Není v seznamu?",
+      "prices.more.text": "Tiskli jsme na dřevo, na plst a jednou i na palačinku. Zeptejte se.",
+      "paper.title": "Papír",
+      "paper.description": "Papíry, na které Bleed & Trim tiskne, a k čemu se který hodí.",
+      "paper.heading": "Pět papírů, všechny tady",
+      "paper.lead": "Mohli bychom jich nabízet tři sta. To byste ale tři týdny čekali. Těchhle pět nám dnes leží v hale.",
+      "paper.cut": "Oříznuto jedním řezem",
+      "paper.cut.text": "Čtyři sta archů, jeden nůž, půl vteřiny. Proto má každá stránka vaší knihy stejnou hranu.",
+      "paper.ink": "Čtyři ple­chovky na všechny barvy",
+      "paper.ink.text": "A dvě navíc na to, co nesvedou: opravdovou oranžovou a černou, do které se dá spadnout.",
+      "quote.title": "Poptávka",
+      "quote.description": "Zeptejte se Bleed & Trim na cenu: co, kolik, jak velké a do kdy.",
+      "quote.heading": "Co, kolik, do kdy?",
+      "quote.lead": "Do zítřejšího večera dostanete jednu cenu. Žádný košík, žádný účet, žádných jedenáct způsobů dopravy.",
+      "ask.name": "Vaše jméno",
+      "ask.contact": "Vaše e-mailová adresa",
+      "ask.what": "Co máme vytisknout?",
+      "ask.copies": "Kolik kusů?",
+      "ask.size": "Jak velké, až to bude hotové?",
+      "ask.paper": "Jaký papír?",
+      "ask.day": "Do kdy to potřebujete?",
+      "ask.note": "Máme ještě něco vědět?",
+      "ask.send": "Zeptat se na cenu",
+      "ask.done": "Děkujeme. Cenu budete mít do zítřejšího večera.",
+      "house.title": "U nás",
+      "house.description": "Tiskárna Bleed & Trim: otevírací doba, cesta k nám a na co se lidé ptají.",
+      "house.heading": "Je nás slyšet až na ulici",
+      "house.lead": "Foundry Row, třetí vrata. Zazvoňte, počkejte, zazvoňte znovu. Stroj je hlasitý.",
+      "open.title": "Ote­vřeno",
+      "hours.1.day": "Pondělí až čtvrtek",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "Pátek",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "Sobota a neděle",
+      "hours.3.time": "Zavřeno, barva schne",
+      "faq.title": "Často se ptáte",
+      "faq.file.q": "Jaký soubor potřebujete?",
+      "faq.file.a": "Nejlepší je PDF. Už stačila i fotka ubrousku, jen to trvá o den déle.",
+      "faq.few.q": "Vytisknete i deset kusů?",
+      "faq.few.a": "Ano, a stojí skoro tolik co padesát. Vezměte si těch padesát.",
+      "faq.fast.q": "Šlo by to rychleji?",
+      "faq.fast.a": "Kartičky a plakáty za dva dny, když je soubor v pořádku. Krabičky nikdy. Lepidlo má svou hlavu.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Odříz­nuto",
+      "missing.text": "Tahle stránka byla za ořezovými značkami. Místo ní je tu krabička.",
+      "missing.home": "Zpět na začátek",
+      "footer.line": "Foundry Row, třetí vrata",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu, skládací krabička nakreslená v Blenderu. Lidé i tiskoviny jsou vymyšlení.",
+      "box.alt": "Plochý potištěný arch, uvnitř žlutý, který se sám složí do azurové krabičky",
+      "press.alt": "Dlouhý čtyřbarvový tiskový stroj ve světlé hale, potištěné archy létají na stoh",
+      "printer.alt": "Tiskař drží čerstvý nátisk proti světlu",
+      "wall.alt": "Muž si prohlíží stěnu plnou plakátů",
+      "goods.alt": "Krabička, knihy, kartičky, plakát a etikety v azurové, žluté a černé na bílém pozadí",
+      "stack.alt": "Barevné hrany vysokých stohů papíru",
+      "cutter.alt": "Velká řezačka papíru s úhledným stohem potištěných archů pod nožem",
+      "ink.alt": "Stěrka nabírá hustou azurovou barvu z otevřené plechovky, vedle stojí žlutá a černá",
+      "loupe.alt": "Lupa na potištěném archu",
+      "rows.100-folding-boxes": "100 skládacích krabiček",
+      "rows.printed-inside-and-out-delivered-flat": "Potištěné uvnitř i venku, dodané naplocho",
+      "rows.100-books": "100 knih",
+      "rows.a5-96-pages-sewn-with-thread": "A5, 96 stran, šité nití",
+      "rows.50-posters": "50 plakátů",
+      "rows.a2-on-rough-paper": "A2, na drsném papíru",
+      "rows.250-cards": "250 kartiček",
+      "rows.one-side-black-one-side-yours": "Jedna strana černá, druhá vaše",
+      "rows.500-labels": "500 etiket",
+      "rows.any-shape-we-have-a-knife-for-on": "Jakýkoli tvar, na který máme nůž, v kotouči",
+      "rows.100-booklets": "100 brožur",
+      "rows.a5-24-pages-two-staples": "A5, 24 stran, dvě sponky",
+      "rows.smooth-white": "Bílý hladký",
+      "rows.photographs-and-small-type-in-light-grey": "Fotografie a drobné písmo ve světle šedé",
+      "rows.115-g": "115 g",
+      "rows.rough-white": "Bílý drsný",
+      "rows.posters-letters-anything-one-touches": "Plakáty, dopisy, všechno, na co se sahá",
+      "rows.140-g": "140 g",
+      "rows.recycled-grey": "Šedý recyklovaný",
+      "rows.menus-it-has-already-seen-worse": "Jídelní lístky. Zažil už horší věci",
+      "rows.120-g": "120 g",
+      "rows.board": "Karton",
+      "rows.boxes-and-covers-it-folds-without-cracking": "Krabičky a obálky knih. Ohýbá se a nepraská",
+      "rows.350-g": "350 g",
+      "rows.thin": "Tenký",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "Bible a příbalové letáky k lékům",
+      "rows.40-g": "40 g",
+      "rows.boxes": "Krabičky",
+      "rows.books-and-booklets": "Knihy a brožury",
+      "rows.posters": "Plakáty",
+      "rows.cards": "Kartičky",
+      "rows.labels": "Etikety",
+      "rows.something-else": "Něco jiného",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1 000",
+      "rows.5000-or-more": "5 000 a více",
+      "rows.smooth": "Hladký",
+      "rows.rough": "Drsný",
+      "rows.recycled": "Recyklovaný",
+      "rows.you-choose": "Vyberte za mě",
+      "rows.asked": "Poptáno",
+      "rows.price-sent": "Cena odeslána",
+      "rows.proof-sent": "Nátisk odeslán",
+      "rows.printing": "V tisku",
+      "rows.collected": "Vyzvednuto"
+    },
+    "da": {
+      "site.name": "Bleed & Trim",
+      "home.title": "Forside",
+      "home.description": "Bleed & Trim er et trykkeri til æsker, bøger, plakater, kort og etiketter, fra halvtreds stk.",
+      "hero.title": "Alt begynder fladt",
+      "hero.quote": "Spørg om en pris",
+      "fold.0.size": "Ét ark, 1.130 mm langt",
+      "fold.0.text": "Trykt på begge sider, udstanset i ét hug. Du kunne sende det som et brev.",
+      "fold.1.size": "Fire vægge står",
+      "fold.1.text": "Stadig ingen lim. Kan den ikke stå her, ændrer vi tegningen, ikke din ordre.",
+      "fold.2.size": "240 × 180 × 130 mm",
+      "fold.2.text": "Og så er det en æske. Fra halvtreds stk., på otte arbejdsdage.",
+      "goods.title": "Hvad det koster",
+      "goods.text": "Trykte priser, som det sig hør og bør på et trykkeri. Papir, skæring og prøvetryk er med.",
+      "goods.link": "Alle priser",
+      "press.title": "Hun hedder Ingrid",
+      "press.text": "Elleve meter, fire farver, otte tusind ark i timen. Hun møder klokken seks og vil helst have vinduet lukket.",
+      "slip.title": "Tre ting, vi tjekker, før Ingrid går i gang",
+      "slip.0.no": "3 mm",
+      "slip.0.name": "Beskæ­ringen",
+      "slip.0.text": "Farven skal løbe ud over kanten, ellers kigger en hvid streg på dig. Er der for lidt? Vi lægger resten til.",
+      "slip.1.no": "300",
+      "slip.1.name": "Prikkerne",
+      "slip.1.text": "Et billede fra en chat er fint til et frimærke og skidt til en plakat. Det siger vi, før du betaler.",
+      "slip.2.no": "1",
+      "slip.2.name": "Den ene trykfejl",
+      "slip.2.text": "Der er altid én. Vi er ikke korrekturlæsere, men vi læser det, vi trykker.",
+      "proof.title": "Intet kører, før du siger ja",
+      "proof.text": "Du får et prøvetryk på det rigtige papir, med posten eller ved vores disk. Hold det, bøj det, vis det til din mor.",
+      "proof.link": "Begynd med en pris",
+      "wall.title": "Vi gemmer ét eksem­plar af alt",
+      "wall.text": "Væggen går elleve år tilbage. Kom og peg på noget, hurtigere kan man ikke bestille.",
+      "wall.link": "Besøg trykkeriet",
+      "prices.title": "Priser",
+      "prices.description": "Priser hos Bleed & Trim på æsker, bøger, plakater, kort og etiketter.",
+      "prices.heading": "Priser på tryk",
+      "prices.lead": "For det antal, der står på linjen. Dobbelt så mange koster aldrig det dobbelte: Det er det første ark, der er dyrt.",
+      "prices.more": "Ikke på listen?",
+      "prices.more.text": "Vi har trykt på træ, på filt og en enkelt gang på en pandekage. Spørg.",
+      "paper.title": "Papir",
+      "paper.description": "De papirer, Bleed & Trim trykker på, og hvad de hver især er gode til.",
+      "paper.heading": "Fem papirer, alle i huset",
+      "paper.lead": "Vi kunne tilbyde tre hundrede. Så skulle du vente i tre uger. De her fem ligger i vores hal i dag.",
+      "paper.cut": "Ren­skåret i ét snit",
+      "paper.cut.text": "Fire hundrede ark, én kniv, et halvt sekund. Derfor har hver side i din bog den samme kant.",
+      "paper.ink": "Fire dåser giver alle farver",
+      "paper.ink.text": "Og to mere til dem, de ikke kan: en rigtig orange og en sort, man kan falde ned i.",
+      "quote.title": "Tilbud",
+      "quote.description": "Spørg Bleed & Trim om en pris: hvad, hvor mange, hvor stort og hvornår.",
+      "quote.heading": "Hvad, hvor mange, hvornår?",
+      "quote.lead": "Du får én pris senest i morgen aften. Ingen kurv, ingen konto, ingen elleve leveringsmuligheder.",
+      "ask.name": "Dit navn",
+      "ask.contact": "Din e-mailadresse",
+      "ask.what": "Hvad skal vi trykke?",
+      "ask.copies": "Hvor mange?",
+      "ask.size": "Hvor stort, når det er færdigt?",
+      "ask.paper": "Hvilket papir?",
+      "ask.day": "Hvornår skal du bruge det?",
+      "ask.note": "Er der andet, vi bør vide?",
+      "ask.send": "Spørg om prisen",
+      "ask.done": "Tak. Du har din pris senest i morgen aften.",
+      "house.title": "Huset",
+      "house.description": "Trykkeriet Bleed & Trim: åbningstider, vejen hertil og det, folk spørger om.",
+      "house.heading": "Du kan høre os fra gaden",
+      "house.lead": "Foundry Row, tredje port. Ring på, vent, ring på igen. Maskinen larmer.",
+      "open.title": "Åbent",
+      "hours.1.day": "Mandag til torsdag",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "Fredag",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "Lørdag og søndag",
+      "hours.3.time": "Lukket, farven tørrer",
+      "faq.title": "Ofte spurgt",
+      "faq.file.q": "Hvilken slags fil skal I bruge?",
+      "faq.file.a": "En PDF er bedst. Et foto af en serviet har også virket, men det tager en dag længere.",
+      "faq.few.q": "Trykker I også ti stk.?",
+      "faq.few.a": "Ja, og de koster næsten det samme som halvtreds. Tag de halvtreds.",
+      "faq.fast.q": "Kan det gå hurtigere?",
+      "faq.fast.a": "Kort og plakater på to dage, hvis filen er i orden. Æsker aldrig. Lim har sin egen vilje.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Skåret fra",
+      "missing.text": "Siden lå uden for skæremærkerne. Her er en æske i stedet.",
+      "missing.home": "Tilbage til forsiden",
+      "footer.line": "Foundry Row, tredje port",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon, foldeæsken tegnet i Blender. Personer og tryksager er opdigtede.",
+      "box.alt": "Et fladt, trykt ark, gult indvendigt, der folder sig selv til en cyanblå æske",
+      "press.alt": "En lang firefarvet trykmaskine i en lys hal, hvor trykte ark flyver ned på stakken",
+      "printer.alt": "En trykker holder et friskt prøvetryk op mod lyset",
+      "wall.alt": "En mand ser på en væg fuld af plakater",
+      "goods.alt": "En æske, bøger, kort, en plakat og etiketter i cyan, gul og sort på hvidt",
+      "stack.alt": "De farvede kanter på tykke stakke papir",
+      "cutter.alt": "En stor papirskæremaskine med en pæn stak trykte ark under kniven",
+      "ink.alt": "En spatel løfter tyk cyan farve op af en åben dåse ved siden af gul og sort",
+      "loupe.alt": "En lup på et trykt ark",
+      "rows.100-folding-boxes": "100 foldeæsker",
+      "rows.printed-inside-and-out-delivered-flat": "Trykt inde og ude, leveret fladt",
+      "rows.100-books": "100 bøger",
+      "rows.a5-96-pages-sewn-with-thread": "A5, 96 sider, garnhæftet",
+      "rows.50-posters": "50 plakater",
+      "rows.a2-on-rough-paper": "A2, på ru papir",
+      "rows.250-cards": "250 kort",
+      "rows.one-side-black-one-side-yours": "Den ene side sort, den anden din",
+      "rows.500-labels": "500 etiketter",
+      "rows.any-shape-we-have-a-knife-for-on": "Enhver form, vi har en kniv til, på rulle",
+      "rows.100-booklets": "100 hæfter",
+      "rows.a5-24-pages-two-staples": "A5, 24 sider, to hæfteklammer",
+      "rows.smooth-white": "Glat hvid",
+      "rows.photographs-and-small-type-in-light-grey": "Fotografier og lille skrift i lysegråt",
+      "rows.115-g": "115 g",
+      "rows.rough-white": "Ru hvid",
+      "rows.posters-letters-anything-one-touches": "Plakater, breve, alt det, man rører ved",
+      "rows.140-g": "140 g",
+      "rows.recycled-grey": "Genbrugsgrå",
+      "rows.menus-it-has-already-seen-worse": "Menukort. Det har set det, der er værre",
+      "rows.120-g": "120 g",
+      "rows.board": "Karton",
+      "rows.boxes-and-covers-it-folds-without-cracking": "Æsker og omslag. Den kan foldes uden at knække",
+      "rows.350-g": "350 g",
+      "rows.thin": "Tynd",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "Bibler og indlægssedler til medicin",
+      "rows.40-g": "40 g",
+      "rows.boxes": "Æsker",
+      "rows.books-and-booklets": "Bøger og hæfter",
+      "rows.posters": "Plakater",
+      "rows.cards": "Kort",
+      "rows.labels": "Etiketter",
+      "rows.something-else": "Noget andet",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1.000",
+      "rows.5000-or-more": "5.000 eller flere",
+      "rows.smooth": "Glat",
+      "rows.rough": "Ru",
+      "rows.recycled": "Genbrug",
+      "rows.you-choose": "I vælger",
+      "rows.asked": "Forespurgt",
+      "rows.price-sent": "Pris sendt",
+      "rows.proof-sent": "Prøvetryk sendt",
+      "rows.printing": "Trykkes",
+      "rows.collected": "Afhentet"
+    },
+    "ar": {
+      "site.name": "Bleed & Trim",
+      "home.title": "الرئيسية",
+      "home.description": "Bleed & Trim مطبعة للعلب والكتب والملصقات الجدارية والبطاقات وملصقات المنتجات، ابتداءً من خمسين نسخة.",
+      "hero.title": "كل شيء يبدأ ورقة",
+      "hero.quote": "اطلب سعرًا",
+      "fold.0.size": "ورقة واحدة، طولها 1,130 مم",
+      "fold.0.text": "مطبوعة على الوجهين، ومقصوصة بضربة واحدة. يمكنك إرسالها بالبريد كأنها رسالة.",
+      "fold.1.size": "أربعة جدران قائمة",
+      "fold.1.text": "لا غراء بعد. إن لم تثبت واقفة هنا، نعدّل الرسم لا طلبك.",
+      "fold.2.size": "240 × 180 × 130 مم",
+      "fold.2.text": "وها هي علبة. من خمسين قطعة، خلال ثمانية أيام عمل.",
+      "goods.title": "كم يكلّف",
+      "goods.text": "أسعار مطبوعة، كما يليق بمطبعة. الورق والقص والبروفة مشمولة فيها.",
+      "goods.link": "كل الأسعار",
+      "press.title": "اسمها إنغريد",
+      "press.text": "أحد عشر مترًا، أربعة ألوان، ثمانية آلاف ورقة في الساعة. تبدأ في السادسة صباحًا، وتحب النافذة مغلقة.",
+      "slip.title": "ثلاثة أشياء نفحصها قبل أن تبدأ إنغريد",
+      "slip.0.no": "3 مم",
+      "slip.0.name": "هامش القص",
+      "slip.0.text": "يجب أن يتجاوز اللون الحافة، وإلا حدّق فيك خط أبيض. هامشك أقصر من اللازم؟ نحن نكمله.",
+      "slip.1.no": "300",
+      "slip.1.name": "النقاط",
+      "slip.1.text": "صورة من محادثة تصلح لطابع بريد، لا لملصق جداري. نخبرك بذلك قبل أن تدفع.",
+      "slip.2.no": "1",
+      "slip.2.name": "ذلك الخطأ المطبعي",
+      "slip.2.text": "هناك دائمًا واحد. لسنا مدققين لغويين، لكننا نقرأ ما نطبع.",
+      "proof.title": "لا شيء يدور قبل أن تقول نعم",
+      "proof.text": "تصلك بروفة على الورق الحقيقي نفسه، بالبريد أو عند منضدتنا. أمسكها، اثنها، وأرِها لوالدتك.",
+      "proof.link": "ابدأ بالسعر",
+      "wall.title": "نحتفظ بنسخة من كل شيء",
+      "wall.text": "على هذا الجدار أحد عشر عامًا من الطباعة. تعال وأشر إلى شيء، فلا طلب أسرع من هذا.",
+      "wall.link": "زُر المطبعة",
+      "prices.title": "الأسعار",
+      "prices.description": "أسعار Bleed & Trim للعلب والكتب والملصقات الجدارية والبطاقات وملصقات المنتجات.",
+      "prices.heading": "الأسعار، مطبوعة",
+      "prices.lead": "للكمية المذكورة في السطر. ضِعف العدد لا يكلّف الضِعف أبدًا: الورقة الأولى هي الغالية.",
+      "prices.more": "ليس في القائمة؟",
+      "prices.more.text": "طبعنا على الخشب وعلى اللباد، ومرة على قطعة بانكيك. اسألنا.",
+      "paper.title": "الورق",
+      "paper.description": "أنواع الورق التي تطبع عليها Bleed & Trim، وما يصلح له كل منها.",
+      "paper.heading": "خمسة أنواع من الورق، كلها هنا",
+      "paper.lead": "كان بوسعنا أن نعرض ثلاثمئة نوع، وعندها ستنتظر ثلاثة أسابيع. أما هذه الخمسة فموجودة في قاعتنا اليوم.",
+      "paper.cut": "بقصّة واحدة",
+      "paper.cut.text": "أربعمئة ورقة، سكين واحدة، نصف ثانية. لهذا تتطابق حواف كتابك كلها.",
+      "paper.ink": "أربع علب حبر تصنع كل الألوان",
+      "paper.ink.text": "وعلبتان أخريان لما تعجز عنه: برتقالي حقيقي، وأسود يمكنك أن تسقط فيه.",
+      "quote.title": "عرض سعر",
+      "quote.description": "اطلب سعرًا من Bleed & Trim: ماذا، وكم، وبأي مقاس، ومتى.",
+      "quote.heading": "ماذا، وكم، ومتى؟",
+      "quote.lead": "يصلك سعر واحد بحلول مساء الغد. لا سلة، ولا حساب، ولا أحد عشر خيارًا للتوصيل.",
+      "ask.name": "اسمك",
+      "ask.contact": "بريدك الإلكتروني",
+      "ask.what": "ماذا نطبع لك؟",
+      "ask.copies": "كم العدد؟",
+      "ask.size": "ما المقاس النهائي؟",
+      "ask.paper": "أي ورق؟",
+      "ask.day": "متى تحتاج إليه؟",
+      "ask.note": "هل هناك ما ينبغي أن نعرفه؟",
+      "ask.send": "اطلب السعر",
+      "ask.done": "شكرًا لك. سيصلك السعر بحلول مساء الغد.",
+      "house.title": "المطبعة",
+      "house.description": "مطبعة Bleed & Trim: أوقات العمل والطريق إلينا وما يسأل عنه الناس.",
+      "house.heading": "صوتنا يصل إلى الشارع",
+      "house.lead": "شارع فاوندري، البوابة الثالثة. اقرع الجرس، انتظر، ثم اقرعه ثانية. فآلة الطباعة صاخبة.",
+      "open.title": "أوقات العمل",
+      "hours.1.day": "الاثنين إلى الخميس",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "الجمعة",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "السبت والأحد",
+      "hours.3.time": "مغلق، الحبر يجفّ",
+      "faq.title": "أسئلة متكررة",
+      "faq.file.q": "ما نوع الملف الذي تحتاجون إليه؟",
+      "faq.file.a": "ملف PDF هو الأفضل. نجح الأمر أيضًا مع صورة لرسم على منديل، لكنه يستغرق يومًا إضافيًا.",
+      "faq.few.q": "هل تطبعون عشر نسخ؟",
+      "faq.few.a": "نعم، وتكلّف تقريبًا ما تكلّفه خمسون. خذ الخمسين.",
+      "faq.fast.q": "هل يمكن أن يكون أسرع؟",
+      "faq.fast.a": "البطاقات والملصقات الجدارية في يومين إن كان الملف سليمًا. أما العلب فأبدًا. للغراء رأيه الخاص.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "قُصّت",
+      "missing.text": "كانت هذه الصفحة خارج علامات القص. إليك علبة بدلًا منها.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "شارع فاوندري، البوابة الثالثة",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب، والعلبة القابلة للطي مرسومة في Blender. الأشخاص والمطبوعات من نسج الخيال.",
+      "box.alt": "ورقة مطبوعة ومسطّحة، صفراء من الداخل، تنطوي بنفسها لتصبح علبة سماوية",
+      "press.alt": "آلة طباعة طويلة بأربعة ألوان في قاعة مضيئة، والأوراق المطبوعة تتطاير نحو الرزمة",
+      "printer.alt": "عامل طباعة يرفع بروفة جديدة نحو الضوء",
+      "wall.alt": "رجل ينظر إلى جدار مليء بالملصقات",
+      "goods.alt": "علبة وكتب وبطاقات وملصق جداري وملصقات منتجات بالسماوي والأصفر والأسود على خلفية بيضاء",
+      "stack.alt": "الحواف الملونة لرزم سميكة من الورق",
+      "cutter.alt": "آلة كبيرة لقص الورق، وتحت شفرتها رزمة مرتبة من الأوراق المطبوعة",
+      "ink.alt": "سكين خلط ترفع حبرًا سماويًا كثيفًا من علبة مفتوحة، وبجانبها الأصفر والأسود",
+      "loupe.alt": "عدسة مكبّرة على ورقة مطبوعة",
+      "rows.100-folding-boxes": "100 علبة قابلة للطي",
+      "rows.printed-inside-and-out-delivered-flat": "مطبوعة من الداخل والخارج، تُسلَّم مسطّحة",
+      "rows.100-books": "100 كتاب",
+      "rows.a5-96-pages-sewn-with-thread": "A5، 96 صفحة، مخيطة بالخيط",
+      "rows.50-posters": "50 ملصقًا جداريًا",
+      "rows.a2-on-rough-paper": "A2، على ورق خشن",
+      "rows.250-cards": "250 بطاقة",
+      "rows.one-side-black-one-side-yours": "وجه أسود، ووجه لك",
+      "rows.500-labels": "500 ملصق للمنتجات",
+      "rows.any-shape-we-have-a-knife-for-on": "بأي شكل لدينا قالب قص له، على لفافة",
+      "rows.100-booklets": "100 كتيّب",
+      "rows.a5-24-pages-two-staples": "A5، 24 صفحة، بدبوسين",
+      "rows.smooth-white": "أبيض ناعم",
+      "rows.photographs-and-small-type-in-light-grey": "الصور، والخط الصغير بالرمادي الفاتح",
+      "rows.115-g": "115 غ",
+      "rows.rough-white": "أبيض خشن",
+      "rows.posters-letters-anything-one-touches": "ملصقات جدارية ورسائل وكل ما تلمسه اليد",
+      "rows.140-g": "140 غ",
+      "rows.recycled-grey": "رمادي معاد التدوير",
+      "rows.menus-it-has-already-seen-worse": "قوائم الطعام. لقد مرّ بما هو أسوأ",
+      "rows.120-g": "120 غ",
+      "rows.board": "كرتون",
+      "rows.boxes-and-covers-it-folds-without-cracking": "العلب والأغلفة. ينطوي دون أن يتشقق",
+      "rows.350-g": "350 غ",
+      "rows.thin": "رقيق",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "الكتب المقدسة، والنشرات المرفقة بالأدوية",
+      "rows.40-g": "40 غ",
+      "rows.boxes": "علب",
+      "rows.books-and-booklets": "كتب وكتيّبات",
+      "rows.posters": "ملصقات جدارية",
+      "rows.cards": "بطاقات",
+      "rows.labels": "ملصقات منتجات",
+      "rows.something-else": "شيء آخر",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1,000",
+      "rows.5000-or-more": "5,000 أو أكثر",
+      "rows.smooth": "ناعم",
+      "rows.rough": "خشن",
+      "rows.recycled": "معاد التدوير",
+      "rows.you-choose": "اختاروا لي",
+      "rows.asked": "تم الطلب",
+      "rows.price-sent": "أُرسل السعر",
+      "rows.proof-sent": "أُرسلت البروفة",
+      "rows.printing": "قيد الطباعة",
+      "rows.collected": "تم الاستلام"
+    },
+    "zh-CN": {
+      "site.name": "Bleed & Trim",
+      "home.title": "首页",
+      "home.description": "Bleed & Trim 是一家印刷厂，印盒子、书、海报、卡片和标签，五十份起印。",
+      "hero.title": "一切，从一张平纸开始",
+      "hero.quote": "问个价",
+      "fold.0.size": "一张纸，长 1,130 毫米",
+      "fold.0.text": "双面印刷，一次模切成形。这时候，您可以把它当信寄出去。",
+      "fold.1.size": "四面墙立起来了",
+      "fold.1.text": "还没上胶。要是这一步站不稳，我们改图纸，不改您的订单。",
+      "fold.2.size": "240 × 180 × 130 毫米",
+      "fold.2.text": "瞧，成了一个盒子。五十个起印，八个工作日交货。",
+      "goods.title": "要花多少钱",
+      "goods.text": "印刷厂的价格，当然是印好的。纸张、裁切和打样都算在里面。",
+      "goods.link": "全部价格",
+      "press.title": "她叫英格丽",
+      "press.text": "身长十一米，四色，每小时八千张。她六点开工，喜欢关着窗。",
+      "slip.title": "英格丽开工前，我们查三件事",
+      "slip.0.no": "3 毫米",
+      "slip.0.name": "出血",
+      "slip.0.text": "颜色要印过裁切线，不然会有一道白边盯着您看。留得不够？我们来补。",
+      "slip.1.no": "300",
+      "slip.1.name": "分辨率",
+      "slip.1.text": "聊天里存下来的图，印邮票够用，印海报就糟了。付款之前，我们会先告诉您。",
+      "slip.2.no": "1",
+      "slip.2.name": "那一个错字",
+      "slip.2.text": "总会有一个。我们不是校对，但自己印的东西，我们会读。",
+      "proof.title": "您不点头，机器不转",
+      "proof.text": "您会拿到一份样张，用的就是正式印刷的纸，邮寄或到柜台来取都行。拿在手里，弯一弯，再给妈妈瞧瞧。",
+      "proof.link": "先问个价",
+      "wall.title": "每样东西，我们都留一份",
+      "wall.text": "这面墙攒了十一年。过来指一样，没有比这更快的下单方式。",
+      "wall.link": "来厂里看看",
+      "prices.title": "价格",
+      "prices.description": "Bleed & Trim 的价格：盒子、书、海报、卡片和标签。",
+      "prices.heading": "价格，白纸黑字",
+      "prices.lead": "按每行写的数量计价。数量翻倍，价钱从不翻倍：贵的是第一张。",
+      "prices.more": "单子上没有？",
+      "prices.more.text": "我们印过木头，印过毛毡，还有一次印在煎饼上。尽管问。",
+      "paper.title": "纸张",
+      "paper.description": "Bleed & Trim 用的纸，以及每种纸适合印什么。",
+      "paper.heading": "五种纸，全在这里",
+      "paper.lead": "我们可以列出三百种，那您就得等三个星期。这五种，今天就在厂里。",
+      "paper.cut": "一刀裁齐",
+      "paper.cut.text": "四百张纸，一把刀，半秒钟。所以您的书，每一页的边都一样齐。",
+      "paper.ink": "四罐墨，调出所有颜色",
+      "paper.ink.text": "还有两罐，给它们调不出来的：一种真正的橙，一种能让人掉进去的黑。",
+      "quote.title": "报价",
+      "quote.description": "向 Bleed & Trim 询价：印什么、印多少、多大、什么时候要。",
+      "quote.heading": "印什么，印多少，何时要？",
+      "quote.lead": "明天晚上之前，您会收到一个价格。没有购物车，不用注册，也没有十一种配送方式。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的邮箱地址",
+      "ask.what": "要印什么？",
+      "ask.copies": "印多少？",
+      "ask.size": "成品多大？",
+      "ask.paper": "用哪种纸？",
+      "ask.day": "您什么时候要？",
+      "ask.note": "还有什么要告诉我们的？",
+      "ask.send": "发送询价",
+      "ask.done": "谢谢。明天晚上之前，您会收到报价。",
+      "house.title": "印厂",
+      "house.description": "Bleed & Trim 印刷厂：营业时间、怎么来，以及大家常问的问题。",
+      "house.heading": "在街上就听得见我们",
+      "house.lead": "Foundry Row，第三个大门。按铃，等一等，再按一次。机器很吵。",
+      "open.title": "营业时间",
+      "hours.1.day": "星期一至星期四",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "星期五",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "星期六和星期日",
+      "hours.3.time": "休息，等墨干",
+      "faq.title": "常见问题",
+      "faq.file.q": "需要什么格式的文件？",
+      "faq.file.a": "最好是 PDF。拍一张画在餐巾纸上的草图也行过，只是要多等一天。",
+      "faq.few.q": "只印十份，接吗？",
+      "faq.few.a": "接，不过价钱跟五十份差不多。还是印五十份吧。",
+      "faq.fast.q": "能再快点吗？",
+      "faq.fast.a": "文件没问题的话，卡片和海报两天就好。盒子绝对不行，胶水有自己的脾气。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "被裁掉了",
+      "missing.text": "这一页落在裁切线外了。换个盒子给您看。",
+      "missing.home": "回到首页",
+      "footer.line": "Foundry Row 第三个大门",
+      "footer.credits": "照片由 ChatGPT 为此模板制作，折叠盒用 Blender 绘制。人物和印刷品均为虚构。",
+      "box.alt": "一张平铺的印刷纸，内面黄色，自己折成一个青色的盒子",
+      "press.alt": "明亮的厂房里，一台长长的四色印刷机，印好的纸张正飞落到纸堆上",
+      "printer.alt": "一位印刷师傅把刚印好的样张举到光下",
+      "wall.alt": "一名男子看着贴满海报的墙",
+      "goods.alt": "白底上的盒子、书、卡片、海报和标签，青、黄、黑三色",
+      "stack.alt": "一摞摞厚纸的彩色侧边",
+      "cutter.alt": "一台大型切纸机，刀下是一摞整齐的印张",
+      "ink.alt": "墨刀从打开的罐子里挑起浓稠的青色油墨，旁边是黄墨和黑墨",
+      "loupe.alt": "印张上放着一只放大镜",
+      "rows.100-folding-boxes": "100 个折叠盒",
+      "rows.printed-inside-and-out-delivered-flat": "里外都印，压平交货",
+      "rows.100-books": "100 本书",
+      "rows.a5-96-pages-sewn-with-thread": "A5，96 页，锁线装订",
+      "rows.50-posters": "50 张海报",
+      "rows.a2-on-rough-paper": "A2，粗纹纸",
+      "rows.250-cards": "250 张卡片",
+      "rows.one-side-black-one-side-yours": "一面黑，一面归您",
+      "rows.500-labels": "500 张标签",
+      "rows.any-shape-we-have-a-knife-for-on": "有刀模的形状都能做，成卷交货",
+      "rows.100-booklets": "100 本小册子",
+      "rows.a5-24-pages-two-staples": "A5，24 页，两枚骑马钉",
+      "rows.smooth-white": "平滑白",
+      "rows.photographs-and-small-type-in-light-grey": "照片，还有浅灰色的小字",
+      "rows.115-g": "115 克",
+      "rows.rough-white": "粗纹白",
+      "rows.posters-letters-anything-one-touches": "海报、信件，一切会用手摸的东西",
+      "rows.140-g": "140 克",
+      "rows.recycled-grey": "再生灰",
+      "rows.menus-it-has-already-seen-worse": "菜单。更糟的场面它都见过",
+      "rows.120-g": "120 克",
+      "rows.board": "卡纸",
+      "rows.boxes-and-covers-it-folds-without-cracking": "盒子和封面。折了也不开裂",
+      "rows.350-g": "350 克",
+      "rows.thin": "薄纸",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "圣经，还有药盒里的说明书",
+      "rows.40-g": "40 克",
+      "rows.boxes": "盒子",
+      "rows.books-and-booklets": "书和小册子",
+      "rows.posters": "海报",
+      "rows.cards": "卡片",
+      "rows.labels": "标签",
+      "rows.something-else": "其他",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1,000",
+      "rows.5000-or-more": "5,000 或更多",
+      "rows.smooth": "平滑",
+      "rows.rough": "粗纹",
+      "rows.recycled": "再生纸",
+      "rows.you-choose": "请帮我选",
+      "rows.asked": "已询价",
+      "rows.price-sent": "已报价",
+      "rows.proof-sent": "样张已寄",
+      "rows.printing": "印刷中",
+      "rows.collected": "已取货"
+    },
+    "zh-TW": {
+      "site.name": "Bleed & Trim",
+      "home.title": "首頁",
+      "home.description": "Bleed & Trim 是一家印刷廠，印盒子、書、海報、卡片和標籤，五十份起印。",
+      "hero.title": "一切，從一張平紙開始",
+      "hero.quote": "問個價",
+      "fold.0.size": "一張紙，長 1,130 公釐",
+      "fold.0.text": "雙面印刷，一次軋切成形。這時候，您可以把它當信寄出去。",
+      "fold.1.size": "四面牆立起來了",
+      "fold.1.text": "還沒上膠。要是這一步站不穩，我們改圖稿，不改您的訂單。",
+      "fold.2.size": "240 × 180 × 130 公釐",
+      "fold.2.text": "好了，這就是盒子。五十個起印，八個工作天交貨。",
+      "goods.title": "要花多少錢",
+      "goods.text": "印刷廠的價格，當然是印好的。紙張、裁切和打樣都包含在內。",
+      "goods.link": "全部價格",
+      "press.title": "她叫英格麗",
+      "press.text": "身長十一公尺，四色，每小時八千張。她六點上工，喜歡關著窗。",
+      "slip.title": "英格麗上工前，我們檢查三件事",
+      "slip.0.no": "3 公釐",
+      "slip.0.name": "出血",
+      "slip.0.text": "顏色要印超過裁切線，不然會有一道白邊盯著您看。留得不夠？我們來補。",
+      "slip.1.no": "300",
+      "slip.1.name": "解析度",
+      "slip.1.text": "聊天室存下來的圖，印郵票夠用，印海報就慘了。付款之前，我們會先告訴您。",
+      "slip.2.no": "1",
+      "slip.2.name": "那一個錯字",
+      "slip.2.text": "總會有一個。我們不是校對，但自己印的東西，我們會讀。",
+      "proof.title": "您沒點頭，機器不轉",
+      "proof.text": "您會拿到一份打樣，用的就是正式印刷的紙，郵寄或到櫃檯拿都行。拿在手上，彎一彎，再給媽媽看看。",
+      "proof.link": "先問個價",
+      "wall.title": "每樣東西，我們都留一份",
+      "wall.text": "這面牆累積了十一年。過來指一樣，沒有比這更快的下單方式。",
+      "wall.link": "來廠裡看看",
+      "prices.title": "價格",
+      "prices.description": "Bleed & Trim 的價格：盒子、書、海報、卡片和標籤。",
+      "prices.heading": "價格，白紙黑字",
+      "prices.lead": "按每行寫的數量計價。數量加倍，價錢從不加倍：貴的是第一張。",
+      "prices.more": "清單上沒有？",
+      "prices.more.text": "我們印過木頭，印過毛氈，還有一次印在鬆餅上。儘管問。",
+      "paper.title": "紙張",
+      "paper.description": "Bleed & Trim 用的紙，以及每種紙適合印什麼。",
+      "paper.heading": "五種紙，全在這裡",
+      "paper.lead": "我們可以列出三百種，那您就得等三個星期。這五種，今天就在廠裡。",
+      "paper.cut": "一刀裁齊",
+      "paper.cut.text": "四百張紙，一把刀，半秒鐘。所以您的書，每一頁的邊都一樣齊。",
+      "paper.ink": "四罐墨，調出所有顏色",
+      "paper.ink.text": "還有兩罐，給它們調不出來的：一種真正的橘，一種能讓人掉進去的黑。",
+      "quote.title": "報價",
+      "quote.description": "向 Bleed & Trim 詢價：印什麼、印多少、多大、什麼時候要。",
+      "quote.heading": "印什麼，印多少，何時要？",
+      "quote.lead": "明天晚上之前，您會收到一個價格。沒有購物車，不用註冊，也沒有十一種配送方式。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的電子郵件地址",
+      "ask.what": "要印什麼？",
+      "ask.copies": "印多少？",
+      "ask.size": "成品多大？",
+      "ask.paper": "用哪種紙？",
+      "ask.day": "您什麼時候要？",
+      "ask.note": "還有什麼要告訴我們的？",
+      "ask.send": "送出詢價",
+      "ask.done": "謝謝。明天晚上之前，您會收到報價。",
+      "house.title": "印廠",
+      "house.description": "Bleed & Trim 印刷廠：營業時間、怎麼來，以及大家常問的問題。",
+      "house.heading": "在街上就聽得見我們",
+      "house.lead": "Foundry Row，第三個大門。按鈴，等一等，再按一次。機器很吵。",
+      "open.title": "營業時間",
+      "hours.1.day": "星期一至星期四",
+      "hours.1.time": "8:00–17:00",
+      "hours.2.day": "星期五",
+      "hours.2.time": "8:00–14:00",
+      "hours.3.day": "星期六和星期日",
+      "hours.3.time": "休息，等墨乾",
+      "faq.title": "常見問題",
+      "faq.file.q": "需要什麼格式的檔案？",
+      "faq.file.a": "最好是 PDF。拍一張畫在餐巾紙上的草圖也成功過，只是要多等一天。",
+      "faq.few.q": "只印十份，可以嗎？",
+      "faq.few.a": "可以，不過價錢跟五十份差不多。還是印五十份吧。",
+      "faq.fast.q": "可以再快一點嗎？",
+      "faq.fast.a": "檔案沒問題的話，卡片和海報兩天就好。盒子絕對不行，膠水有自己的脾氣。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "被裁掉了",
+      "missing.text": "這一頁落在裁切線外了。換個盒子給您看。",
+      "missing.home": "回到首頁",
+      "footer.line": "Foundry Row 第三個大門",
+      "footer.credits": "照片由 ChatGPT 為此範本製作，摺疊盒以 Blender 繪製。人物和印刷品均為虛構。",
+      "box.alt": "一張攤平的印刷紙，內面黃色，自己摺成一個青色的盒子",
+      "press.alt": "明亮的廠房裡，一台長長的四色印刷機，印好的紙張正飛落到紙堆上",
+      "printer.alt": "一位印刷師傅把剛印好的打樣舉到光下",
+      "wall.alt": "一名男子看著貼滿海報的牆",
+      "goods.alt": "白底上的盒子、書、卡片、海報和標籤，青、黃、黑三色",
+      "stack.alt": "一疊疊厚紙的彩色側邊",
+      "cutter.alt": "一台大型裁紙機，刀下是一疊整齊的印刷紙張",
+      "ink.alt": "墨刀從打開的罐子裡挑起濃稠的青色油墨，旁邊是黃墨和黑墨",
+      "loupe.alt": "印刷紙上放著一個放大鏡",
+      "rows.100-folding-boxes": "100 個摺疊盒",
+      "rows.printed-inside-and-out-delivered-flat": "裡外都印，壓平交貨",
+      "rows.100-books": "100 本書",
+      "rows.a5-96-pages-sewn-with-thread": "A5，96 頁，穿線裝訂",
+      "rows.50-posters": "50 張海報",
+      "rows.a2-on-rough-paper": "A2，粗紋紙",
+      "rows.250-cards": "250 張卡片",
+      "rows.one-side-black-one-side-yours": "一面黑，一面歸您",
+      "rows.500-labels": "500 張標籤",
+      "rows.any-shape-we-have-a-knife-for-on": "有刀模的形狀都能做，成捲交貨",
+      "rows.100-booklets": "100 本小冊子",
+      "rows.a5-24-pages-two-staples": "A5，24 頁，兩個騎馬釘",
+      "rows.smooth-white": "平滑白",
+      "rows.photographs-and-small-type-in-light-grey": "照片，還有淺灰色的小字",
+      "rows.115-g": "115 公克",
+      "rows.rough-white": "粗紋白",
+      "rows.posters-letters-anything-one-touches": "海報、信件，一切會用手摸的東西",
+      "rows.140-g": "140 公克",
+      "rows.recycled-grey": "再生灰",
+      "rows.menus-it-has-already-seen-worse": "菜單。更慘的場面它都見過",
+      "rows.120-g": "120 公克",
+      "rows.board": "卡紙",
+      "rows.boxes-and-covers-it-folds-without-cracking": "盒子和封面。摺了也不會裂",
+      "rows.350-g": "350 公克",
+      "rows.thin": "薄紙",
+      "rows.bibles-and-the-notes-that-come-with-medicine": "聖經，還有藥盒裡的說明書",
+      "rows.40-g": "40 公克",
+      "rows.boxes": "盒子",
+      "rows.books-and-booklets": "書和小冊子",
+      "rows.posters": "海報",
+      "rows.cards": "卡片",
+      "rows.labels": "標籤",
+      "rows.something-else": "其他",
+      "rows.50": "50",
+      "rows.100": "100",
+      "rows.250": "250",
+      "rows.500": "500",
+      "rows.1000": "1,000",
+      "rows.5000-or-more": "5,000 以上",
+      "rows.smooth": "平滑",
+      "rows.rough": "粗紋",
+      "rows.recycled": "再生紙",
+      "rows.you-choose": "請幫我選",
+      "rows.asked": "已詢價",
+      "rows.price-sent": "已報價",
+      "rows.proof-sent": "打樣已寄",
+      "rows.printing": "印刷中",
+      "rows.collected": "已取貨"
+    }
+  }
+}

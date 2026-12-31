@@ -1,0 +1,16 @@
+{
+  "ref": "second-pitch-rentals",
+  "template": "page-crud",
+  "title": {
+    "key": "second-pitch.rentals",
+    "fallback": "Rentals"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "rentals"
+  }
+}

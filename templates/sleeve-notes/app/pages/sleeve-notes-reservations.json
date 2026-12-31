@@ -1,0 +1,16 @@
+{
+  "ref": "sleeve-notes-reservations",
+  "template": "page-crud",
+  "title": {
+    "key": "sleeve-notes.reservations",
+    "fallback": "Reservations"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "reservations"
+  }
+}

@@ -1,0 +1,3 @@
+special-gothic-expanded-500.woff2 https://raw.githubusercontent.com/alistairmccready/Special-Gothic/main/fonts/webfonts/SpecialGothicExpanded-Medium.woff2
+special-gothic-400.woff2 https://raw.githubusercontent.com/alistairmccready/Special-Gothic/main/fonts/webfonts/SpecialGothic-Regular.woff2
+special-gothic-600.woff2 https://raw.githubusercontent.com/alistairmccready/Special-Gothic/main/fonts/webfonts/SpecialGothic-SemiBold.woff2

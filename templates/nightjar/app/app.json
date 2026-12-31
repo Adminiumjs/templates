@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "nightjar",
+  "name": "Nightjar",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "nightjar.description",
+    "fallback": "A perfume house with four scents, each of them a place at night: samples by post and evening sessions to book."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.27"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Nightjar"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

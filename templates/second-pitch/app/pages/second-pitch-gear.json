@@ -1,0 +1,16 @@
+{
+  "ref": "second-pitch-gear",
+  "template": "page-crud",
+  "title": {
+    "key": "second-pitch.gear",
+    "fallback": "Gear"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "tag",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "gear"
+  }
+}

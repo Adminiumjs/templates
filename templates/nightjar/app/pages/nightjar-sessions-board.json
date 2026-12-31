@@ -1,0 +1,22 @@
+{
+  "ref": "nightjar-sessions-board",
+  "template": "page-board",
+  "title": {
+    "key": "nightjar.sessions-board",
+    "fallback": "Sessions"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "moon",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "sessions"
+  },
+  "config": {
+    "board": {
+      "column": "state",
+      "title": "name"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ref": "long-shelf-reservations",
+  "template": "page-crud",
+  "title": {
+    "key": "long-shelf.reservations",
+    "fallback": "Reservations"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "bookmark",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "reservations"
+  }
+}

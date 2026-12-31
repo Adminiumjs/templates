@@ -1,0 +1,3 @@
+barlow-400.woff2 https://raw.githubusercontent.com/jpt/barlow/main/fonts/woff2/Barlow-Regular.woff2
+barlow-500.woff2 https://raw.githubusercontent.com/jpt/barlow/main/fonts/woff2/Barlow-Medium.woff2
+barlow-600.woff2 https://raw.githubusercontent.com/jpt/barlow/main/fonts/woff2/Barlow-SemiBold.woff2

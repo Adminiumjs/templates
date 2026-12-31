@@ -1,0 +1,3 @@
+literata-72pt-400.woff2 https://raw.githubusercontent.com/googlefonts/literata/main/fonts/webfonts/Literata72pt-Regular.woff2
+libre-franklin-400.woff2 https://raw.githubusercontent.com/impallari/Libre-Franklin/master/fonts/webfonts/LibreFranklin-Regular.woff2
+libre-franklin-600.woff2 https://raw.githubusercontent.com/impallari/Libre-Franklin/master/fonts/webfonts/LibreFranklin-SemiBold.woff2

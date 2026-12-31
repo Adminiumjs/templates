@@ -1,0 +1,16 @@
+{
+  "ref": "sleeve-notes-orders",
+  "template": "page-crud",
+  "title": {
+    "key": "sleeve-notes.orders",
+    "fallback": "Bean orders"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "orders"
+  }
+}

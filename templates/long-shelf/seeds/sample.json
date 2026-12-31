@@ -1,0 +1,158 @@
+{
+  "format": "adminium.sample/1",
+  "app": "long-shelf",
+  "tables": [
+    {
+      "ref": "reservations",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "length": "One winter",
+          "pickup": "2027-01-16",
+          "gift": "Wrapped in red",
+          "note": "For my father. He likes boats and has a bad knee."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "length": "I know which one",
+          "pickup": "2027-01-12",
+          "gift": "Just the book",
+          "note": "Night Shift at the Zoo"
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "length": "One evening",
+          "pickup": "2027-01-14",
+          "gift": "Just the book",
+          "note": "Something for a train that is always late."
+        }
+      ]
+    },
+    {
+      "ref": "seats",
+      "rows": [
+        {
+          "name": "Dan Example",
+          "contact": "dan@example.com",
+          "evening": "The next one",
+          "chairs": "Two",
+          "note": ""
+        },
+        {
+          "name": "Edda Sample",
+          "contact": "edda@example.org",
+          "evening": "Every one of them",
+          "chairs": "One",
+          "note": "At the side, please. I leave at nine for the bus."
+        }
+      ]
+    },
+    {
+      "ref": "books",
+      "rows": [
+        {
+          "length": "One evening",
+          "name": "The Ferry Timetable",
+          "notes": "Ida Marsh. Nobody leaves the island, everybody has a reason",
+          "price": 14,
+          "rank": 10
+        },
+        {
+          "length": "One evening",
+          "name": "Salt on the Window Sill",
+          "notes": "R. Oduya. Letters from an aunt who never posted them",
+          "price": 16,
+          "rank": 20
+        },
+        {
+          "length": "One evening",
+          "name": "Eleven Small Rooms",
+          "notes": "Tomas Veld. One hotel, one night, eleven doors",
+          "price": 15,
+          "rank": 30
+        },
+        {
+          "length": "One weekend",
+          "name": "The Second Mrs Lund",
+          "notes": "Karin Asp. The first one is still in the garden",
+          "price": 19,
+          "rank": 40
+        },
+        {
+          "length": "One weekend",
+          "name": "An Orchard in the Fog",
+          "notes": "J. P. Moreau. Two brothers, one harvest, no map",
+          "price": 20,
+          "rank": 50
+        },
+        {
+          "length": "One weekend",
+          "name": "Night Shift at the Zoo",
+          "notes": "Pilar Quist. Funny until about three in the morning",
+          "price": 18,
+          "rank": 60
+        },
+        {
+          "length": "One winter",
+          "name": "North of Nearly",
+          "notes": "Emeka Dahl. A road that was never finished",
+          "price": 26,
+          "rank": 70
+        },
+        {
+          "length": "One winter",
+          "name": "Nine Bridges to Cross",
+          "notes": "Anneli Roth. A city, told by its rivers",
+          "price": 28,
+          "rank": 80
+        },
+        {
+          "length": "One winter",
+          "name": "The Long Winter Table",
+          "notes": "M. Kowal. Fourteen guests, one snowed-in house",
+          "price": 32,
+          "rank": 90
+        },
+        {
+          "length": "One winter",
+          "name": "Everything the Tide Took",
+          "notes": "Sunniva Hale. Four generations and a lighthouse",
+          "price": 36,
+          "rank": 100
+        }
+      ]
+    },
+    {
+      "ref": "evenings",
+      "rows": [
+        {
+          "name": "Pilar Quist reads Night Shift at the Zoo",
+          "notes": "With the real sounds, recorded at three in the morning",
+          "day": "Thursday, 14 January, 19:30",
+          "rank": 10
+        },
+        {
+          "name": "First lines only",
+          "notes": "We read thirty first lines. You guess, the winner takes one home",
+          "day": "Thursday, 28 January, 19:30",
+          "rank": 20
+        },
+        {
+          "name": "M. Kowal reads The Long Winter Table",
+          "notes": "Soup before, chapter seven after",
+          "day": "Thursday, 11 February, 19:30",
+          "rank": 30
+        },
+        {
+          "name": "Bring your own page",
+          "notes": "Five minutes each, whoever dares",
+          "day": "Thursday, 25 February, 19:30",
+          "rank": 40
+        }
+      ]
+    }
+  ]
+}

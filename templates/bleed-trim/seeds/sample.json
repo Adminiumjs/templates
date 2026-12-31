@@ -1,0 +1,117 @@
+{
+  "format": "adminium.sample/1",
+  "app": "bleed-trim",
+  "tables": [
+    {
+      "ref": "quotes",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "what": "Boxes",
+          "copies": "250",
+          "size": "Like a shoebox",
+          "paper": "You choose",
+          "day": "2027-02-01",
+          "note": "For candles. They are heavier than they look."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "what": "Posters",
+          "copies": "50",
+          "size": "Like a door",
+          "paper": "Rough",
+          "day": "2027-01-22",
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "what": "Books and booklets",
+          "copies": "100",
+          "size": "Like a postcard",
+          "paper": "Recycled",
+          "day": "2027-02-12",
+          "note": "My grandfather’s recipes. There is a typo on page nine and it stays."
+        }
+      ]
+    },
+    {
+      "ref": "products",
+      "rows": [
+        {
+          "name": "100 folding boxes",
+          "notes": "Printed inside and out, delivered flat",
+          "price": 290,
+          "rank": 10
+        },
+        {
+          "name": "100 books",
+          "notes": "A5, 96 pages, sewn with thread",
+          "price": 640,
+          "rank": 20
+        },
+        {
+          "name": "50 posters",
+          "notes": "A2, on rough paper",
+          "price": 118,
+          "rank": 30
+        },
+        {
+          "name": "250 cards",
+          "notes": "One side black, one side yours",
+          "price": 46,
+          "rank": 40
+        },
+        {
+          "name": "500 labels",
+          "notes": "Any shape we have a knife for, on a roll",
+          "price": 95,
+          "rank": 50
+        },
+        {
+          "name": "100 booklets",
+          "notes": "A5, 24 pages, two staples",
+          "price": 185,
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "ref": "papers",
+      "rows": [
+        {
+          "name": "Smooth white",
+          "notes": "Photographs, and small type in light grey",
+          "weight": "115 g",
+          "rank": 10
+        },
+        {
+          "name": "Rough white",
+          "notes": "Posters, letters, anything one touches",
+          "weight": "140 g",
+          "rank": 20
+        },
+        {
+          "name": "Recycled grey",
+          "notes": "Menus. It has already seen worse",
+          "weight": "120 g",
+          "rank": 30
+        },
+        {
+          "name": "Board",
+          "notes": "Boxes and covers. It folds without cracking",
+          "weight": "350 g",
+          "rank": 40
+        },
+        {
+          "name": "Thin",
+          "notes": "Bibles, and the notes that come with medicine",
+          "weight": "40 g",
+          "rank": 50
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "format": "adminium.sample/1",
+  "app": "sleeve-notes",
+  "tables": [
+    {
+      "ref": "reservations",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "guests": "Two",
+          "date": "2027-02-16",
+          "time": "10:30",
+          "note": "The window table, if it is free."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "guests": "Four",
+          "date": "2027-02-20",
+          "time": "11:00",
+          "note": "One of us is three years old."
+        }
+      ]
+    },
+    {
+      "ref": "orders",
+      "rows": [
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "coffee": "Window Seat",
+          "size": "500 g",
+          "grind": "Filter",
+          "note": "I pick it up."
+        },
+        {
+          "name": "Dan Example",
+          "contact": "dan@example.com",
+          "coffee": "Low Ceiling",
+          "size": "1 kg",
+          "grind": "Whole beans",
+          "note": "Every month, please."
+        }
+      ]
+    },
+    {
+      "ref": "coffees",
+      "rows": [
+        {
+          "name": "Low Ceiling",
+          "notes": "Brazil, for espresso and with milk",
+          "price": 11.5,
+          "rank": 10
+        },
+        {
+          "name": "Window Seat",
+          "notes": "Ethiopia, for filter",
+          "price": 14,
+          "rank": 20
+        },
+        {
+          "name": "Rain on Slate",
+          "notes": "Kenya, for filter",
+          "price": 15.5,
+          "rank": 30
+        },
+        {
+          "name": "Long Way Home",
+          "notes": "Colombia, for espresso",
+          "price": 12.5,
+          "rank": 40
+        },
+        {
+          "name": "Tall Order",
+          "notes": "Mexico, without caffeine",
+          "price": 13,
+          "rank": 50
+        },
+        {
+          "name": "Slow Sunday",
+          "notes": "Costa Rica, for filter",
+          "price": 14.5,
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "ref": "menu",
+      "rows": [
+        {
+          "side": "Side A",
+          "name": "Espresso",
+          "notes": "What is playing today",
+          "price": 2.6,
+          "rank": 10
+        },
+        {
+          "side": "Side A",
+          "name": "Flat white",
+          "notes": "Two shots, not much milk",
+          "price": 3.9,
+          "rank": 20
+        },
+        {
+          "side": "Side A",
+          "name": "Filter, by hand",
+          "notes": "Any coffee on the shelf",
+          "price": 4.8,
+          "rank": 30
+        },
+        {
+          "side": "Side A",
+          "name": "Cold brew",
+          "notes": "Steeped for a night",
+          "price": 4.5,
+          "rank": 40
+        },
+        {
+          "side": "Side A",
+          "name": "Hot chocolate",
+          "notes": "From a real bar of chocolate",
+          "price": 4.2,
+          "rank": 50
+        },
+        {
+          "side": "Side B",
+          "name": "Toast and jam",
+          "notes": "Sourdough, salted butter, plum jam",
+          "price": 4.5,
+          "rank": 60
+        },
+        {
+          "side": "Side B",
+          "name": "Eggs on toast",
+          "notes": "Two eggs, chives",
+          "price": 7.9,
+          "rank": 70
+        },
+        {
+          "side": "Side B",
+          "name": "Cardamom bun",
+          "notes": "Warm until it is gone",
+          "price": 3.6,
+          "rank": 80
+        },
+        {
+          "side": "Side B",
+          "name": "Banana bread",
+          "notes": "Toasted, with butter",
+          "price": 4.2,
+          "rank": 90
+        },
+        {
+          "side": "Side B",
+          "name": "Cheese sandwich",
+          "notes": "Pressed until it drips",
+          "price": 6.8,
+          "rank": 100
+        }
+      ]
+    }
+  ]
+}

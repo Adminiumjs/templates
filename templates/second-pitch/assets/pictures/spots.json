@@ -1,0 +1,236 @@
+{
+  "wall": {
+    "label": "Wall",
+    "shape": "wide",
+    "shows": "the glacier",
+    "search": "",
+    "file": "wall-0d9df99f.webp",
+    "alt": "A pale glacier face under a clear cold sky, in early light",
+    "decorative": false
+  },
+  "climber-wide": {
+    "label": "Climber-wide",
+    "shape": "tall",
+    "shows": "somebody on the rope",
+    "search": "",
+    "file": "climber-wide-aa25d068.webp",
+    "alt": "A climber in an orange jacket and a white helmet hangs on an orange rope and looks up",
+    "decorative": false
+  },
+  "climber-tall": {
+    "label": "Climber-tall",
+    "shape": "tall",
+    "shows": "somebody on the rope, for a phone",
+    "search": "",
+    "file": "climber-tall-14c6d12d.webp",
+    "alt": "A climber in an orange jacket and a white helmet hangs on an orange rope and looks up",
+    "decorative": false
+  },
+  "snow": {
+    "label": "Snow",
+    "shape": "wide",
+    "shows": "the glacier kit, with more snow above",
+    "search": "",
+    "file": "snow-bdcb89d3.webp",
+    "alt": "Rope, ice axes, crampons, harness, helmet and boots laid out on snow",
+    "decorative": false
+  },
+  "rail": {
+    "label": "Rail",
+    "shape": "wide",
+    "shows": "a rope across the page",
+    "search": "",
+    "file": "rail-c0ac80c5.webp",
+    "alt": "An orange rope",
+    "decorative": false
+  },
+  "glacier-near": {
+    "label": "Glacier-near",
+    "shape": "square",
+    "shows": "the glacier kit, closer",
+    "search": "",
+    "file": "glacier-near-7952d57b.webp",
+    "alt": "The glacier kit from above",
+    "decorative": false
+  },
+  "ridge-near": {
+    "label": "Ridge-near",
+    "shape": "square",
+    "shows": "the ridge kit, closer",
+    "search": "",
+    "file": "ridge-near-aed9e1b1.webp",
+    "alt": "The ridge kit from above",
+    "decorative": false
+  },
+  "hut-near": {
+    "label": "Hut-near",
+    "shape": "square",
+    "shows": "the hut kit, closer",
+    "search": "",
+    "file": "hut-near-ccb1bc04.webp",
+    "alt": "The hut kit from above",
+    "decorative": false
+  },
+  "forest-near": {
+    "label": "Forest-near",
+    "shape": "square",
+    "shows": "the forest kit, closer",
+    "search": "",
+    "file": "forest-near-aaf77996.webp",
+    "alt": "The forest kit from above",
+    "decorative": false
+  },
+  "line": {
+    "label": "Line",
+    "shape": "wide",
+    "shows": "a rope with a knot",
+    "search": "",
+    "file": "line-53708e85.webp",
+    "alt": "An orange rope runs from one side to the other, with a figure eight knot",
+    "decorative": false
+  },
+  "glacier": {
+    "label": "Glacier",
+    "shape": "wide",
+    "shows": "the glacier kit from above",
+    "search": "",
+    "file": "glacier-eed8c7bb.webp",
+    "alt": "Rope, ice axes, crampons, harness, helmet and boots laid out on snow",
+    "decorative": false
+  },
+  "ridge": {
+    "label": "Ridge",
+    "shape": "wide",
+    "shows": "the ridge kit from above",
+    "search": "",
+    "file": "ridge-b9254d64.webp",
+    "alt": "Helmet, harness, via ferrata set, gloves and shoes laid out on dark slate",
+    "decorative": false
+  },
+  "hut": {
+    "label": "Hut",
+    "shape": "wide",
+    "shows": "the hut kit from above",
+    "search": "",
+    "file": "hut-93e9300e.webp",
+    "alt": "A rucksack, boots, poles, a jacket and a map laid out on grey boards",
+    "decorative": false
+  },
+  "forest": {
+    "label": "Forest",
+    "shape": "wide",
+    "shows": "the forest kit from above",
+    "search": "",
+    "file": "forest-d54dd17d.webp",
+    "alt": "A tent in its bag, mats, a stove, a pot and two mugs laid out on moss",
+    "decorative": false
+  },
+  "rope": {
+    "label": "Rope",
+    "shape": "tall",
+    "shows": "a hanging rope",
+    "search": "",
+    "file": "rope-464e82d9.webp",
+    "alt": "A coiled orange rope",
+    "decorative": false
+  },
+  "helmet": {
+    "label": "Helmet",
+    "shape": "tall",
+    "shows": "a hanging helmet",
+    "search": "",
+    "file": "helmet-2fd285ff.webp",
+    "alt": "A white climbing helmet, hanging by its strap",
+    "decorative": false
+  },
+  "boots": {
+    "label": "Boots",
+    "shape": "tall",
+    "shows": "hanging boots",
+    "search": "",
+    "file": "boots-1d69d882.webp",
+    "alt": "A pair of grey mountain boots, hanging by orange laces",
+    "decorative": false
+  },
+  "axe": {
+    "label": "Axe",
+    "shape": "tall",
+    "shows": "a hanging ice axe",
+    "search": "",
+    "file": "axe-f5ca2473.webp",
+    "alt": "An ice axe, hanging by its leash",
+    "decorative": false
+  },
+  "pack": {
+    "label": "Pack",
+    "shape": "tall",
+    "shows": "a hanging rucksack",
+    "search": "",
+    "file": "pack-586e05c8.webp",
+    "alt": "An orange rucksack, hanging by its loop",
+    "decorative": false
+  },
+  "harness": {
+    "label": "Harness",
+    "shape": "tall",
+    "shows": "a hanging harness",
+    "search": "",
+    "file": "harness-fc3f1856.webp",
+    "alt": "A slate grey harness with five quickdraws",
+    "decorative": false
+  },
+  "hands": {
+    "label": "Hands",
+    "shape": "wide",
+    "shows": "the rope check",
+    "search": "",
+    "file": "hands-6238af6f.webp",
+    "alt": "Two hands feel their way along an orange rope at a workbench",
+    "decorative": false
+  },
+  "drying": {
+    "label": "Drying",
+    "shape": "tall",
+    "shows": "the drying room",
+    "search": "",
+    "file": "drying-11b68d7e.webp",
+    "alt": "Tents, ropes and jackets hang from the ceiling of a white room, and a man reaches up to one",
+    "decorative": false
+  },
+  "fitting": {
+    "label": "Fitting",
+    "shape": "wide",
+    "shows": "boots being fitted",
+    "search": "",
+    "file": "fitting-ceade92f.webp",
+    "alt": "A young woman fits a grey boot on a laughing customer in front of a wall of gear",
+    "decorative": false
+  },
+  "summit": {
+    "label": "Summit",
+    "shape": "wide",
+    "shows": "friends on the summit",
+    "search": "",
+    "file": "summit-050fbce3.webp",
+    "alt": "Three friends rest on a rocky summit in the evening sun, and one pours tea",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-b8f0ec12.webp",
+    "alt": "The logo: a marmot with a climbing helmet, and the name",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-ae138162.webp",
+    "alt": "The logo: a marmot with a climbing helmet, and the name",
+    "decorative": false
+  }
+}

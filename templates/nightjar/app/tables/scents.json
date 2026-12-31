@@ -1,0 +1,57 @@
+{
+  "ref": "scents",
+  "label": {
+    "en-US": "Scent"
+  },
+  "labelPlural": {
+    "en-US": "Scents"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Scent"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "What it smells of"
+      }
+    },
+    {
+      "ref": "size",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Size"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

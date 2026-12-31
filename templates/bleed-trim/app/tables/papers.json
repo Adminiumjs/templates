@@ -1,0 +1,49 @@
+{
+  "ref": "papers",
+  "label": {
+    "en-US": "Paper"
+  },
+  "labelPlural": {
+    "en-US": "Papers"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Paper"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Good for"
+      }
+    },
+    {
+      "ref": "weight",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Weight"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

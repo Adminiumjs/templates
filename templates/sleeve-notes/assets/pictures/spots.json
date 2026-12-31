@@ -1,0 +1,164 @@
+{
+  "table": {
+    "label": "Table",
+    "shape": "wide",
+    "shows": "a painted table in the sun",
+    "search": "",
+    "file": "table-f0b35338.webp",
+    "alt": "A sky blue table in the morning sun, with the shadows of a window and a few leaves",
+    "decorative": false
+  },
+  "record": {
+    "label": "Record",
+    "shape": "square",
+    "shows": "a record with a cup in its middle",
+    "search": "",
+    "file": "record-042bfc6e.webp",
+    "alt": "A black record, and in its middle, where the label would be, a white cup of coffee",
+    "decorative": false
+  },
+  "disc": {
+    "label": "Disc",
+    "shape": "square",
+    "shows": "a record",
+    "search": "",
+    "file": "disc-2a3927d4.webp",
+    "alt": "A black record",
+    "decorative": false
+  },
+  "tray": {
+    "label": "Tray",
+    "shape": "square",
+    "shows": "fresh coffee in the cooling tray",
+    "search": "",
+    "file": "tray-b2c67d0f.webp",
+    "alt": "Freshly roasted beans in a round steel tray, seen from above",
+    "decorative": false
+  },
+  "swirl": {
+    "label": "Swirl",
+    "shape": "square",
+    "shows": "a cup of coffee with a spiral",
+    "search": "",
+    "file": "swirl-48058cef.webp",
+    "alt": "A white cup of coffee from above, with a spiral of milk like the groove of a record",
+    "decorative": false
+  },
+  "drip": {
+    "label": "Drip",
+    "shape": "square",
+    "shows": "a dripper from above",
+    "search": "",
+    "file": "drip-72a56871.webp",
+    "alt": "Water runs in a circle over wet coffee in a white paper filter",
+    "decorative": false
+  },
+  "ceiling": {
+    "label": "Ceiling",
+    "shape": "square",
+    "shows": "a cover: hazelnut and chocolate",
+    "search": "",
+    "file": "ceiling-2ee05fe1.webp",
+    "alt": "Hazelnuts and broken dark chocolate in low light",
+    "decorative": false
+  },
+  "window": {
+    "label": "Window",
+    "shape": "square",
+    "shows": "a cover: peach and bergamot",
+    "search": "",
+    "file": "window-b32f685f.webp",
+    "alt": "Half a peach and half a bergamot in the light of a window",
+    "decorative": false
+  },
+  "rain": {
+    "label": "Rain",
+    "shape": "square",
+    "shows": "a cover: plum",
+    "search": "",
+    "file": "rain-9cbb6923.webp",
+    "alt": "Three dark plums covered in rain",
+    "decorative": false
+  },
+  "long": {
+    "label": "Long",
+    "shape": "square",
+    "shows": "a cover: red apple",
+    "search": "",
+    "file": "long-a00cbd5d.webp",
+    "alt": "A red apple on a white line of a road, with a long shadow",
+    "decorative": false
+  },
+  "tall": {
+    "label": "Tall",
+    "shape": "square",
+    "shows": "a cover: sugar",
+    "search": "",
+    "file": "tall-520eb795.webp",
+    "alt": "A crooked tower of sugar cubes in front of a blue sky",
+    "decorative": false
+  },
+  "sunday": {
+    "label": "Sunday",
+    "shape": "square",
+    "shows": "a cover: honey",
+    "search": "",
+    "file": "sunday-e15eb529.webp",
+    "alt": "Honey runs in a thin thread from a wooden dipper",
+    "decorative": false
+  },
+  "leafing": {
+    "label": "Leafing",
+    "shape": "wide",
+    "shows": "somebody at the shelf",
+    "search": "",
+    "file": "leafing-a07d8751.webp",
+    "alt": "Hands leaf through flat square coffee bags in a dark wooden bin",
+    "decorative": false
+  },
+  "room": {
+    "label": "Room",
+    "shape": "wide",
+    "shows": "the room",
+    "search": "",
+    "file": "room-0e73eb31.webp",
+    "alt": "The cafe in the morning: a long shelf of square coffee bags, a blue counter and a long table by the window",
+    "decorative": false
+  },
+  "barista": {
+    "label": "Barista",
+    "shape": "tall",
+    "shows": "somebody at the counter",
+    "search": "",
+    "file": "barista-614bf233.webp",
+    "alt": "A barista with white hair pours water into a dripper on the blue counter",
+    "decorative": false
+  },
+  "friends": {
+    "label": "Friends",
+    "shape": "wide",
+    "shows": "guests",
+    "search": "",
+    "file": "friends-0665ff12.webp",
+    "alt": "Two friends at the window with two cups, one reads the back of a square coffee bag, and both laugh",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-e8201092.webp",
+    "alt": "The logo: a record sleeve with the name on it, and half a record looking out",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-9486fdfc.webp",
+    "alt": "The logo: a record sleeve with the name on it, and half a record looking out",
+    "decorative": false
+  }
+}

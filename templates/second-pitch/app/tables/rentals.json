@@ -1,0 +1,110 @@
+{
+  "ref": "rentals",
+  "label": {
+    "en-US": "Rental"
+  },
+  "labelPlural": {
+    "en-US": "Rentals"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "kit",
+      "type": "enum",
+      "enum": [
+        "Glacier kit",
+        "Ridge kit",
+        "Hut kit",
+        "Forest kit",
+        "Single pieces"
+      ],
+      "label": {
+        "en-US": "Kit"
+      }
+    },
+    {
+      "ref": "date",
+      "type": "date",
+      "label": {
+        "en-US": "From"
+      }
+    },
+    {
+      "ref": "length",
+      "type": "enum",
+      "enum": [
+        "One day",
+        "A weekend",
+        "One week",
+        "Two weeks"
+      ],
+      "label": {
+        "en-US": "For how long"
+      }
+    },
+    {
+      "ref": "people",
+      "type": "enum",
+      "enum": [
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "Five or more"
+      ],
+      "label": {
+        "en-US": "People"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Sizes and wishes"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

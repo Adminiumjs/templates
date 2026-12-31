@@ -1,0 +1,16 @@
+{
+  "ref": "bleed-trim-products",
+  "template": "page-crud",
+  "title": {
+    "key": "bleed-trim.products",
+    "fallback": "Products"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "package",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "products"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ref": "quotes",
+  "label": {
+    "en-US": "Quote"
+  },
+  "labelPlural": {
+    "en-US": "Quotes"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "what",
+      "type": "enum",
+      "enum": [
+        "Boxes",
+        "Books and booklets",
+        "Posters",
+        "Cards",
+        "Labels",
+        "Something else"
+      ],
+      "label": {
+        "en-US": "What"
+      }
+    },
+    {
+      "ref": "copies",
+      "type": "enum",
+      "enum": [
+        "50",
+        "100",
+        "250",
+        "500",
+        "1000",
+        "5000 or more"
+      ],
+      "label": {
+        "en-US": "How many"
+      }
+    },
+    {
+      "ref": "size",
+      "type": "enum",
+      "enum": [
+        "Like a stamp",
+        "Like a postcard",
+        "Like a magazine",
+        "Like a shoebox",
+        "Like a door",
+        "Not sure yet"
+      ],
+      "label": {
+        "en-US": "Size"
+      }
+    },
+    {
+      "ref": "paper",
+      "type": "enum",
+      "enum": [
+        "Smooth",
+        "Rough",
+        "Recycled",
+        "You choose"
+      ],
+      "label": {
+        "en-US": "Paper"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "date",
+      "label": {
+        "en-US": "Needed on"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Anything else"
+      }
+    },
+    {
+      "ref": "state",
+      "type": "enum",
+      "enum": [
+        "Asked",
+        "Price sent",
+        "Proof sent",
+        "Printing",
+        "Collected"
+      ],
+      "default": "Asked",
+      "label": {
+        "en-US": "State"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}
