@@ -1,0 +1,67 @@
+{
+  "publicAccess": [
+    {
+      "table": "orders",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "place",
+        "drink",
+        "crates",
+        "day",
+        "part",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "place",
+        "drink",
+        "crates",
+        "day",
+        "part"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "crates",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "rank",
+        "name",
+        "notes",
+        "price"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "rank.asc"
+      }
+    }
+  ]
+}

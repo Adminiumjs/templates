@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "pith-fizz",
+  "name": "Pith & Fizz",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "pith-fizz.description",
+    "fallback": "A maker of sparkling juice in cans: its four drinks, crates with prices, and orders for homes and cafés."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.31"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Pith & Fizz"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

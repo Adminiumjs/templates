@@ -1,0 +1,452 @@
+{
+  "candrop": {
+    "label": "Candrop",
+    "shape": "tall",
+    "shows": "the can that falls",
+    "search": "",
+    "file": "candrop-70b1d7e6.webp",
+    "alt": "A can of blood orange falls, turns over once and lands on its feet",
+    "decorative": false
+  },
+  "candrop-2": {
+    "label": "Candrop-2",
+    "shape": "tall",
+    "shows": "the same can, part 2",
+    "search": "",
+    "file": "candrop-2-e69f7fe6.webp",
+    "alt": "The can goes on falling",
+    "decorative": false
+  },
+  "candrop-3": {
+    "label": "Candrop-3",
+    "shape": "tall",
+    "shows": "the same can, part 3",
+    "search": "",
+    "file": "candrop-3-f0acdaf9.webp",
+    "alt": "The can goes on falling",
+    "decorative": false
+  },
+  "candrop-4": {
+    "label": "Candrop-4",
+    "shape": "tall",
+    "shows": "the same can, part 4",
+    "search": "",
+    "file": "candrop-4-29b4046d.webp",
+    "alt": "The can goes on falling",
+    "decorative": false
+  },
+  "candrop-moves": {
+    "label": "Candrop-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "candrop-moves-798501ca.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "candrop-2-moves": {
+    "label": "Candrop-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "candrop-2-moves-d5b5f3d7.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "candrop-3-moves": {
+    "label": "Candrop-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "candrop-3-moves-547dee75.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "candrop-4-moves": {
+    "label": "Candrop-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "candrop-4-moves-6ef9c2d6.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "chute": {
+    "label": "Chute",
+    "shape": "wide",
+    "shows": "inside the machine",
+    "search": "",
+    "file": "chute-eefdb0f2.webp",
+    "alt": "The shelf of the machine with cans in steel coils, and the tray below",
+    "decorative": false
+  },
+  "chute-tall": {
+    "label": "Chute-tall",
+    "shape": "tall",
+    "shows": "inside the machine, for phones",
+    "search": "",
+    "file": "chute-tall-d49374c3.webp",
+    "alt": "The shelf of the machine with cans in steel coils, and the tray below",
+    "decorative": false
+  },
+  "slot": {
+    "label": "Slot",
+    "shape": "tall",
+    "shows": "the inside of a slot",
+    "search": "",
+    "file": "slot-d63a7f00.webp",
+    "alt": "A lit slot of the machine with its wire coil",
+    "decorative": false
+  },
+  "slotcan-lemon": {
+    "label": "Slotcan-lemon",
+    "shape": "tall",
+    "shows": "in the slot: lemon",
+    "search": "",
+    "file": "slotcan-lemon-f58aa1b3.webp",
+    "alt": "Cans in the machine: lemon",
+    "decorative": false
+  },
+  "slotcan-orange": {
+    "label": "Slotcan-orange",
+    "shape": "tall",
+    "shows": "in the slot: orange",
+    "search": "",
+    "file": "slotcan-orange-19c1e362.webp",
+    "alt": "Cans in the machine: orange",
+    "decorative": false
+  },
+  "slotcan-cucumber": {
+    "label": "Slotcan-cucumber",
+    "shape": "tall",
+    "shows": "in the slot: cucumber",
+    "search": "",
+    "file": "slotcan-cucumber-e0a95e58.webp",
+    "alt": "Cans in the machine: cucumber",
+    "decorative": false
+  },
+  "slotcan-raspberry": {
+    "label": "Slotcan-raspberry",
+    "shape": "tall",
+    "shows": "in the slot: raspberry",
+    "search": "",
+    "file": "slotcan-raspberry-b7f1c3b7.webp",
+    "alt": "Cans in the machine: raspberry",
+    "decorative": false
+  },
+  "slotcan-mix": {
+    "label": "Slotcan-mix",
+    "shape": "tall",
+    "shows": "in the slot: mix",
+    "search": "",
+    "file": "slotcan-mix-3ccd8e9b.webp",
+    "alt": "Cans in the machine: mix",
+    "decorative": false
+  },
+  "slotcan-six-orange": {
+    "label": "Slotcan-six-orange",
+    "shape": "tall",
+    "shows": "in the slot: six-orange",
+    "search": "",
+    "file": "slotcan-six-orange-89c7e34b.webp",
+    "alt": "Cans in the machine: six-orange",
+    "decorative": false
+  },
+  "slotcan-six-cucumber": {
+    "label": "Slotcan-six-cucumber",
+    "shape": "tall",
+    "shows": "in the slot: six-cucumber",
+    "search": "",
+    "file": "slotcan-six-cucumber-dd8540f5.webp",
+    "alt": "Cans in the machine: six-cucumber",
+    "decorative": false
+  },
+  "slotcan-six-raspberry": {
+    "label": "Slotcan-six-raspberry",
+    "shape": "tall",
+    "shows": "in the slot: six-raspberry",
+    "search": "",
+    "file": "slotcan-six-raspberry-f3d8dbdb.webp",
+    "alt": "Cans in the machine: six-raspberry",
+    "decorative": false
+  },
+  "scene-lemon": {
+    "label": "Scene-lemon",
+    "shape": "wide",
+    "shows": "the place of lemon",
+    "search": "",
+    "file": "scene-lemon-ece8a6ea.webp",
+    "alt": "A blue tiled terrace over the sea, with lemons on the tree and on the tiles",
+    "decorative": false
+  },
+  "scene-lemon-tall": {
+    "label": "Scene-lemon-tall",
+    "shape": "tall",
+    "shows": "the place of lemon, for a telephone",
+    "search": "",
+    "file": "scene-lemon-tall-d7c0338e.webp",
+    "alt": "A blue tiled terrace over the sea, with lemons on the tree and on the tiles",
+    "decorative": false
+  },
+  "scenecan-lemon": {
+    "label": "Scenecan-lemon",
+    "shape": "wide",
+    "shows": "the can in its place: lemon",
+    "search": "",
+    "file": "scenecan-lemon-dab1125f.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "scenecan-lemon-tall": {
+    "label": "Scenecan-lemon-tall",
+    "shape": "tall",
+    "shows": "the can in its place, for a telephone: lemon",
+    "search": "",
+    "file": "scenecan-lemon-tall-6b51dc9c.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "row-lemon": {
+    "label": "Row-lemon",
+    "shape": "wide",
+    "shows": "its slot in the machine: lemon",
+    "search": "",
+    "file": "row-lemon-be84871a.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "row-lemon-tall": {
+    "label": "Row-lemon-tall",
+    "shape": "square",
+    "shows": "its slot, for a telephone: lemon",
+    "search": "",
+    "file": "row-lemon-tall-308ee1c3.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "scene-orange": {
+    "label": "Scene-orange",
+    "shape": "wide",
+    "shows": "the place of orange",
+    "search": "",
+    "file": "scene-orange-1e94b65b.webp",
+    "alt": "A dark red office in evening light through blinds: a hat, a magnifying glass and blood oranges on the desk",
+    "decorative": false
+  },
+  "scene-orange-tall": {
+    "label": "Scene-orange-tall",
+    "shape": "tall",
+    "shows": "the place of orange, for a telephone",
+    "search": "",
+    "file": "scene-orange-tall-38176c8c.webp",
+    "alt": "A dark red office in evening light through blinds: a hat, a magnifying glass and blood oranges on the desk",
+    "decorative": false
+  },
+  "scenecan-orange": {
+    "label": "Scenecan-orange",
+    "shape": "wide",
+    "shows": "the can in its place: orange",
+    "search": "",
+    "file": "scenecan-orange-36859541.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "scenecan-orange-tall": {
+    "label": "Scenecan-orange-tall",
+    "shape": "tall",
+    "shows": "the can in its place, for a telephone: orange",
+    "search": "",
+    "file": "scenecan-orange-tall-c6c240f6.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "row-orange": {
+    "label": "Row-orange",
+    "shape": "wide",
+    "shows": "its slot in the machine: orange",
+    "search": "",
+    "file": "row-orange-56861f2c.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "row-orange-tall": {
+    "label": "Row-orange-tall",
+    "shape": "square",
+    "shows": "its slot, for a telephone: orange",
+    "search": "",
+    "file": "row-orange-tall-8bb5e496.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "scene-cucumber": {
+    "label": "Scene-cucumber",
+    "shape": "wide",
+    "shows": "the place of cucumber",
+    "search": "",
+    "file": "scene-cucumber-b3028307.webp",
+    "alt": "An old greenhouse in the rain: a wet slate shelf, cucumbers on the vine and a pot of mint",
+    "decorative": false
+  },
+  "scene-cucumber-tall": {
+    "label": "Scene-cucumber-tall",
+    "shape": "tall",
+    "shows": "the place of cucumber, for a telephone",
+    "search": "",
+    "file": "scene-cucumber-tall-10d52c9a.webp",
+    "alt": "An old greenhouse in the rain: a wet slate shelf, cucumbers on the vine and a pot of mint",
+    "decorative": false
+  },
+  "scenecan-cucumber": {
+    "label": "Scenecan-cucumber",
+    "shape": "wide",
+    "shows": "the can in its place: cucumber",
+    "search": "",
+    "file": "scenecan-cucumber-1d24af75.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "scenecan-cucumber-tall": {
+    "label": "Scenecan-cucumber-tall",
+    "shape": "tall",
+    "shows": "the can in its place, for a telephone: cucumber",
+    "search": "",
+    "file": "scenecan-cucumber-tall-e38ba507.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "row-cucumber": {
+    "label": "Row-cucumber",
+    "shape": "wide",
+    "shows": "its slot in the machine: cucumber",
+    "search": "",
+    "file": "row-cucumber-7b3c6508.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "row-cucumber-tall": {
+    "label": "Row-cucumber-tall",
+    "shape": "square",
+    "shows": "its slot, for a telephone: cucumber",
+    "search": "",
+    "file": "row-cucumber-tall-a2ca51ff.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "scene-raspberry": {
+    "label": "Scene-raspberry",
+    "shape": "wide",
+    "shows": "the place of raspberry",
+    "search": "",
+    "file": "scene-raspberry-60ab4e92.webp",
+    "alt": "A kitchen with pink tiles: a crumble cake, a bowl of raspberries and rhubarb on green marble",
+    "decorative": false
+  },
+  "scene-raspberry-tall": {
+    "label": "Scene-raspberry-tall",
+    "shape": "tall",
+    "shows": "the place of raspberry, for a telephone",
+    "search": "",
+    "file": "scene-raspberry-tall-50fdfbf9.webp",
+    "alt": "A kitchen with pink tiles: a crumble cake, a bowl of raspberries and rhubarb on green marble",
+    "decorative": false
+  },
+  "scenecan-raspberry": {
+    "label": "Scenecan-raspberry",
+    "shape": "wide",
+    "shows": "the can in its place: raspberry",
+    "search": "",
+    "file": "scenecan-raspberry-34bf6793.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "scenecan-raspberry-tall": {
+    "label": "Scenecan-raspberry-tall",
+    "shape": "tall",
+    "shows": "the can in its place, for a telephone: raspberry",
+    "search": "",
+    "file": "scenecan-raspberry-tall-213db402.webp",
+    "alt": "The can alone, to lie over the photograph",
+    "decorative": false
+  },
+  "row-raspberry": {
+    "label": "Row-raspberry",
+    "shape": "wide",
+    "shows": "its slot in the machine: raspberry",
+    "search": "",
+    "file": "row-raspberry-0a0fe4f4.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "row-raspberry-tall": {
+    "label": "Row-raspberry-tall",
+    "shape": "square",
+    "shows": "its slot, for a telephone: raspberry",
+    "search": "",
+    "file": "row-raspberry-tall-588fda21.webp",
+    "alt": "Rows of cans in the coils of the machine",
+    "decorative": false
+  },
+  "lemon": {
+    "label": "Lemon",
+    "shape": "wide",
+    "shows": "lemon",
+    "search": "",
+    "file": "lemon-1e448e9b.webp",
+    "alt": "Cut lemons and a curl of peel in a splash of water, on yellow",
+    "decorative": false
+  },
+  "barcode": {
+    "label": "Barcode",
+    "shape": "wide",
+    "shows": "the barcode",
+    "search": "",
+    "file": "barcode-2bef2fcf.webp",
+    "alt": "A barcode",
+    "decorative": false
+  },
+  "press": {
+    "label": "Press",
+    "shape": "wide",
+    "shows": "the press",
+    "search": "",
+    "file": "press-64866d35.webp",
+    "alt": "A man in a yellow apron tips a crate of lemons into a steel press",
+    "decorative": false
+  },
+  "crate": {
+    "label": "Crate",
+    "shape": "wide",
+    "shows": "the crate",
+    "search": "",
+    "file": "crate-b733cf88.webp",
+    "alt": "A crate of 24 cans in four colours seen from above, on yellow",
+    "decorative": false
+  },
+  "waiter": {
+    "label": "Waiter",
+    "shape": "wide",
+    "shows": "the café",
+    "search": "",
+    "file": "waiter-f473b9fd.webp",
+    "alt": "A waiter carries four cans in four colours on a tray through a sunny street café",
+    "decorative": false
+  },
+  "bike": {
+    "label": "Bike",
+    "shape": "tall",
+    "shows": "the bike",
+    "search": "",
+    "file": "bike-c3e26cd7.webp",
+    "alt": "A woman with a blue helmet rides a white cargo bike with crates of cans past a blue wall",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo for dark grounds",
+    "search": "",
+    "file": "logo-pale-87a4252a.webp",
+    "alt": "The logo: half a slice of fruit that rises like a sun over the name",
+    "decorative": false
+  }
+}

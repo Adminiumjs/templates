@@ -1,0 +1,22 @@
+{
+  "ref": "pith-fizz-orders-board",
+  "template": "page-board",
+  "title": {
+    "key": "pith-fizz.orders-board",
+    "fallback": "Orders"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "package",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "orders"
+  },
+  "config": {
+    "board": {
+      "column": "state",
+      "title": "name"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ref": "pith-fizz-crates",
+  "template": "page-crud",
+  "title": {
+    "key": "pith-fizz.crates",
+    "fallback": "Crates"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "cup-soda",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "crates"
+  }
+}

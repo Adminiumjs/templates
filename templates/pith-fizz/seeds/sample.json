@@ -1,0 +1,82 @@
+{
+  "format": "adminium.sample/1",
+  "app": "pith-fizz",
+  "tables": [
+    {
+      "ref": "orders",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "place": "A café",
+          "drink": "A mix of all four",
+          "crates": "4",
+          "day": "2027-01-18",
+          "part": "Morning",
+          "note": "Through the yard, the front door sticks."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "place": "Home",
+          "drink": "Lemon",
+          "crates": "1",
+          "day": "2027-01-20",
+          "part": "Leave it at the door",
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "place": "A party",
+          "drink": "Raspberry and rhubarb",
+          "crates": "8",
+          "day": "2027-02-06",
+          "part": "Afternoon",
+          "note": "She turns seven. It is serious."
+        }
+      ]
+    },
+    {
+      "ref": "crates",
+      "rows": [
+        {
+          "name": "The mix",
+          "notes": "Six of each. The green ones go last, then someone tries them",
+          "price": 43,
+          "rank": 10
+        },
+        {
+          "name": "All lemon",
+          "notes": "For people with a clear opinion",
+          "price": 40,
+          "rank": 20
+        },
+        {
+          "name": "All blood orange",
+          "notes": "January in 24 cans",
+          "price": 42,
+          "rank": 30
+        },
+        {
+          "name": "All cucumber and mint",
+          "notes": "The office classic. It survives meetings",
+          "price": 40,
+          "rank": 40
+        },
+        {
+          "name": "All raspberry and rhubarb",
+          "notes": "Hide two",
+          "price": 42,
+          "rank": 50
+        },
+        {
+          "name": "Half a crate",
+          "notes": "Three of each, for a first date with us",
+          "price": 23,
+          "rank": 60
+        }
+      ]
+    }
+  ]
+}
