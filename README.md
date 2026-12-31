@@ -79,7 +79,9 @@ Everything else here is MIT.
      the objects. Until these are set, the shots are only in the run's artifact.
    - Listing shots: variables `LISTING_SHOTS_BUCKET` and `LISTING_SHOTS_BASE_URL`; secrets
      `LISTING_SHOTS_ACCESS_KEY_ID` and `LISTING_SHOTS_SECRET_ACCESS_KEY`. Their addresses go into
-     each `RELEASES.json` row as `shots`.
+     each `RELEASES.json` row as `shots`, and as `listing` the pictures the template's page on
+     adminium.dev shows: 1920×1200 and 640×400, WebP (`scripts/listing.mjs`). A run by hand makes the
+     ones that are missing.
    - The deploy key: secret `TEMPLATES_LEDGER_DEPLOY_KEY`.
 6. **adminium.dev:** add a row for this repository to `mkt.release_sources` with kind `add-on`.
    The site's release sync then reads `RELEASES.json` within 15 minutes.

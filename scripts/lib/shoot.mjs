@@ -132,7 +132,7 @@ export function startPreview(folder, port, { env = process.env, engine = ENGINE,
 }
 
 /** Down the page and back up: a picture further down loads only once it comes near, and stays an empty frame until then. */
-async function walkDown(page) {
+export async function walkDown(page) {
   await page.evaluate(async () => {
     for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight) {
       scrollTo({ top: y, behavior: 'instant' });
@@ -147,7 +147,7 @@ async function walkDown(page) {
  * pictures are in and its fonts ready, ten seconds at most. (Playwright's own "network idle" never
  * comes while the site's form waits on its door.)
  */
-async function settle(page, lastAsked, quietMs = 700, maxMs = 10_000) {
+export async function settle(page, lastAsked, quietMs = 700, maxMs = 10_000) {
   const until = Date.now() + maxMs;
   while (Date.now() < until && Date.now() - lastAsked() < quietMs) await page.waitForTimeout(100);
   await page.waitForFunction(() => [...document.images].every((img) => img.complete), undefined, { timeout: Math.max(1000, until - Date.now()) }).catch(() => undefined);

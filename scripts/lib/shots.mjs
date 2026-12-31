@@ -49,13 +49,13 @@ export function shotsConfigFromEnv(prefix, env = process.env) {
   return { endpoint: `https://${account}.r2.cloudflarestorage.com`, bucket, base: base.replace(/\/+$/, ''), id, secret };
 }
 
-/** PUTs one PNG; returns its public address. */
+/** PUTs one PNG or WebP; returns its public address. */
 export async function putShot(cfg, objectKey, png, { fetchImpl = fetch, now = new Date(), cacheControl = 'public, max-age=86400' } = {}) {
-  if (!/^[a-z0-9][a-z0-9/._-]{1,300}\.png$/.test(objectKey) || objectKey.includes('..')) throw new Error(`${objectKey} is not a shot's key`);
+  if (!/^[a-z0-9][a-z0-9/._-]{1,300}\.(png|webp)$/.test(objectKey) || objectKey.includes('..')) throw new Error(`${objectKey} is not a shot's key`);
   const url = `${cfg.endpoint}/${cfg.bucket}/${objectKey}`;
   const amzDate = now.toISOString().replace(/[:-]|\.\d{3}/g, '');
   const payloadSha256 = sha256Hex(png);
-  const headers = { 'content-type': 'image/png', 'cache-control': cacheControl, host: new URL(url).host, 'x-amz-date': amzDate, 'x-amz-content-sha256': payloadSha256 };
+  const headers = { 'content-type': objectKey.endsWith('.webp') ? 'image/webp' : 'image/png', 'cache-control': cacheControl, host: new URL(url).host, 'x-amz-date': amzDate, 'x-amz-content-sha256': payloadSha256 };
   const { signed, scope, sig } = signature({ method: 'PUT', url, headers, payloadSha256, amzDate }, cfg.secret);
   const { host: _host, ...sendable } = headers;
   const res = await fetchImpl(url, {

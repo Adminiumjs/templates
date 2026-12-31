@@ -12,19 +12,23 @@
 //  4. the listing's shots are made from that released package, offline, never from a pull request's
 //     run, and put under templates/<key>/<version>/ in the listing-shots bucket;
 //  5. RELEASES.json gains one row each, `shots` included; the workflow commits it. adminium.dev's
-//     release sync reads it.
+//     release sync reads it;
+//  6. every template whose newest release has no `listing` yet gets one: the pictures its page on
+//     adminium.dev shows (scripts/lib/listing.mjs), made from the released file read back from
+//     downloads.adminium.dev. One that fails is left for the next run.
 //
 // A push that changes no template folder publishes nothing; a run by hand (no --before) publishes
-// the folders the ledger has no release of.
+// the folders the ledger has no release of, and makes the listing pictures that are missing.
 //
 //   node scripts/publish.mjs --before <sha> --after <sha> [--dry-run]
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
 
-import { readFolder, stepOf, steps, writeFiles } from './lib/engine.mjs';
+import { readFolder, ROOT, runStep, stepOf, steps, writeFiles } from './lib/engine.mjs';
 import { publishedAtOf } from './lib/ledger-row.mjs';
 import { readLock } from './lib/lock.mjs';
 import { assertMinimumReleased, newestAdminium, publishObject, r2ConfigFromEnv } from './lib/r2.mjs';
@@ -102,25 +106,68 @@ export async function inTurns(items, width, job) {
   if (failures.length > 0) throw failures[0];
 }
 
-/** The listing's shots of one release, from its released bytes, read back as the website reads them. */
-export async function listingShots(release, { work = 'work', cfg, runs = steps, putImpl = putShot, env = process.env, log = console.log }) {
-  const checked = await checkTemplatePackage(release.bytes);
+/** A release's files, unpacked from its bytes as the website reads them, under `dir`. */
+async function unpackInto(dir, bytes) {
+  const checked = await checkTemplatePackage(bytes);
   if (!checked.ok) throw new Error(`the released package fails the shape check (${checked.problem})`);
-  const dir = join(work, release.key, 'released');
-  const shotsDir = join(work, release.key, 'shots');
   try {
     rmSync(dir, { recursive: true, force: true });
-    rmSync(shotsDir, { recursive: true, force: true });
-    mkdirSync(shotsDir, { recursive: true });
     writeFiles(dir, new Map([...checked.files].map(([path, entry]) => [path, bytesOf(entry)])));
   } finally {
     checked.dispose();
   }
+}
+
+const emptied = (dir) => {
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  return dir;
+};
+
+const FOREVER = { cacheControl: 'public, max-age=31536000, immutable' };
+
+/** The newest release of each template that has no listing pictures yet. */
+export function withoutListing(ledger) {
+  const newest = new Map();
+  for (const row of ledger.releases ?? []) newest.set(row.key, row); // a key's rows stand in version order
+  return [...newest.values()].filter((row) => row.listing === undefined);
+}
+
+/** The released file of one ledger row, read back and held against the row. */
+export async function releasedBytes(row, { fetchImpl = fetch } = {}) {
+  const url = `https://downloads.adminium.dev/add-ons/${row.key}/${row.key}-${row.version}.tgz`;
+  const res = await fetchImpl(url, { redirect: 'error', signal: AbortSignal.timeout(120_000) });
+  if (!res.ok) throw new Error(`${url} answered HTTP ${res.status}`);
+  const bytes = Buffer.from(await res.arrayBuffer());
+  if (`sha512-${createHash('sha512').update(bytes).digest('base64')}` !== row.integrity) throw new Error(`${url} is not the file the ledger names`);
+  return bytes;
+}
+
+/** One release's listing pictures, in the bucket: `[{ page, scheme, src, thumb }]`, with public addresses. */
+export async function listingPictures(row, bytes, { work = 'work', cfg, run = runListing, putImpl = putShot, env = process.env }) {
+  const dir = join(work, row.key, 'listed');
+  await unpackInto(dir, bytes);
+  const out = emptied(join(work, row.key, 'listing'));
+  const made = stepOf('listing', await run(dir, out, { env, timeout: SHOOT_TIMEOUT_MS }));
+  if (!Array.isArray(made.listing) || made.listing.length === 0) throw new Error((made.findings ?? []).map((f) => f.words).join(' ') || 'no pictures');
+  const put = (name) => putImpl(cfg, `templates/${row.key}/${row.version}/listing/${name}`, readFileSync(join(out, name)), FOREVER);
+  const listing = [];
+  for (const one of made.listing) listing.push({ page: one.page, scheme: one.scheme, src: await put(one.src), thumb: await put(one.thumb) });
+  return listing;
+}
+
+const runListing = (folder, out, opts) => runStep(join(ROOT, 'scripts/listing.mjs'), [folder, '--out', out], opts);
+
+/** The listing's shots of one release, from its released bytes, read back as the website reads them. */
+export async function listingShots(release, { work = 'work', cfg, runs = steps, putImpl = putShot, env = process.env, log = console.log }) {
+  const dir = join(work, release.key, 'released');
+  await unpackInto(dir, release.bytes);
+  const shotsDir = emptied(join(work, release.key, 'shots'));
   const shot = stepOf('shoot', await runs.shoot(dir, shotsDir, { env, timeout: SHOOT_TIMEOUT_MS }));
   for (const f of shot.findings ?? []) if (f.level === 'must-fix') log(`! ${release.key} ${release.version}: ${f.code} ${f.where}: ${f.words}`);
   const urls = [];
   for (const name of readdirSync(shotsDir).filter((n) => n.endsWith('.png')).sort()) {
-    urls.push(await putImpl(cfg, `templates/${release.key}/${release.version}/${name}`, readFileSync(join(shotsDir, name)), { cacheControl: 'public, max-age=31536000, immutable' }));
+    urls.push(await putImpl(cfg, `templates/${release.key}/${release.version}/${name}`, readFileSync(join(shotsDir, name)), FOREVER));
   }
   return urls;
 }
@@ -137,12 +184,12 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   if (pushed && !changesAFolder(changed)) return console.log('· the push changes no template folder');
   const present = execFileSync('git', ['ls-tree', '-r', '--name-only', after, '--', 'templates/'], { encoding: 'utf8' }).split('\n').filter(Boolean);
   const slugs = foldersToPublish({ changed, present, ledger });
-  if (slugs.length === 0) return console.log('· no template folder to publish');
+  if (slugs.length === 0) console.log('· no template folder to publish');
   const releases = await build({ slugs, ledger, lock, env });
   for (const r of releases) console.log(`✓ packed ${r.key} ${r.version} (${r.fileCount} files, ${r.bytes.length} bytes; ${r.pictures.changed} of ${r.pictures.count} pictures re-encoded)`);
   if (values['dry-run']) return;
 
-  const newest = await newestAdminium();
+  const newest = releases.length > 0 ? await newestAdminium() : undefined;
   for (const r of releases) assertMinimumReleased(r.manifest, newest);
   const config = r2ConfigFromEnv(env);
   const shotsCfg = shotsConfigFromEnv('LISTING_SHOTS', env);
@@ -162,6 +209,18 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
     next = withRow(next, r, publishedAtOf(put.lastModified), shots.length > 0 ? { shots } : {});
     writeFileSync('RELEASES.json', `${JSON.stringify(next, null, 2)}\n`);
     console.log(`✓ published ${r.key} ${r.version}: ${put.url}`);
+  });
+
+  if (shotsCfg === null) return;
+  await inTurns(withoutListing(next), AT_ONCE, async (row) => {
+    try {
+      const listing = await listingPictures(row, await releasedBytes(row), { cfg: shotsCfg, env });
+      next = { ...next, releases: next.releases.map((r) => (r.key === row.key && r.version === row.version ? { ...r, listing } : r)) };
+      writeFileSync('RELEASES.json', `${JSON.stringify(next, null, 2)}\n`);
+      console.log(`✓ listing pictures of ${row.key} ${row.version}: ${listing.length}`);
+    } catch (err) {
+      console.log(`! ${row.key} ${row.version}: the listing pictures failed: ${err.message}`);
+    }
   });
 }
 

@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 
-import { build, changesAFolder, foldersToPublish, inTurns, listingShots } from '../scripts/publish.mjs';
+import { build, changesAFolder, foldersToPublish, inTurns, listingPictures, listingShots, releasedBytes, withoutListing } from '../scripts/publish.mjs';
 import { readPackageEntries } from '../scripts/lib/package-reader.mjs';
 import { cafeFiles, fakeRuns } from './helpers.mjs';
 
@@ -91,4 +91,35 @@ test('several at a time, never more than the width; a failure starts no new one 
   done.length = 0;
   await assert.rejects(inTurns(['bad', 2, 3, 4], 2, job), /bad/);
   assert.deepEqual(done, [2]);
+});
+
+test('the listing pictures: for the newest release of each template that has none, from the file the ledger names', async () => {
+  const row = (key, version, more = {}) => ({ key, version, ...more });
+  const ledger = { releases: [row('template-a', '1.0.0'), row('template-b', '1.0.0'), row('template-a', '1.0.1', { listing: [] })] };
+  assert.deepEqual(withoutListing(ledger).map((r) => r.key), ['template-b']);
+
+  const root = repo();
+  const [r] = await build({ slugs: ['corner-cafe'], root, ledger: { releases: [] }, lock, runs: fakeRuns(), work: join(root, 'work') });
+  const fetchImpl = async () => new Response(r.bytes);
+  assert.deepEqual(await releasedBytes(r, { fetchImpl }), r.bytes);
+  await assert.rejects(releasedBytes({ ...r, integrity: 'sha512-x' }, { fetchImpl }), /not the file the ledger names/);
+
+  const put = [];
+  const o = {
+    work: join(root, 'work3'),
+    cfg: { base: 'https://shots.example' },
+    putImpl: async (cfg, key) => {
+      put.push(key);
+      return `${cfg.base}/${key}`;
+    },
+  };
+  const run = async (dir, out) => {
+    assert.ok(readFileSync(join(dir, 'manifest.json')));
+    for (const name of ['home-light.webp', 'home-light-t.webp']) writeFileSync(join(out, name), 'webp');
+    return { code: 0, stdout: JSON.stringify({ listing: [{ page: 'home', scheme: 'light', src: 'home-light.webp', thumb: 'home-light-t.webp' }] }), stderr: '' };
+  };
+  const at = 'https://shots.example/templates/template-corner-cafe/1.0.0/listing';
+  assert.deepEqual(await listingPictures(r, r.bytes, { ...o, run }), [{ page: 'home', scheme: 'light', src: `${at}/home-light.webp`, thumb: `${at}/home-light-t.webp` }]);
+  assert.equal(put.length, 2);
+  await assert.rejects(listingPictures(r, r.bytes, { ...o, run: async () => ({ code: 1, stdout: '', stderr: 'no preview' }) }), /no preview/);
 });
