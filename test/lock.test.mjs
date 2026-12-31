@@ -8,14 +8,14 @@ import { refreshed } from '../scripts/update-lock.mjs';
 const lock = () => JSON.parse(readFileSync('templates.lock.json', 'utf8'));
 const packageLock = () => JSON.parse(readFileSync('engine/package-lock.json', 'utf8'));
 
-test('the lock pins engine 0.4.24, by the v0.4.24 commit and its npm sha512, and nothing else', () => {
+test('the lock pins engine 0.4.27, by the v0.4.27 commit and its npm sha512, and nothing else', () => {
   const l = readLock('templates.lock.json');
-  assert.equal(l.engine.version, '0.4.24');
-  assert.equal(l.engine.commit, '93bb3b179411b3bfd8a9d21b112a4ca0ceeb5bbf');
-  assert.equal(l.engine.integrity, 'sha512-Elw6Na61dZz5Fq1Wt4l0tzko0erRTMAxWscWVdKyrP/vaDozmRb5F2EPHmK1n8Un7Kbt7o5HAx9YO/xHXnYKLg==');
+  assert.equal(l.engine.version, '0.4.27');
+  assert.equal(l.engine.commit, 'c26f00cb7fe4e467a23e18ada87e2f3b4c14fc76');
+  assert.equal(l.engine.integrity, 'sha512-Cet9hDNGPQs0ho+jUaP5Cke7LWgvFIwv+UJGzpArLeFGvr1OVDFjEdT7HCzFwhj+BmlBYtgBBlWC2F+P6t03gQ==');
   assert.deepEqual(Object.keys(l).sort(), ['engine', 'format', 'note']);
   checkEngineLock(l, packageLock());
-  assert.equal(floorOf(l), '0.4.24');
+  assert.equal(floorOf(l), '0.4.27');
   assert.equal(floorOf({ engine: { version: '0.3.96-rc.1' } }), '0.3.96');
 });
 

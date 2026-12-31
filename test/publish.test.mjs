@@ -44,7 +44,7 @@ test('every package is built before any upload: next version, pictures re-encode
   assert.ok(Buffer.from(hero.data).equals(Buffer.concat([cafeFiles().get('assets/pictures/hero.png'), Buffer.from([0])])), 'the release carries the re-encoded picture');
   const manifest = JSON.parse(Buffer.from(entries.find((e) => e.path === 'package/manifest.json').data));
   assert.equal(manifest.version, '1.0.3');
-  assert.equal(manifest.compatibility.minAdminiumVersion, '0.4.24');
+  assert.equal(manifest.compatibility.minAdminiumVersion, '0.4.27');
 });
 
 test('a folder the check fails, or the shape check refuses, is not published', async () => {
