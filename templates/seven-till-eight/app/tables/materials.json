@@ -1,0 +1,49 @@
+{
+  "ref": "materials",
+  "label": {
+    "en-US": "Material"
+  },
+  "labelPlural": {
+    "en-US": "Materials"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Material"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "What to know"
+      }
+    },
+    {
+      "ref": "life",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Lasts"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

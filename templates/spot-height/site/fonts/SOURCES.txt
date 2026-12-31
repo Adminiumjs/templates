@@ -1,0 +1,3 @@
+mona-sans-expanded-300.woff2 https://raw.githubusercontent.com/github/mona-sans/main/fonts/webfonts/static/MonaSansExpanded-Light.woff2
+mona-sans-400.woff2 https://raw.githubusercontent.com/github/mona-sans/main/fonts/webfonts/static/MonaSans-Regular.woff2
+mona-sans-600.woff2 https://raw.githubusercontent.com/github/mona-sans/main/fonts/webfonts/static/MonaSans-SemiBold.woff2

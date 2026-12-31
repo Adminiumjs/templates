@@ -1,0 +1,3934 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#e9eef0",
+        "surface-2": "#d8e0e3",
+        "fg": "#0d2229",
+        "fg-muted": "#4a5d64",
+        "border": "#b9c5c9",
+        "accent": "#0f4c5c",
+        "accent-fg": "#ffffff",
+        "accent-2": "#0a2a34",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#e9eef0",
+        "surface-2": "#d8e0e3",
+        "fg": "#0d2229",
+        "fg-muted": "#4a5d64",
+        "border": "#b9c5c9",
+        "accent": "#0f4c5c",
+        "accent-fg": "#ffffff",
+        "accent-2": "#0a2a34",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Albert Sans",
+          "weights": [
+            400,
+            500,
+            600
+          ]
+        }
+      ],
+      "heading": "Albert Sans",
+      "body": "Albert Sans"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "layer": "front",
+      "background": "bg"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "l"
+        },
+        "phone": {
+          "textSize": "m"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "kitchens",
+          "materials",
+          "showroom",
+          "visit"
+        ],
+        "phone": {
+          "visible": false
+        }
+      },
+      {
+        "id": "header-nav-phone",
+        "kind": "nav",
+        "pages": [
+          "kitchens",
+          "visit"
+        ],
+        "style": {
+          "visible": false
+        },
+        "phone": {
+          "visible": true
+        }
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent-2",
+      "color": "accent-2-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "grid",
+        "style": {
+          "split": "2-1",
+          "gap": "2xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "4xl"
+            },
+            "phone": {
+              "textSize": "2xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "kitchens",
+                  "materials",
+                  "visit",
+                  "showroom"
+                ]
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          }
+        ],
+        "phone": {
+          "columns": 1,
+          "gap": "xl"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "day",
+          "kind": "section",
+          "name": "Through the day",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "day-steps",
+              "kind": "stack",
+              "style": {
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "day-morning",
+                  "kind": "stack",
+                  "style": {
+                    "height": "screen",
+                    "justify": "end",
+                    "padding": "xl",
+                    "color": "accent-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "day-morning-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "morning",
+                        "alt": "morning.alt"
+                      },
+                      "style": {
+                        "layer": "behind",
+                        "focus": "bottom"
+                      }
+                    },
+                    {
+                      "id": "day-morning-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "xl",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "day-morning-h",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "day-morning-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "morning.clock",
+                              "style": {
+                                "textSize": "7xl",
+                                "font": "heading",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "6xl"
+                              }
+                            },
+                            {
+                              "id": "hero-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 1,
+                              "text": "hero.title",
+                              "style": {
+                                "textSize": "4xl",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "day-morning-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "day-morning-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "morning.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "hero-visit",
+                              "kind": "button",
+                              "label": "hero.visit",
+                              "link": {
+                                "kind": "page",
+                                "page": "visit"
+                              },
+                              "style": {
+                                "background": "accent-fg",
+                                "color": "fg"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "m"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "day-noon",
+                  "kind": "stack",
+                  "style": {
+                    "height": "screen",
+                    "justify": "end",
+                    "padding": "xl",
+                    "color": "accent-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "day-noon-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "noon",
+                        "alt": "noon.alt"
+                      },
+                      "style": {
+                        "layer": "behind",
+                        "focus": "bottom"
+                      }
+                    },
+                    {
+                      "id": "day-noon-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "xl",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "day-noon-h",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "day-noon-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "noon.clock",
+                              "style": {
+                                "textSize": "7xl",
+                                "font": "heading",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "6xl"
+                              }
+                            },
+                            {
+                              "id": "day-noon-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "noon.name",
+                              "style": {
+                                "textSize": "4xl",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "3xl"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "day-noon-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "day-noon-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "noon.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "m"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "day-evening",
+                  "kind": "stack",
+                  "style": {
+                    "height": "screen",
+                    "justify": "end",
+                    "padding": "xl",
+                    "color": "accent-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "day-evening-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "evening",
+                        "alt": "evening.alt"
+                      },
+                      "style": {
+                        "layer": "behind",
+                        "focus": "bottom"
+                      }
+                    },
+                    {
+                      "id": "day-evening-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "xl",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "day-evening-h",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "day-evening-c",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "evening.clock",
+                              "style": {
+                                "textSize": "7xl",
+                                "font": "heading",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "6xl"
+                              }
+                            },
+                            {
+                              "id": "day-evening-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "evening.name",
+                              "style": {
+                                "textSize": "4xl",
+                                "weight": "medium"
+                              },
+                              "phone": {
+                                "textSize": "3xl"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "day-evening-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "day-evening-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "evening.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "m"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "motion": {
+                "scroll": "steps"
+              }
+            }
+          ],
+          "motion": {
+            "scroll": "hold"
+          }
+        },
+        {
+          "id": "round",
+          "kind": "section",
+          "name": "Walk round it",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "round-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "none",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "round-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xl",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "round-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "round.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "round-steps",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "round-0",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "round-0-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "round.0.name",
+                              "style": {
+                                "textSize": "3xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "round-0-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "round.0.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "round-1",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "round-1-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "round.1.name",
+                              "style": {
+                                "textSize": "3xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "round-1-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "round.1.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "round-2",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "round-2-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 3,
+                              "text": "round.2.name",
+                              "style": {
+                                "textSize": "3xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "round-2-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "round.2.text",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "scroll": "steps"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "gap": "l"
+                  },
+                  "tablet": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "round-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "block",
+                    "alt": "block.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "photo"
+                  },
+                  "film": {
+                    "columns": 4,
+                    "count": 64,
+                    "sheets": [
+                      "block-2",
+                      "block-3",
+                      "block-4",
+                      "block-5",
+                      "block-6",
+                      "block-7",
+                      "block-8"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "block-moves",
+                        "block-2-moves",
+                        "block-3-moves",
+                        "block-4-moves",
+                        "block-5-moves",
+                        "block-6-moves",
+                        "block-7-moves",
+                        "block-8-moves"
+                      ],
+                      "reach": 0.031
+                    }
+                  },
+                  "motion": {
+                    "scroll": "play"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              },
+              "tablet": {
+                "split": "2-3"
+              }
+            }
+          ],
+          "motion": {
+            "scroll": "hold"
+          }
+        },
+        {
+          "id": "touch",
+          "kind": "section",
+          "name": "Materials",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "touch-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "samples",
+                "alt": "samples.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              },
+              "motion": {
+                "scroll": "drift"
+              }
+            },
+            {
+              "id": "touch-words",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "touch-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "touch.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "touch-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "touch-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "touch.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "touch-link",
+                      "kind": "button",
+                      "label": "touch.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "materials"
+                      },
+                      "look": "secondary"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l",
+                "padding": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "weeks",
+          "kind": "section",
+          "name": "Fourteen weeks",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "weeks-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "weeks-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "weeks-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "weeks.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "weeks-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "weeks.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "weeks-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "maker",
+                        "alt": "maker.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      },
+                      "motion": {
+                        "hover": "zoom"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "weeks-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "w-0",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "w-0-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "w-0-g",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-2",
+                            "gap": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "w-0-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "week.0.when",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "w-0-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "w-0-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "week.0.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  }
+                                },
+                                {
+                                  "id": "w-0-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "week.0.text",
+                                  "style": {
+                                    "color": "fg-muted",
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "columns": 1,
+                            "gap": "s"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "w-1",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "w-1-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "w-1-g",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-2",
+                            "gap": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "w-1-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "week.1.when",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "w-1-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "w-1-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "week.1.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  }
+                                },
+                                {
+                                  "id": "w-1-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "week.1.text",
+                                  "style": {
+                                    "color": "fg-muted",
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "columns": 1,
+                            "gap": "s"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "w-2",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "w-2-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "w-2-g",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-2",
+                            "gap": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "w-2-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "week.2.when",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "w-2-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "w-2-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "week.2.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  }
+                                },
+                                {
+                                  "id": "w-2-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "week.2.text",
+                                  "style": {
+                                    "color": "fg-muted",
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "columns": 1,
+                            "gap": "s"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "w-3",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "w-3-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "w-3-g",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-2",
+                            "gap": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "w-3-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "week.3.when",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "w-3-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "w-3-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "week.3.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  }
+                                },
+                                {
+                                  "id": "w-3-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "week.3.text",
+                                  "style": {
+                                    "color": "fg-muted",
+                                    "textSize": "l"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "columns": 1,
+                            "gap": "s"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "motion": {
+                    "stagger": true,
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "built",
+          "kind": "section",
+          "name": "Built kitchens",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "built-all",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "built-head",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-1",
+                    "gap": "xl",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "built-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "built.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "built-side",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "align": "start"
+                      },
+                      "children": [
+                        {
+                          "id": "built-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "built.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "built-link",
+                          "kind": "button",
+                          "label": "built.link",
+                          "link": {
+                            "kind": "page",
+                            "page": "kitchens"
+                          },
+                          "look": "secondary"
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "m"
+                  }
+                },
+                {
+                  "id": "built-rows",
+                  "kind": "rows",
+                  "entry": "kitchens",
+                  "style": {
+                    "columns": 1,
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "built-rows-i",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "built-rows-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "built-rows-g",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "l",
+                            "align": "center",
+                            "paddingBlock": "l"
+                          },
+                          "children": [
+                            {
+                              "id": "built-rows-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "built-rows-n",
+                                  "kind": "field",
+                                  "column": "name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "built-rows-t",
+                                  "kind": "field",
+                                  "column": "notes",
+                                  "style": {
+                                    "color": "fg-muted",
+                                    "textSize": "l"
+                                  },
+                                  "phone": {
+                                    "textSize": "m"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "built-rows-p",
+                              "kind": "field",
+                              "column": "price",
+                              "as": "money",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "textAlign": "end"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "limit": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "street",
+          "kind": "section",
+          "name": "The showroom",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "street-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "showroom",
+                "alt": "showroom.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "street-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "street-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "street.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "street-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "street-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "street.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "street-link",
+                      "kind": "button",
+                      "label": "street.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "showroom"
+                      },
+                      "style": {
+                        "background": "accent-fg",
+                        "color": "fg"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kitchens",
+      "address": "kitchens",
+      "title": "kitchens.title",
+      "description": "kitchens.description",
+      "sections": [
+        {
+          "id": "kitchens-top",
+          "kind": "section",
+          "name": "Kitchens",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "background": "surface",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "kitchens-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "none",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "kitchens-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "kitchens-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "kitchens.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "kitchens-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "kitchens.lead",
+                      "style": {
+                        "textSize": "l"
+                      },
+                      "motion": {
+                        "appear": "fade"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  },
+                  "tablet": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "kitchens-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "block",
+                    "alt": "block.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "photo"
+                  },
+                  "film": {
+                    "columns": 4,
+                    "count": 64,
+                    "sheets": [
+                      "block-2",
+                      "block-3",
+                      "block-4",
+                      "block-5",
+                      "block-6",
+                      "block-7",
+                      "block-8"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "block-moves",
+                        "block-2-moves",
+                        "block-3-moves",
+                        "block-4-moves",
+                        "block-5-moves",
+                        "block-6-moves",
+                        "block-7-moves",
+                        "block-8-moves"
+                      ],
+                      "reach": 0.031
+                    }
+                  },
+                  "motion": {
+                    "pointer": "play"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              },
+              "tablet": {
+                "split": "2-3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kitchens-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "kitchens-rows",
+              "kind": "rows",
+              "entry": "kitchens",
+              "style": {
+                "columns": 1,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "kitchens-rows-i",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "kitchens-rows-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "kitchens-rows-g",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "l",
+                        "align": "center",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "kitchens-rows-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "kitchens-rows-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "weight": "medium"
+                              }
+                            },
+                            {
+                              "id": "kitchens-rows-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "kitchens-rows-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "2xl",
+                            "font": "heading",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kitchens-ask",
+          "kind": "section",
+          "name": "Yours",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "kitchens-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "kitchens-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "drawer",
+                    "alt": "drawer.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "hover": "zoom"
+                  }
+                },
+                {
+                  "id": "kitchens-more",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "kitchens-more-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "kitchens.ask",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "kitchens-more-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "kitchens.ask.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "kitchens-more-link",
+                      "kind": "button",
+                      "label": "hero.visit",
+                      "link": {
+                        "kind": "page",
+                        "page": "visit"
+                      },
+                      "style": {
+                        "background": "accent-fg",
+                        "color": "fg"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "address": "materials",
+      "title": "materials.title",
+      "description": "materials.description",
+      "sections": [
+        {
+          "id": "materials-top",
+          "kind": "section",
+          "name": "Materials",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "materials-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "materials-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "materials.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "materials-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "materials.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "padding": "l",
+                "paddingBlock": "2xl"
+              }
+            },
+            {
+              "id": "materials-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "samples",
+                "alt": "samples.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              },
+              "motion": {
+                "scroll": "drift"
+              }
+            }
+          ]
+        },
+        {
+          "id": "materials-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "materials-rows",
+              "kind": "rows",
+              "entry": "materials",
+              "style": {
+                "columns": 1,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "materials-rows-i",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "materials-rows-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "materials-rows-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "l",
+                        "align": "center",
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "materials-rows-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "materials-rows-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "weight": "medium"
+                              }
+                            },
+                            {
+                              "id": "materials-rows-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "color": "fg-muted",
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "materials-rows-p",
+                          "kind": "field",
+                          "column": "life",
+                          "style": {
+                            "textSize": "2xl",
+                            "font": "heading",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "care",
+          "kind": "section",
+          "name": "Care",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "care-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "care-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "end",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "care-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "care.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "care-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "care.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "care-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "tap",
+                    "alt": "tap.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "maker",
+          "kind": "section",
+          "name": "Who builds it",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "maker-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "maker-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "maker",
+                    "alt": "maker.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  },
+                  "motion": {
+                    "scroll": "drift"
+                  }
+                },
+                {
+                  "id": "maker-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "justify": "end",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "maker-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "maker.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "maker-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "maker.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "address": "visit",
+      "title": "visit.title",
+      "description": "visit.description",
+      "sections": [
+        {
+          "id": "visit-form",
+          "kind": "section",
+          "name": "A home visit",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "visit-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "measure",
+                "alt": "measure.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              },
+              "motion": {
+                "scroll": "drift"
+              }
+            },
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "start",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "visit-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "visit.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "visit-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "visit.lead",
+                      "style": {
+                        "textSize": "l"
+                      },
+                      "motion": {
+                        "appear": "fade"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "ask",
+                  "kind": "form",
+                  "entry": "visits",
+                  "fields": [
+                    {
+                      "column": "name",
+                      "label": "ask.name",
+                      "kind": "text",
+                      "required": true
+                    },
+                    {
+                      "column": "contact",
+                      "label": "ask.contact",
+                      "kind": "email",
+                      "required": true
+                    },
+                    {
+                      "column": "place",
+                      "label": "ask.place",
+                      "kind": "text",
+                      "required": true
+                    },
+                    {
+                      "column": "room",
+                      "label": "ask.room",
+                      "kind": "choice",
+                      "required": true
+                    },
+                    {
+                      "column": "day",
+                      "label": "ask.day",
+                      "kind": "date",
+                      "required": true
+                    },
+                    {
+                      "column": "part",
+                      "label": "ask.part",
+                      "kind": "choice",
+                      "required": true
+                    },
+                    {
+                      "column": "note",
+                      "label": "ask.note",
+                      "kind": "long"
+                    }
+                  ],
+                  "submit": "ask.send",
+                  "done": "ask.done"
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl",
+                "padding": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "showroom",
+      "address": "showroom",
+      "title": "showroom.title",
+      "description": "showroom.description",
+      "sections": [
+        {
+          "id": "showroom-top",
+          "kind": "section",
+          "name": "The showroom",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "end",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "showroom-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "showroom-near",
+                "alt": "showroom.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "showroom-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "showroom-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "showroom.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "showroom-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "showroom.lead",
+                  "style": {
+                    "textSize": "l"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "open",
+          "kind": "section",
+          "name": "Open",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "open-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "open-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "open.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "3xl"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "open-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "open-list-1",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-1-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.day"
+                        },
+                        {
+                          "id": "open-list-1-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "open-list-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "open-list-2",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-2-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.day"
+                        },
+                        {
+                          "id": "open-list-2-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "open-list-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "open-list-3",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-3-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.day"
+                        },
+                        {
+                          "id": "open-list-3-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "2xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-small",
+                      "kind": "disclosure",
+                      "summary": "faq.small.q",
+                      "children": [
+                        {
+                          "id": "faq-small-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.small.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-old",
+                      "kind": "disclosure",
+                      "summary": "faq.old.q",
+                      "children": [
+                        {
+                          "id": "faq-old-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.old.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-colour",
+                      "kind": "disclosure",
+                      "summary": "faq.colour.q",
+                      "children": [
+                        {
+                          "id": "faq-colour-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.colour.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "content": "wide",
+            "height": "screen",
+            "justify": "center"
+          },
+          "children": [
+            {
+              "id": "missing-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "missing-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "missing-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "missing.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "missing-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "missing.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "missing-home",
+                      "kind": "button",
+                      "label": "missing.home",
+                      "link": {
+                        "kind": "page",
+                        "page": "home"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "missing-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "block",
+                    "alt": "block.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "photo"
+                  },
+                  "film": {
+                    "columns": 4,
+                    "count": 64,
+                    "sheets": [
+                      "block-2",
+                      "block-3",
+                      "block-4",
+                      "block-5",
+                      "block-6",
+                      "block-7",
+                      "block-8"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "block-moves",
+                        "block-2-moves",
+                        "block-3-moves",
+                        "block-4-moves",
+                        "block-5-moves",
+                        "block-6-moves",
+                        "block-7-moves",
+                        "block-8-moves"
+                      ],
+                      "reach": 0.031
+                    }
+                  },
+                  "motion": {
+                    "pointer": "play"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Seven Till Eight",
+      "home.title": "Home",
+      "home.description": "Seven Till Eight builds kitchens for the whole day: for one coffee at seven, lunch at one and eight people at eight.",
+      "hero.title": "Built for one person",
+      "hero.visit": "Ask for a home visit",
+      "morning.clock": "7:00",
+      "morning.text": "We build kitchens, and we start with your day. At seven it is a warm cup and nobody talking.",
+      "noon.clock": "13:00",
+      "noon.name": "Built for three",
+      "noon.text": "At one it is a workshop. Flour, a hot pan, someone looking for the lid. Everything has to be one step away.",
+      "evening.clock": "20:00",
+      "evening.name": "Built for eight",
+      "evening.text": "At eight nobody goes to the living room. They never do. So the worktop is ninety-five deep, and there is room to lean.",
+      "round.title": "Walk round it once",
+      "round.0.name": "The drawer comes all the way out",
+      "round.0.text": "You see the pan at the back without kneeling down. It closes by itself, and you don’t hear it.",
+      "round.1.name": "The spoons live where you stand",
+      "round.1.text": "We ask which hand you stir with. Then we decide which side the cutlery goes.",
+      "round.2.name": "One end stays open",
+      "round.2.text": "For the bowls you use every day. A door in front of them would only be opened four thousand times a year.",
+      "touch.title": "Come and touch it",
+      "touch.text": "Petrol paint that forgives a wet hand, stone with no shine, oak inside, brass that goes darker where you hold it.",
+      "touch.link": "All materials",
+      "weeks.title": "Fourteen weeks to the first dinner",
+      "weeks.text": "One person looks after your kitchen from the first visit on. You will have her number.",
+      "week.0.when": "Week 1",
+      "week.0.name": "We come to you",
+      "week.0.text": "Two hours, a laser, many questions about breakfast.",
+      "week.1.when": "Week 3",
+      "week.1.name": "You get a drawing and one price",
+      "week.1.text": "One. With the fitting, the taps and the lamp in it.",
+      "week.2.when": "Week 5",
+      "week.2.name": "We build",
+      "week.2.text": "In our own workshop. You may come and look, and most people do.",
+      "week.3.when": "Week 14",
+      "week.3.name": "Four days, then you cook",
+      "week.3.text": "We take the old one with us, and we sweep.",
+      "built.title": "Built last year",
+      "built.text": "With what they cost, everything included.",
+      "built.link": "All kitchens",
+      "street.title": "The light is on until eight",
+      "street.text": "Our kitchen on Cooper Street works. The coffee is real, and on Thursdays so is the soup.",
+      "street.link": "Visit the showroom",
+      "kitchens.title": "Kitchens",
+      "kitchens.description": "Kitchens Seven Till Eight has built, with their prices.",
+      "kitchens.heading": "Six kit­chens, six prices",
+      "kitchens.lead": "Fronts, worktop, taps, lamps, fitting and the drive are in every one of them. The oven is not. You choose your own.",
+      "kitchens.ask": "Not one of them is yours",
+      "kitchens.ask.text": "Yours starts with the room you have and the day you live in it.",
+      "materials.title": "Materials",
+      "materials.description": "What a kitchen from Seven Till Eight is made of, and how long it lasts.",
+      "materials.heading": "Five things, and how long they last",
+      "materials.lead": "We buy little, and always the same. That is why we still have your colour in twenty years.",
+      "care.title": "Water, soap, done",
+      "care.text": "There is no special cleaner to buy. A soft cloth for the paint, and for the brass nothing at all.",
+      "maker.title": "Some­body signs it",
+      "maker.text": "Whoever builds your kitchen writes their name in the bottom drawer. In ours it says Leela.",
+      "visit.title": "Visit",
+      "visit.description": "Ask Seven Till Eight for a home visit: two hours, free, with a first sketch.",
+      "visit.heading": "May we see your kitchen?",
+      "visit.lead": "Two hours, and it costs nothing. Please don’t tidy up. We learn more that way.",
+      "ask.name": "Your name",
+      "ask.contact": "Your e-mail address",
+      "ask.place": "Street and town",
+      "ask.room": "What does the room look like?",
+      "ask.day": "Which day?",
+      "ask.part": "What time suits you?",
+      "ask.note": "What must stay, what must go?",
+      "ask.send": "Ask for the visit",
+      "ask.done": "Thank you. We write to you within a day, with the name of the person who comes.",
+      "showroom.title": "Showroom",
+      "showroom.description": "The showroom of Seven Till Eight: hours, the way there and what people ask.",
+      "showroom.heading": "Cook something here",
+      "showroom.lead": "31 people have made pancakes in our window. You need no appointment, only an egg.",
+      "open.title": "Seven till eight, of course",
+      "hours.1.day": "Monday to Friday",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "Saturday",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "Sunday",
+      "hours.3.time": "Closed, we are cooking",
+      "faq.title": "Often asked",
+      "faq.small.q": "Do you build small kitchens?",
+      "faq.small.a": "Yes, and we like them. The smallest is two metres ten, and three people have dinner in it.",
+      "faq.old.q": "Can my old kitchen be saved?",
+      "faq.old.a": "Often. New fronts and a new worktop on sound boxes cost about half. We tell you on the first visit.",
+      "faq.colour.q": "Is it always this blue-green?",
+      "faq.colour.a": "No. We mix any colour. But about half of the people who come for white go home with this one.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Not in this drawer",
+      "missing.text": "We looked in the others too. The page you wanted isn’t here.",
+      "missing.home": "Back to the start",
+      "footer.line": "Cooper Street, Old Town",
+      "footer.credits": "Photographs made with ChatGPT for this template, the turning kitchen drawn in Blender. The people and the kitchens are invented.",
+      "morning.alt": "A woman drinks coffee alone at a long petrol kitchen island in low morning sun",
+      "noon.alt": "Three people make lunch at the same kitchen island, with open drawers and flour everywhere",
+      "evening.alt": "Eight friends eat and laugh round the same kitchen island at night, under three brass lamps",
+      "block.alt": "A petrol kitchen island with a pale stone top that turns while its drawers open and the light goes from morning to night",
+      "samples.alt": "Samples from above: petrol board, grey stone, oak, brass handles and a folding ruler",
+      "maker.alt": "A cabinet maker in a blue apron fits a brass handle to a petrol front",
+      "showroom.alt": "A lit petrol kitchen behind a large shop window in the evening",
+      "drawer.alt": "A hand opens a petrol drawer with neat cutlery in oak",
+      "tap.alt": "Radishes are washed under a brass tap",
+      "measure.alt": "A young man measures an old kitchen with a laser while its owner points at the window",
+      "rows.linden-street": "Linden Street",
+      "rows.two-metres-ten-for-three-people-and-a": "Two metres ten, for three people and a cat",
+      "rows.the-baker-s-flat": "The baker’s flat",
+      "rows.a-stone-top-as-long-as-the-wall": "A stone top as long as the wall, because she takes work home",
+      "rows.harbour-lane": "Harbour Lane",
+      "rows.one-island-no-wall-cupboards-all-the-light": "One island, no wall cupboards, all the light",
+      "rows.a-house-with-five-children": "A house with five children",
+      "rows.fourteen-drawers-and-every-child-has-one": "Fourteen drawers, and every child has one",
+      "rows.mill-road": "Mill Road",
+      "rows.old-boxes-new-fronts-half-the-price": "Old boxes, new fronts, half the price",
+      "rows.the-left-handed-cook": "The left-handed cook",
+      "rows.everything-the-other-way-round": "Everything the other way round",
+      "rows.petrol-paint": "Petrol paint",
+      "rows.four-coats-on-birch-board-a-scratch-is": "Four coats on birch board. A scratch is repaired in place, with a brush",
+      "rows.25-years": "25 years",
+      "rows.grey-stone": "Grey stone",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "No shine and no stains, not even beetroot. We tried",
+      "rows.for-good": "For good",
+      "rows.oak": "Oak",
+      "rows.inside-the-drawers-where-your-hands-are": "Inside the drawers, where your hands are",
+      "rows.brass": "Brass",
+      "rows.not-varnished-it-gets-darker-where-it-is": "Not varnished. It gets darker where it is touched",
+      "rows.longer-than-you": "Longer than you",
+      "rows.hinges-and-runners": "Hinges and runners",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "Tested with a full drawer, eighty thousand times",
+      "rows.30-years": "30 years",
+      "rows.empty-bare-walls": "Empty, bare walls",
+      "rows.an-old-kitchen-is-still-in-it": "An old kitchen is still in it",
+      "rows.not-built-yet": "Not built yet",
+      "rows.seven-to-eleven": "Seven to eleven",
+      "rows.eleven-to-three": "Eleven to three",
+      "rows.three-to-eight": "Three to eight",
+      "rows.asked": "Asked",
+      "rows.planned": "Planned",
+      "rows.measured": "Measured",
+      "rows.offer-sent": "Offer sent"
+    },
+    "de": {
+      "site.name": "Seven Till Eight",
+      "home.title": "Startseite",
+      "home.description": "Seven Till Eight baut Küchen für den ganzen Tag: für einen Kaffee um sieben, das Mittagessen um eins und acht Leute um acht.",
+      "hero.title": "Für eine Person gebaut",
+      "hero.visit": "Hausbesuch anfragen",
+      "morning.clock": "7:00",
+      "morning.text": "Wir bauen Küchen, und wir fangen bei Ihrem Tag an. Um sieben ist das eine warme Tasse, und keiner redet.",
+      "noon.clock": "13:00",
+      "noon.name": "Für drei gebaut",
+      "noon.text": "Um eins ist sie eine Werkstatt. Mehl, eine heiße Pfanne, jemand sucht den Deckel. Alles muss mit einem Schritt erreichbar sein.",
+      "evening.clock": "20:00",
+      "evening.name": "Für acht gebaut",
+      "evening.text": "Um acht geht niemand ins Wohnzimmer. Das tut nie jemand. Deshalb ist die Arbeitsplatte fünfundneunzig Zentimeter tief, und zum Anlehnen ist Platz.",
+      "round.title": "Einmal drum herum",
+      "round.0.name": "Die Schub­lade kommt ganz heraus",
+      "round.0.text": "Sie sehen die Pfanne ganz hinten, ohne in die Knie zu gehen. Die Schublade schließt von selbst, und Sie hören nichts.",
+      "round.1.name": "Die Löffel wohnen da, wo Sie stehen",
+      "round.1.text": "Wir fragen, mit welcher Hand Sie rühren. Dann entscheiden wir, auf welche Seite das Besteck kommt.",
+      "round.2.name": "Ein Ende bleibt offen",
+      "round.2.text": "Für die Schalen, die Sie jeden Tag brauchen. Eine Tür davor würde nur viertausend Mal im Jahr aufgemacht.",
+      "touch.title": "Bitte anfassen",
+      "touch.text": "Petrolfarbener Lack, der eine nasse Hand verzeiht, Stein ohne Glanz, innen Eiche, und Messing, das dort dunkler wird, wo Sie es anfassen.",
+      "touch.link": "Alle Materialien",
+      "weeks.title": "Vierzehn Wochen bis zum ersten Abend­essen",
+      "weeks.text": "Vom ersten Besuch an kümmert sich eine Kollegin um Ihre Küche, immer dieselbe. Ihre Nummer bekommen Sie.",
+      "week.0.when": "Woche 1",
+      "week.0.name": "Wir kommen zu Ihnen",
+      "week.0.text": "Zwei Stunden, ein Laser, viele Fragen zum Frühstück.",
+      "week.1.when": "Woche 3",
+      "week.1.name": "Sie bekommen eine Zeichnung und einen Preis",
+      "week.1.text": "Einen. Montage, Armaturen und Lampe sind drin.",
+      "week.2.when": "Woche 5",
+      "week.2.name": "Wir bauen",
+      "week.2.text": "In unserer eigenen Werkstatt. Sie dürfen gern zuschauen, die meisten tun es.",
+      "week.3.when": "Woche 14",
+      "week.3.name": "Vier Tage, dann kochen Sie",
+      "week.3.text": "Die alte nehmen wir mit, und gefegt wird auch.",
+      "built.title": "Letztes Jahr gebaut",
+      "built.text": "Mit dem, was sie gekostet haben, alles inbegriffen.",
+      "built.link": "Alle Küchen",
+      "street.title": "Bei uns brennt Licht bis acht",
+      "street.text": "Unsere Küche in der Böttcherstraße funktioniert. Der Kaffee ist echt, und donnerstags ist es auch die Suppe.",
+      "street.link": "Zur Ausstellung",
+      "kitchens.title": "Küchen",
+      "kitchens.description": "Küchen, die Seven Till Eight gebaut hat, mit Preisen.",
+      "kitchens.heading": "Sechs Küchen, sechs Preise",
+      "kitchens.lead": "Fronten, Arbeitsplatte, Armaturen, Lampen, Montage und Anfahrt sind bei jeder dabei. Der Backofen nicht. Den suchen Sie sich selbst aus.",
+      "kitchens.ask": "Ihre ist nicht dabei",
+      "kitchens.ask.text": "Ihre beginnt mit dem Raum, den Sie haben, und mit dem Tag, den Sie darin leben.",
+      "materials.title": "Materialien",
+      "materials.description": "Woraus eine Küche von Seven Till Eight besteht und wie lange sie hält.",
+      "materials.heading": "Fünf Dinge, und wie lange sie halten",
+      "materials.lead": "Wir kaufen wenig, und immer dasselbe. Darum haben wir Ihre Farbe auch in zwanzig Jahren noch.",
+      "care.title": "Wasser, Seife, fertig",
+      "care.text": "Einen Spezialreiniger müssen Sie nicht kaufen. Ein weiches Tuch für den Lack, und für das Messing gar nichts.",
+      "maker.title": "Jemand unter­schreibt",
+      "maker.text": "Wer Ihre Küche baut, schreibt seinen Namen in die unterste Schublade. In unserer steht Leela.",
+      "visit.title": "Besuch",
+      "visit.description": "Hausbesuch von Seven Till Eight anfragen: zwei Stunden, kostenlos, mit einer ersten Skizze.",
+      "visit.heading": "Dürfen wir Ihre Küche sehen?",
+      "visit.lead": "Zwei Stunden, und es kostet nichts. Bitte räumen Sie nicht auf. So erfahren wir mehr.",
+      "ask.name": "Ihr Name",
+      "ask.contact": "Ihre E-Mail-Adresse",
+      "ask.place": "Straße und Ort",
+      "ask.room": "Wie sieht der Raum aus?",
+      "ask.day": "Welcher Tag?",
+      "ask.part": "Welche Uhrzeit passt Ihnen?",
+      "ask.note": "Was muss bleiben, was muss weg?",
+      "ask.send": "Besuch anfragen",
+      "ask.done": "Vielen Dank. Wir schreiben Ihnen innerhalb eines Tages, mit dem Namen der Person, die kommt.",
+      "showroom.title": "Ausstellung",
+      "showroom.description": "Die Ausstellung von Seven Till Eight: Öffnungszeiten, Anfahrt und was die Leute fragen.",
+      "showroom.heading": "Kochen Sie hier etwas",
+      "showroom.lead": "31 Leute haben in unserem Schaufenster schon Pfannkuchen gebacken. Sie brauchen keinen Termin, nur ein Ei.",
+      "open.title": "Morgens sieben bis abends acht, klar",
+      "hours.1.day": "Montag bis Freitag",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "Samstag",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "Sonntag",
+      "hours.3.time": "Geschlossen, wir kochen",
+      "faq.title": "Oft gefragt",
+      "faq.small.q": "Bauen Sie auch kleine Küchen?",
+      "faq.small.a": "Ja, und gern. Die kleinste ist zwei Meter zehn lang, und drei Leute essen darin zu Abend.",
+      "faq.old.q": "Ist meine alte Küche noch zu retten?",
+      "faq.old.a": "Oft ja. Neue Fronten und eine neue Arbeitsplatte auf gesunden Korpussen kosten etwa die Hälfte. Beim ersten Besuch sagen wir es Ihnen.",
+      "faq.colour.q": "Ist sie immer so blaugrün?",
+      "faq.colour.a": "Nein. Wir mischen jede Farbe. Aber etwa die Hälfte derer, die wegen Weiß kommen, geht mit dieser hier nach Hause.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Nicht in dieser Schub­lade",
+      "missing.text": "Wir haben auch in den anderen nachgesehen. Die Seite, die Sie suchen, ist nicht hier.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.line": "Böttcherstraße, Altstadt",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt, die sich drehende Küche in Blender gezeichnet. Menschen und Küchen sind erfunden.",
+      "morning.alt": "Eine Frau trinkt in der tiefen Morgensonne allein Kaffee an einer langen petrolfarbenen Kücheninsel",
+      "noon.alt": "Drei Leute machen an derselben Kücheninsel Mittagessen, die Schubladen stehen offen, überall ist Mehl",
+      "evening.alt": "Acht Freunde essen und lachen abends an derselben Kücheninsel, unter drei Messinglampen",
+      "block.alt": "Eine petrolfarbene Kücheninsel mit heller Steinplatte dreht sich, ihre Schubladen gehen auf, und das Licht wechselt von Morgen zu Nacht",
+      "samples.alt": "Muster von oben: petrolfarbenes Brett, grauer Stein, Eiche, Messinggriffe und ein Zollstock",
+      "maker.alt": "Eine Tischlerin in blauer Schürze setzt einen Messinggriff auf eine petrolfarbene Front",
+      "showroom.alt": "Eine beleuchtete petrolfarbene Küche hinter einem großen Schaufenster am Abend",
+      "drawer.alt": "Eine Hand öffnet eine petrolfarbene Schublade mit ordentlich sortiertem Besteck in Eiche",
+      "tap.alt": "Radieschen werden unter einem Messinghahn gewaschen",
+      "measure.alt": "Ein junger Mann misst eine alte Küche mit dem Laser aus, die Besitzerin zeigt zum Fenster",
+      "rows.linden-street": "Lindenstraße",
+      "rows.two-metres-ten-for-three-people-and-a": "Zwei Meter zehn, für drei Leute und eine Katze",
+      "rows.the-baker-s-flat": "Die Wohnung der Bäckerin",
+      "rows.a-stone-top-as-long-as-the-wall": "Eine Steinplatte über die ganze Wand, denn sie nimmt sich Arbeit mit nach Hause",
+      "rows.harbour-lane": "Hafengasse",
+      "rows.one-island-no-wall-cupboards-all-the-light": "Eine Insel, keine Hängeschränke, alles Licht",
+      "rows.a-house-with-five-children": "Ein Haus mit fünf Kindern",
+      "rows.fourteen-drawers-and-every-child-has-one": "Vierzehn Schubladen, und jedes Kind hat eine",
+      "rows.mill-road": "Mühlenweg",
+      "rows.old-boxes-new-fronts-half-the-price": "Alte Korpusse, neue Fronten, halber Preis",
+      "rows.the-left-handed-cook": "Mit links gekocht",
+      "rows.everything-the-other-way-round": "Alles andersherum",
+      "rows.petrol-paint": "Petrolfarbener Lack",
+      "rows.four-coats-on-birch-board-a-scratch-is": "Vier Schichten auf Birkenplatte. Ein Kratzer wird an Ort und Stelle ausgebessert, mit dem Pinsel",
+      "rows.25-years": "25 Jahre",
+      "rows.grey-stone": "Grauer Stein",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "Kein Glanz und keine Flecken, nicht einmal von Roter Bete. Wir haben es versucht",
+      "rows.for-good": "Für immer",
+      "rows.oak": "Eiche",
+      "rows.inside-the-drawers-where-your-hands-are": "In den Schubladen, da, wo Ihre Hände sind",
+      "rows.brass": "Messing",
+      "rows.not-varnished-it-gets-darker-where-it-is": "Nicht lackiert. Es wird dunkler, wo man es anfasst",
+      "rows.longer-than-you": "Länger als Sie",
+      "rows.hinges-and-runners": "Scharniere und Auszüge",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "Mit voller Schublade getestet, achtzigtausend Mal",
+      "rows.30-years": "30 Jahre",
+      "rows.empty-bare-walls": "Leer, nackte Wände",
+      "rows.an-old-kitchen-is-still-in-it": "Eine alte Küche steht noch drin",
+      "rows.not-built-yet": "Noch nicht gebaut",
+      "rows.seven-to-eleven": "7 bis 11 Uhr",
+      "rows.eleven-to-three": "11 bis 15 Uhr",
+      "rows.three-to-eight": "15 bis 20 Uhr",
+      "rows.asked": "Angefragt",
+      "rows.planned": "Geplant",
+      "rows.measured": "Ausgemessen",
+      "rows.offer-sent": "Angebot verschickt"
+    },
+    "fr": {
+      "site.name": "Seven Till Eight",
+      "home.title": "Accueil",
+      "home.description": "Seven Till Eight construit des cuisines pour toute la journée : un café à sept heures, un déjeuner à treize heures, huit convives à vingt heures.",
+      "hero.title": "Faite pour une personne",
+      "hero.visit": "Demander une visite",
+      "morning.clock": "7 h",
+      "morning.text": "Nous construisons des cuisines, et nous partons de votre journée. À sept heures, c’est une tasse chaude et pas un mot.",
+      "noon.clock": "13 h",
+      "noon.name": "Faite pour trois",
+      "noon.text": "À treize heures, c’est un atelier. De la farine, une poêle brûlante, quelqu’un qui cherche le couvercle. Tout doit être à un pas.",
+      "evening.clock": "20 h",
+      "evening.name": "Faite pour huit",
+      "evening.text": "À vingt heures, personne ne passe au salon. C’est toujours comme ça. Alors le plan de travail fait quatre-vingt-quinze centimètres de profondeur, et on a la place de s’y accouder.",
+      "round.title": "Faites-en le tour",
+      "round.0.name": "Le tiroir s’ouvre jusqu’au bout",
+      "round.0.text": "Vous voyez la poêle du fond sans vous agenouiller. Le tiroir se referme tout seul, et vous n’entendez rien.",
+      "round.1.name": "Les cuillères sont là où vous êtes",
+      "round.1.text": "Nous vous demandons de quelle main vous remuez. Ensuite, nous décidons de quel côté vont les couverts.",
+      "round.2.name": "Un bout reste ouvert",
+      "round.2.text": "Pour les bols de tous les jours. Une porte devant, on ne ferait que l’ouvrir, quatre mille fois par an.",
+      "touch.title": "Venez toucher",
+      "touch.text": "Une peinture bleu pétrole qui pardonne les mains mouillées, une pierre sans brillant, du chêne à l’intérieur, un laiton qui fonce là où vous le prenez.",
+      "touch.link": "Tous les matériaux",
+      "weeks.title": "Quatorze semaines avant le premier dîner",
+      "weeks.text": "Une seule personne suit votre cuisine dès la première visite. Vous aurez son numéro.",
+      "week.0.when": "Semaine 1",
+      "week.0.name": "Nous venons chez vous",
+      "week.0.text": "Deux heures, un laser, beaucoup de questions sur le petit-déjeuner.",
+      "week.1.when": "Semaine 3",
+      "week.1.name": "Vous recevez un plan et un prix",
+      "week.1.text": "Un seul. Avec la pose, la robinetterie et la lampe.",
+      "week.2.when": "Semaine 5",
+      "week.2.name": "Nous construi­sons",
+      "week.2.text": "Dans notre propre atelier. Vous pouvez venir voir, presque tout le monde le fait.",
+      "week.3.when": "Semaine 14",
+      "week.3.name": "Quatre jours, puis vous cuisinez",
+      "week.3.text": "Nous emportons l’ancienne, et nous passons le balai.",
+      "built.title": "Cons­truites l’an dernier",
+      "built.text": "Avec leur prix, tout compris.",
+      "built.link": "Toutes les cui­sines",
+      "street.title": "La lumière reste allumée jusqu’à vingt heures",
+      "street.text": "Notre cuisine de la rue des Menuisiers fonctionne pour de bon. Le café est vrai et, le jeudi, la soupe aussi.",
+      "street.link": "Voir le showroom",
+      "kitchens.title": "Cuisines",
+      "kitchens.description": "Des cuisines construites par Seven Till Eight, avec leurs prix.",
+      "kitchens.heading": "Six cui­sines, six prix",
+      "kitchens.lead": "Façades, plan de travail, robinetterie, lampes, pose et déplacement sont compris dans chacune. Pas le four. Vous choisissez le vôtre.",
+      "kitchens.ask": "La vôtre n’y est pas",
+      "kitchens.ask.text": "La vôtre part de la pièce que vous avez et de la journée que vous y vivez.",
+      "materials.title": "Matériaux",
+      "materials.description": "De quoi est faite une cuisine Seven Till Eight, et combien de temps elle dure.",
+      "materials.heading": "Cinq choses, et combien de temps elles durent",
+      "materials.lead": "Nous achetons peu, et toujours la même chose. C’est pour cela que, dans vingt ans, nous aurons encore votre couleur.",
+      "care.title": "Eau, savon, c’est tout",
+      "care.text": "Aucun produit spécial à acheter. Un chiffon doux pour la peinture et, pour le laiton, rien du tout.",
+      "maker.title": "Quel­qu’un la signe",
+      "maker.text": "La personne qui construit votre cuisine écrit son nom dans le tiroir du bas. Dans la nôtre, on lit Leela.",
+      "visit.title": "Visite",
+      "visit.description": "Demandez à Seven Till Eight de passer chez vous : deux heures, sans frais, avec une première esquisse.",
+      "visit.heading": "Pouvons-nous voir votre cuisine ?",
+      "visit.lead": "Deux heures, et cela ne coûte rien. Surtout, ne rangez pas. Nous en apprenons davantage ainsi.",
+      "ask.name": "Votre nom",
+      "ask.contact": "Votre adresse e-mail",
+      "ask.place": "Rue et ville",
+      "ask.room": "À quoi ressemble la pièce ?",
+      "ask.day": "Quel jour ?",
+      "ask.part": "Quelle heure vous convient ?",
+      "ask.note": "Qu’est-ce qui reste, qu’est-ce qui part ?",
+      "ask.send": "Demander la visite",
+      "ask.done": "Merci. Nous vous écrivons sous 24 heures, avec le nom de la personne qui viendra.",
+      "showroom.title": "Showroom",
+      "showroom.description": "Le showroom de Seven Till Eight : les horaires, l’accès et les questions qu’on nous pose.",
+      "showroom.heading": "Venez cuisiner ici",
+      "showroom.lead": "31 personnes ont déjà fait des crêpes dans notre vitrine. Pas besoin de rendez-vous, il suffit d’un œuf.",
+      "open.title": "De sept heures à vingt heures, évidem­ment",
+      "hours.1.day": "Du lundi au vendredi",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "Samedi",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "Dimanche",
+      "hours.3.time": "Fermé, nous cuisinons",
+      "faq.title": "Souvent demandé",
+      "faq.small.q": "Faites-vous de petites cui­sines ?",
+      "faq.small.a": "Oui, et nous les aimons bien. La plus petite fait deux mètres dix, et on y dîne à trois.",
+      "faq.old.q": "Peut-on sauver mon ancienne cuisine ?",
+      "faq.old.a": "Souvent. De nouvelles façades et un nouveau plan de travail sur des caissons sains coûtent environ la moitié. Nous vous le disons dès la première visite.",
+      "faq.colour.q": "Est-ce toujours ce bleu-vert ?",
+      "faq.colour.a": "Non. Nous préparons toutes les couleurs. Mais environ la moitié de ceux qui viennent pour du blanc repartent avec celle-ci.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Pas dans ce tiroir",
+      "missing.text": "Nous avons aussi regardé dans les autres. La page que vous cherchez n’est pas ici.",
+      "missing.home": "Retour à l’accueil",
+      "footer.line": "Rue des Menuisiers, vieille ville",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle, cuisine tournante dessinée dans Blender. Les personnes et les cuisines sont inventées.",
+      "morning.alt": "Une femme boit un café, seule, à un long îlot de cuisine bleu pétrole, dans le soleil bas du matin",
+      "noon.alt": "Trois personnes préparent le déjeuner au même îlot, tiroirs ouverts et farine partout",
+      "evening.alt": "Huit amis mangent et rient le soir autour du même îlot, sous trois lampes en laiton",
+      "block.alt": "Un îlot de cuisine bleu pétrole au plateau de pierre claire tourne, ses tiroirs s’ouvrent et la lumière passe du matin à la nuit",
+      "samples.alt": "Échantillons vus de dessus : planche bleu pétrole, pierre grise, chêne, poignées en laiton et mètre pliant",
+      "maker.alt": "Une ébéniste en tablier bleu pose une poignée en laiton sur une façade bleu pétrole",
+      "showroom.alt": "Une cuisine bleu pétrole éclairée derrière une grande vitrine, le soir",
+      "drawer.alt": "Une main ouvre un tiroir bleu pétrole, couverts bien rangés dans le chêne",
+      "tap.alt": "Des radis lavés sous un robinet en laiton",
+      "measure.alt": "Un jeune homme mesure une ancienne cuisine au laser pendant que la propriétaire montre la fenêtre",
+      "rows.linden-street": "Rue des Tilleuls",
+      "rows.two-metres-ten-for-three-people-and-a": "Deux mètres dix, pour trois personnes et un chat",
+      "rows.the-baker-s-flat": "L’appartement de la boulangère",
+      "rows.a-stone-top-as-long-as-the-wall": "Un plan en pierre aussi long que le mur, car elle rapporte du travail à la maison",
+      "rows.harbour-lane": "Ruelle du Port",
+      "rows.one-island-no-wall-cupboards-all-the-light": "Un îlot, pas de meubles hauts, toute la lumière",
+      "rows.a-house-with-five-children": "Une maison avec cinq enfants",
+      "rows.fourteen-drawers-and-every-child-has-one": "Quatorze tiroirs, et chaque enfant a le sien",
+      "rows.mill-road": "Chemin du Moulin",
+      "rows.old-boxes-new-fronts-half-the-price": "Anciens caissons, façades neuves, moitié prix",
+      "rows.the-left-handed-cook": "Une cuisine de gaucher",
+      "rows.everything-the-other-way-round": "Tout dans l’autre sens",
+      "rows.petrol-paint": "Peinture bleu pétrole",
+      "rows.four-coats-on-birch-board-a-scratch-is": "Quatre couches sur panneau de bouleau. Une rayure se répare sur place, au pinceau",
+      "rows.25-years": "25 ans",
+      "rows.grey-stone": "Pierre grise",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "Ni brillant ni taches, pas même de betterave. Nous avons essayé",
+      "rows.for-good": "Pour toujours",
+      "rows.oak": "Chêne",
+      "rows.inside-the-drawers-where-your-hands-are": "À l’intérieur des tiroirs, là où vont vos mains",
+      "rows.brass": "Laiton",
+      "rows.not-varnished-it-gets-darker-where-it-is": "Non verni. Il fonce là où on le touche",
+      "rows.longer-than-you": "Plus longtemps que vous",
+      "rows.hinges-and-runners": "Charnières et coulisses",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "Testées tiroir plein, quatre-vingt mille fois",
+      "rows.30-years": "30 ans",
+      "rows.empty-bare-walls": "Vide, murs nus",
+      "rows.an-old-kitchen-is-still-in-it": "Une ancienne cuisine y est encore",
+      "rows.not-built-yet": "Pas encore construite",
+      "rows.seven-to-eleven": "De 7 h à 11 h",
+      "rows.eleven-to-three": "De 11 h à 15 h",
+      "rows.three-to-eight": "De 15 h à 20 h",
+      "rows.asked": "Demandée",
+      "rows.planned": "Planifiée",
+      "rows.measured": "Mesurée",
+      "rows.offer-sent": "Devis envoyé"
+    },
+    "cs": {
+      "site.name": "Seven Till Eight",
+      "home.title": "Domů",
+      "home.description": "Seven Till Eight staví kuchyně na celý den: na jednu kávu v sedm, oběd v jednu a osm lidí v osm.",
+      "hero.title": "Postavená pro jednoho",
+      "hero.visit": "Domluvit návštěvu",
+      "morning.clock": "7:00",
+      "morning.text": "Stavíme kuchyně a začínáme vaším dnem. V sedm je to teplý hrnek a nikdo nemluví.",
+      "noon.clock": "13:00",
+      "noon.name": "Postavená pro tři",
+      "noon.text": "V jednu je z ní dílna. Mouka, rozpálená pánev, někdo hledá poklici. Všechno musí být na jeden krok.",
+      "evening.clock": "20:00",
+      "evening.name": "Postavená pro osm",
+      "evening.text": "V osm nikdo neodejde do obýváku. Nikdy. Proto je pracovní deska hluboká devadesát pět centimetrů a je se o co opřít.",
+      "round.title": "Obejdě­te si ji dokola",
+      "round.0.name": "Zásuvka vyjede celá",
+      "round.0.text": "Na pánev úplně vzadu vidíte i bez klekání. Zásuvka se zavře sama a není ji slyšet.",
+      "round.1.name": "Lžíce bydlí tam, kde stojíte",
+      "round.1.text": "Zeptáme se, kterou rukou mícháte. Podle toho určíme, na kterou stranu přijdou příbory.",
+      "round.2.name": "Jeden konec zůstává ote­vřený",
+      "round.2.text": "Pro misky, které berete do ruky každý den. Dvířka před nimi byste jen čtyřtisíckrát do roka otvírali.",
+      "touch.title": "Přijďte si sáhnout",
+      "touch.text": "Petrolejově modrý lak, který odpustí mokrou ruku, kámen bez lesku, uvnitř dub a mosaz, která tmavne tam, kde ji berete do ruky.",
+      "touch.link": "Všechny materiály",
+      "weeks.title": "Čtrnáct týdnů do první večeře",
+      "weeks.text": "O vaši kuchyň se od první návštěvy stará jedna kolegyně. Budete na ni mít číslo.",
+      "week.0.when": "1. týden",
+      "week.0.name": "Přijedeme k vám",
+      "week.0.text": "Dvě hodiny, laser a spousta otázek o snídani.",
+      "week.1.when": "3. týden",
+      "week.1.name": "Dostanete výkres a jednu cenu",
+      "week.1.text": "Jednu. Je v ní montáž, baterie i lampa.",
+      "week.2.when": "5. týden",
+      "week.2.name": "Stavíme",
+      "week.2.text": "Ve vlastní dílně. Můžete se přijít podívat, většina lidí to udělá.",
+      "week.3.when": "14. týden",
+      "week.3.name": "Čtyři dny a vaříte",
+      "week.3.text": "Starou odvezeme a zameteme po sobě.",
+      "built.title": "Postave­né loni",
+      "built.text": "I s tím, co stály, se vším všudy.",
+      "built.link": "Všechny kuchyně",
+      "street.title": "Svítíme do osmi večer",
+      "street.text": "Naše kuchyně v Bednářské ulici opravdu funguje. Káva je skutečná a ve čtvrtek i polévka.",
+      "street.link": "Navštívit showroom",
+      "kitchens.title": "Kuchyně",
+      "kitchens.description": "Kuchyně, které postavila firma Seven Till Eight, i s cenami.",
+      "kitchens.heading": "Šest kuchyní, šest cen",
+      "kitchens.lead": "Dvířka, pracovní deska, baterie, lampy, montáž i doprava jsou v ceně každé z nich. Trouba ne. Tu si vyberete sami.",
+      "kitchens.ask": "Ta vaše mezi nimi není",
+      "kitchens.ask.text": "Ta vaše začíná místností, kterou máte, a dnem, který v ní žijete.",
+      "materials.title": "Materiály",
+      "materials.description": "Z čeho je kuchyně od Seven Till Eight a jak dlouho vydrží.",
+      "materials.heading": "Pět věcí a jak dlouho vydrží",
+      "materials.lead": "Kupujeme málo a pořád totéž. Proto budeme mít vaši barvu i za dvacet let.",
+      "care.title": "Voda, mýdlo, hotovo",
+      "care.text": "Žádný speciální čistič kupovat nemusíte. Na lak měkký hadřík a na mosaz vůbec nic.",
+      "maker.title": "Někdo se pod ni podepíše",
+      "maker.text": "Kdo vaši kuchyň postaví, napíše do spodní zásuvky své jméno. V té naší stojí Leela.",
+      "visit.title": "Návštěva",
+      "visit.description": "Pozvěte si Seven Till Eight domů: dvě hodiny, zdarma, s první skicou.",
+      "visit.heading": "Ukážete nám svou kuchyň?",
+      "visit.lead": "Dvě hodiny a nic to nestojí. Prosíme, neuklízejte. Víc se toho dozvíme.",
+      "ask.name": "Vaše jméno",
+      "ask.contact": "Vaše e-mailová adresa",
+      "ask.place": "Ulice a město",
+      "ask.room": "Jak ta místnost vypadá?",
+      "ask.day": "Který den?",
+      "ask.part": "V kolik se vám to hodí?",
+      "ask.note": "Co musí zůstat a co musí pryč?",
+      "ask.send": "Požádat o návštěvu",
+      "ask.done": "Děkujeme. Do jednoho dne vám napíšeme, i se jménem toho, kdo přijede.",
+      "showroom.title": "Showroom",
+      "showroom.description": "Showroom Seven Till Eight: otevírací doba, cesta k nám a na co se lidé ptají.",
+      "showroom.heading": "Uvařte si tu něco",
+      "showroom.lead": "V naší výloze už smažilo palačinky 31 lidí. Objednávat se nemusíte, stačí vajíčko.",
+      "open.title": "Od sedmi ráno do osmi večer, jak jinak",
+      "hours.1.day": "Pondělí až pátek",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "Sobota",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "Neděle",
+      "hours.3.time": "Zavřeno, vaříme",
+      "faq.title": "Na co se ptáte",
+      "faq.small.q": "Děláte i malé kuchyně?",
+      "faq.small.a": "Ano, a máme je rádi. Nejmenší má dva metry deset a večeří v ní tři lidé.",
+      "faq.old.q": "Dá se moje stará kuchyň zachránit?",
+      "faq.old.a": "Často ano. Nová dvířka a nová deska na zdravých skříňkách vyjdou asi na polovinu. Řekneme vám to hned při první návštěvě.",
+      "faq.colour.q": "Je vždycky takhle modrozelená?",
+      "faq.colour.a": "Ne. Namícháme jakoukoli barvu. Ale asi polovina lidí, kteří přijdou pro bílou, odchází domů s touhle.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "V téhle zásuv­ce to není",
+      "missing.text": "Podívali jsme se i do ostatních. Stránka, kterou hledáte, tu není.",
+      "missing.home": "Zpět na začátek",
+      "footer.line": "Bednářská, Staré Město",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu, otáčející se kuchyně nakreslená v Blenderu. Lidé i kuchyně jsou vymyšlení.",
+      "morning.alt": "Žena pije sama kávu u dlouhého petrolejově modrého kuchyňského ostrůvku v nízkém ranním slunci",
+      "noon.alt": "Tři lidé připravují oběd u téhož ostrůvku, zásuvky jsou otevřené a všude je mouka",
+      "evening.alt": "Osm přátel večer jí a směje se kolem téhož ostrůvku pod třemi mosaznými lampami",
+      "block.alt": "Petrolejově modrý kuchyňský ostrůvek se světlou kamennou deskou se otáčí, zásuvky se otvírají a světlo přechází z rána do noci",
+      "samples.alt": "Vzorky shora: petrolejově modrá deska, šedý kámen, dub, mosazné úchytky a skládací metr",
+      "maker.alt": "Truhlářka v modré zástěře upevňuje mosaznou úchytku na petrolejově modrá dvířka",
+      "showroom.alt": "Rozsvícená petrolejově modrá kuchyně za velkou výlohou navečer",
+      "drawer.alt": "Ruka otvírá petrolejově modrou zásuvku s příbory úhledně srovnanými v dubu",
+      "tap.alt": "Ředkvičky se myjí pod mosazným kohoutkem",
+      "measure.alt": "Mladý muž zaměřuje starou kuchyň laserem a majitelka ukazuje na okno",
+      "rows.linden-street": "Lipová ulice",
+      "rows.two-metres-ten-for-three-people-and-a": "Dva metry deset, pro tři lidi a kočku",
+      "rows.the-baker-s-flat": "Byt paní pekařky",
+      "rows.a-stone-top-as-long-as-the-wall": "Kamenná deska přes celou stěnu, protože si práci nosí domů",
+      "rows.harbour-lane": "Přístavní ulička",
+      "rows.one-island-no-wall-cupboards-all-the-light": "Jeden ostrůvek, žádné horní skříňky, všechno světlo",
+      "rows.a-house-with-five-children": "Dům s pěti dětmi",
+      "rows.fourteen-drawers-and-every-child-has-one": "Čtrnáct zásuvek a každé dítě má svou",
+      "rows.mill-road": "Mlýnská ulice",
+      "rows.old-boxes-new-fronts-half-the-price": "Staré skříňky, nová dvířka, poloviční cena",
+      "rows.the-left-handed-cook": "Kuchař levák",
+      "rows.everything-the-other-way-round": "Všechno obráceně",
+      "rows.petrol-paint": "Petrolejově modrý lak",
+      "rows.four-coats-on-birch-board-a-scratch-is": "Čtyři vrstvy na březové desce. Škrábanec se opraví na místě, štětcem",
+      "rows.25-years": "25 let",
+      "rows.grey-stone": "Šedý kámen",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "Žádný lesk a žádné skvrny, ani od červené řepy. Zkoušeli jsme to",
+      "rows.for-good": "Napořád",
+      "rows.oak": "Dub",
+      "rows.inside-the-drawers-where-your-hands-are": "Uvnitř zásuvek, tam, kde máte ruce",
+      "rows.brass": "Mosaz",
+      "rows.not-varnished-it-gets-darker-where-it-is": "Bez laku. Tmavne tam, kde se jí dotýkáte",
+      "rows.longer-than-you": "Déle než vy",
+      "rows.hinges-and-runners": "Panty a výsuvy",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "Vyzkoušené s plnou zásuvkou, osmdesáttisíckrát",
+      "rows.30-years": "30 let",
+      "rows.empty-bare-walls": "Prázdná, holé stěny",
+      "rows.an-old-kitchen-is-still-in-it": "Ještě je v ní stará kuchyň",
+      "rows.not-built-yet": "Ještě není postavená",
+      "rows.seven-to-eleven": "Od 7 do 11 hodin",
+      "rows.eleven-to-three": "Od 11 do 15 hodin",
+      "rows.three-to-eight": "Od 15 do 20 hodin",
+      "rows.asked": "Poptáno",
+      "rows.planned": "Naplánováno",
+      "rows.measured": "Zaměřeno",
+      "rows.offer-sent": "Nabídka odeslána"
+    },
+    "da": {
+      "site.name": "Seven Till Eight",
+      "home.title": "Forside",
+      "home.description": "Seven Till Eight bygger køkkener til hele dagen: til én kop kaffe klokken syv, frokost klokken et og otte mennesker klokken otte.",
+      "hero.title": "Bygget til én",
+      "hero.visit": "Bestil et hjemme­besøg",
+      "morning.clock": "7.00",
+      "morning.text": "Vi bygger køkkener, og vi begynder med din dag. Klokken syv er det en varm kop og ingen, der snakker.",
+      "noon.clock": "13.00",
+      "noon.name": "Bygget til tre",
+      "noon.text": "Klokken et er det et værksted. Mel, en varm pande, en, der leder efter låget. Alt skal være ét skridt væk.",
+      "evening.clock": "20.00",
+      "evening.name": "Bygget til otte",
+      "evening.text": "Klokken otte går ingen ind i stuen. Det gør de aldrig. Derfor er bordpladen femoghalvfems centimeter dyb, og der er plads til at læne sig.",
+      "round.title": "Gå en gang rundt om det",
+      "round.0.name": "Skuffen kan trækkes helt ud",
+      "round.0.text": "Du ser panden bagest uden at gå på knæ. Skuffen lukker af sig selv, og du hører den ikke.",
+      "round.1.name": "Skeerne bor der, hvor du står",
+      "round.1.text": "Vi spørger, hvilken hånd du rører med. Så bestemmer vi, hvilken side bestikket skal ligge i.",
+      "round.2.name": "Den ene ende er åben",
+      "round.2.text": "Til de skåle, du bruger hver dag. En låge foran ville bare blive åbnet fire tusind gange om året.",
+      "touch.title": "Kom og mærk det selv",
+      "touch.text": "Petrolfarvet maling, der tilgiver en våd hånd, sten uden glans, eg indeni og messing, der bliver mørkere dér, hvor du tager fat.",
+      "touch.link": "Alle materialer",
+      "weeks.title": "Fjorten uger til den første middag",
+      "weeks.text": "Én person tager sig af dit køkken fra første besøg. Du får hendes nummer.",
+      "week.0.when": "Uge 1",
+      "week.0.name": "Vi kommer hjem til dig",
+      "week.0.text": "To timer, en laser og mange spørgsmål om morgenmad.",
+      "week.1.when": "Uge 3",
+      "week.1.name": "Du får en tegning og én pris",
+      "week.1.text": "Én. Med montering, armaturer og lampe.",
+      "week.2.when": "Uge 5",
+      "week.2.name": "Vi bygger",
+      "week.2.text": "I vores eget værksted. Du må gerne komme og kigge, og det gør de fleste.",
+      "week.3.when": "Uge 14",
+      "week.3.name": "Fire dage, så laver du mad",
+      "week.3.text": "Vi tager det gamle med, og vi fejer efter os.",
+      "built.title": "Bygget sidste år",
+      "built.text": "Med det, de kostede, alt iberegnet.",
+      "built.link": "Alle køk­kener",
+      "street.title": "Lyset er tændt til klokken otte",
+      "street.text": "Vores køkken i Bødkergade virker. Kaffen er ægte, og om torsdagen er suppen det også.",
+      "street.link": "Besøg showroomet",
+      "kitchens.title": "Køkkener",
+      "kitchens.description": "Køkkener, som Seven Till Eight har bygget, med priser.",
+      "kitchens.heading": "Seks køk­kener, seks priser",
+      "kitchens.lead": "Fronter, bordplade, armaturer, lamper, montering og kørsel er med i dem alle. Det er ovnen ikke. Den vælger du selv.",
+      "kitchens.ask": "Dit er ikke imellem",
+      "kitchens.ask.text": "Dit begynder med det rum, du har, og den dag, du lever i det.",
+      "materials.title": "Materialer",
+      "materials.description": "Hvad et køkken fra Seven Till Eight er lavet af, og hvor længe det holder.",
+      "materials.heading": "Fem ting, og hvor længe de holder",
+      "materials.lead": "Vi køber lidt, og altid det samme. Derfor har vi stadig din farve om tyve år.",
+      "care.title": "Vand, sæbe, færdig",
+      "care.text": "Du skal ikke købe noget særligt rengøringsmiddel. En blød klud til malingen, og til messingen slet ingenting.",
+      "maker.title": "Nogen skriver under",
+      "maker.text": "Den, der bygger dit køkken, skriver sit navn i den nederste skuffe. I vores står der Leela.",
+      "visit.title": "Besøg",
+      "visit.description": "Bed Seven Till Eight om et hjemmebesøg: to timer, gratis, med en første skitse.",
+      "visit.heading": "Må vi se dit køkken?",
+      "visit.lead": "To timer, og det koster ikke noget. Lad være med at rydde op. Så lærer vi mere.",
+      "ask.name": "Dit navn",
+      "ask.contact": "Din e-mailadresse",
+      "ask.place": "Vej og by",
+      "ask.room": "Hvordan ser rummet ud?",
+      "ask.day": "Hvilken dag?",
+      "ask.part": "Hvilket tidspunkt passer dig?",
+      "ask.note": "Hvad skal blive, og hvad skal væk?",
+      "ask.send": "Bed om besøget",
+      "ask.done": "Tak. Vi skriver til dig inden for et døgn med navnet på den, der kommer.",
+      "showroom.title": "Showroom",
+      "showroom.description": "Showroomet hos Seven Till Eight: åbningstider, vejen hertil og det, folk spørger om.",
+      "showroom.heading": "Kom og lav mad her",
+      "showroom.lead": "31 mennesker har bagt pandekager i vores vindue. Du behøver ikke bestille tid, kun tage et æg med.",
+      "open.title": "Fra syv morgen til otte aften, selv­følgelig",
+      "hours.1.day": "Mandag til fredag",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "Lørdag",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "Søndag",
+      "hours.3.time": "Lukket, vi laver mad",
+      "faq.title": "Ofte spurgt",
+      "faq.small.q": "Bygger I også små køk­kener?",
+      "faq.small.a": "Ja, og vi holder af dem. Det mindste er to meter og ti, og tre mennesker spiser aftensmad i det.",
+      "faq.old.q": "Kan mit gamle køkken reddes?",
+      "faq.old.a": "Tit. Nye fronter og en ny bordplade på sunde skabe koster cirka det halve. Vi siger det ved det første besøg.",
+      "faq.colour.q": "Er det altid den her blågrønne?",
+      "faq.colour.a": "Nej. Vi blander alle farver. Men cirka halvdelen af dem, der kommer efter hvid, går hjem med den her.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Ikke i den her skuffe",
+      "missing.text": "Vi har også kigget i de andre. Siden, du leder efter, er her ikke.",
+      "missing.home": "Tilbage til start",
+      "footer.line": "Bødkergade, den gamle by",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon, det drejende køkken tegnet i Blender. Personerne og køkkenerne er opdigtede.",
+      "morning.alt": "En kvinde drikker kaffe alene ved en lang petrolfarvet køkkenø i lav morgensol",
+      "noon.alt": "Tre mennesker laver frokost ved den samme køkkenø, med åbne skuffer og mel overalt",
+      "evening.alt": "Otte venner spiser og griner om aftenen rundt om den samme køkkenø under tre messinglamper",
+      "block.alt": "En petrolfarvet køkkenø med lys stenplade drejer rundt, mens skufferne åbner sig og lyset går fra morgen til nat",
+      "samples.alt": "Prøver set ovenfra: petrolfarvet plade, grå sten, eg, messinggreb og en tommestok",
+      "maker.alt": "En møbelsnedker i blåt forklæde sætter et messinggreb på en petrolfarvet front",
+      "showroom.alt": "Et oplyst petrolfarvet køkken bag et stort butiksvindue om aftenen",
+      "drawer.alt": "En hånd åbner en petrolfarvet skuffe med bestik i pæn orden i eg",
+      "tap.alt": "Radiser bliver skyllet under en messinghane",
+      "measure.alt": "En ung mand måler et gammelt køkken op med laser, mens ejeren peger på vinduet",
+      "rows.linden-street": "Lindegade",
+      "rows.two-metres-ten-for-three-people-and-a": "To meter og ti, til tre mennesker og en kat",
+      "rows.the-baker-s-flat": "Bagerens lejlighed",
+      "rows.a-stone-top-as-long-as-the-wall": "En stenplade så lang som væggen, for hun tager arbejde med hjem",
+      "rows.harbour-lane": "Havnestræde",
+      "rows.one-island-no-wall-cupboards-all-the-light": "Én køkkenø, ingen overskabe, alt lyset",
+      "rows.a-house-with-five-children": "Et hus med fem børn",
+      "rows.fourteen-drawers-and-every-child-has-one": "Fjorten skuffer, og hvert barn har sin egen",
+      "rows.mill-road": "Møllevej",
+      "rows.old-boxes-new-fronts-half-the-price": "Gamle skabe, nye fronter, halv pris",
+      "rows.the-left-handed-cook": "Den venstrehåndede kok",
+      "rows.everything-the-other-way-round": "Alt sammen omvendt",
+      "rows.petrol-paint": "Petrolfarvet maling",
+      "rows.four-coats-on-birch-board-a-scratch-is": "Fire lag på birkeplade. En ridse udbedres på stedet, med pensel",
+      "rows.25-years": "25 år",
+      "rows.grey-stone": "Grå sten",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "Ingen glans og ingen pletter, ikke engang af rødbede. Vi har prøvet",
+      "rows.for-good": "For altid",
+      "rows.oak": "Eg",
+      "rows.inside-the-drawers-where-your-hands-are": "Inde i skufferne, hvor dine hænder er",
+      "rows.brass": "Messing",
+      "rows.not-varnished-it-gets-darker-where-it-is": "Ikke lakeret. Det bliver mørkere, hvor man rører ved det",
+      "rows.longer-than-you": "Længere end dig",
+      "rows.hinges-and-runners": "Hængsler og udtræk",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "Testet med fuld skuffe, firs tusind gange",
+      "rows.30-years": "30 år",
+      "rows.empty-bare-walls": "Tomt, bare vægge",
+      "rows.an-old-kitchen-is-still-in-it": "Der er stadig et gammelt køkken",
+      "rows.not-built-yet": "Ikke bygget endnu",
+      "rows.seven-to-eleven": "Kl. 7 til 11",
+      "rows.eleven-to-three": "Kl. 11 til 15",
+      "rows.three-to-eight": "Kl. 15 til 20",
+      "rows.asked": "Forespurgt",
+      "rows.planned": "Planlagt",
+      "rows.measured": "Målt op",
+      "rows.offer-sent": "Tilbud sendt"
+    },
+    "ar": {
+      "site.name": "Seven Till Eight",
+      "home.title": "الرئيسية",
+      "home.description": "تصنع Seven Till Eight مطابخ لليوم كله: لفنجان قهوة في السابعة صباحًا، وغداء في الواحدة، وثمانية أشخاص في الثامنة مساءً.",
+      "hero.title": "مطبخ لشخص واحد",
+      "hero.visit": "اطلب زيارة منزلية",
+      "morning.clock": "7:00",
+      "morning.text": "نصنع المطابخ، ونبدأ من يومك. في السابعة صباحًا: فنجان دافئ ولا أحد يتكلم.",
+      "noon.clock": "13:00",
+      "noon.name": "مطبخ لثلاثة",
+      "noon.text": "في الواحدة ظهرًا يصير ورشة. طحين، ومقلاة ساخنة، وأحدهم يبحث عن الغطاء. كل شيء يجب أن يكون على بُعد خطوة.",
+      "evening.clock": "20:00",
+      "evening.name": "مطبخ لثمانية",
+      "evening.text": "في الثامنة مساءً لا ينتقل أحد إلى غرفة الجلوس. هكذا الحال دائمًا. لذلك جعلنا عمق سطح العمل خمسة وتسعين سنتيمترًا، وفيه متسع لمن يريد أن يتكئ.",
+      "round.title": "دُر حوله مرة",
+      "round.0.name": "الدُّرج يخرج كله",
+      "round.0.text": "ترى المقلاة التي في آخره من دون أن تجثو على ركبتيك. ويُغلق وحده، ولا تسمع له صوتًا.",
+      "round.1.name": "الملاعق حيث تقف",
+      "round.1.text": "نسألك بأي يد تحرّك القِدر. ثم نقرر في أي جهة توضع أدوات المائدة.",
+      "round.2.name": "طرف يبقى مفتوحًا",
+      "round.2.text": "للأوعية التي تستعملها كل يوم. لو وضعنا أمامها بابًا لفتحته أربعة آلاف مرة في السنة بلا داعٍ.",
+      "touch.title": "تعال والمسه بيدك",
+      "touch.text": "طلاء أزرق بترولي يسامح اليد المبللة، وحجر بلا لمعان، وخشب بلوط من الداخل، ونحاس أصفر يغمق حيث تمسكه.",
+      "touch.link": "كل المواد",
+      "weeks.title": "أربعة عشر أسبوعًا حتى أول عشاء",
+      "weeks.text": "موظفة واحدة تتابع مطبخك منذ الزيارة الأولى، وسيكون رقمها عندك.",
+      "week.0.when": "الأسبوع 1",
+      "week.0.name": "نأتي إليك",
+      "week.0.text": "ساعتان، وجهاز ليزر، وأسئلة كثيرة عن الفطور.",
+      "week.1.when": "الأسبوع 3",
+      "week.1.name": "تستلم رسمًا وسعرًا واحدًا",
+      "week.1.text": "سعر واحد، يشمل التركيب والحنفيات والمصباح.",
+      "week.2.when": "الأسبوع 5",
+      "week.2.name": "نبدأ الصنع",
+      "week.2.text": "في ورشتنا الخاصة. يمكنك أن تأتي وتتفرّج، ومعظم الناس يفعلون.",
+      "week.3.when": "الأسبوع 14",
+      "week.3.name": "أربعة أيام، ثم تطبخ",
+      "week.3.text": "نأخذ القديم معنا، ونكنس المكان.",
+      "built.title": "صنعناها العام الماضي",
+      "built.text": "مع كلفتها، وكل شيء مشمول.",
+      "built.link": "كل المطابخ",
+      "street.title": "النور مضاء حتى الثامنة مساءً",
+      "street.text": "مطبخنا في شارع النجارين يعمل فعلًا. القهوة حقيقية، والحساء كذلك كل خميس.",
+      "street.link": "زر صالة العرض",
+      "kitchens.title": "المطابخ",
+      "kitchens.description": "مطابخ صنعتها Seven Till Eight، مع أسعارها.",
+      "kitchens.heading": "ستة مطابخ، ستة أسعار",
+      "kitchens.lead": "الواجهات وسطح العمل والحنفيات والمصابيح والتركيب والنقل مشمولة فيها كلها. أما الفرن فلا، فهو من اختيارك.",
+      "kitchens.ask": "مطبخك ليس بينها",
+      "kitchens.ask.text": "مطبخك يبدأ من الغرفة التي عندك، ومن اليوم الذي تعيشه فيها.",
+      "materials.title": "المواد",
+      "materials.description": "ممَّ يُصنع مطبخ من Seven Till Eight، وكم يدوم.",
+      "materials.heading": "خمسة أشياء، وكم تدوم",
+      "materials.lead": "نشتري القليل، والشيء نفسه دائمًا. لهذا ستجد لونك عندنا حتى بعد عشرين سنة.",
+      "care.title": "ماء وصابون، وانتهى",
+      "care.text": "لا حاجة إلى شراء منظف خاص. قطعة قماش ناعمة للطلاء، وللنحاس لا شيء إطلاقًا.",
+      "maker.title": "هناك من يوقّع عليه",
+      "maker.text": "من يصنع مطبخك يكتب اسمه في الدُّرج السفلي. وفي مطبخنا مكتوب: ليلى.",
+      "visit.title": "الزيارة",
+      "visit.description": "اطلب من Seven Till Eight زيارة منزلية: ساعتان، مجانًا، مع رسم أولي.",
+      "visit.heading": "هل تسمح لنا برؤية مطبخك؟",
+      "visit.lead": "ساعتان، ولا تكلّفك شيئًا. من فضلك لا ترتّب المكان. هكذا نعرف أكثر.",
+      "ask.name": "اسمك",
+      "ask.contact": "بريدك الإلكتروني",
+      "ask.place": "الشارع والمدينة",
+      "ask.room": "كيف تبدو الغرفة؟",
+      "ask.day": "أي يوم؟",
+      "ask.part": "أي وقت يناسبك؟",
+      "ask.note": "ما الذي يبقى وما الذي يذهب؟",
+      "ask.send": "اطلب الزيارة",
+      "ask.done": "شكرًا لك. سنكتب إليك خلال يوم، مع اسم من سيزورك.",
+      "showroom.title": "صالة العرض",
+      "showroom.description": "صالة عرض Seven Till Eight: المواعيد، وطريق الوصول، وما يسأل عنه الناس.",
+      "showroom.heading": "اطبخ شيئًا هنا",
+      "showroom.lead": "31 شخصًا أعدّوا الفطائر المحلاة في واجهتنا. لا تحتاج إلى موعد، بل إلى بيضة فقط.",
+      "open.title": "من السابعة صباحًا إلى الثامنة مساءً، طبعًا",
+      "hours.1.day": "من الاثنين إلى الجمعة",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "السبت",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "الأحد",
+      "hours.3.time": "مغلق، نحن نطبخ",
+      "faq.title": "أسئلة متكررة",
+      "faq.small.q": "هل تصنعون مطابخ صغيرة؟",
+      "faq.small.a": "نعم، ونحبها. أصغرها طوله متران وعشرة سنتيمترات، ويتعشى فيه ثلاثة أشخاص.",
+      "faq.old.q": "هل يمكن إنقاذ مطبخي القديم؟",
+      "faq.old.a": "في أحيان كثيرة نعم. واجهات جديدة وسطح عمل جديد على خزائن سليمة تكلّف نحو النصف. نخبرك في الزيارة الأولى.",
+      "faq.colour.q": "هل هو دائمًا بهذا الأزرق المخضرّ؟",
+      "faq.colour.a": "لا، نخلط أي لون. لكن نحو نصف من يأتون طلبًا للأبيض يعودون إلى بيوتهم بهذا اللون.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "ليس في هذا الدُّرج",
+      "missing.text": "بحثنا في الأدراج الأخرى أيضًا. الصفحة التي تريدها ليست هنا.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "شارع النجارين، المدينة القديمة",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب، والمطبخ الدوّار مرسوم في Blender. الأشخاص والمطابخ من وحي الخيال.",
+      "morning.alt": "امرأة تشرب القهوة وحدها عند جزيرة مطبخ طويلة بلون أزرق بترولي في شمس الصباح المنخفضة",
+      "noon.alt": "ثلاثة أشخاص يعدّون الغداء عند جزيرة المطبخ نفسها، والأدراج مفتوحة والطحين في كل مكان",
+      "evening.alt": "ثمانية أصدقاء يأكلون ويضحكون ليلًا حول جزيرة المطبخ نفسها، تحت ثلاثة مصابيح نحاسية",
+      "block.alt": "جزيرة مطبخ بلون أزرق بترولي وسطح حجري فاتح تدور، وأدراجها تنفتح والضوء ينتقل من الصباح إلى الليل",
+      "samples.alt": "عينات من الأعلى: لوح أزرق بترولي وحجر رمادي وخشب بلوط ومقابض نحاسية ومسطرة قابلة للطي",
+      "maker.alt": "نجّارة أثاث بمئزر أزرق تثبّت مقبضًا نحاسيًا على واجهة زرقاء بترولية",
+      "showroom.alt": "مطبخ أزرق بترولي مضاء خلف واجهة متجر كبيرة في المساء",
+      "drawer.alt": "يد تفتح درجًا أزرق بتروليًا فيه أدوات مائدة مرتبة في خشب البلوط",
+      "tap.alt": "فجل يُغسل تحت حنفية نحاسية",
+      "measure.alt": "شاب يقيس مطبخًا قديمًا بالليزر بينما تشير صاحبة البيت إلى النافذة",
+      "rows.linden-street": "شارع الزيزفون",
+      "rows.two-metres-ten-for-three-people-and-a": "متران وعشرة سنتيمترات، لثلاثة أشخاص وقطة",
+      "rows.the-baker-s-flat": "شقة الخبّازة",
+      "rows.a-stone-top-as-long-as-the-wall": "سطح حجري بطول الجدار، لأنها تأخذ عملها معها إلى البيت",
+      "rows.harbour-lane": "زقاق الميناء",
+      "rows.one-island-no-wall-cupboards-all-the-light": "جزيرة واحدة، بلا خزائن علوية، والضوء كله",
+      "rows.a-house-with-five-children": "بيت فيه خمسة أطفال",
+      "rows.fourteen-drawers-and-every-child-has-one": "أربعة عشر درجًا، ولكل طفل واحد منها",
+      "rows.mill-road": "طريق الطاحونة",
+      "rows.old-boxes-new-fronts-half-the-price": "خزائن قديمة، واجهات جديدة، نصف السعر",
+      "rows.the-left-handed-cook": "الطبّاخ الأعسر",
+      "rows.everything-the-other-way-round": "كل شيء بالعكس",
+      "rows.petrol-paint": "طلاء أزرق بترولي",
+      "rows.four-coats-on-birch-board-a-scratch-is": "أربع طبقات على لوح من خشب البتولا. والخدش يُصلَح في مكانه، بالفرشاة",
+      "rows.25-years": "25 سنة",
+      "rows.grey-stone": "حجر رمادي",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "بلا لمعان وبلا بقع، ولا حتى من الشمندر. لقد جرّبنا",
+      "rows.for-good": "إلى الأبد",
+      "rows.oak": "خشب البلوط",
+      "rows.inside-the-drawers-where-your-hands-are": "داخل الأدراج، حيث تكون يداك",
+      "rows.brass": "نحاس أصفر",
+      "rows.not-varnished-it-gets-darker-where-it-is": "غير مطلي. يغمق حيث تلمسه الأيدي",
+      "rows.longer-than-you": "أطول من عمرك",
+      "rows.hinges-and-runners": "المفصلات ومجاري الأدراج",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "مُختبَرة بدُرج ممتلئ، ثمانين ألف مرة",
+      "rows.30-years": "30 سنة",
+      "rows.empty-bare-walls": "فارغة، جدران عارية",
+      "rows.an-old-kitchen-is-still-in-it": "ما زال فيها مطبخ قديم",
+      "rows.not-built-yet": "لم تُبنَ بعد",
+      "rows.seven-to-eleven": "من 7:00 إلى 11:00",
+      "rows.eleven-to-three": "من 11:00 إلى 15:00",
+      "rows.three-to-eight": "من 15:00 إلى 20:00",
+      "rows.asked": "تم الطلب",
+      "rows.planned": "تم تحديد الموعد",
+      "rows.measured": "تم القياس",
+      "rows.offer-sent": "أُرسل العرض"
+    },
+    "zh-CN": {
+      "site.name": "Seven Till Eight",
+      "home.title": "首页",
+      "home.description": "Seven Till Eight 打造陪您一整天的厨房：早上七点的一杯咖啡，下午一点的午饭，晚上八点的八个人。",
+      "hero.title": "为一个人而造",
+      "hero.visit": "预约上门拜访",
+      "morning.clock": "7:00",
+      "morning.text": "我们做厨房，先从您的一天聊起。早上七点，是手里一杯热饮，谁也不说话。",
+      "noon.clock": "13:00",
+      "noon.name": "为三个人而造",
+      "noon.text": "下午一点，它是个工坊。面粉，热锅，还有人在找锅盖。什么都得一步就够得着。",
+      "evening.clock": "20:00",
+      "evening.name": "为八个人而造",
+      "evening.text": "晚上八点，没人去客厅。从来都没有。所以台面做到九十五厘米深，谁都有地方靠一靠。",
+      "round.title": "绕着它走一圈",
+      "round.0.name": "抽屉能整个拉出来",
+      "round.0.text": "不用蹲下，就看得见最里面的锅。抽屉自己会关上，您听不到声音。",
+      "round.1.name": "您站哪儿，勺子就在哪儿",
+      "round.1.text": "我们会问您用哪只手搅拌，再决定餐具放在哪一边。",
+      "round.2.name": "有一头是敞开的",
+      "round.2.text": "放您每天都用的碗。要是装上门，一年也不过是白白开四千次。",
+      "touch.title": "来摸一摸",
+      "touch.text": "孔雀蓝的漆，不怕湿手；石材不反光；里面是橡木；黄铜，您握在哪里，哪里就慢慢变深。",
+      "touch.link": "全部材料",
+      "weeks.title": "十四周后，第一顿晚饭",
+      "weeks.text": "从第一次上门起，您的厨房由同一个人负责到底。您手里会有她的电话。",
+      "week.0.when": "第 1 周",
+      "week.0.name": "我们上门",
+      "week.0.text": "两个小时，一台激光测距仪，还有一堆关于早饭的问题。",
+      "week.1.when": "第 3 周",
+      "week.1.name": "您收到一张图纸和一个价格",
+      "week.1.text": "就一个。安装、龙头和灯都算在里面。",
+      "week.2.when": "第 5 周",
+      "week.2.name": "我们动手做",
+      "week.2.text": "在我们自己的工坊里。您可以来看，大多数人都会来。",
+      "week.3.when": "第 14 周",
+      "week.3.name": "四天之后，您就能开火",
+      "week.3.text": "旧厨房我们带走，地也扫干净。",
+      "built.title": "去年做的",
+      "built.text": "附上价格，全部包含在内。",
+      "built.link": "全部厨房",
+      "street.title": "灯亮到晚上八点",
+      "street.text": "我们桶匠街上的厨房真的能用。咖啡是真的，每到周四，汤也是真的。",
+      "street.link": "参观展厅",
+      "kitchens.title": "厨房",
+      "kitchens.description": "Seven Till Eight 做过的厨房，附价格。",
+      "kitchens.heading": "六间厨房，六个价格",
+      "kitchens.lead": "每一间都包含门板、台面、龙头、灯、安装和运输。烤箱不含，由您自己挑。",
+      "kitchens.ask": "您的那一间不在这里",
+      "kitchens.ask.text": "您的厨房，要从您家的房间和您在里面过的一天开始。",
+      "materials.title": "材料",
+      "materials.description": "Seven Till Eight 的厨房用什么做，能用多久。",
+      "materials.heading": "五样东西，各能用多久",
+      "materials.lead": "我们买得少，而且总买同样的。所以二十年后，您的颜色我们还有。",
+      "care.title": "清水，肥皂，完事",
+      "care.text": "不用买专门的清洁剂。漆面用软布擦擦就行，黄铜什么都不用。",
+      "maker.title": "谁做的，谁署名",
+      "maker.text": "谁做了您的厨房，就在最下面的抽屉里写上自己的名字。我们自己那间，写的是 Leela。",
+      "visit.title": "预约上门",
+      "visit.description": "预约 Seven Till Eight 上门：两个小时，免费，附第一张草图。",
+      "visit.heading": "能看看您的厨房吗？",
+      "visit.lead": "两个小时，不收费。请别特意收拾，平时什么样，我们才看得明白。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的邮箱地址",
+      "ask.place": "街道和城市",
+      "ask.room": "房间现在是什么样？",
+      "ask.day": "哪一天？",
+      "ask.part": "什么时间方便？",
+      "ask.note": "什么要留，什么要拆？",
+      "ask.send": "提交预约",
+      "ask.done": "谢谢您。一天之内我们会写信给您，告诉您上门的人叫什么。",
+      "showroom.title": "展厅",
+      "showroom.description": "Seven Till Eight 展厅：开放时间、怎么来，以及大家常问的问题。",
+      "showroom.heading": "来这儿做点吃的",
+      "showroom.lead": "已经有 31 个人在我们的橱窗里煎过松饼。不用预约，带个鸡蛋就行。",
+      "open.title": "当然是早七点到晚八点",
+      "hours.1.day": "周一至周五",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "周六",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "周日",
+      "hours.3.time": "休息，我们在做饭",
+      "faq.title": "常见问题",
+      "faq.small.q": "小厨房也做吗？",
+      "faq.small.a": "做，而且我们很喜欢。最小的一间只有两米一，三个人在里面吃晚饭。",
+      "faq.old.q": "旧厨房还救得回来吗？",
+      "faq.old.a": "多半可以。柜体还结实的话，换新门板和新台面，大约只要一半的钱。第一次上门我们就告诉您。",
+      "faq.colour.q": "一定是这种蓝绿色吗？",
+      "faq.colour.a": "不是。什么颜色我们都能调。不过冲着白色来的人，差不多一半最后选了这个。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "不在这个抽屉里",
+      "missing.text": "别的抽屉我们也翻过了。您要找的页面不在这里。",
+      "missing.home": "回到首页",
+      "footer.line": "老城区，桶匠街",
+      "footer.credits": "照片由 ChatGPT 为此模板制作，旋转的厨房用 Blender 绘制。人物和厨房均为虚构。",
+      "morning.alt": "清晨低斜的阳光里，一位女士独自在长长的孔雀蓝厨房中岛旁喝咖啡",
+      "noon.alt": "三个人在同一座中岛旁做午饭，抽屉开着，到处是面粉",
+      "evening.alt": "夜里，八个朋友围着同一座中岛吃饭说笑，头顶是三盏黄铜灯",
+      "block.alt": "一座孔雀蓝的厨房中岛，浅色石材台面，一边旋转一边打开抽屉，光线从清晨变到夜晚",
+      "samples.alt": "俯拍的样品：孔雀蓝漆板、灰色石材、橡木、黄铜把手和一把折尺",
+      "maker.alt": "系着蓝围裙的木工师傅把黄铜把手装到孔雀蓝的门板上",
+      "showroom.alt": "傍晚，大橱窗后亮着灯的孔雀蓝厨房",
+      "drawer.alt": "一只手拉开孔雀蓝的抽屉，橡木格里餐具摆得整整齐齐",
+      "tap.alt": "黄铜龙头下正在洗小萝卜",
+      "measure.alt": "一位年轻人用激光测距仪量旧厨房，屋主指着窗户",
+      "rows.linden-street": "椴树街",
+      "rows.two-metres-ten-for-three-people-and-a": "两米一，住着三个人和一只猫",
+      "rows.the-baker-s-flat": "面包师的公寓",
+      "rows.a-stone-top-as-long-as-the-wall": "石材台面和墙一样长，因为她会把活儿带回家",
+      "rows.harbour-lane": "港湾巷",
+      "rows.one-island-no-wall-cupboards-all-the-light": "一座中岛，没有吊柜，光线全进来",
+      "rows.a-house-with-five-children": "有五个孩子的家",
+      "rows.fourteen-drawers-and-every-child-has-one": "十四个抽屉，每个孩子都有一个",
+      "rows.mill-road": "磨坊路",
+      "rows.old-boxes-new-fronts-half-the-price": "旧柜体，新门板，一半价钱",
+      "rows.the-left-handed-cook": "左撇子掌勺",
+      "rows.everything-the-other-way-round": "一切都反过来",
+      "rows.petrol-paint": "孔雀蓝漆",
+      "rows.four-coats-on-birch-board-a-scratch-is": "桦木板上刷四遍漆。有了划痕，当场用刷子就能补好",
+      "rows.25-years": "25 年",
+      "rows.grey-stone": "灰色石材",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "不反光，也不留渍，连甜菜根都不怕。我们试过",
+      "rows.for-good": "一直用下去",
+      "rows.oak": "橡木",
+      "rows.inside-the-drawers-where-your-hands-are": "用在抽屉里面，您的手常碰的地方",
+      "rows.brass": "黄铜",
+      "rows.not-varnished-it-gets-darker-where-it-is": "不上清漆。摸得多的地方，颜色会变深",
+      "rows.longer-than-you": "比您还久",
+      "rows.hinges-and-runners": "铰链和滑轨",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "抽屉装满，测试了八万次",
+      "rows.30-years": "30 年",
+      "rows.empty-bare-walls": "空的，墙面还裸着",
+      "rows.an-old-kitchen-is-still-in-it": "旧厨房还在",
+      "rows.not-built-yet": "房子还没建好",
+      "rows.seven-to-eleven": "7 点到 11 点",
+      "rows.eleven-to-three": "11 点到 15 点",
+      "rows.three-to-eight": "15 点到 20 点",
+      "rows.asked": "已申请",
+      "rows.planned": "已安排",
+      "rows.measured": "已测量",
+      "rows.offer-sent": "已发报价"
+    },
+    "zh-TW": {
+      "site.name": "Seven Till Eight",
+      "home.title": "首頁",
+      "home.description": "Seven Till Eight 打造陪您一整天的廚房：早上七點的一杯咖啡，下午一點的午餐，晚上八點的八個人。",
+      "hero.title": "為一個人而做",
+      "hero.visit": "預約到府拜訪",
+      "morning.clock": "7:00",
+      "morning.text": "我們做廚房，先從您的一天聊起。早上七點，是手裡一杯熱飲，誰也不說話。",
+      "noon.clock": "13:00",
+      "noon.name": "為三個人而做",
+      "noon.text": "下午一點，它是一間工坊。麵粉，熱鍋，還有人在找鍋蓋。什麼都要一步就拿得到。",
+      "evening.clock": "20:00",
+      "evening.name": "為八個人而做",
+      "evening.text": "晚上八點，沒有人會去客廳。從來沒有。所以檯面做到九十五公分深，誰都有地方靠一靠。",
+      "round.title": "繞著它走一圈",
+      "round.0.name": "抽屜可以整個拉出來",
+      "round.0.text": "不用蹲下，就看得到最裡面的鍋子。抽屜會自己關上，您聽不到聲音。",
+      "round.1.name": "您站哪裡，湯匙就在哪裡",
+      "round.1.text": "我們會問您用哪隻手攪拌，再決定餐具放在哪一邊。",
+      "round.2.name": "有一頭是敞開的",
+      "round.2.text": "放您每天都用的碗。要是裝上門，一年也只是白白開四千次。",
+      "touch.title": "來摸一摸",
+      "touch.text": "孔雀藍的漆，不怕濕手；石材不反光；裡面是橡木；黃銅，您握在哪裡，哪裡就慢慢變深。",
+      "touch.link": "所有材質",
+      "weeks.title": "十四週後，第一頓晚餐",
+      "weeks.text": "從第一次到府起，您的廚房由同一個人負責到底。您手邊會有她的電話。",
+      "week.0.when": "第 1 週",
+      "week.0.name": "我們到府拜訪",
+      "week.0.text": "兩個小時，一台雷射測距儀，還有一堆關於早餐的問題。",
+      "week.1.when": "第 3 週",
+      "week.1.name": "您會收到一張圖面和一個價格",
+      "week.1.text": "就一個。安裝、水龍頭和燈都算在內。",
+      "week.2.when": "第 5 週",
+      "week.2.name": "我們動手做",
+      "week.2.text": "在我們自己的工坊裡。您可以來看，大多數人都會來。",
+      "week.3.when": "第 14 週",
+      "week.3.name": "四天後，您就能開伙",
+      "week.3.text": "舊廚房我們載走，地也掃乾淨。",
+      "built.title": "去年做的",
+      "built.text": "附上價格，全部含在內。",
+      "built.link": "所有廚房",
+      "street.title": "燈亮到晚上八點",
+      "street.text": "我們桶匠街上的廚房真的能用。咖啡是真的，每到週四，湯也是真的。",
+      "street.link": "參觀展示間",
+      "kitchens.title": "廚房",
+      "kitchens.description": "Seven Till Eight 做過的廚房，附價格。",
+      "kitchens.heading": "六間廚房，六個價格",
+      "kitchens.lead": "每一間都含門片、檯面、水龍頭、燈具、安裝和運送。烤箱不含，由您自己挑。",
+      "kitchens.ask": "您的那一間不在這裡",
+      "kitchens.ask.text": "您的廚房，要從您家的空間和您在裡面過的一天開始。",
+      "materials.title": "材質",
+      "materials.description": "Seven Till Eight 的廚房用什麼做，能用多久。",
+      "materials.heading": "五樣東西，各能用多久",
+      "materials.lead": "我們買得少，而且總是買同樣的。所以二十年後，您的顏色我們還有。",
+      "care.title": "清水，肥皂，搞定",
+      "care.text": "不用買專用的清潔劑。漆面用軟布擦一擦就好，黃銅什麼都不用。",
+      "maker.title": "誰做的，誰簽名",
+      "maker.text": "誰做了您的廚房，就在最下面的抽屜裡寫上自己的名字。我們自己那間，寫的是 Leela。",
+      "visit.title": "預約到府",
+      "visit.description": "預約 Seven Till Eight 到府拜訪：兩個小時，免費，附第一張草圖。",
+      "visit.heading": "可以看看您的廚房嗎？",
+      "visit.lead": "兩個小時，不收費。請別特地收拾，平常的樣子，我們才看得明白。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的電子郵件地址",
+      "ask.place": "縣市和街道",
+      "ask.room": "空間現在是什麼樣子？",
+      "ask.day": "哪一天？",
+      "ask.part": "什麼時間方便？",
+      "ask.note": "什麼要留，什麼要拆？",
+      "ask.send": "送出預約",
+      "ask.done": "謝謝您。我們會在一天內寫信給您，告訴您到府的是哪一位。",
+      "showroom.title": "展示間",
+      "showroom.description": "Seven Till Eight 展示間：開放時間、交通方式，以及大家常問的問題。",
+      "showroom.heading": "來這裡煮點東西",
+      "showroom.lead": "已經有 31 個人在我們的櫥窗裡煎過鬆餅。不用預約，帶顆蛋就好。",
+      "open.title": "當然是早上七點到晚上八點",
+      "hours.1.day": "週一至週五",
+      "hours.1.time": "7:00–20:00",
+      "hours.2.day": "週六",
+      "hours.2.time": "9:00–17:00",
+      "hours.3.day": "週日",
+      "hours.3.time": "休息，我們在煮飯",
+      "faq.title": "常見問題",
+      "faq.small.q": "小廚房也做嗎？",
+      "faq.small.a": "做，而且我們很喜歡。最小的一間只有兩百一十公分，三個人在裡面吃晚餐。",
+      "faq.old.q": "舊廚房還救得回來嗎？",
+      "faq.old.a": "多半可以。桶身還結實的話，換新門片和新檯面，大約只要一半的錢。第一次到府我們就會告訴您。",
+      "faq.colour.q": "一定是這種藍綠色嗎？",
+      "faq.colour.a": "不是。什麼顏色我們都能調。不過為了白色來的人，差不多一半最後選了這個。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "不在這個抽屜裡",
+      "missing.text": "別的抽屜我們也翻過了。您要找的頁面不在這裡。",
+      "missing.home": "回到首頁",
+      "footer.line": "老城區，桶匠街",
+      "footer.credits": "照片由 ChatGPT 為此範本製作，旋轉的廚房以 Blender 繪製。人物與廚房均為虛構。",
+      "morning.alt": "清晨低斜的陽光裡，一位女士獨自在長長的孔雀藍廚房中島旁喝咖啡",
+      "noon.alt": "三個人在同一座中島旁做午餐，抽屜開著，到處是麵粉",
+      "evening.alt": "夜裡，八個朋友圍著同一座中島吃飯說笑，頭頂是三盞黃銅燈",
+      "block.alt": "一座孔雀藍的廚房中島，淺色石材檯面，一邊旋轉一邊打開抽屜，光線從清晨變到夜晚",
+      "samples.alt": "俯拍的樣品：孔雀藍漆板、灰色石材、橡木、黃銅把手和一把折尺",
+      "maker.alt": "繫著藍圍裙的木工師傅把黃銅把手裝到孔雀藍的門片上",
+      "showroom.alt": "傍晚，大櫥窗後亮著燈的孔雀藍廚房",
+      "drawer.alt": "一隻手拉開孔雀藍的抽屜，橡木格裡餐具擺得整整齊齊",
+      "tap.alt": "黃銅水龍頭下正在洗櫻桃蘿蔔",
+      "measure.alt": "一位年輕人用雷射測距儀丈量舊廚房，屋主指著窗戶",
+      "rows.linden-street": "椴樹街",
+      "rows.two-metres-ten-for-three-people-and-a": "兩百一十公分，給三個人和一隻貓",
+      "rows.the-baker-s-flat": "麵包師的公寓",
+      "rows.a-stone-top-as-long-as-the-wall": "石材檯面和牆一樣長，因為她會把工作帶回家",
+      "rows.harbour-lane": "港灣巷",
+      "rows.one-island-no-wall-cupboards-all-the-light": "一座中島，沒有吊櫃，光線全進來",
+      "rows.a-house-with-five-children": "有五個孩子的家",
+      "rows.fourteen-drawers-and-every-child-has-one": "十四個抽屜，每個孩子都有一個",
+      "rows.mill-road": "磨坊路",
+      "rows.old-boxes-new-fronts-half-the-price": "舊桶身，新門片，一半價錢",
+      "rows.the-left-handed-cook": "左撇子掌廚",
+      "rows.everything-the-other-way-round": "一切都反過來",
+      "rows.petrol-paint": "孔雀藍漆",
+      "rows.four-coats-on-birch-board-a-scratch-is": "樺木板上塗四層漆。有刮痕，當場用刷子就能補好",
+      "rows.25-years": "25 年",
+      "rows.grey-stone": "灰色石材",
+      "rows.no-shine-and-no-stains-not-even-beetroot": "不反光，也不留漬，連甜菜根都不怕。我們試過",
+      "rows.for-good": "一直用下去",
+      "rows.oak": "橡木",
+      "rows.inside-the-drawers-where-your-hands-are": "用在抽屜裡面，您的手常碰的地方",
+      "rows.brass": "黃銅",
+      "rows.not-varnished-it-gets-darker-where-it-is": "不上保護漆。常摸的地方，顏色會變深",
+      "rows.longer-than-you": "比您還久",
+      "rows.hinges-and-runners": "鉸鏈和滑軌",
+      "rows.tested-with-a-full-drawer-eighty-thousand-times": "抽屜裝滿，測試了八萬次",
+      "rows.30-years": "30 年",
+      "rows.empty-bare-walls": "空的，牆面還裸著",
+      "rows.an-old-kitchen-is-still-in-it": "舊廚房還在",
+      "rows.not-built-yet": "房子還沒蓋好",
+      "rows.seven-to-eleven": "7 點到 11 點",
+      "rows.eleven-to-three": "11 點到 15 點",
+      "rows.three-to-eight": "15 點到 20 點",
+      "rows.asked": "已申請",
+      "rows.planned": "已排定",
+      "rows.measured": "已丈量",
+      "rows.offer-sent": "已寄報價"
+    }
+  }
+}

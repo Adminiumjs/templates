@@ -1,0 +1,110 @@
+{
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "pizza on the counter",
+    "search": "roman pizza al taglio",
+    "file": "hero-97c2ed55.webp",
+    "alt": "Long rectangular pizzas in black iron trays on a steel counter above pale pink tiles",
+    "decorative": false
+  },
+  "scissors": {
+    "label": "Scissors",
+    "shape": "tall",
+    "shows": "cutting with scissors",
+    "search": "cutting pizza scissors",
+    "file": "scissors-bf12c168.webp",
+    "alt": "Hands cutting a rectangular pizza with big scissors",
+    "decorative": false
+  },
+  "crumb": {
+    "label": "Crumb",
+    "shape": "tall",
+    "shows": "a slice from the side",
+    "search": "airy pizza crumb",
+    "file": "crumb-ad42fdac.webp",
+    "alt": "A thick slice from the side, its crumb full of air",
+    "decorative": false
+  },
+  "burrata": {
+    "label": "Burrata",
+    "shape": "square",
+    "shows": "a burrata slice",
+    "search": "pizza burrata pistachio",
+    "file": "burrata-210f3c77.webp",
+    "alt": "A slice with burrata, pistachio and rocket on white paper",
+    "decorative": false
+  },
+  "potato": {
+    "label": "Potato",
+    "shape": "square",
+    "shows": "a potato slice",
+    "search": "potato pizza",
+    "file": "potato-5c1c4472.webp",
+    "alt": "A slice with thin potatoes and rosemary on white paper",
+    "decorative": false
+  },
+  "tomato": {
+    "label": "Tomato",
+    "shape": "square",
+    "shows": "a tomato slice",
+    "search": "pizza rossa",
+    "file": "tomato-88808b89.webp",
+    "alt": "A slice with tomato and oregano on white paper",
+    "decorative": false
+  },
+  "shop": {
+    "label": "Shop",
+    "shape": "wide",
+    "shows": "the shop",
+    "search": "pizza shop window",
+    "file": "shop-1fa0535e.webp",
+    "alt": "The small shop at noon, two people eating at the shelf by the window",
+    "decorative": false
+  },
+  "dimples": {
+    "label": "Dimples",
+    "shape": "tall",
+    "shows": "pressing the dough",
+    "search": "focaccia dough dimples",
+    "file": "dimples-e5024776.webp",
+    "alt": "Fingers pressing dimples into dough in a black tray",
+    "decorative": false
+  },
+  "box": {
+    "label": "Box",
+    "shape": "wide",
+    "shows": "a tray in its box",
+    "search": "pizza box sharing",
+    "file": "box-53974e29.webp",
+    "alt": "Several hands reaching into a box of pizza squares on a sunny table",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-68e991fe.webp",
+    "alt": "The logo: a bitten pizza slice with a rose on it, and the name Trancio Rosa",
+    "decorative": false
+  },
+  "logo-dark": {
+    "label": "Logo-dark",
+    "shape": "wide",
+    "shows": "the logo for a dark page",
+    "search": "",
+    "file": "logo-dark-95970935.webp",
+    "alt": "The logo: a bitten pizza slice with a rose on it, and the name Trancio Rosa",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-b805d3fa.webp",
+    "alt": "The logo: a bitten pizza slice with a rose on it, and the name Trancio Rosa",
+    "decorative": false
+  }
+}

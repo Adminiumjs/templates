@@ -1,0 +1,2243 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffdfd8",
+        "surface": "#ffeeea",
+        "surface-2": "#ffcdc3",
+        "fg": "#470b17",
+        "fg-muted": "#7a3340",
+        "border": "#e7a398",
+        "accent": "#470b17",
+        "accent-fg": "#ffe6e0",
+        "accent-2": "#c9201b",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#2b0710",
+        "surface": "#3a0e19",
+        "surface-2": "#4d1723",
+        "fg": "#ffe3dd",
+        "fg-muted": "#e2aea6",
+        "border": "#6f2d39",
+        "accent": "#ffc1b5",
+        "accent-fg": "#2b0710",
+        "accent-2": "#c9201b",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Unbounded",
+          "weights": [
+            700
+          ]
+        },
+        {
+          "family": "Schibsted Grotesk",
+          "weights": [
+            400,
+            700
+          ]
+        }
+      ],
+      "heading": "Unbounded",
+      "body": "Schibsted Grotesk"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo",
+          "dark": "logo-dark"
+        },
+        "style": {
+          "textSize": "2xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "slices",
+          "trays"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent-2",
+      "color": "accent-2-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "grid",
+        "style": {
+          "columns": 2,
+          "gap": "xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "6xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "m",
+              "align": "end",
+              "textAlign": "end"
+            },
+            "children": [
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "slices",
+                  "trays"
+                ]
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ],
+            "phone": {
+              "align": "start",
+              "textAlign": "start"
+            }
+          }
+        ],
+        "phone": {
+          "columns": 1,
+          "gap": "l"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Cut with scissors",
+          "style": {
+            "height": "screen",
+            "content": "wide",
+            "padding": "xl",
+            "color": "accent-2"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "focus": "start"
+              }
+            },
+            {
+              "id": "hero-words",
+              "kind": "grid",
+              "style": {
+                "columns": 2
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ],
+          "phone": {
+            "padding": "l"
+          }
+        },
+        {
+          "id": "hero-more",
+          "kind": "section",
+          "name": "What we do",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl"
+          },
+          "children": [
+            {
+              "id": "hero-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "hero-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "hero.lead",
+                  "style": {
+                    "textSize": "2xl"
+                  },
+                  "phone": {
+                    "textSize": "xl"
+                  }
+                },
+                {
+                  "id": "hero-buttons",
+                  "kind": "stack",
+                  "style": {
+                    "direction": "row",
+                    "gap": "m",
+                    "wrap": true,
+                    "justify": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-slices",
+                      "kind": "button",
+                      "label": "hero.slices",
+                      "link": {
+                        "kind": "page",
+                        "page": "slices"
+                      }
+                    },
+                    {
+                      "id": "hero-trays",
+                      "kind": "button",
+                      "label": "hero.trays",
+                      "link": {
+                        "kind": "page",
+                        "page": "trays"
+                      },
+                      "look": "secondary"
+                    }
+                  ],
+                  "phone": {
+                    "justify": "start"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "favourites",
+          "kind": "section",
+          "name": "Three slices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl"
+          },
+          "children": [
+            {
+              "id": "favourites-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "slice-1",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "slice-1-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "burrata",
+                        "alt": "burrata.alt"
+                      },
+                      "style": {
+                        "ratio": "square",
+                        "radius": "none"
+                      },
+                      "motion": {
+                        "hover": "tint"
+                      }
+                    },
+                    {
+                      "id": "slice-1-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "slice.1.title",
+                      "style": {
+                        "textSize": "l",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "slice-1-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "slice.1.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "slice-2",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "slice-2-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "potato",
+                        "alt": "potato.alt"
+                      },
+                      "style": {
+                        "ratio": "square",
+                        "radius": "none"
+                      },
+                      "motion": {
+                        "hover": "tint"
+                      }
+                    },
+                    {
+                      "id": "slice-2-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "slice.2.title",
+                      "style": {
+                        "textSize": "l",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "slice-2-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "slice.2.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "slice-3",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "slice-3-picture",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "tomato",
+                        "alt": "tomato.alt"
+                      },
+                      "style": {
+                        "ratio": "square",
+                        "radius": "none"
+                      },
+                      "motion": {
+                        "hover": "tint"
+                      }
+                    },
+                    {
+                      "id": "slice-3-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "slice.3.title",
+                      "style": {
+                        "textSize": "l",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "slice-3-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "slice.3.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dough",
+          "kind": "section",
+          "name": "The dough",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "dough-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 3,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "dough-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "dimples",
+                    "alt": "dimples.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "photo"
+                  }
+                },
+                {
+                  "id": "dough-words",
+                  "kind": "stack",
+                  "style": {
+                    "background": "accent",
+                    "color": "accent-fg",
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "center",
+                    "height": "half"
+                  },
+                  "children": [
+                    {
+                      "id": "dough-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "dough.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "dough-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "dough.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "dough-oven",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "dough.oven",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "height": "auto"
+                  }
+                },
+                {
+                  "id": "dough-crumb",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "crumb",
+                    "alt": "crumb.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "ratio": "square"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "trays",
+          "kind": "section",
+          "name": "Trays",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "trays-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "trays-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "trays-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "trays.band",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      }
+                    },
+                    {
+                      "id": "trays-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "trays.band.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "trays-order",
+                      "kind": "button",
+                      "label": "hero.trays",
+                      "link": {
+                        "kind": "page",
+                        "page": "trays"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "trays-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "box",
+                    "alt": "box.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  },
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Visit us",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface-2"
+          },
+          "children": [
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "visit-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "shop",
+                    "alt": "shop.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "visit-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "xl",
+                    "justify": "between"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-where",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "visit.title",
+                          "style": {
+                            "textSize": "3xl",
+                            "weight": "bold"
+                          },
+                          "tablet": {
+                            "textSize": "xl"
+                          },
+                          "phone": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "visit-text",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "visit.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "visit-hours",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "visit-hours-title",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "hours.title",
+                          "style": {
+                            "textSize": "l",
+                            "weight": "bold"
+                          }
+                        },
+                        {
+                          "id": "visit-list",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "visit-list-1",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-1-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.day"
+                                },
+                                {
+                                  "id": "visit-list-1-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.1.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "visit-list-r1",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "visit-list-2",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-2-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.day"
+                                },
+                                {
+                                  "id": "visit-list-2-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.2.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "visit-list-r2",
+                              "kind": "divider"
+                            },
+                            {
+                              "id": "visit-list-3",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "justify": "between",
+                                "gap": "m",
+                                "wrap": true
+                              },
+                              "children": [
+                                {
+                                  "id": "visit-list-3-day",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.day"
+                                },
+                                {
+                                  "id": "visit-list-3-time",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "hours.3.time",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slices",
+      "address": "slices",
+      "title": "slices.title",
+      "description": "slices.description",
+      "sections": [
+        {
+          "id": "slices-top",
+          "kind": "section",
+          "name": "Today’s slices",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl"
+          },
+          "children": [
+            {
+              "id": "slices-head",
+              "kind": "stack",
+              "style": {
+                "gap": "m",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "slices-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "slices.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "slices-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "slices.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slices-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "l"
+          },
+          "children": [
+            {
+              "id": "slices-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "slices-prices",
+                  "kind": "part",
+                  "part": "price-list",
+                  "settings": {
+                    "entry": "dishes",
+                    "name": "name",
+                    "price": "price",
+                    "group": "section",
+                    "description": "description",
+                    "currency": "EUR",
+                    "note": "slices.note"
+                  }
+                },
+                {
+                  "id": "slices-pictures",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "slices-cut",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "scissors",
+                        "alt": "scissors.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "slices-burrata",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "burrata",
+                        "alt": "burrata.alt"
+                      },
+                      "style": {
+                        "ratio": "square",
+                        "radius": "none"
+                      },
+                      "phone": {
+                        "visible": false
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "slices-end",
+          "kind": "section",
+          "name": "Trays",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "slices-end-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "slices-end-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "trays.band",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "bold"
+                  }
+                },
+                {
+                  "id": "slices-end-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "slices-end-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "trays.band.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "slices-end-order",
+                      "kind": "button",
+                      "label": "hero.trays",
+                      "link": {
+                        "kind": "page",
+                        "page": "trays"
+                      },
+                      "look": "secondary"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trays",
+      "address": "trays",
+      "title": "trays.title",
+      "description": "trays.description",
+      "sections": [
+        {
+          "id": "order",
+          "kind": "section",
+          "name": "Order a tray",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "order-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "box",
+                "alt": "box.alt"
+              },
+              "style": {
+                "ratio": "panorama",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "order-form",
+          "kind": "section",
+          "name": "The order",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "order-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "order-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "order-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "trays.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "order-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "trays.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "order-card",
+                  "kind": "stack",
+                  "style": {
+                    "background": "surface",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "order-request",
+                      "kind": "part",
+                      "part": "booking-request",
+                      "settings": {
+                        "entry": "bookings",
+                        "date": "date",
+                        "time": "time",
+                        "name": "name",
+                        "contact": "contact",
+                        "people": "people",
+                        "note": "note",
+                        "submit": "trays.send",
+                        "done": "trays.done"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Before you order",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface-2"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "faq.title",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "faq-mix",
+                      "kind": "disclosure",
+                      "summary": "faq.mix.q",
+                      "children": [
+                        {
+                          "id": "faq-mix-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.mix.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-warm",
+                      "kind": "disclosure",
+                      "summary": "faq.warm.q",
+                      "children": [
+                        {
+                          "id": "faq-warm-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.warm.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-vegan",
+                      "kind": "disclosure",
+                      "summary": "faq.vegan.q",
+                      "children": [
+                        {
+                          "id": "faq-vegan-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.vegan.a"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "contact-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "contact-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "contact.title",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "bold"
+                      },
+                      "tablet": {
+                        "textSize": "2xl"
+                      },
+                      "phone": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "contact-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "contact.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "contact-form",
+                      "kind": "form",
+                      "entry": "messages",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "contact.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "email",
+                          "label": "contact.email",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "message",
+                          "label": "contact.message",
+                          "kind": "long",
+                          "required": true
+                        }
+                      ],
+                      "submit": "contact.send",
+                      "done": "contact.done"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "bold"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Trancio Rosa",
+      "home.title": "Home",
+      "home.description": "Roman pizza by the slice, cut with scissors and sold by weight, from half past eleven.",
+      "hero.title": "Cut with scissors, sold by weight",
+      "hero.lead": "Point at the pizza, show us how much, and we cut it. Eat it on the street or take a whole tray home.",
+      "hero.slices": "Today’s slices",
+      "hero.trays": "Order a tray",
+      "slices.title": "Slices",
+      "slices.description": "Every slice at Trancio Rosa with its price for 100 grams.",
+      "slices.heading": "Today’s slices",
+      "slices.lead": "Prices are for 100 grams. A hungry lunch is about 250.",
+      "slices.note": "Ask us about allergens before you order.",
+      "slice.1.title": "Burrata and pistachio",
+      "slice.1.text": "White pizza, topped cold after the oven.",
+      "slice.2.title": "Potato and rosemary",
+      "slice.2.text": "Sliced thin as paper, baked until the edges brown.",
+      "slice.3.title": "Tomato and oregano",
+      "slice.3.text": "No cheese. The one we eat ourselves.",
+      "dough.title": "Three days in the cold",
+      "dough.text": "The dough is mostly water and takes 72 hours to rise. That is why the slice is tall and weighs so little.",
+      "dough.oven": "We bake a new tray every twenty minutes, so there is always a warm one.",
+      "trays.title": "Trays",
+      "trays.description": "Order a whole tray of pizza for an office, a birthday or a match.",
+      "trays.band": "One tray feeds six",
+      "trays.band.text": "Up to four kinds on one tray, cut into squares and boxed. Order by six the evening before.",
+      "trays.heading": "Order a tray",
+      "trays.lead": "Tell us when you will pick it up, how many are eating and which slices you want. We confirm by e-mail the same day.",
+      "trays.send": "Send the order",
+      "trays.done": "Thank you. We have your order and confirm it by e-mail today.",
+      "booking.name": "Your name",
+      "booking.contact": "Your e-mail address",
+      "booking.date": "Pick-up day",
+      "booking.time": "Pick-up time",
+      "booking.people": "How many are eating",
+      "booking.note": "Which slices?",
+      "faq.title": "Before you order",
+      "faq.mix.q": "Can I mix kinds?",
+      "faq.mix.a": "Yes, up to four on one tray.",
+      "faq.warm.q": "Is it warm when I pick it up?",
+      "faq.warm.a": "It leaves the oven ten minutes before your time. At home, five minutes in a hot oven bring it back.",
+      "faq.vegan.q": "What is vegan?",
+      "faq.vegan.a": "Tomato and oregano, potato and rosemary, and the courgette slice without cheese.",
+      "visit.title": "3 Fountain Street",
+      "visit.text": "Your Town, across from the fountain. Nine places to stand and a bench in the sun.",
+      "hours.title": "Open while there is pizza",
+      "contact.title": "Something else?",
+      "contact.lead": "A party, a market stall, a lost umbrella: write to us.",
+      "contact.name": "Your name",
+      "contact.email": "Your e-mail address",
+      "contact.message": "Your message",
+      "contact.send": "Send",
+      "contact.done": "Thank you. We write back soon.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "This slice is gone",
+      "missing.text": "The page has moved, or the address has a typo.",
+      "missing.home": "Back to the counter",
+      "footer.line": "3 Fountain Street, Your Town",
+      "footer.credits": "Photographs and logo made with ChatGPT for this template.",
+      "hours.1.day": "Monday to Friday",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "Saturday",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "Sunday",
+      "hours.3.time": "Closed",
+      "hero.alt": "Long rectangular pizzas in black iron trays on a steel counter above pale pink tiles",
+      "burrata.alt": "A slice with burrata, pistachio and rocket on white paper",
+      "potato.alt": "A slice with thin potatoes and rosemary on white paper",
+      "tomato.alt": "A slice with tomato and oregano on white paper",
+      "dimples.alt": "Fingers pressing dimples into dough in a black tray",
+      "crumb.alt": "A thick slice from the side, its crumb full of air",
+      "box.alt": "Several hands reaching into a box of pizza squares on a sunny table",
+      "shop.alt": "The small shop at noon, two people eating at the shelf by the window",
+      "scissors.alt": "Hands cutting a rectangular pizza with big scissors",
+      "rows.red": "Red",
+      "rows.white": "White",
+      "rows.sweet": "Sweet",
+      "rows.drinks": "Drinks",
+      "rows.tomato-and-oregano": "Tomato and oregano",
+      "rows.no-cheese-a-lot-of-oil": "No cheese, a lot of oil",
+      "rows.margherita": "Margherita",
+      "rows.tomato-mozzarella-basil": "Tomato, mozzarella, basil",
+      "rows.alla-norma": "Alla Norma",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "Tomato, roasted aubergine, salted ricotta",
+      "rows.potato-and-rosemary": "Potato and rosemary",
+      "rows.thin-potatoes-rosemary-salt": "Thin potatoes, rosemary, salt",
+      "rows.burrata-and-pistachio": "Burrata and pistachio",
+      "rows.topped-cold-with-rocket": "Topped cold, with rocket",
+      "rows.courgette-flowers": "Courgette flowers",
+      "rows.courgette-flowers-mozzarella-anchovy": "Courgette flowers, mozzarella, anchovy",
+      "rows.four-cheeses": "Four cheeses",
+      "rows.with-a-little-black-pepper": "With a little black pepper",
+      "rows.apple-and-cinnamon": "Apple and cinnamon",
+      "rows.warm-with-brown-sugar": "Warm, with brown sugar",
+      "rows.hazelnut-cream": "Hazelnut cream",
+      "rows.folded-like-a-sandwich": "Folded like a sandwich",
+      "rows.blood-orange-soda": "Blood orange soda",
+      "rows.a-small-bottle": "A small bottle",
+      "rows.still-or-sparkling-water": "Still or sparkling water",
+      "rows.half-a-litre": "Half a litre",
+      "rows.lemon-soda": "Lemon soda",
+      "rows.a-small-bottle-cold": "A small bottle, cold"
+    },
+    "de": {
+      "site.name": "Trancio Rosa",
+      "home.title": "Startseite",
+      "home.description": "Römische Pizza am Stück, mit der Schere geschnitten und nach Gewicht verkauft, ab halb zwölf.",
+      "hero.title": "Mit der Schere, nach Gewicht",
+      "hero.lead": "Zeigen Sie auf die Pizza und wie viel es sein soll, und wir schneiden sie ab. Essen Sie sie draußen auf der Straße, oder nehmen Sie ein ganzes Blech mit nach Hause.",
+      "hero.slices": "Stücke von heute",
+      "hero.trays": "Blech bestellen",
+      "slices.title": "Stücke",
+      "slices.description": "Jedes Stück bei Trancio Rosa mit seinem Preis für 100 Gramm.",
+      "slices.heading": "Stücke von heute",
+      "slices.lead": "Die Preise gelten für 100 Gramm. Ein hungriges Mittagessen hat etwa 250.",
+      "slices.note": "Fragen Sie uns vor dem Bestellen nach Allergenen.",
+      "slice.1.title": "Burrata und Pistazie",
+      "slice.1.text": "Weiße Pizza, nach dem Ofen kalt belegt.",
+      "slice.2.title": "Kartoffel und Rosmarin",
+      "slice.2.text": "Hauchdünn geschnitten und gebacken, bis die Ränder braun sind.",
+      "slice.3.title": "Tomate und Oregano",
+      "slice.3.text": "Ohne Käse. Die essen wir selbst am liebsten.",
+      "dough.title": "Drei Tage in der Kälte",
+      "dough.text": "Der Teig ist zum größten Teil Wasser und geht 72 Stunden lang. Deshalb ist das Stück so hoch und wiegt so wenig.",
+      "dough.oven": "Alle zwanzig Minuten kommt ein neues Blech, also ist immer eins warm.",
+      "trays.title": "Bleche",
+      "trays.description": "Ein ganzes Blech Pizza bestellen, fürs Büro, zum Geburtstag oder zum Spiel.",
+      "trays.band": "Ein Blech reicht für sechs",
+      "trays.band.text": "Bis zu vier Sorten auf einem Blech, in Quadrate geschnitten und verpackt. Bestellen Sie bis sechs Uhr am Vorabend.",
+      "trays.heading": "Ein Blech bestellen",
+      "trays.lead": "Sagen Sie uns, wann Sie es abholen, für wie viele es ist und welche Stücke Sie möchten. Wir bestätigen am selben Tag per E-Mail.",
+      "trays.send": "Bestellung senden",
+      "trays.done": "Danke. Ihre Bestellung ist da, und wir bestätigen sie heute per E-Mail.",
+      "booking.name": "Ihr Name",
+      "booking.contact": "Ihre E-Mail-Adresse",
+      "booking.date": "Abholtag",
+      "booking.time": "Abholzeit",
+      "booking.people": "Wie viele essen mit?",
+      "booking.note": "Welche Stücke?",
+      "faq.title": "Vor dem Bestellen",
+      "faq.mix.q": "Kann ich Sorten mischen?",
+      "faq.mix.a": "Ja, bis zu vier auf einem Blech.",
+      "faq.warm.q": "Ist sie warm, wenn ich sie abhole?",
+      "faq.warm.a": "Sie kommt zehn Minuten vor Ihrer Zeit aus dem Ofen. Zu Hause genügen fünf Minuten im heißen Ofen.",
+      "faq.vegan.q": "Was ist vegan?",
+      "faq.vegan.a": "Tomate und Oregano, Kartoffel und Rosmarin und das Zucchinistück ohne Käse.",
+      "visit.title": "3 Fountain Street",
+      "visit.text": "Ihre Stadt, gegenüber vom Brunnen. Neun Stehplätze und eine Bank in der Sonne.",
+      "hours.title": "Offen, solange es Pizza gibt",
+      "contact.title": "Etwas anderes?",
+      "contact.lead": "Ein Fest, ein Marktstand, ein verlorener Regenschirm: Schreiben Sie uns.",
+      "contact.name": "Ihr Name",
+      "contact.email": "Ihre E-Mail-Adresse",
+      "contact.message": "Ihre Nachricht",
+      "contact.send": "Senden",
+      "contact.done": "Danke. Wir schreiben bald zurück.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Dieses Stück ist weg",
+      "missing.text": "Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler.",
+      "missing.home": "Zurück zur Theke",
+      "footer.line": "3 Fountain Street, Ihre Stadt",
+      "footer.credits": "Fotos und Logo: mit ChatGPT für diese Vorlage erstellt.",
+      "hours.1.day": "Montag bis Freitag",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "Samstag",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "Sonntag",
+      "hours.3.time": "Geschlossen",
+      "hero.alt": "Lange rechteckige Pizzen in schwarzen Eisenblechen auf einer Stahltheke über blassrosa Fliesen",
+      "burrata.alt": "Ein Stück mit Burrata, Pistazien und Rucola auf weißem Papier",
+      "potato.alt": "Ein Stück mit dünnen Kartoffeln und Rosmarin auf weißem Papier",
+      "tomato.alt": "Ein Stück mit Tomate und Oregano auf weißem Papier",
+      "dimples.alt": "Finger drücken Mulden in den Teig auf einem schwarzen Blech",
+      "crumb.alt": "Ein dickes Stück von der Seite, die Krume voller Luft",
+      "box.alt": "Mehrere Hände greifen in eine Schachtel mit Pizzaquadraten auf einem sonnigen Tisch",
+      "shop.alt": "Der kleine Laden am Mittag, zwei Menschen essen am Brett vor dem Fenster",
+      "scissors.alt": "Hände schneiden eine rechteckige Pizza mit einer großen Schere",
+      "rows.red": "Rot",
+      "rows.white": "Weiß",
+      "rows.sweet": "Süß",
+      "rows.drinks": "Getränke",
+      "rows.tomato-and-oregano": "Tomate und Oregano",
+      "rows.no-cheese-a-lot-of-oil": "Ohne Käse, mit viel Olivenöl",
+      "rows.margherita": "Margherita",
+      "rows.tomato-mozzarella-basil": "Tomate, Mozzarella, Basilikum",
+      "rows.alla-norma": "Alla Norma",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "Tomate, geröstete Aubergine, gesalzene Ricotta",
+      "rows.potato-and-rosemary": "Kartoffel und Rosmarin",
+      "rows.thin-potatoes-rosemary-salt": "Dünne Kartoffeln, Rosmarin, Salz",
+      "rows.burrata-and-pistachio": "Burrata und Pistazie",
+      "rows.topped-cold-with-rocket": "Kalt belegt, mit Rucola",
+      "rows.courgette-flowers": "Zucchiniblüten",
+      "rows.courgette-flowers-mozzarella-anchovy": "Zucchiniblüten, Mozzarella, Sardelle",
+      "rows.four-cheeses": "Vier Käse",
+      "rows.with-a-little-black-pepper": "Mit etwas schwarzem Pfeffer",
+      "rows.apple-and-cinnamon": "Apfel und Zimt",
+      "rows.warm-with-brown-sugar": "Warm, mit braunem Zucker",
+      "rows.hazelnut-cream": "Haselnusscreme",
+      "rows.folded-like-a-sandwich": "Zusammengeklappt wie ein Sandwich",
+      "rows.blood-orange-soda": "Blutorangenlimonade",
+      "rows.a-small-bottle": "Kleine Flasche",
+      "rows.still-or-sparkling-water": "Wasser, still oder mit Kohlensäure",
+      "rows.half-a-litre": "Halber Liter",
+      "rows.lemon-soda": "Zitronenlimonade",
+      "rows.a-small-bottle-cold": "Kleine Flasche, kalt"
+    },
+    "fr": {
+      "site.name": "Trancio Rosa",
+      "home.title": "Accueil",
+      "home.description": "Pizza romaine à la part, coupée aux ciseaux et vendue au poids, dès onze heures et demie.",
+      "hero.title": "Coupée aux ciseaux, vendue au poids",
+      "hero.lead": "Montrez la pizza, montrez combien, et nous coupons. Mangez-la dans la rue ou emportez une plaque entière chez vous.",
+      "hero.slices": "Les parts du jour",
+      "hero.trays": "Commander une plaque",
+      "slices.title": "Parts",
+      "slices.description": "Toutes les parts de Trancio Rosa avec leur prix aux 100 grammes.",
+      "slices.heading": "Les parts du jour",
+      "slices.lead": "Les prix sont aux 100 grammes. Un déjeuner de grande faim en fait environ 250.",
+      "slices.note": "Demandez-nous les allergènes avant de commander.",
+      "slice.1.title": "Burrata et pistache",
+      "slice.1.text": "Pizza blanche, garnie à froid à la sortie du four.",
+      "slice.2.title": "Pomme de terre et romarin",
+      "slice.2.text": "Tranchée fin comme du papier, cuite jusqu’à ce que les bords brunissent.",
+      "slice.3.title": "Tomate et origan",
+      "slice.3.text": "Sans fromage. Celle que nous mangeons nous-mêmes.",
+      "dough.title": "Trois jours au froid",
+      "dough.text": "La pâte contient beaucoup d’eau et lève pendant 72 heures. Voilà pourquoi la part est si haute et pèse si peu.",
+      "dough.oven": "Une nouvelle plaque sort toutes les vingt minutes : il y en a toujours une chaude.",
+      "trays.title": "Plaques",
+      "trays.description": "Commandez une plaque entière de pizza pour le bureau, un anniversaire ou un match.",
+      "trays.band": "Une plaque pour six",
+      "trays.band.text": "Jusqu’à quatre sortes par plaque, coupées en carrés et mises en boîte. Commandez avant 18 heures la veille.",
+      "trays.heading": "Une plaque entière",
+      "trays.lead": "Dites-nous quand vous passez, pour combien de personnes et quelles parts vous voulez. Nous confirmons par e-mail le jour même.",
+      "trays.send": "Envoyer la commande",
+      "trays.done": "Merci. Nous avons votre commande et la confirmons par e-mail aujourd’hui.",
+      "booking.name": "Votre nom",
+      "booking.contact": "Votre adresse e-mail",
+      "booking.date": "Jour du retrait",
+      "booking.time": "Heure du retrait",
+      "booking.people": "Combien de personnes ?",
+      "booking.note": "Quelles parts ?",
+      "faq.title": "Bon à savoir",
+      "faq.mix.q": "Puis-je mélanger les sortes ?",
+      "faq.mix.a": "Oui, jusqu’à quatre par plaque.",
+      "faq.warm.q": "Est-elle chaude quand je la récupère ?",
+      "faq.warm.a": "Elle sort du four dix minutes avant votre heure. Chez vous, cinq minutes à four chaud suffisent.",
+      "faq.vegan.q": "Qu’est-ce qui est végane ?",
+      "faq.vegan.a": "Tomate et origan, pomme de terre et romarin, et la part aux courgettes sans fromage.",
+      "visit.title": "3 Fountain Street",
+      "visit.text": "Votre ville, en face de la fontaine. Neuf places debout et un banc au soleil.",
+      "hours.title": "Ouvert tant qu’il y a de la pizza",
+      "contact.title": "Autre chose ?",
+      "contact.lead": "Une fête, un stand au marché, un parapluie perdu : écrivez-nous.",
+      "contact.name": "Votre nom",
+      "contact.email": "Votre adresse e-mail",
+      "contact.message": "Votre message",
+      "contact.send": "Envoyer",
+      "contact.done": "Merci. Nous vous répondons bientôt.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Cette part est partie",
+      "missing.text": "La page a changé d’adresse, ou l’adresse contient une faute de frappe.",
+      "missing.home": "Retour au comptoir",
+      "footer.line": "3 Fountain Street, votre ville",
+      "footer.credits": "Photographies et logo créés avec ChatGPT pour ce modèle.",
+      "hours.1.day": "Du lundi au vendredi",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "Samedi",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "Dimanche",
+      "hours.3.time": "Fermé",
+      "hero.alt": "De longues pizzas rectangulaires dans des plaques de fer noir sur un comptoir en acier, au-dessus de carreaux rose pâle",
+      "burrata.alt": "Une part à la burrata, aux pistaches et à la roquette sur du papier blanc",
+      "potato.alt": "Une part aux fines pommes de terre et au romarin sur du papier blanc",
+      "tomato.alt": "Une part à la tomate et à l’origan sur du papier blanc",
+      "dimples.alt": "Des doigts creusent la pâte dans une plaque noire",
+      "crumb.alt": "Une part épaisse vue de côté, la mie pleine d’air",
+      "box.alt": "Plusieurs mains se servent dans une boîte de carrés de pizza sur une table au soleil",
+      "shop.alt": "La petite boutique à midi, deux personnes mangent à la tablette près de la fenêtre",
+      "scissors.alt": "Des mains coupent une pizza rectangulaire avec de grands ciseaux",
+      "rows.red": "Rouge",
+      "rows.white": "Blanche",
+      "rows.sweet": "Sucré",
+      "rows.drinks": "Boissons",
+      "rows.tomato-and-oregano": "Tomate et origan",
+      "rows.no-cheese-a-lot-of-oil": "Sans fromage, avec beaucoup d’huile d’olive",
+      "rows.margherita": "Margherita",
+      "rows.tomato-mozzarella-basil": "Tomate, mozzarella, basilic",
+      "rows.alla-norma": "Alla Norma",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "Tomate, aubergine rôtie, ricotta salée",
+      "rows.potato-and-rosemary": "Pomme de terre et romarin",
+      "rows.thin-potatoes-rosemary-salt": "Fines pommes de terre, romarin, sel",
+      "rows.burrata-and-pistachio": "Burrata et pistache",
+      "rows.topped-cold-with-rocket": "Garnie à froid, avec de la roquette",
+      "rows.courgette-flowers": "Fleurs de courgette",
+      "rows.courgette-flowers-mozzarella-anchovy": "Fleurs de courgette, mozzarella, anchois",
+      "rows.four-cheeses": "Quatre fromages",
+      "rows.with-a-little-black-pepper": "Avec un peu de poivre noir",
+      "rows.apple-and-cinnamon": "Pomme et cannelle",
+      "rows.warm-with-brown-sugar": "Tiède, au sucre roux",
+      "rows.hazelnut-cream": "Crème de noisette",
+      "rows.folded-like-a-sandwich": "Pliée comme un sandwich",
+      "rows.blood-orange-soda": "Soda à l’orange sanguine",
+      "rows.a-small-bottle": "Petite bouteille",
+      "rows.still-or-sparkling-water": "Eau plate ou gazeuse",
+      "rows.half-a-litre": "Un demi-litre",
+      "rows.lemon-soda": "Citronnade pétillante",
+      "rows.a-small-bottle-cold": "Petite bouteille, bien fraîche"
+    },
+    "cs": {
+      "site.name": "Trancio Rosa",
+      "home.title": "Domů",
+      "home.description": "Římská pizza na kousky, stříhaná nůžkami a prodávaná na váhu, od půl dvanácté.",
+      "hero.title": "Stříhaná nůžkami, na váhu",
+      "hero.lead": "Ukažte na pizzu a kolik jí chcete, a my ustřihneme. Snězte ji na ulici, nebo si odneste domů celý plech.",
+      "hero.slices": "Dnešní kousky",
+      "hero.trays": "Objednat plech",
+      "slices.title": "Kousky",
+      "slices.description": "Všechny kousky v Trancio Rosa s cenou za 100 gramů.",
+      "slices.heading": "Dnešní kousky",
+      "slices.lead": "Ceny jsou za 100 gramů. Hladový oběd má asi 250.",
+      "slices.note": "Na alergeny se nás zeptejte před objednáním.",
+      "slice.1.title": "Burrata a pistácie",
+      "slice.1.text": "Bílá pizza, po upečení obložená za studena.",
+      "slice.2.title": "Brambory a rozmarýn",
+      "slice.2.text": "Nakrájené tence jako papír a pečené, dokud okraje nezhnědnou.",
+      "slice.3.title": "Rajče a oregano",
+      "slice.3.text": "Bez sýra. Tu jíme my sami.",
+      "dough.title": "Tři dny v chladu",
+      "dough.text": "V těstě je hodně vody a kyne 72 hodin. Proto je kousek tak vysoký a váží tak málo.",
+      "dough.oven": "Každých dvacet minut pečeme nový plech, takže je vždycky nějaký teplý.",
+      "trays.title": "Plechy",
+      "trays.description": "Objednejte celý plech pizzy do kanceláře, na narozeniny nebo k zápasu.",
+      "trays.band": "Jeden plech pro šest",
+      "trays.band.text": "Až čtyři druhy na jednom plechu, nastříhané na čtverce a zabalené. Objednejte do šesti večer předchozího dne.",
+      "trays.heading": "Objednat plech",
+      "trays.lead": "Napište nám, kdy si ho vyzvednete, kolik vás bude jíst a které kousky chcete. Potvrdíme e-mailem ještě týž den.",
+      "trays.send": "Odeslat objednávku",
+      "trays.done": "Děkujeme. Objednávku máme a dnes ji potvrdíme e-mailem.",
+      "booking.name": "Vaše jméno",
+      "booking.contact": "Vaše e-mailová adresa",
+      "booking.date": "Den vyzvednutí",
+      "booking.time": "Čas vyzvednutí",
+      "booking.people": "Kolik vás bude jíst?",
+      "booking.note": "Které kousky?",
+      "faq.title": "Než objednáte",
+      "faq.mix.q": "Můžu kombinovat druhy?",
+      "faq.mix.a": "Ano, až čtyři na jednom plechu.",
+      "faq.warm.q": "Bude při vyzvednutí teplá?",
+      "faq.warm.a": "Z trouby jde deset minut před vaším časem. Doma stačí pět minut v horké troubě.",
+      "faq.vegan.q": "Co je veganské?",
+      "faq.vegan.a": "Rajče a oregano, brambory a rozmarýn a cuketový kousek bez sýra.",
+      "visit.title": "3 Fountain Street",
+      "visit.text": "Vaše město, naproti kašně. Devět míst k stání a lavička na slunci.",
+      "hours.title": "Otevřeno, dokud je pizza",
+      "contact.title": "Něco jiného?",
+      "contact.lead": "Oslava, stánek na trhu, ztracený deštník: napište nám.",
+      "contact.name": "Vaše jméno",
+      "contact.email": "Vaše e-mailová adresa",
+      "contact.message": "Vaše zpráva",
+      "contact.send": "Odeslat",
+      "contact.done": "Děkujeme. Brzy odepíšeme.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Tenhle kousek je pryč",
+      "missing.text": "Stránka se přestěhovala, nebo je v adrese překlep.",
+      "missing.home": "Zpět k pultu",
+      "footer.line": "3 Fountain Street, vaše město",
+      "footer.credits": "Fotografie a logo vytvořené pomocí ChatGPT pro tuto šablonu.",
+      "hours.1.day": "Pondělí až pátek",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "Sobota",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "Neděle",
+      "hours.3.time": "Zavřeno",
+      "hero.alt": "Dlouhé obdélníkové pizzy v černých železných pleších na ocelovém pultu nad bledě růžovými obkladačkami",
+      "burrata.alt": "Kousek s burratou, pistáciemi a rukolou na bílém papíře",
+      "potato.alt": "Kousek s tenkými bramborami a rozmarýnem na bílém papíře",
+      "tomato.alt": "Kousek s rajčaty a oreganem na bílém papíře",
+      "dimples.alt": "Prsty tisknou důlky do těsta na černém plechu",
+      "crumb.alt": "Tlustý kousek z boku, střídka plná vzduchu",
+      "box.alt": "Několik rukou sahá do krabice se čtverci pizzy na slunném stole",
+      "shop.alt": "Malý obchod v poledne, dva lidé jedí u pultíku u okna",
+      "scissors.alt": "Ruce stříhají obdélníkovou pizzu velkými nůžkami",
+      "rows.red": "Červené",
+      "rows.white": "Bílé",
+      "rows.sweet": "Sladké",
+      "rows.drinks": "Nápoje",
+      "rows.tomato-and-oregano": "Rajče a oregano",
+      "rows.no-cheese-a-lot-of-oil": "Bez sýra, hodně oleje",
+      "rows.margherita": "Margherita",
+      "rows.tomato-mozzarella-basil": "Rajče, mozzarella, bazalka",
+      "rows.alla-norma": "Alla Norma",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "Rajče, pečený lilek, slaná ricotta",
+      "rows.potato-and-rosemary": "Brambory a rozmarýn",
+      "rows.thin-potatoes-rosemary-salt": "Tenké brambory, rozmarýn, sůl",
+      "rows.burrata-and-pistachio": "Burrata a pistácie",
+      "rows.topped-cold-with-rocket": "Obložená zastudena, s rukolou",
+      "rows.courgette-flowers": "Cuketové květy",
+      "rows.courgette-flowers-mozzarella-anchovy": "Cuketové květy, mozzarella, ančovičky",
+      "rows.four-cheeses": "Čtyři sýry",
+      "rows.with-a-little-black-pepper": "S trochou černého pepře",
+      "rows.apple-and-cinnamon": "Jablko a skořice",
+      "rows.warm-with-brown-sugar": "Teplé, s hnědým cukrem",
+      "rows.hazelnut-cream": "Lískooříškový krém",
+      "rows.folded-like-a-sandwich": "Přeložená jako sendvič",
+      "rows.blood-orange-soda": "Limonáda z červených pomerančů",
+      "rows.a-small-bottle": "Malá lahev",
+      "rows.still-or-sparkling-water": "Voda neperlivá nebo perlivá",
+      "rows.half-a-litre": "Půl litru",
+      "rows.lemon-soda": "Citronová limonáda",
+      "rows.a-small-bottle-cold": "Malá lahev, vychlazená"
+    },
+    "da": {
+      "site.name": "Trancio Rosa",
+      "home.title": "Forside",
+      "home.description": "Romersk pizza i stykker, klippet med saks og solgt efter vægt, fra halv tolv.",
+      "hero.title": "Klippet med saks, solgt efter vægt",
+      "hero.lead": "Peg på pizzaen, vis os hvor meget, så klipper vi. Spis den på gaden, eller tag en hel plade med hjem.",
+      "hero.slices": "Dagens stykker",
+      "hero.trays": "Bestil en plade",
+      "slices.title": "Stykker",
+      "slices.description": "Alle stykker hos Trancio Rosa med pris pr. 100 gram.",
+      "slices.heading": "Dagens stykker",
+      "slices.lead": "Priserne er pr. 100 gram. En sulten frokost er omkring 250.",
+      "slices.note": "Spørg os om allergener, før du bestiller.",
+      "slice.1.title": "Burrata og pistacie",
+      "slice.1.text": "Hvid pizza med koldt fyld efter ovnen.",
+      "slice.2.title": "Kartoffel og rosmarin",
+      "slice.2.text": "Skåret tyndt som papir og bagt, til kanterne bliver brune.",
+      "slice.3.title": "Tomat og oregano",
+      "slice.3.text": "Uden ost. Det er den, vi selv spiser.",
+      "dough.title": "Tre dage på køl",
+      "dough.text": "Dejen er fuld af vand og hæver i 72 timer. Derfor er stykket så højt og vejer så lidt.",
+      "dough.oven": "Vi bager en ny plade hvert tyvende minut, så der er altid en varm.",
+      "trays.title": "Plader",
+      "trays.description": "Bestil en hel plade pizza til kontoret, en fødselsdag eller en kamp.",
+      "trays.band": "Én plade til seks",
+      "trays.band.text": "Op til fire slags på én plade, klippet i firkanter og pakket i æske. Bestil inden klokken seks aftenen før.",
+      "trays.heading": "Bestil en plade",
+      "trays.lead": "Skriv, hvornår du henter, hvor mange der skal spise, og hvilke stykker du vil have. Vi bekræfter på e-mail samme dag.",
+      "trays.send": "Send bestillingen",
+      "trays.done": "Tak. Vi har din bestilling og bekræfter den på e-mail i dag.",
+      "booking.name": "Dit navn",
+      "booking.contact": "Din e-mailadresse",
+      "booking.date": "Afhentningsdag",
+      "booking.time": "Afhentningstid",
+      "booking.people": "Hvor mange skal spise?",
+      "booking.note": "Hvilke stykker?",
+      "faq.title": "Før du bestiller",
+      "faq.mix.q": "Kan jeg blande slags?",
+      "faq.mix.a": "Ja, op til fire på én plade.",
+      "faq.warm.q": "Er den varm, når jeg henter den?",
+      "faq.warm.a": "Den kommer ud af ovnen ti minutter før din tid. Hjemme er fem minutter i en varm ovn nok.",
+      "faq.vegan.q": "Hvad er vegansk?",
+      "faq.vegan.a": "Tomat og oregano, kartoffel og rosmarin og squashstykket uden ost.",
+      "visit.title": "3 Fountain Street",
+      "visit.text": "Din by, over for springvandet. Ni ståpladser og en bænk i solen.",
+      "hours.title": "Åbent, så længe der er pizza",
+      "contact.title": "Noget andet?",
+      "contact.lead": "En fest, en markedsbod, en glemt paraply: skriv til os.",
+      "contact.name": "Dit navn",
+      "contact.email": "Din e-mailadresse",
+      "contact.message": "Din besked",
+      "contact.send": "Send",
+      "contact.done": "Tak. Vi skriver snart tilbage.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Stykket er væk",
+      "missing.text": "Siden er flyttet, eller der er en slåfejl i adressen.",
+      "missing.home": "Tilbage til disken",
+      "footer.line": "3 Fountain Street, din by",
+      "footer.credits": "Fotografier og logo lavet med ChatGPT til denne skabelon.",
+      "hours.1.day": "Mandag til fredag",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "Lørdag",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "Søndag",
+      "hours.3.time": "Lukket",
+      "hero.alt": "Lange firkantede pizzaer i sorte jernplader på en ståldisk over lyserøde fliser",
+      "burrata.alt": "Et stykke med burrata, pistacie og rucola på hvidt papir",
+      "potato.alt": "Et stykke med tynde kartofler og rosmarin på hvidt papir",
+      "tomato.alt": "Et stykke med tomat og oregano på hvidt papir",
+      "dimples.alt": "Fingre trykker fordybninger i dejen på en sort plade",
+      "crumb.alt": "Et tykt stykke fra siden, krummen er fuld af luft",
+      "box.alt": "Flere hænder rækker ned i en æske med pizzafirkanter på et solbeskinnet bord",
+      "shop.alt": "Den lille butik ved middagstid, to personer spiser ved hylden i vinduet",
+      "scissors.alt": "Hænder klipper en firkantet pizza med en stor saks",
+      "rows.red": "Rød",
+      "rows.white": "Hvid",
+      "rows.sweet": "Sødt",
+      "rows.drinks": "Drikke",
+      "rows.tomato-and-oregano": "Tomat og oregano",
+      "rows.no-cheese-a-lot-of-oil": "Uden ost, masser af olie",
+      "rows.margherita": "Margherita",
+      "rows.tomato-mozzarella-basil": "Tomat, mozzarella, basilikum",
+      "rows.alla-norma": "Alla Norma",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "Tomat, ristet aubergine, saltet ricotta",
+      "rows.potato-and-rosemary": "Kartoffel og rosmarin",
+      "rows.thin-potatoes-rosemary-salt": "Tynde kartofler, rosmarin, salt",
+      "rows.burrata-and-pistachio": "Burrata og pistacie",
+      "rows.topped-cold-with-rocket": "Lagt på kold, med rucola",
+      "rows.courgette-flowers": "Squashblomster",
+      "rows.courgette-flowers-mozzarella-anchovy": "Squashblomster, mozzarella, ansjos",
+      "rows.four-cheeses": "Fire oste",
+      "rows.with-a-little-black-pepper": "Med lidt sort peber",
+      "rows.apple-and-cinnamon": "Æble og kanel",
+      "rows.warm-with-brown-sugar": "Varm, med brun farin",
+      "rows.hazelnut-cream": "Hasselnøddecreme",
+      "rows.folded-like-a-sandwich": "Foldet som en sandwich",
+      "rows.blood-orange-soda": "Blodappelsinsodavand",
+      "rows.a-small-bottle": "En lille flaske",
+      "rows.still-or-sparkling-water": "Vand med eller uden brus",
+      "rows.half-a-litre": "En halv liter",
+      "rows.lemon-soda": "Citronsodavand",
+      "rows.a-small-bottle-cold": "En lille flaske, kold"
+    },
+    "ar": {
+      "site.name": "Trancio Rosa",
+      "home.title": "الرئيسية",
+      "home.description": "بيتزا رومانية بالقطعة، تُقصّ بالمقص وتُباع بالوزن، ابتداءً من الحادية عشرة والنصف.",
+      "hero.title": "تُقصّ بالمقص وتُباع بالوزن",
+      "hero.lead": "أشر إلى البيتزا وأرنا الكمية، ونحن نقصّها. كُلها في الشارع أو خذ صينية كاملة إلى البيت.",
+      "hero.slices": "قطع اليوم",
+      "hero.trays": "اطلب صينية",
+      "slices.title": "القطع",
+      "slices.description": "كل قطع Trancio Rosa مع سعر كل 100 غرام.",
+      "slices.heading": "قطع اليوم",
+      "slices.lead": "الأسعار لكل 100 غرام. غداء الجائع نحو 250.",
+      "slices.note": "اسألنا عن مسببات الحساسية قبل الطلب.",
+      "slice.1.title": "بوراتا وفستق",
+      "slice.1.text": "بيتزا بيضاء تُضاف إليها الإضافات باردة بعد الخبز.",
+      "slice.2.title": "بطاطا وإكليل الجبل",
+      "slice.2.text": "شرائح رقيقة كالورق تُخبز حتى تحمرّ أطرافها.",
+      "slice.3.title": "طماطم وأوريغانو",
+      "slice.3.text": "بلا جبن. هذه التي نأكلها نحن.",
+      "dough.title": "ثلاثة أيام في البرد",
+      "dough.text": "العجين غني بالماء ويختمر 72 ساعة. لهذا تكون القطعة عالية وخفيفة الوزن.",
+      "dough.oven": "نخبز صينية جديدة كل عشرين دقيقة، فهناك دائمًا واحدة ساخنة.",
+      "trays.title": "الصواني",
+      "trays.description": "اطلب صينية بيتزا كاملة للمكتب أو لعيد ميلاد أو لمباراة.",
+      "trays.band": "صينية تكفي ستة",
+      "trays.band.text": "حتى أربعة أنواع في الصينية الواحدة، مقصوصة مربعات ومعبأة في علبة. اطلب قبل السادسة من مساء اليوم السابق.",
+      "trays.heading": "اطلب صينية",
+      "trays.lead": "أخبرنا متى ستستلمها وكم شخصًا سيأكل وأي القطع تريد. نؤكد بالبريد الإلكتروني في اليوم نفسه.",
+      "trays.send": "أرسل الطلب",
+      "trays.done": "شكرًا. وصلنا طلبك وسنؤكده بالبريد الإلكتروني اليوم.",
+      "booking.name": "اسمك",
+      "booking.contact": "بريدك الإلكتروني",
+      "booking.date": "يوم الاستلام",
+      "booking.time": "وقت الاستلام",
+      "booking.people": "كم شخصًا سيأكل؟",
+      "booking.note": "أي القطع؟",
+      "faq.title": "قبل أن تطلب",
+      "faq.mix.q": "هل يمكنني خلط الأنواع؟",
+      "faq.mix.a": "نعم، حتى أربعة في الصينية الواحدة.",
+      "faq.warm.q": "هل تكون ساخنة عند الاستلام؟",
+      "faq.warm.a": "تخرج من الفرن قبل موعدك بعشر دقائق. وفي البيت تكفيها خمس دقائق في فرن ساخن.",
+      "faq.vegan.q": "ما الخيارات النباتية الصرفة؟",
+      "faq.vegan.a": "الطماطم والأوريغانو، والبطاطا وإكليل الجبل، وقطعة الكوسا بلا جبن.",
+      "visit.title": "3 Fountain Street",
+      "visit.text": "مدينتك، مقابل النافورة. تسعة أماكن للوقوف ومقعد في الشمس.",
+      "hours.title": "نفتح ما دامت هناك بيتزا",
+      "contact.title": "أمر آخر؟",
+      "contact.lead": "حفلة أو كشك في السوق أو مظلة ضائعة: اكتب لنا.",
+      "contact.name": "اسمك",
+      "contact.email": "بريدك الإلكتروني",
+      "contact.message": "رسالتك",
+      "contact.send": "إرسال",
+      "contact.done": "شكرًا. سنرد عليك قريبًا.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "نفدت هذه القطعة",
+      "missing.text": "انتقلت الصفحة أو أن في العنوان خطأً مطبعيًا.",
+      "missing.home": "العودة إلى الواجهة",
+      "footer.line": "3 Fountain Street، مدينتك",
+      "footer.credits": "الصور والشعار مصنوعة باستخدام ChatGPT لهذا القالب.",
+      "hours.1.day": "من الاثنين إلى الجمعة",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "السبت",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "الأحد",
+      "hours.3.time": "مغلق",
+      "hero.alt": "بيتزا مستطيلة طويلة في صوانٍ حديدية سوداء على منضدة فولاذية فوق بلاط وردي فاتح",
+      "burrata.alt": "قطعة بالبوراتا والفستق والجرجير على ورق أبيض",
+      "potato.alt": "قطعة ببطاطا رقيقة وإكليل الجبل على ورق أبيض",
+      "tomato.alt": "قطعة بالطماطم والأوريغانو على ورق أبيض",
+      "dimples.alt": "أصابع تضغط حفرًا في العجين داخل صينية سوداء",
+      "crumb.alt": "قطعة سميكة من الجانب ولبّها مليء بالهواء",
+      "box.alt": "أيدٍ عدة تمتد إلى علبة من مربعات البيتزا على طاولة مشمسة",
+      "shop.alt": "المحل الصغير وقت الظهيرة، وشخصان يأكلان عند الرف قرب النافذة",
+      "scissors.alt": "يدان تقصّان بيتزا مستطيلة بمقص كبير",
+      "rows.red": "حمراء",
+      "rows.white": "بيضاء",
+      "rows.sweet": "حلو",
+      "rows.drinks": "مشروبات",
+      "rows.tomato-and-oregano": "طماطم وأوريغانو",
+      "rows.no-cheese-a-lot-of-oil": "بلا جبن وبكثير من الزيت",
+      "rows.margherita": "مارغريتا",
+      "rows.tomato-mozzarella-basil": "طماطم وموزاريلا وريحان",
+      "rows.alla-norma": "ألا نورما",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "طماطم وباذنجان مشوي وريكوتا مملحة",
+      "rows.potato-and-rosemary": "بطاطا وإكليل الجبل",
+      "rows.thin-potatoes-rosemary-salt": "شرائح بطاطا رقيقة وإكليل الجبل وملح",
+      "rows.burrata-and-pistachio": "بوراتا وفستق",
+      "rows.topped-cold-with-rocket": "توضع باردة بعد الخبز، مع الجرجير",
+      "rows.courgette-flowers": "أزهار الكوسا",
+      "rows.courgette-flowers-mozzarella-anchovy": "أزهار الكوسا وموزاريلا وأنشوجة",
+      "rows.four-cheeses": "أربعة أجبان",
+      "rows.with-a-little-black-pepper": "مع قليل من الفلفل الأسود",
+      "rows.apple-and-cinnamon": "تفاح وقرفة",
+      "rows.warm-with-brown-sugar": "دافئة مع سكر بني",
+      "rows.hazelnut-cream": "كريمة البندق",
+      "rows.folded-like-a-sandwich": "مطوية كالشطيرة",
+      "rows.blood-orange-soda": "صودا البرتقال الأحمر",
+      "rows.a-small-bottle": "زجاجة صغيرة",
+      "rows.still-or-sparkling-water": "ماء عادي أو فوّار",
+      "rows.half-a-litre": "نصف لتر",
+      "rows.lemon-soda": "صودا بالليمون",
+      "rows.a-small-bottle-cold": "زجاجة صغيرة باردة"
+    },
+    "zh-CN": {
+      "site.name": "Trancio Rosa",
+      "home.title": "首页",
+      "home.description": "罗马式切块披萨，用剪刀剪、按重量卖，十一点半开始。",
+      "hero.title": "剪刀剪，按重量卖",
+      "hero.lead": "指一指披萨，比一比要多少，我们就剪给您。可以在街边吃，也可以带一整盘回家。",
+      "hero.slices": "今日披萨",
+      "hero.trays": "订一整盘",
+      "slices.title": "切块",
+      "slices.description": "Trancio Rosa 的所有披萨和每 100 克价格。",
+      "slices.heading": "今日披萨",
+      "slices.lead": "价格按 100 克计算。饿的时候，一顿午饭大约 250 克。",
+      "slices.note": "点单前请向我们询问过敏原。",
+      "slice.1.title": "布拉塔奶酪开心果",
+      "slice.1.text": "白披萨，出炉后再铺冷料。",
+      "slice.2.title": "土豆迷迭香",
+      "slice.2.text": "切得像纸一样薄，烤到边缘焦黄。",
+      "slice.3.title": "番茄牛至",
+      "slice.3.text": "不加奶酪。我们自己吃的就是这一款。",
+      "dough.title": "冷藏三天",
+      "dough.text": "面团含水量很高，发酵 72 小时。所以披萨又厚又轻。",
+      "dough.oven": "每二十分钟出一盘新的，所以总有热的。",
+      "trays.title": "整盘",
+      "trays.description": "为办公室、生日或看球订一整盘披萨。",
+      "trays.band": "一盘够六个人",
+      "trays.band.text": "一盘最多四种口味，剪成方块装盒。请在前一天晚上六点前预订。",
+      "trays.heading": "订一整盘",
+      "trays.lead": "告诉我们取餐时间、用餐人数和想要的口味。我们当天用邮件确认。",
+      "trays.send": "提交订单",
+      "trays.done": "谢谢。订单已收到，我们今天会用邮件确认。",
+      "booking.name": "您的姓名",
+      "booking.contact": "您的邮箱地址",
+      "booking.date": "取餐日期",
+      "booking.time": "取餐时间",
+      "booking.people": "几个人吃？",
+      "booking.note": "要哪些口味？",
+      "faq.title": "预订须知",
+      "faq.mix.q": "可以混搭口味吗？",
+      "faq.mix.a": "可以，一盘最多四种。",
+      "faq.warm.q": "取的时候是热的吗？",
+      "faq.warm.a": "在您来取的十分钟前出炉。回家后用热烤箱烤五分钟就好。",
+      "faq.vegan.q": "有哪些是纯素的？",
+      "faq.vegan.a": "番茄牛至、土豆迷迭香，以及不加奶酪的西葫芦披萨。",
+      "visit.title": "Fountain Street 3 号",
+      "visit.text": "您的城市，喷泉对面。店内有九个站位，门口有一张晒得到太阳的长椅。",
+      "hours.title": "卖完为止",
+      "contact.title": "有别的事？",
+      "contact.lead": "派对、集市摊位、丢了的雨伞：写信给我们。",
+      "contact.name": "您的姓名",
+      "contact.email": "您的邮箱地址",
+      "contact.message": "您的留言",
+      "contact.send": "发送",
+      "contact.done": "谢谢。我们很快回复。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "这块卖完了",
+      "missing.text": "页面已移走，或者地址有拼写错误。",
+      "missing.home": "回到柜台",
+      "footer.line": "您的城市，Fountain Street 3 号",
+      "footer.credits": "照片和标志由 ChatGPT 为此模板制作。",
+      "hours.1.day": "周一至周五",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "周六",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "周日",
+      "hours.3.time": "休息",
+      "hero.alt": "长方形披萨放在黑铁盘里，摆在钢制柜台上，下面是浅粉色瓷砖",
+      "burrata.alt": "白纸上的布拉塔奶酪开心果芝麻菜披萨",
+      "potato.alt": "白纸上的一块披萨，铺着薄土豆片和迷迭香",
+      "tomato.alt": "白纸上的一块番茄牛至披萨",
+      "dimples.alt": "手指在黑色烤盘里的面团上按出小窝",
+      "crumb.alt": "厚厚一块披萨的侧面，内部充满气孔",
+      "box.alt": "阳光下的桌上，几只手伸向一盒方块披萨",
+      "shop.alt": "中午的小店，两个人在窗边的台面旁吃披萨",
+      "scissors.alt": "双手用大剪刀剪开长方形披萨",
+      "rows.red": "红酱",
+      "rows.white": "白酱",
+      "rows.sweet": "甜味",
+      "rows.drinks": "饮品",
+      "rows.tomato-and-oregano": "番茄牛至",
+      "rows.no-cheese-a-lot-of-oil": "不加奶酪，多放橄榄油",
+      "rows.margherita": "玛格丽特",
+      "rows.tomato-mozzarella-basil": "番茄、马苏里拉、罗勒",
+      "rows.alla-norma": "诺尔玛风味",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "番茄、烤茄子、咸里科塔奶酪",
+      "rows.potato-and-rosemary": "土豆迷迭香",
+      "rows.thin-potatoes-rosemary-salt": "薄土豆片、迷迭香、盐",
+      "rows.burrata-and-pistachio": "布拉塔奶酪开心果",
+      "rows.topped-cold-with-rocket": "出炉后冷铺，配芝麻菜",
+      "rows.courgette-flowers": "西葫芦花",
+      "rows.courgette-flowers-mozzarella-anchovy": "西葫芦花、马苏里拉、鳀鱼",
+      "rows.four-cheeses": "四种奶酪",
+      "rows.with-a-little-black-pepper": "撒少许黑胡椒",
+      "rows.apple-and-cinnamon": "苹果肉桂",
+      "rows.warm-with-brown-sugar": "温热，撒红糖",
+      "rows.hazelnut-cream": "榛子酱",
+      "rows.folded-like-a-sandwich": "像三明治一样对折",
+      "rows.blood-orange-soda": "血橙汽水",
+      "rows.a-small-bottle": "小瓶",
+      "rows.still-or-sparkling-water": "纯净水或气泡水",
+      "rows.half-a-litre": "半升",
+      "rows.lemon-soda": "柠檬汽水",
+      "rows.a-small-bottle-cold": "小瓶，冰镇"
+    },
+    "zh-TW": {
+      "site.name": "Trancio Rosa",
+      "home.title": "首頁",
+      "home.description": "羅馬式切塊披薩，用剪刀剪、秤重賣，十一點半開始。",
+      "hero.title": "剪刀剪，秤重賣",
+      "hero.lead": "指一指披薩，比一比要多少，我們就剪給您。可以在街邊吃，也可以帶一整盤回家。",
+      "hero.slices": "今日披薩",
+      "hero.trays": "訂一整盤",
+      "slices.title": "切塊",
+      "slices.description": "Trancio Rosa 的所有披薩和每 100 公克價格。",
+      "slices.heading": "今日披薩",
+      "slices.lead": "價格以 100 公克計算。肚子餓時，一頓午餐大約 250 公克。",
+      "slices.note": "點餐前請向我們詢問過敏原。",
+      "slice.1.title": "布拉塔起司開心果",
+      "slice.1.text": "白披薩，出爐後再鋪冷料。",
+      "slice.2.title": "馬鈴薯迷迭香",
+      "slice.2.text": "切得像紙一樣薄，烤到邊緣焦黃。",
+      "slice.3.title": "番茄奧勒岡",
+      "slice.3.text": "不加起司。我們自己吃的就是這一款。",
+      "dough.title": "冷藏三天",
+      "dough.text": "麵團含水量很高，發酵 72 小時。所以披薩又厚又輕。",
+      "dough.oven": "每二十分鐘出一盤新的，所以總有熱的。",
+      "trays.title": "整盤",
+      "trays.description": "為辦公室、生日或看球訂一整盤披薩。",
+      "trays.band": "一盤夠六個人",
+      "trays.band.text": "一盤最多四種口味，剪成方塊裝盒。請在前一天晚上六點前預訂。",
+      "trays.heading": "訂一整盤",
+      "trays.lead": "告訴我們取餐時間、用餐人數和想要的口味。我們當天以電子郵件確認。",
+      "trays.send": "送出訂單",
+      "trays.done": "謝謝。訂單已收到，我們今天會以電子郵件確認。",
+      "booking.name": "您的姓名",
+      "booking.contact": "您的電子郵件地址",
+      "booking.date": "取餐日期",
+      "booking.time": "取餐時間",
+      "booking.people": "幾個人吃？",
+      "booking.note": "要哪些口味？",
+      "faq.title": "預訂須知",
+      "faq.mix.q": "可以混搭口味嗎？",
+      "faq.mix.a": "可以，一盤最多四種。",
+      "faq.warm.q": "取的時候是熱的嗎？",
+      "faq.warm.a": "在您來取的十分鐘前出爐。回家後用熱烤箱烤五分鐘就好。",
+      "faq.vegan.q": "有哪些是純素的？",
+      "faq.vegan.a": "番茄奧勒岡、馬鈴薯迷迭香，以及不加起司的櫛瓜披薩。",
+      "visit.title": "Fountain Street 3 號",
+      "visit.text": "您的城市，噴泉對面。店內有九個站位，門口有一張曬得到太陽的長椅。",
+      "hours.title": "賣完為止",
+      "contact.title": "有別的事？",
+      "contact.lead": "派對、市集攤位、掉了的雨傘：寫信給我們。",
+      "contact.name": "您的姓名",
+      "contact.email": "您的電子郵件地址",
+      "contact.message": "您的留言",
+      "contact.send": "傳送",
+      "contact.done": "謝謝。我們很快回覆。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "這塊賣完了",
+      "missing.text": "頁面已移走，或者網址有錯字。",
+      "missing.home": "回到櫃檯",
+      "footer.line": "您的城市，Fountain Street 3 號",
+      "footer.credits": "照片和標誌由 ChatGPT 為此範本製作。",
+      "hours.1.day": "週一至週五",
+      "hours.1.time": "11:30–20:00",
+      "hours.2.day": "週六",
+      "hours.2.time": "11:30–22:00",
+      "hours.3.day": "週日",
+      "hours.3.time": "休息",
+      "hero.alt": "長方形披薩放在黑鐵盤裡，擺在鋼製櫃檯上，下面是淺粉色瓷磚",
+      "burrata.alt": "白紙上的布拉塔起司開心果芝麻菜披薩",
+      "potato.alt": "白紙上的一塊披薩，鋪著薄馬鈴薯片和迷迭香",
+      "tomato.alt": "白紙上的一塊番茄奧勒岡披薩",
+      "dimples.alt": "手指在黑色烤盤裡的麵團上按出小窩",
+      "crumb.alt": "厚厚一塊披薩的側面，內部充滿氣孔",
+      "box.alt": "陽光下的桌上，幾隻手伸向一盒方塊披薩",
+      "shop.alt": "中午的小店，兩個人在窗邊的檯面旁吃披薩",
+      "scissors.alt": "雙手用大剪刀剪開長方形披薩",
+      "rows.red": "紅醬",
+      "rows.white": "白醬",
+      "rows.sweet": "甜味",
+      "rows.drinks": "飲品",
+      "rows.tomato-and-oregano": "番茄奧勒岡",
+      "rows.no-cheese-a-lot-of-oil": "不加起司，多放橄欖油",
+      "rows.margherita": "瑪格麗特",
+      "rows.tomato-mozzarella-basil": "番茄、莫札瑞拉、羅勒",
+      "rows.alla-norma": "諾瑪風味",
+      "rows.tomato-roasted-aubergine-salted-ricotta": "番茄、烤茄子、鹹瑞可塔起司",
+      "rows.potato-and-rosemary": "馬鈴薯迷迭香",
+      "rows.thin-potatoes-rosemary-salt": "薄馬鈴薯片、迷迭香、鹽",
+      "rows.burrata-and-pistachio": "布拉塔起司開心果",
+      "rows.topped-cold-with-rocket": "出爐後冷鋪，配芝麻菜",
+      "rows.courgette-flowers": "櫛瓜花",
+      "rows.courgette-flowers-mozzarella-anchovy": "櫛瓜花、莫札瑞拉、鯷魚",
+      "rows.four-cheeses": "四種起司",
+      "rows.with-a-little-black-pepper": "撒少許黑胡椒",
+      "rows.apple-and-cinnamon": "蘋果肉桂",
+      "rows.warm-with-brown-sugar": "溫熱，撒紅糖",
+      "rows.hazelnut-cream": "榛果醬",
+      "rows.folded-like-a-sandwich": "像三明治一樣對折",
+      "rows.blood-orange-soda": "血橙汽水",
+      "rows.a-small-bottle": "小瓶",
+      "rows.still-or-sparkling-water": "純水或氣泡水",
+      "rows.half-a-litre": "半公升",
+      "rows.lemon-soda": "檸檬汽水",
+      "rows.a-small-bottle-cold": "小瓶，冰鎮"
+    }
+  }
+}

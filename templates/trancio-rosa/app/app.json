@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "trancio-rosa",
+  "name": "Trancio Rosa",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "trancio-rosa.description",
+    "fallback": "A pizza-by-the-slice counter: the slices, and the trays people order."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.23"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Trancio Rosa"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

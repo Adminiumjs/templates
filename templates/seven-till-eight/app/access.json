@@ -1,0 +1,89 @@
+{
+  "publicAccess": [
+    {
+      "table": "visits",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "place",
+        "room",
+        "day",
+        "part",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "place",
+        "room",
+        "day",
+        "part"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "place",
+            "max": 120,
+            "digits": 4
+          },
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "kitchens",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "rank",
+        "name",
+        "notes",
+        "price"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "rank.asc"
+      }
+    },
+    {
+      "table": "materials",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "rank",
+        "name",
+        "notes",
+        "life"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "rank.asc"
+      }
+    }
+  ]
+}

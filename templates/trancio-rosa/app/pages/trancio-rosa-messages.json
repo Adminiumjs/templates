@@ -1,0 +1,16 @@
+{
+  "ref": "trancio-rosa-messages",
+  "template": "page-crud",
+  "title": {
+    "key": "trancio-rosa.messages",
+    "fallback": "Messages"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "messages"
+  }
+}

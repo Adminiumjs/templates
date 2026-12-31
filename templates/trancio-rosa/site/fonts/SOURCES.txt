@@ -1,0 +1,3 @@
+unbounded-700.woff2 https://raw.githubusercontent.com/w3f/unbounded/main/WOFF/Unbounded-Bold.woff2
+schibsted-grotesk-400.woff2 https://raw.githubusercontent.com/schibsted/schibsted-grotesk/main/fonts/webfonts/SchibstedGrotesk-Regular.woff2
+schibsted-grotesk-700.woff2 https://raw.githubusercontent.com/schibsted/schibsted-grotesk/main/fonts/webfonts/SchibstedGrotesk-Bold.woff2

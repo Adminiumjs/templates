@@ -1,0 +1,16 @@
+{
+  "ref": "spot-height-projects",
+  "template": "page-crud",
+  "title": {
+    "key": "spot-height.projects",
+    "fallback": "Projects"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "building-2",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "projects"
+  }
+}

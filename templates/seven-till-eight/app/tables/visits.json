@@ -1,0 +1,115 @@
+{
+  "ref": "visits",
+  "label": {
+    "en-US": "Visit"
+  },
+  "labelPlural": {
+    "en-US": "Visits"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "place",
+      "type": "text",
+      "maxLength": 120,
+      "label": {
+        "en-US": "Street and town"
+      }
+    },
+    {
+      "ref": "room",
+      "type": "enum",
+      "enum": [
+        "Empty, bare walls",
+        "An old kitchen is still in it",
+        "Not built yet"
+      ],
+      "label": {
+        "en-US": "The room"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "date",
+      "label": {
+        "en-US": "Day"
+      }
+    },
+    {
+      "ref": "part",
+      "type": "enum",
+      "enum": [
+        "Seven to eleven",
+        "Eleven to three",
+        "Three to eight"
+      ],
+      "label": {
+        "en-US": "Time of day"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "What must stay, what must go"
+      }
+    },
+    {
+      "ref": "state",
+      "type": "enum",
+      "enum": [
+        "Asked",
+        "Planned",
+        "Measured",
+        "Offer sent"
+      ],
+      "default": "Asked",
+      "label": {
+        "en-US": "State"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ref": "trancio-rosa-dishes-board",
+  "template": "page-board",
+  "title": {
+    "key": "trancio-rosa.dishes-board",
+    "fallback": "Slices"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "square-kanban",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "dishes"
+  },
+  "config": {
+    "board": {
+      "column": "section",
+      "title": "name"
+    }
+  }
+}

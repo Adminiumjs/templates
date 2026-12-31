@@ -1,0 +1,16 @@
+{
+  "ref": "seven-till-eight-kitchens",
+  "template": "page-crud",
+  "title": {
+    "key": "seven-till-eight.kitchens",
+    "fallback": "Kitchens"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "utensils",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "kitchens"
+  }
+}

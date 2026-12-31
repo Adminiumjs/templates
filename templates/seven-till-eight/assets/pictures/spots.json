@@ -1,0 +1,254 @@
+{
+  "block-moves": {
+    "label": "Block-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-moves-c0f961b5.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block-2-moves": {
+    "label": "Block-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-2-moves-7644624d.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block-3-moves": {
+    "label": "Block-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-3-moves-cc7bc87a.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block-4-moves": {
+    "label": "Block-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-4-moves-05c1d0c9.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block-5-moves": {
+    "label": "Block-5-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-5-moves-e28ff79c.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block-6-moves": {
+    "label": "Block-6-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-6-moves-fa0ec0b3.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block-7-moves": {
+    "label": "Block-7-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-7-moves-8e2db54a.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block-8-moves": {
+    "label": "Block-8-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "block-8-moves-6cc9b2d5.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "block": {
+    "label": "Block",
+    "shape": "wide",
+    "shows": "the kitchen that turns",
+    "search": "",
+    "file": "block-930c4578.webp",
+    "alt": "A petrol kitchen island with a pale stone top that turns while its drawers open and the light goes from morning to night",
+    "decorative": false
+  },
+  "block-2": {
+    "label": "Block-2",
+    "shape": "wide",
+    "shows": "the same turn, part 2",
+    "search": "",
+    "file": "block-2-e122822d.webp",
+    "alt": "The turn goes on",
+    "decorative": false
+  },
+  "block-3": {
+    "label": "Block-3",
+    "shape": "wide",
+    "shows": "the same turn, part 3",
+    "search": "",
+    "file": "block-3-09d6f414.webp",
+    "alt": "The turn goes on",
+    "decorative": false
+  },
+  "block-4": {
+    "label": "Block-4",
+    "shape": "wide",
+    "shows": "the same turn, part 4",
+    "search": "",
+    "file": "block-4-4162935b.webp",
+    "alt": "The turn goes on",
+    "decorative": false
+  },
+  "block-5": {
+    "label": "Block-5",
+    "shape": "wide",
+    "shows": "the same turn, part 5",
+    "search": "",
+    "file": "block-5-e231f5f4.webp",
+    "alt": "The turn goes on",
+    "decorative": false
+  },
+  "block-6": {
+    "label": "Block-6",
+    "shape": "wide",
+    "shows": "the same turn, part 6",
+    "search": "",
+    "file": "block-6-0f816e88.webp",
+    "alt": "The turn goes on",
+    "decorative": false
+  },
+  "block-7": {
+    "label": "Block-7",
+    "shape": "wide",
+    "shows": "the same turn, part 7",
+    "search": "",
+    "file": "block-7-1518d774.webp",
+    "alt": "The turn goes on",
+    "decorative": false
+  },
+  "block-8": {
+    "label": "Block-8",
+    "shape": "wide",
+    "shows": "the same turn, part 8",
+    "search": "",
+    "file": "block-8-54599713.webp",
+    "alt": "The turn goes on",
+    "decorative": false
+  },
+  "morning": {
+    "label": "Morning",
+    "shape": "wide",
+    "shows": "7:00",
+    "search": "",
+    "file": "morning-ac78dd81.webp",
+    "alt": "A woman drinks coffee alone at a long petrol kitchen island in low morning sun",
+    "decorative": false
+  },
+  "noon": {
+    "label": "Noon",
+    "shape": "wide",
+    "shows": "13:00",
+    "search": "",
+    "file": "noon-67d5ac53.webp",
+    "alt": "Three people make lunch at the same kitchen island, with open drawers and flour everywhere",
+    "decorative": false
+  },
+  "evening": {
+    "label": "Evening",
+    "shape": "wide",
+    "shows": "20:00",
+    "search": "",
+    "file": "evening-252340fc.webp",
+    "alt": "Eight friends eat and laugh round the same kitchen island at night, under three brass lamps",
+    "decorative": false
+  },
+  "drawer": {
+    "label": "Drawer",
+    "shape": "tall",
+    "shows": "a drawer",
+    "search": "",
+    "file": "drawer-5f9cc8f1.webp",
+    "alt": "A hand opens a petrol drawer with neat cutlery in oak",
+    "decorative": false
+  },
+  "samples": {
+    "label": "Samples",
+    "shape": "wide",
+    "shows": "the materials",
+    "search": "",
+    "file": "samples-5c3d621b.webp",
+    "alt": "Samples from above: petrol board, grey stone, oak, brass handles and a folding ruler",
+    "decorative": false
+  },
+  "maker": {
+    "label": "Maker",
+    "shape": "tall",
+    "shows": "the cabinet maker",
+    "search": "",
+    "file": "maker-2849d9d5.webp",
+    "alt": "A cabinet maker in a blue apron fits a brass handle to a petrol front",
+    "decorative": false
+  },
+  "measure": {
+    "label": "Measure",
+    "shape": "wide",
+    "shows": "a home visit",
+    "search": "",
+    "file": "measure-df71f21b.webp",
+    "alt": "A young man measures an old kitchen with a laser while its owner points at the window",
+    "decorative": false
+  },
+  "tap": {
+    "label": "Tap",
+    "shape": "tall",
+    "shows": "the tap",
+    "search": "",
+    "file": "tap-bd52b38f.webp",
+    "alt": "Radishes are washed under a brass tap",
+    "decorative": false
+  },
+  "showroom": {
+    "label": "Showroom",
+    "shape": "wide",
+    "shows": "the showroom",
+    "search": "",
+    "file": "showroom-c58320ba.webp",
+    "alt": "A lit petrol kitchen behind a large shop window in the evening, and a cyclist going by",
+    "decorative": false
+  },
+  "showroom-near": {
+    "label": "Showroom-near",
+    "shape": "wide",
+    "shows": "the showroom, closer",
+    "search": "",
+    "file": "showroom-near-8b201286.webp",
+    "alt": "A lit petrol kitchen behind a large shop window in the evening",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-569cc890.webp",
+    "alt": "The logo: a kettle, and the name Seven Till Eight",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-fa4e7d78.webp",
+    "alt": "The logo: a kettle, and the name Seven Till Eight",
+    "decorative": false
+  }
+}

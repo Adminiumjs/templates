@@ -1,0 +1,16 @@
+{
+  "ref": "spot-height-requests",
+  "template": "page-crud",
+  "title": {
+    "key": "spot-height.requests",
+    "fallback": "Requests"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "inbox",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "requests"
+  }
+}

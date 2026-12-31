@@ -1,0 +1,59 @@
+{
+  "ref": "projects",
+  "label": {
+    "en-US": "Project"
+  },
+  "labelPlural": {
+    "en-US": "Projects"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "default": 0,
+      "label": {
+        "en-US": "Order in the list"
+      }
+    },
+    {
+      "ref": "level",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Height above the ground"
+      }
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "kind",
+      "type": "text",
+      "maxLength": 80,
+      "default": "",
+      "label": {
+        "en-US": "Kind"
+      }
+    },
+    {
+      "ref": "year",
+      "type": "text",
+      "maxLength": 80,
+      "default": "",
+      "label": {
+        "en-US": "Year"
+      }
+    }
+  ]
+}

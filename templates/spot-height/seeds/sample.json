@@ -1,0 +1,117 @@
+{
+  "format": "adminium.sample/1",
+  "app": "spot-height",
+  "tables": [
+    {
+      "ref": "requests",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "kind": "A house",
+          "place": "A slope above the lake",
+          "stage": "We have the land",
+          "note": "Four of us and a workshop. It should stay cool in summer."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "kind": "A public building",
+          "place": "Next to the old fire station",
+          "stage": "An idea",
+          "note": "A library with a room the village can use in the evening."
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "kind": "An old building",
+          "place": "Harbour District",
+          "stage": "There are drawings",
+          "note": "A brick warehouse. The drawings are from the sixties."
+        }
+      ]
+    },
+    {
+      "ref": "projects",
+      "rows": [
+        {
+          "rank": 1,
+          "level": "+31.40",
+          "name": "Harbour tower",
+          "kind": "Public building",
+          "year": "2025"
+        },
+        {
+          "rank": 2,
+          "level": "+21.50",
+          "name": "Quarter at the tram depot",
+          "kind": "Quarter",
+          "year": "2026"
+        },
+        {
+          "rank": 3,
+          "level": "+18.00",
+          "name": "Museum stair",
+          "kind": "Public building",
+          "year": "2024"
+        },
+        {
+          "rank": 4,
+          "level": "+13.20",
+          "name": "Town house, Gate Street",
+          "kind": "House",
+          "year": "2023"
+        },
+        {
+          "rank": 5,
+          "level": "+11.70",
+          "name": "School on the square",
+          "kind": "Public building",
+          "year": "2022"
+        },
+        {
+          "rank": 6,
+          "level": "+8.90",
+          "name": "Library in the fields",
+          "kind": "Public building",
+          "year": "2026"
+        },
+        {
+          "rank": 7,
+          "level": "+6.80",
+          "name": "Harbour footbridge",
+          "kind": "Public building",
+          "year": "2021"
+        },
+        {
+          "rank": 8,
+          "level": "+5.10",
+          "name": "House on the skerries",
+          "kind": "House",
+          "year": "2025"
+        },
+        {
+          "rank": 9,
+          "level": "+3.60",
+          "name": "House with a red chair",
+          "kind": "House",
+          "year": "2020"
+        },
+        {
+          "rank": 10,
+          "level": "±0.00",
+          "name": "Market square",
+          "kind": "Quarter",
+          "year": "2024"
+        },
+        {
+          "rank": 11,
+          "level": "−3.40",
+          "name": "Swimming hall",
+          "kind": "Public building",
+          "year": "2023"
+        }
+      ]
+    }
+  ]
+}

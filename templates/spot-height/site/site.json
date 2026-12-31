@@ -1,0 +1,4139 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#d5dae6",
+        "surface-2": "#e9ecf2",
+        "fg": "#0b0b0c",
+        "fg-muted": "#50545c",
+        "border": "#0b0b0c",
+        "accent": "#0b0b0c",
+        "accent-fg": "#ffffff",
+        "accent-2": "#d90f17",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#d5dae6",
+        "surface-2": "#e9ecf2",
+        "fg": "#0b0b0c",
+        "fg-muted": "#50545c",
+        "border": "#0b0b0c",
+        "accent": "#0b0b0c",
+        "accent-fg": "#ffffff",
+        "accent-2": "#d90f17",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Mona Sans Expanded",
+          "weights": [
+            300
+          ]
+        },
+        {
+          "family": "Mona Sans",
+          "weights": [
+            400,
+            600
+          ]
+        }
+      ],
+      "heading": "Mona Sans Expanded",
+      "body": "Mona Sans"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "m"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "Header",
+    "style": {
+      "sticky": true,
+      "content": "wide",
+      "background": "surface"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "2xl"
+        },
+        "phone": {
+          "textSize": "xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "pages": [
+          "projects",
+          "office",
+          "ask"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "Footer",
+    "style": {
+      "background": "accent",
+      "color": "accent-fg",
+      "content": "wide",
+      "padding": "xl"
+    },
+    "children": [
+      {
+        "id": "footer-grid",
+        "kind": "stack",
+        "style": {
+          "direction": "row",
+          "justify": "between",
+          "wrap": true,
+          "gap": "xl",
+          "align": "end"
+        },
+        "children": [
+          {
+            "id": "footer-name",
+            "kind": "link",
+            "label": "site.name",
+            "link": {
+              "kind": "page",
+              "page": "home"
+            },
+            "logo": {
+              "src": "logo-pale"
+            },
+            "style": {
+              "textSize": "3xl"
+            }
+          },
+          {
+            "id": "footer-where",
+            "kind": "stack",
+            "style": {
+              "gap": "s"
+            },
+            "children": [
+              {
+                "id": "footer-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "projects",
+                  "office",
+                  "ask"
+                ]
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line"
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s"
+                }
+              }
+            ]
+          }
+        ],
+        "phone": {
+          "direction": "column",
+          "align": "start"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "hero",
+          "kind": "section",
+          "name": "Hero",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "hero-words",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "hero.title",
+                  "style": {
+                    "textSize": "7xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "6xl"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "hero-side",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-1",
+                    "gap": "xl",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.lead",
+                      "style": {
+                        "textSize": "xl",
+                        "width": "medium",
+                        "self": "start"
+                      }
+                    },
+                    {
+                      "id": "hero-buttons",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "m",
+                        "wrap": true,
+                        "justify": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "hero-ask",
+                          "kind": "button",
+                          "label": "hero.ask",
+                          "link": {
+                            "kind": "page",
+                            "page": "ask"
+                          }
+                        },
+                        {
+                          "id": "hero-all",
+                          "kind": "button",
+                          "label": "hero.all",
+                          "link": {
+                            "kind": "page",
+                            "page": "projects"
+                          },
+                          "look": "secondary"
+                        }
+                      ],
+                      "phone": {
+                        "justify": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero-row",
+          "kind": "section",
+          "name": "The library",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "hero-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo",
+                "focus": "end"
+              }
+            }
+          ]
+        },
+        {
+          "id": "works",
+          "kind": "section",
+          "name": "Projects",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "works-1",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "w-coast",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "w-coast-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "coast",
+                        "alt": "coast.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "w-coast-l",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "align": "center",
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "w-coast-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "coast.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "w-coast-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "coast.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "w-coast-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "w-coast-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "coast.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "w-town",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "w-town-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "town",
+                        "alt": "town.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "w-town-l",
+                      "kind": "grid",
+                      "style": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "w-town-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "town.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "w-town-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "town.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "start"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "w-town-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "w-town-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "town.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "blocks",
+          "kind": "section",
+          "name": "The quarter",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "blocks-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "blocks",
+                "alt": "blocks.alt"
+              },
+              "style": {
+                "ratio": "auto",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "square"
+              }
+            },
+            {
+              "id": "blocks-words",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "padding": "xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "blocks-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "blocks.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "blocks-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "blocks-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "blocks.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "blocks-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "blocks-l",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "blocks-name",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "blocks.name"
+                        },
+                        {
+                          "id": "blocks-level",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "blocks.level"
+                        }
+                      ],
+                      "tablet": {
+                        "direction": "column",
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "direction": "row"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l",
+                "padding": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "works2",
+          "kind": "section",
+          "name": "More projects",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "works-2",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "w-stair",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "w-stair-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "stair",
+                        "alt": "stair.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "w-stair-l",
+                      "kind": "grid",
+                      "style": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "w-stair-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "stair.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "w-stair-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "stair.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "start"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "w-stair-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "w-stair-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "stair.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "w-pool",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "w-pool-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "pool",
+                        "alt": "pool.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "w-pool-l",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "align": "center",
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "w-pool-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "pool.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "w-pool-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "pool.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "w-pool-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "w-pool-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "pool.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "register",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "register-all",
+              "kind": "stack",
+              "style": {
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "register-head",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-1",
+                    "gap": "xl",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "register-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "list.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "register-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "list.text",
+                      "style": {
+                        "textAlign": "end"
+                      },
+                      "phone": {
+                        "textAlign": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "m"
+                  }
+                },
+                {
+                  "id": "reg",
+                  "kind": "rows",
+                  "entry": "projects",
+                  "style": {
+                    "columns": 1,
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "reg-line",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "reg-g",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "align": "center",
+                            "paddingBlock": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "reg-level",
+                              "kind": "field",
+                              "column": "level",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "color": "accent-2"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "reg-c",
+                              "kind": "grid",
+                              "style": {
+                                "split": "3-2",
+                                "gap": "m",
+                                "align": "center"
+                              },
+                              "children": [
+                                {
+                                  "id": "reg-name",
+                                  "kind": "field",
+                                  "column": "name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "l"
+                                  }
+                                },
+                                {
+                                  "id": "reg-e",
+                                  "kind": "grid",
+                                  "style": {
+                                    "split": "2-1",
+                                    "gap": "s"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "reg-kind",
+                                      "kind": "field",
+                                      "column": "kind",
+                                      "style": {}
+                                    },
+                                    {
+                                      "id": "reg-year",
+                                      "kind": "field",
+                                      "column": "year",
+                                      "style": {
+                                        "textAlign": "end"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "phone": {
+                                "columns": 1,
+                                "gap": "xs"
+                              }
+                            }
+                          ],
+                          "phone": {
+                            "split": "2-3",
+                            "gap": "m",
+                            "align": "start",
+                            "paddingBlock": "xs"
+                          }
+                        },
+                        {
+                          "id": "reg-rule",
+                          "kind": "divider"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "method",
+          "kind": "section",
+          "name": "How we work",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "method-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "method-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "model",
+                    "alt": "model.alt"
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "method-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "method-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "method.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "method-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "method.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "method-link",
+                      "kind": "button",
+                      "label": "method.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "office"
+                      },
+                      "look": "secondary"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "call",
+          "kind": "section",
+          "name": "Ask",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "call-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "2xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "call-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "call.title",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "call-side",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "call-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "call.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "call-ask",
+                      "kind": "button",
+                      "label": "call.ask",
+                      "link": {
+                        "kind": "page",
+                        "page": "ask"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "address": "projects",
+      "title": "projects.title",
+      "description": "projects.description",
+      "sections": [
+        {
+          "id": "projects-top",
+          "kind": "section",
+          "name": "Projects",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "projects-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "projects-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "projects.heading",
+                  "style": {
+                    "textSize": "7xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "5xl"
+                  }
+                },
+                {
+                  "id": "projects-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "projects.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "projects-list",
+          "kind": "section",
+          "name": "The list",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "all",
+              "kind": "rows",
+              "entry": "projects",
+              "style": {
+                "columns": 1,
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "all-line",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "all-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-3",
+                        "gap": "m",
+                        "align": "center",
+                        "paddingBlock": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "all-level",
+                          "kind": "field",
+                          "column": "level",
+                          "style": {
+                            "textSize": "2xl",
+                            "font": "heading",
+                            "color": "accent-2"
+                          },
+                          "phone": {
+                            "textSize": "xl"
+                          }
+                        },
+                        {
+                          "id": "all-c",
+                          "kind": "grid",
+                          "style": {
+                            "split": "3-2",
+                            "gap": "m",
+                            "align": "center"
+                          },
+                          "children": [
+                            {
+                              "id": "all-name",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading"
+                              },
+                              "tablet": {
+                                "textSize": "xl"
+                              },
+                              "phone": {
+                                "textSize": "l"
+                              }
+                            },
+                            {
+                              "id": "all-e",
+                              "kind": "grid",
+                              "style": {
+                                "split": "2-1",
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "all-kind",
+                                  "kind": "field",
+                                  "column": "kind",
+                                  "style": {}
+                                },
+                                {
+                                  "id": "all-year",
+                                  "kind": "field",
+                                  "column": "year",
+                                  "style": {
+                                    "textAlign": "end"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "columns": 1,
+                            "gap": "xs"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "split": "2-3",
+                        "gap": "m",
+                        "align": "start",
+                        "paddingBlock": "xs"
+                      }
+                    },
+                    {
+                      "id": "all-rule",
+                      "kind": "divider"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "kind": "section",
+          "name": "School and town house",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "p1-g",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "p-school",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "p-school-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "school",
+                        "alt": "school.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "p-school-l",
+                      "kind": "grid",
+                      "style": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "p-school-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "school.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "p-school-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "school.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "start"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "p-school-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "p-school-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "school.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "p-town",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "p-town-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "town",
+                        "alt": "town.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "p-town-l",
+                      "kind": "grid",
+                      "style": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "p-town-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "town.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "p-town-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "town.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "start"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "p-town-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "p-town-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "town.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "section",
+          "name": "Bridge",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "p-bridge",
+              "kind": "stack",
+              "style": {
+                "gap": "s"
+              },
+              "children": [
+                {
+                  "id": "p-bridge-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "bridge",
+                    "alt": "bridge.alt"
+                  },
+                  "style": {
+                    "ratio": "wide",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "p-bridge-l",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-1",
+                    "align": "center",
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "p-bridge-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "bridge.name",
+                      "style": {
+                        "textSize": "xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "l"
+                      },
+                      "phone": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "p-bridge-h",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "bridge.level",
+                      "style": {
+                        "textSize": "xl",
+                        "color": "accent-2",
+                        "textAlign": "end"
+                      },
+                      "tablet": {
+                        "textAlign": "start"
+                      },
+                      "phone": {
+                        "textAlign": "end"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "columns": 1,
+                    "gap": "xs"
+                  },
+                  "phone": {
+                    "split": "2-1",
+                    "gap": "m"
+                  }
+                },
+                {
+                  "id": "p-bridge-r",
+                  "kind": "divider"
+                },
+                {
+                  "id": "p-bridge-t",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "bridge.text",
+                  "style": {
+                    "color": "fg-muted"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "section",
+          "name": "Stair and pool",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "p3-g",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "p-stair",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "p-stair-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "stair",
+                        "alt": "stair.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "p-stair-l",
+                      "kind": "grid",
+                      "style": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "p-stair-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "stair.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "p-stair-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "stair.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "start"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "p-stair-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "p-stair-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "stair.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "p-pool",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "p-pool-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "pool",
+                        "alt": "pool.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "p-pool-l",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "align": "center",
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "p-pool-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "pool.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "p-pool-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "pool.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "p-pool-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "p-pool-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "pool.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "section",
+          "name": "Houses",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "p4-g",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "p-coast",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "p-coast-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "coast",
+                        "alt": "coast.alt"
+                      },
+                      "style": {
+                        "ratio": "photo",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "p-coast-l",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "align": "center",
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "p-coast-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "coast.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "p-coast-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "coast.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "p-coast-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "p-coast-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "coast.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "p-chair",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "p-chair-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "chair",
+                        "alt": "chair.alt"
+                      },
+                      "style": {
+                        "ratio": "portrait",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "p-chair-l",
+                      "kind": "grid",
+                      "style": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "children": [
+                        {
+                          "id": "p-chair-n",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 3,
+                          "text": "chair.name",
+                          "style": {
+                            "textSize": "xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "l"
+                          },
+                          "phone": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "p-chair-h",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "chair.level",
+                          "style": {
+                            "textSize": "xl",
+                            "color": "accent-2",
+                            "textAlign": "start"
+                          },
+                          "tablet": {
+                            "textAlign": "start"
+                          },
+                          "phone": {
+                            "textAlign": "end"
+                          }
+                        }
+                      ],
+                      "tablet": {
+                        "columns": 1,
+                        "gap": "xs"
+                      },
+                      "phone": {
+                        "split": "2-1",
+                        "gap": "m"
+                      }
+                    },
+                    {
+                      "id": "p-chair-r",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "p-chair-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "chair.text",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p-call",
+          "kind": "section",
+          "name": "Ask",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "p-call-s",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "p-call-t",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "call.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "p-call-b",
+                  "kind": "button",
+                  "label": "call.ask",
+                  "link": {
+                    "kind": "page",
+                    "page": "ask"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "address": "office",
+      "title": "office.title",
+      "description": "office.description",
+      "sections": [
+        {
+          "id": "office-top",
+          "kind": "section",
+          "name": "Office",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "office-head",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "office-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "office.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  }
+                },
+                {
+                  "id": "office-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "office.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "office-pic",
+          "kind": "section",
+          "name": "The studio",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "office-picture",
+              "kind": "picture",
+              "picture": {
+                "src": "studio",
+                "alt": "studio.alt"
+              },
+              "style": {
+                "ratio": "wide",
+                "radius": "none"
+              },
+              "phone": {
+                "ratio": "photo"
+              }
+            }
+          ]
+        },
+        {
+          "id": "phases",
+          "kind": "section",
+          "name": "Four steps",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "phases-all",
+              "kind": "stack",
+              "style": {
+                "gap": "l"
+              },
+              "children": [
+                {
+                  "id": "phases-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "phases.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  }
+                },
+                {
+                  "id": "ph-1-r",
+                  "kind": "divider"
+                },
+                {
+                  "id": "ph-1",
+                  "kind": "grid",
+                  "style": {
+                    "split": "1-2",
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "ph-1-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "phase.1.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "ph-1-c",
+                      "kind": "grid",
+                      "style": {
+                        "split": "3-1",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "ph-1-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.1.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "ph-1-d",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.1.takes",
+                          "style": {
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textAlign": "start"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "s"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                },
+                {
+                  "id": "ph-2-r",
+                  "kind": "divider"
+                },
+                {
+                  "id": "ph-2",
+                  "kind": "grid",
+                  "style": {
+                    "split": "1-2",
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "ph-2-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "phase.2.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "ph-2-c",
+                      "kind": "grid",
+                      "style": {
+                        "split": "3-1",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "ph-2-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.2.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "ph-2-d",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.2.takes",
+                          "style": {
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textAlign": "start"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "s"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                },
+                {
+                  "id": "ph-3-r",
+                  "kind": "divider"
+                },
+                {
+                  "id": "ph-3",
+                  "kind": "grid",
+                  "style": {
+                    "split": "1-2",
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "ph-3-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "phase.3.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "ph-3-c",
+                      "kind": "grid",
+                      "style": {
+                        "split": "3-1",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "ph-3-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.3.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "ph-3-d",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.3.takes",
+                          "style": {
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textAlign": "start"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "s"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                },
+                {
+                  "id": "ph-4-r",
+                  "kind": "divider"
+                },
+                {
+                  "id": "ph-4",
+                  "kind": "grid",
+                  "style": {
+                    "split": "1-2",
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "ph-4-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 3,
+                      "text": "phase.4.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "ph-4-c",
+                      "kind": "grid",
+                      "style": {
+                        "split": "3-1",
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "ph-4-t",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.4.text",
+                          "style": {
+                            "textSize": "l"
+                          }
+                        },
+                        {
+                          "id": "ph-4-d",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "phase.4.takes",
+                          "style": {
+                            "color": "accent-2",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textAlign": "start"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "s"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "detail",
+          "kind": "section",
+          "name": "Materials",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "detail-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "detail-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "detail",
+                    "alt": "detail.alt"
+                  },
+                  "style": {
+                    "ratio": "portrait",
+                    "radius": "none"
+                  }
+                },
+                {
+                  "id": "detail-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l",
+                    "justify": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "detail-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "detail.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "detail-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "detail.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "medium",
+                        "self": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl"
+          },
+          "children": [
+            {
+              "id": "faq-grid",
+              "kind": "grid",
+              "style": {
+                "split": "2-3",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "2xl"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-small",
+                      "kind": "disclosure",
+                      "summary": "faq.small.q",
+                      "children": [
+                        {
+                          "id": "faq-small-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.small.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-cost",
+                      "kind": "disclosure",
+                      "summary": "faq.cost.q",
+                      "children": [
+                        {
+                          "id": "faq-cost-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.cost.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-old",
+                      "kind": "disclosure",
+                      "summary": "faq.old.q",
+                      "children": [
+                        {
+                          "id": "faq-old-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.old.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "kind": "section",
+          "name": "Come by",
+          "style": {
+            "content": "wide",
+            "paddingBlock": "2xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "visit-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "2xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "visit-where",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "visit.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "visit-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "visit.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "visit-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-list-1",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "visit-list-1-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.day"
+                        },
+                        {
+                          "id": "visit-list-1-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.1.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "visit-list-r1",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "visit-list-2",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "visit-list-2-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.day"
+                        },
+                        {
+                          "id": "visit-list-2-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.2.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "visit-list-r2",
+                      "kind": "divider"
+                    },
+                    {
+                      "id": "visit-list-3",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "justify": "between",
+                        "gap": "m",
+                        "wrap": true
+                      },
+                      "children": [
+                        {
+                          "id": "visit-list-3-day",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.day"
+                        },
+                        {
+                          "id": "visit-list-3-time",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "hours.3.time",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "address": "ask",
+      "title": "ask.title",
+      "description": "ask.description",
+      "sections": [
+        {
+          "id": "ask",
+          "kind": "section",
+          "name": "Ask",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "ask-grid",
+              "kind": "grid",
+              "style": {
+                "split": "3-2",
+                "gap": "none",
+                "align": "stretch"
+              },
+              "children": [
+                {
+                  "id": "ask-words",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "ask-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "ask.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "5xl"
+                      }
+                    },
+                    {
+                      "id": "ask-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "ask.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "request",
+                      "kind": "form",
+                      "entry": "requests",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "request.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "request.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "kind",
+                          "label": "request.kind",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "place",
+                          "label": "request.place",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "stage",
+                          "label": "request.stage",
+                          "kind": "choice"
+                        },
+                        {
+                          "column": "note",
+                          "label": "request.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "request.send",
+                      "done": "request.done"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "ask-picture",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "site",
+                    "alt": "site.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none",
+                    "focus": "end"
+                  },
+                  "phone": {
+                    "ratio": "photo",
+                    "order": "first"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "height": "half",
+            "content": "wide",
+            "padding": "xl",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  }
+                },
+                {
+                  "id": "missing-text",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "missing.text",
+                  "style": {
+                    "textSize": "l"
+                  }
+                },
+                {
+                  "id": "missing-home",
+                  "kind": "button",
+                  "label": "missing.home",
+                  "link": {
+                    "kind": "page",
+                    "page": "home"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Spot Height",
+      "home.title": "Home",
+      "home.description": "Spot Height is an architecture office for houses, public buildings and city quarters.",
+      "hero.title": "We begin with the ground",
+      "hero.lead": "Spot Height designs houses, public buildings and city quarters. On a drawing, one small mark says how high a thing stands. We draw it first.",
+      "hero.ask": "Ask about a project",
+      "hero.all": "All projects",
+      "list.title": "Eleven projects, from the highest to the lowest",
+      "list.text": "Metres above or below the street.",
+      "coast.name": "House on the skerries",
+      "coast.level": "+5.10",
+      "coast.text": "Black timber on bare rock. Nothing was blasted.",
+      "chair.name": "House with a red chair",
+      "chair.level": "+3.60",
+      "chair.text": "One long room, one storey, one window as wide as the garden.",
+      "town.name": "Town house, Gate Street",
+      "town.level": "+13.20",
+      "town.text": "Four rooms, one above the other, on a plot five metres wide.",
+      "stair.name": "Museum stair",
+      "stair.level": "+18.00",
+      "stair.text": "One turn, one round of sky.",
+      "pool.name": "Swimming hall",
+      "pool.level": "−3.40",
+      "pool.text": "The water lies below the street, the daylight comes from above.",
+      "school.name": "School on the square",
+      "school.level": "+11.70",
+      "school.text": "Eighteen classrooms and one door nobody can miss.",
+      "bridge.name": "Harbour footbridge",
+      "bridge.level": "+6.80",
+      "bridge.text": "Seventy metres for people on foot, high enough for the boats.",
+      "blocks.title": "Six blocks and a tram line",
+      "blocks.text": "We drew the yards before the houses. 640 flats look onto trees, and the street keeps the shops.",
+      "blocks.level": "+21.50",
+      "blocks.name": "Quarter at the tram depot",
+      "method.title": "A model before a picture",
+      "method.text": "Every project stands on our table in white card before anyone sees a rendering. You can lift the roof off, move a wall, and see what the neighbours will see.",
+      "method.link": "How we work",
+      "call.title": "You have a plot, a building or a question",
+      "call.text": "Tell us in five lines. An architect reads it and answers within a week.",
+      "call.ask": "Ask about a project",
+      "projects.title": "Projects",
+      "projects.description": "Houses, public buildings and quarters by Spot Height, sorted by how high they stand.",
+      "projects.heading": "Projects, by height",
+      "projects.lead": "From a roof at +31.40 to a pool at −3.40.",
+      "office.title": "Office",
+      "office.description": "How Spot Height works, from the first visit to the key.",
+      "office.heading": "Fourteen people and one long table",
+      "office.lead": "We are nine architects, two urban planners, two site managers and a model maker. The person who draws your building also stands on your building site.",
+      "phase.1.name": "Ground",
+      "phase.1.text": "We visit, measure and listen. You get a drawing of what is there, and what the rules allow.",
+      "phase.1.takes": "4 weeks",
+      "phase.2.name": "Model",
+      "phase.2.text": "Three designs in white card. You choose one, or parts of all three.",
+      "phase.2.takes": "8 weeks",
+      "phase.3.name": "Drawings",
+      "phase.3.text": "Permit, costs, every detail down to the window handle.",
+      "phase.3.takes": "5 months",
+      "phase.4.name": "Site",
+      "phase.4.text": "We are there every week until you have the key, and once more a year later.",
+      "phase.4.takes": "Until it stands",
+      "phases.title": "Four steps",
+      "detail.title": "Three materials are enough",
+      "detail.text": "We choose what gets better with rain, sun and hands. Concrete that shows its boards, ash that turns grey, steel you can paint again.",
+      "faq.title": "Often asked",
+      "faq.small.q": "Do you take small projects?",
+      "faq.small.a": "Yes. A roof, a stair or one room, when it needs an idea.",
+      "faq.cost.q": "What does the first talk cost?",
+      "faq.cost.a": "Nothing. After it you know whether we fit, and what the first step would cost.",
+      "faq.old.q": "Do you work on old buildings?",
+      "faq.old.a": "Half of our work is. What stands already is usually the better start.",
+      "ask.title": "Ask",
+      "ask.description": "Tell Spot Height about your project: a house, a public building, a quarter.",
+      "ask.heading": "What would you like to build?",
+      "ask.lead": "An architect reads it and answers within a week. The first talk costs nothing.",
+      "request.name": "Your name",
+      "request.contact": "Your e-mail address",
+      "request.kind": "What is it?",
+      "request.place": "Where does it stand?",
+      "request.stage": "How far are you?",
+      "request.note": "What should it do?",
+      "request.send": "Send to the office",
+      "request.done": "Thank you. An architect answers you within a week.",
+      "visit.title": "Come by",
+      "visit.text": "Depot Street, Harbour District. The models stand in the window.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "±0.00",
+      "missing.text": "Nothing has been built at this address.",
+      "missing.home": "Back to the start",
+      "footer.line": "Depot Street, Harbour District",
+      "footer.credits": "Photographs made with ChatGPT for this template. The buildings are invented.",
+      "hours.1.day": "Monday to Thursday",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Friday",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "Weekend",
+      "hours.3.time": "Closed",
+      "hero.alt": "A long low library of pale concrete on a flat field under a grey sky, one person in a red coat walking past",
+      "coast.alt": "A black timber house on bare rock by the sea at dusk, light in its long window",
+      "town.alt": "A narrow house of dark brick between two old white ones, with four large square windows",
+      "blocks.alt": "Six housing blocks from above, each around a green yard, a tram on the street between them",
+      "stair.alt": "A curved concrete stair rising to a round opening full of sky",
+      "pool.alt": "A swimming hall of pale concrete with daylight falling between the beams onto the water",
+      "model.alt": "Two hands place a house in a white card model of a town",
+      "school.alt": "A white concrete school with large windows and one bright red door",
+      "bridge.alt": "A thin white footbridge across a harbour at blue hour, four people crossing",
+      "chair.alt": "A bare room of concrete and pale ash with one red chair in front of a very wide window",
+      "studio.alt": "The office: a long table with rolled drawings, tall windows and shelves full of white models",
+      "detail.alt": "The corner of a window, close: board-marked concrete, pale ash and glass with raindrops",
+      "site.alt": "A concrete frame on a building site, a red crane beside it, two people with a plan",
+      "rows.31-40": "+31.40",
+      "rows.21-50": "+21.50",
+      "rows.18-00": "+18.00",
+      "rows.13-20": "+13.20",
+      "rows.11-70": "+11.70",
+      "rows.8-90": "+8.90",
+      "rows.6-80": "+6.80",
+      "rows.5-10": "+5.10",
+      "rows.3-60": "+3.60",
+      "rows.0-00": "±0.00",
+      "rows.3-40": "−3.40",
+      "rows.harbour-tower": "Harbour tower",
+      "rows.quarter-at-the-tram-depot": "Quarter at the tram depot",
+      "rows.museum-stair": "Museum stair",
+      "rows.town-house-gate-street": "Town house, Gate Street",
+      "rows.school-on-the-square": "School on the square",
+      "rows.library-in-the-fields": "Library in the fields",
+      "rows.harbour-footbridge": "Harbour footbridge",
+      "rows.house-on-the-skerries": "House on the skerries",
+      "rows.house-with-a-red-chair": "House with a red chair",
+      "rows.market-square": "Market square",
+      "rows.swimming-hall": "Swimming hall",
+      "rows.public-building": "Public building",
+      "rows.quarter": "Quarter",
+      "rows.house": "House",
+      "rows.a-house": "A house",
+      "rows.a-public-building": "A public building",
+      "rows.a-quarter": "A quarter",
+      "rows.an-old-building": "An old building",
+      "rows.an-idea": "An idea",
+      "rows.we-have-the-land": "We have the land",
+      "rows.there-are-drawings": "There are drawings"
+    },
+    "de": {
+      "site.name": "Spot Height",
+      "home.title": "Startseite",
+      "home.description": "Spot Height ist ein Architekturbüro für Häuser, öffentliche Bauten und Stadtquartiere.",
+      "hero.title": "Wir beginnen mit dem Boden",
+      "hero.lead": "Spot Height entwirft Häuser, öffentliche Bauten und Stadtquartiere. Auf jedem Plan sagt ein kleines Zeichen, wie hoch etwas liegt. Wir zeichnen es zuerst.",
+      "hero.ask": "Projekt anfragen",
+      "hero.all": "Alle Projekte",
+      "list.title": "Elf Projekte, vom höchsten zum tiefsten",
+      "list.text": "Meter über oder unter der Straße.",
+      "coast.name": "Haus in den Schären",
+      "coast.level": "+5,10",
+      "coast.text": "Schwarzes Holz auf blankem Fels. Nichts wurde gesprengt.",
+      "chair.name": "Haus mit rotem Sessel",
+      "chair.level": "+3,60",
+      "chair.text": "Ein langer Raum, ein Geschoss, ein Fenster so breit wie der Garten.",
+      "town.name": "Stadthaus Gate Street",
+      "town.level": "+13,20",
+      "town.text": "Vier Zimmer übereinander, auf einem fünf Meter breiten Grundstück.",
+      "stair.name": "Museumstreppe",
+      "stair.level": "+18,00",
+      "stair.text": "Eine Drehung, ein Rund voll Himmel.",
+      "pool.name": "Schwimmhalle",
+      "pool.level": "−3,40",
+      "pool.text": "Das Wasser liegt unter der Straße, das Tageslicht kommt von oben.",
+      "school.name": "Schule am Platz",
+      "school.level": "+11,70",
+      "school.text": "Achtzehn Klassenzimmer und eine Tür, die niemand übersieht.",
+      "bridge.name": "Hafensteg",
+      "bridge.level": "+6,80",
+      "bridge.text": "Siebzig Meter für alle, die zu Fuß gehen, hoch genug für die Boote.",
+      "blocks.title": "Sechs Blöcke und eine Tram",
+      "blocks.text": "Wir haben die Höfe vor den Häusern gezeichnet. 640 Wohnungen schauen auf Bäume, und die Läden bleiben an der Straße.",
+      "blocks.level": "+21,50",
+      "blocks.name": "Quartier am Tramdepot",
+      "method.title": "Erst das Modell, dann das Bild",
+      "method.text": "Jedes Projekt steht als weißes Modell auf unserem Tisch, bevor jemand ein gerendertes Bild sieht. Sie können das Dach abheben, eine Wand verschieben und sehen, was die Nachbarn sehen werden.",
+      "method.link": "So arbeiten wir",
+      "call.title": "Sie haben ein Grundstück, ein Haus oder eine Frage",
+      "call.text": "Schreiben Sie uns fünf Zeilen. Wir lesen sie im Büro und antworten innerhalb einer Woche.",
+      "call.ask": "Projekt anfragen",
+      "projects.title": "Projekte",
+      "projects.description": "Häuser, öffentliche Bauten und Quartiere von Spot Height, nach ihrer Höhe geordnet.",
+      "projects.heading": "Projekte nach Höhe",
+      "projects.lead": "Von einem Dach auf +31,40 bis zu einem Becken auf −3,40.",
+      "office.title": "Büro",
+      "office.description": "Wie Spot Height arbeitet, vom ersten Besuch bis zum Schlüssel.",
+      "office.heading": "Vierzehn Menschen und ein langer Tisch",
+      "office.lead": "Neun von uns entwerfen Häuser, zwei planen Stadt, zwei leiten Baustellen und eine Person baut die Modelle. Wer Ihr Haus zeichnet, steht auch auf Ihrer Baustelle.",
+      "phase.1.name": "Boden",
+      "phase.1.text": "Wir kommen vorbei, messen und hören zu. Sie bekommen eine Zeichnung von dem, was da ist, und was erlaubt ist.",
+      "phase.1.takes": "4 Wochen",
+      "phase.2.name": "Modell",
+      "phase.2.text": "Drei Entwürfe in weißem Karton. Sie wählen einen oder Teile von allen dreien.",
+      "phase.2.takes": "8 Wochen",
+      "phase.3.name": "Pläne",
+      "phase.3.text": "Genehmigung, Kosten, jedes Detail bis zum Fenstergriff.",
+      "phase.3.takes": "5 Monate",
+      "phase.4.name": "Baustelle",
+      "phase.4.text": "Wir sind jede Woche da, bis Sie den Schlüssel haben, und ein Jahr später noch einmal.",
+      "phase.4.takes": "Bis es steht",
+      "phases.title": "Vier Schritte",
+      "detail.title": "Drei Materialien genügen",
+      "detail.text": "Wir wählen, was mit Regen, Sonne und Händen besser wird. Beton, der seine Schalung zeigt, Esche, die grau wird, Stahl, den man neu streichen kann.",
+      "faq.title": "Oft gefragt",
+      "faq.small.q": "Nehmen Sie kleine Projekte an?",
+      "faq.small.a": "Ja. Ein Dach, eine Treppe oder ein Zimmer, wenn es eine Idee braucht.",
+      "faq.cost.q": "Was kostet das erste Gespräch?",
+      "faq.cost.a": "Nichts. Danach wissen Sie, ob wir zusammenpassen und was der erste Schritt kosten würde.",
+      "faq.old.q": "Arbeiten Sie an alten Gebäuden?",
+      "faq.old.a": "Das ist die Hälfte unserer Arbeit. Was schon steht, ist meist der bessere Anfang.",
+      "ask.title": "Anfragen",
+      "ask.description": "Erzählen Sie Spot Height von Ihrem Projekt: ein Haus, ein öffentlicher Bau, ein Quartier.",
+      "ask.heading": "Was möchten Sie bauen?",
+      "ask.lead": "Wir antworten innerhalb einer Woche. Das erste Gespräch kostet nichts.",
+      "request.name": "Ihr Name",
+      "request.contact": "Ihre E-Mail-Adresse",
+      "request.kind": "Was ist es?",
+      "request.place": "Wo steht es?",
+      "request.stage": "Wie weit sind Sie?",
+      "request.note": "Was soll es können?",
+      "request.send": "Ans Büro senden",
+      "request.done": "Danke. Wir antworten Ihnen innerhalb einer Woche.",
+      "visit.title": "Kommen Sie vorbei",
+      "visit.text": "Depot Street, Hafenviertel. Die Modelle stehen im Fenster.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "±0,00",
+      "missing.text": "An dieser Adresse wurde nichts gebaut.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.line": "Depot Street, Hafenviertel",
+      "footer.credits": "Fotos: mit ChatGPT für diese Vorlage erstellt. Die Gebäude sind erfunden.",
+      "hours.1.day": "Montag bis Donnerstag",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Freitag",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "Wochenende",
+      "hours.3.time": "Geschlossen",
+      "hero.alt": "Eine lange, flache Bibliothek aus hellem Beton auf einem ebenen Feld unter grauem Himmel, jemand in rotem Mantel geht vorbei",
+      "coast.alt": "Ein schwarzes Holzhaus auf blankem Fels am Meer in der Dämmerung, Licht im langen Fenster",
+      "town.alt": "Ein schmales Haus aus dunklem Backstein zwischen zwei alten weißen, mit vier großen quadratischen Fenstern",
+      "blocks.alt": "Sechs Wohnblöcke von oben, jeder um einen grünen Hof, dazwischen eine Straßenbahn",
+      "stair.alt": "Eine geschwungene Betontreppe führt zu einer runden Öffnung voller Himmel",
+      "pool.alt": "Eine Schwimmhalle aus hellem Beton, zwischen den Balken fällt Tageslicht aufs Wasser",
+      "model.alt": "Zwei Hände setzen ein Haus in ein weißes Stadtmodell",
+      "school.alt": "Eine Schule aus weißem Beton mit großen Fenstern und einer leuchtend roten Tür",
+      "bridge.alt": "Ein schlanker weißer Steg über einen Hafen zur blauen Stunde, vier Menschen gehen hinüber",
+      "chair.alt": "Ein karger Raum aus Beton und heller Esche mit einem roten Sessel vor einem sehr breiten Fenster",
+      "studio.alt": "Das Büro: ein langer Tisch mit gerollten Plänen, hohe Fenster und Regale voller weißer Modelle",
+      "detail.alt": "Eine Fensterecke von Nahem: Beton mit Brettabdruck, helle Esche und Glas mit Regentropfen",
+      "site.alt": "Ein Betonskelett auf einer Baustelle, daneben ein roter Kran, zwei Menschen mit einem Plan",
+      "rows.31-40": "+31,40",
+      "rows.21-50": "+21,50",
+      "rows.18-00": "+18,00",
+      "rows.13-20": "+13,20",
+      "rows.11-70": "+11,70",
+      "rows.8-90": "+8,90",
+      "rows.6-80": "+6,80",
+      "rows.5-10": "+5,10",
+      "rows.3-60": "+3,60",
+      "rows.0-00": "±0,00",
+      "rows.3-40": "−3,40",
+      "rows.harbour-tower": "Hafenturm",
+      "rows.quarter-at-the-tram-depot": "Quartier am Tramdepot",
+      "rows.museum-stair": "Museumstreppe",
+      "rows.town-house-gate-street": "Stadthaus Gate Street",
+      "rows.school-on-the-square": "Schule am Platz",
+      "rows.library-in-the-fields": "Bibliothek im Feld",
+      "rows.harbour-footbridge": "Hafensteg",
+      "rows.house-on-the-skerries": "Haus in den Schären",
+      "rows.house-with-a-red-chair": "Haus mit rotem Sessel",
+      "rows.market-square": "Marktplatz",
+      "rows.swimming-hall": "Schwimmhalle",
+      "rows.public-building": "Öffentlicher Bau",
+      "rows.quarter": "Quartier",
+      "rows.house": "Haus",
+      "rows.a-house": "Ein Haus",
+      "rows.a-public-building": "Ein öffentlicher Bau",
+      "rows.a-quarter": "Ein Quartier",
+      "rows.an-old-building": "Ein altes Gebäude",
+      "rows.an-idea": "Eine Idee",
+      "rows.we-have-the-land": "Wir haben das Grundstück",
+      "rows.there-are-drawings": "Es gibt schon Pläne"
+    },
+    "fr": {
+      "site.name": "Spot Height",
+      "home.title": "Accueil",
+      "home.description": "Spot Height est un bureau d’architecture pour maisons, bâtiments publics et quartiers.",
+      "hero.title": "D’abord, le sol",
+      "hero.lead": "Spot Height conçoit des maisons, des bâtiments publics et des quartiers. Sur un plan, un petit signe dit à quelle hauteur se trouve une chose. Nous le dessinons en premier.",
+      "hero.ask": "Parler d’un projet",
+      "hero.all": "Tous les projets",
+      "list.title": "Onze projets, du plus haut au plus bas",
+      "list.text": "Mètres au-dessus ou au-dessous de la rue.",
+      "coast.name": "Maison sur les îlots",
+      "coast.level": "+5,10",
+      "coast.text": "Du bois noir sur la roche nue. Rien n’a été dynamité.",
+      "chair.name": "Maison au fauteuil rouge",
+      "chair.level": "+3,60",
+      "chair.text": "Une longue pièce, un seul niveau, une fenêtre large comme le jardin.",
+      "town.name": "Maison de ville, Gate Street",
+      "town.level": "+13,20",
+      "town.text": "Quatre pièces l’une sur l’autre, sur une parcelle large de cinq mètres.",
+      "stair.name": "Escalier du musée",
+      "stair.level": "+18,00",
+      "stair.text": "Un seul tour, un rond de ciel.",
+      "pool.name": "Piscine couverte",
+      "pool.level": "−3,40",
+      "pool.text": "L’eau est sous le niveau de la rue, le jour vient d’en haut.",
+      "school.name": "École sur la place",
+      "school.level": "+11,70",
+      "school.text": "Dix-huit classes et une porte que personne ne peut manquer.",
+      "bridge.name": "Passerelle du port",
+      "bridge.level": "+6,80",
+      "bridge.text": "Soixante-dix mètres pour qui va à pied, assez haut pour les bateaux.",
+      "blocks.title": "Six îlots et une ligne de tram",
+      "blocks.text": "Nous avons dessiné les cours avant les maisons. 640 logements donnent sur des arbres, et la rue garde ses commerces.",
+      "blocks.level": "+21,50",
+      "blocks.name": "Quartier du dépôt de tram",
+      "method.title": "Une maquette avant une image",
+      "method.text": "Chaque projet est posé sur notre table en carton blanc avant toute image de synthèse. Vous pouvez soulever le toit, déplacer un mur et voir ce que verront les voisins.",
+      "method.link": "Notre façon de travailler",
+      "call.title": "Vous avez un terrain, un bâtiment ou une question",
+      "call.text": "Écrivez-nous cinq lignes. Le bureau les lit et répond sous une semaine.",
+      "call.ask": "Parler d’un projet",
+      "projects.title": "Projets",
+      "projects.description": "Maisons, bâtiments publics et quartiers de Spot Height, classés par hauteur.",
+      "projects.heading": "Les projets, par hauteur",
+      "projects.lead": "D’un toit à +31,40 à un bassin à −3,40.",
+      "office.title": "Bureau",
+      "office.description": "Comment travaille Spot Height, de la première visite à la remise des clés.",
+      "office.heading": "Quatorze personnes et une longue table",
+      "office.lead": "Neuf d’entre nous font de l’architecture, deux de l’urbanisme, deux suivent les chantiers et une personne construit les maquettes. Qui dessine votre bâtiment est aussi sur votre chantier.",
+      "phase.1.name": "Le sol",
+      "phase.1.text": "Nous venons, mesurons et écoutons. Vous recevez un dessin de l’existant et de ce que les règles permettent.",
+      "phase.1.takes": "4 semaines",
+      "phase.2.name": "La maquette",
+      "phase.2.text": "Trois projets en carton blanc. Vous en choisissez un, ou des parties des trois.",
+      "phase.2.takes": "8 semaines",
+      "phase.3.name": "Les plans",
+      "phase.3.text": "Le permis, les coûts, chaque détail jusqu’à la poignée de fenêtre.",
+      "phase.3.takes": "5 mois",
+      "phase.4.name": "Le chantier",
+      "phase.4.text": "Nous y sommes chaque semaine jusqu’à la remise des clés, et une fois encore un an plus tard.",
+      "phase.4.takes": "Jusqu’à ce qu’il tienne debout",
+      "phases.title": "Quatre étapes",
+      "detail.title": "Trois matériaux suffisent",
+      "detail.text": "Nous choisissons ce que la pluie, le soleil et les mains rendent meilleur. Un béton qui montre ses planches, un frêne qui devient gris, un acier que l’on peut repeindre.",
+      "faq.title": "Souvent demandé",
+      "faq.small.q": "Prenez-vous de petits projets ?",
+      "faq.small.a": "Oui. Un toit, un escalier ou une seule pièce, quand il faut une idée.",
+      "faq.cost.q": "Combien coûte le premier échange ?",
+      "faq.cost.a": "Rien. Ensuite, vous savez si nous nous convenons et ce que coûterait la première étape.",
+      "faq.old.q": "Travaillez-vous sur des bâtiments anciens ?",
+      "faq.old.a": "C’est la moitié de notre travail. Ce qui est déjà debout est souvent le meilleur départ.",
+      "ask.title": "Contact",
+      "ask.description": "Parlez de votre projet à Spot Height : une maison, un bâtiment public, un quartier.",
+      "ask.heading": "Que voulez-vous construire ?",
+      "ask.lead": "Nous répondons sous une semaine. Le premier échange est gratuit.",
+      "request.name": "Votre nom",
+      "request.contact": "Votre adresse e-mail",
+      "request.kind": "De quoi s’agit-il ?",
+      "request.place": "Où se trouve-t-il ?",
+      "request.stage": "Où en êtes-vous ?",
+      "request.note": "À quoi doit-il servir ?",
+      "request.send": "Envoyer au bureau",
+      "request.done": "Merci. Nous vous répondons sous une semaine.",
+      "visit.title": "Passez nous voir",
+      "visit.text": "Depot Street, quartier du port. Les maquettes sont en vitrine.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "±0,00",
+      "missing.text": "Rien n’a été construit à cette adresse.",
+      "missing.home": "Retour au début",
+      "footer.line": "Depot Street, quartier du port",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle. Les bâtiments sont inventés.",
+      "hours.1.day": "Du lundi au jeudi",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Vendredi",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "Week-end",
+      "hours.3.time": "Fermé",
+      "hero.alt": "Une longue bibliothèque basse en béton clair sur un champ plat sous un ciel gris, quelqu’un en manteau rouge passe devant",
+      "coast.alt": "Une maison en bois noir sur la roche nue au bord de la mer, au crépuscule, une lumière dans sa longue fenêtre",
+      "town.alt": "Une maison étroite en brique sombre entre deux anciennes maisons blanches, avec quatre grandes fenêtres carrées",
+      "blocks.alt": "Six îlots vus du ciel, chacun autour d’une cour verte, un tram dans la rue entre eux",
+      "stair.alt": "Un escalier courbe en béton monte vers une ouverture ronde pleine de ciel",
+      "pool.alt": "Une piscine en béton clair, le jour tombe entre les poutres sur l’eau",
+      "model.alt": "Deux mains posent une maison dans la maquette blanche d’une ville",
+      "school.alt": "Une école en béton blanc avec de grandes fenêtres et une porte rouge vif",
+      "bridge.alt": "Une fine passerelle blanche au-dessus d’un port à l’heure bleue, quatre personnes la traversent",
+      "chair.alt": "Une pièce nue en béton et frêne clair, un fauteuil rouge devant une très large fenêtre",
+      "studio.alt": "Le bureau : une longue table avec des plans roulés, de hautes fenêtres et des étagères pleines de maquettes blanches",
+      "detail.alt": "L’angle d’une fenêtre, de près : béton brut de planches, frêne clair et vitre avec des gouttes de pluie",
+      "site.alt": "Une ossature en béton sur un chantier, une grue rouge à côté, deux personnes avec un plan",
+      "rows.31-40": "+31,40",
+      "rows.21-50": "+21,50",
+      "rows.18-00": "+18,00",
+      "rows.13-20": "+13,20",
+      "rows.11-70": "+11,70",
+      "rows.8-90": "+8,90",
+      "rows.6-80": "+6,80",
+      "rows.5-10": "+5,10",
+      "rows.3-60": "+3,60",
+      "rows.0-00": "±0,00",
+      "rows.3-40": "−3,40",
+      "rows.harbour-tower": "Tour du port",
+      "rows.quarter-at-the-tram-depot": "Quartier du dépôt de tram",
+      "rows.museum-stair": "Escalier du musée",
+      "rows.town-house-gate-street": "Maison de ville, Gate Street",
+      "rows.school-on-the-square": "École sur la place",
+      "rows.library-in-the-fields": "Bibliothèque dans les champs",
+      "rows.harbour-footbridge": "Passerelle du port",
+      "rows.house-on-the-skerries": "Maison sur les îlots",
+      "rows.house-with-a-red-chair": "Maison au fauteuil rouge",
+      "rows.market-square": "Place du marché",
+      "rows.swimming-hall": "Piscine couverte",
+      "rows.public-building": "Bâtiment public",
+      "rows.quarter": "Quartier",
+      "rows.house": "Maison",
+      "rows.a-house": "Une maison",
+      "rows.a-public-building": "Un bâtiment public",
+      "rows.a-quarter": "Un quartier",
+      "rows.an-old-building": "Un bâtiment ancien",
+      "rows.an-idea": "Une idée",
+      "rows.we-have-the-land": "Nous avons le terrain",
+      "rows.there-are-drawings": "Il y a des plans"
+    },
+    "cs": {
+      "site.name": "Spot Height",
+      "home.title": "Domů",
+      "home.description": "Spot Height je architektonická kancelář pro domy, veřejné stavby a městské čtvrti.",
+      "hero.title": "Začínáme od země",
+      "hero.lead": "Spot Height navrhuje domy, veřejné stavby a městské čtvrti. Na výkresu jedna malá značka říká, jak vysoko co stojí. Kreslíme ji jako první.",
+      "hero.ask": "Zeptat se na projekt",
+      "hero.all": "Všechny projekty",
+      "list.title": "Jedenáct projektů, od nejvyššího po nejnižší",
+      "list.text": "Metry nad ulicí nebo pod ní.",
+      "coast.name": "Dům na skaliscích",
+      "coast.level": "+5,10",
+      "coast.text": "Černé dřevo na holé skále. Nic se neodstřelovalo.",
+      "chair.name": "Dům s červeným křeslem",
+      "chair.level": "+3,60",
+      "chair.text": "Jedna dlouhá místnost, jedno podlaží, jedno okno široké jako zahrada.",
+      "town.name": "Městský dům, Gate Street",
+      "town.level": "+13,20",
+      "town.text": "Čtyři pokoje nad sebou na pozemku širokém pět metrů.",
+      "stair.name": "Muzejní schodiště",
+      "stair.level": "+18,00",
+      "stair.text": "Jedna otočka, jeden kruh nebe.",
+      "pool.name": "Plavecká hala",
+      "pool.level": "−3,40",
+      "pool.text": "Voda leží pod úrovní ulice, denní světlo přichází shora.",
+      "school.name": "Škola na náměstí",
+      "school.level": "+11,70",
+      "school.text": "Osmnáct tříd a jedny dveře, které nikdo nepřehlédne.",
+      "bridge.name": "Přístavní lávka",
+      "bridge.level": "+6,80",
+      "bridge.text": "Sedmdesát metrů pro pěší, dost vysoko pro lodě.",
+      "blocks.title": "Šest bloků a tramvaj",
+      "blocks.text": "Dvory jsme nakreslili dřív než domy. 640 bytů hledí do stromů a obchody zůstávají v ulici.",
+      "blocks.level": "+21,50",
+      "blocks.name": "Čtvrť u tramvajové vozovny",
+      "method.title": "Nejdřív model, pak obrázek",
+      "method.text": "Každý projekt stojí na našem stole z bílé lepenky dřív, než kdokoli uvidí vizualizaci. Můžete zvednout střechu, posunout zeď a podívat se, co uvidí sousedé.",
+      "method.link": "Jak pracujeme",
+      "call.title": "Máte pozemek, budovu nebo otázku",
+      "call.text": "Napište nám pět řádků. V kanceláři si je přečteme a do týdne odpovíme.",
+      "call.ask": "Zeptat se na projekt",
+      "projects.title": "Projekty",
+      "projects.description": "Domy, veřejné stavby a čtvrti od Spot Height, seřazené podle výšky.",
+      "projects.heading": "Projekty podle výšky",
+      "projects.lead": "Od střechy na +31,40 po bazén na −3,40.",
+      "office.title": "Kancelář",
+      "office.description": "Jak Spot Height pracuje, od první návštěvy až po klíče.",
+      "office.heading": "Čtrnáct lidí a jeden dlouhý stůl",
+      "office.lead": "Devět z nás navrhuje domy, dva plánují město, dva vedou stavby a jeden staví modely. Kdo váš dům kreslí, stojí i na vaší stavbě.",
+      "phase.1.name": "Země",
+      "phase.1.text": "Přijedeme, změříme a posloucháme. Dostanete výkres toho, co na místě je a co pravidla dovolí.",
+      "phase.1.takes": "4 týdny",
+      "phase.2.name": "Model",
+      "phase.2.text": "Tři návrhy z bílé lepenky. Vyberete si jeden, nebo kousek z každého.",
+      "phase.2.takes": "8 týdnů",
+      "phase.3.name": "Výkresy",
+      "phase.3.text": "Povolení, náklady, každý detail až po kliku u okna.",
+      "phase.3.takes": "5 měsíců",
+      "phase.4.name": "Stavba",
+      "phase.4.text": "Jsme tam každý týden, dokud nemáte klíče, a ještě jednou za rok.",
+      "phase.4.takes": "Než bude stát",
+      "phases.title": "Čtyři kroky",
+      "detail.title": "Stačí tři materiály",
+      "detail.text": "Vybíráme to, čemu prospívá déšť, slunce i ruce. Beton, na němž je vidět bednění, jasan, který zešedne, ocel, kterou lze znovu natřít.",
+      "faq.title": "Často se ptáte",
+      "faq.small.q": "Berete i malé projekty?",
+      "faq.small.a": "Ano. Střechu, schodiště nebo jeden pokoj, když potřebují nápad.",
+      "faq.cost.q": "Kolik stojí první schůzka?",
+      "faq.cost.a": "Nic. Po ní budete vědět, jestli si rozumíme a co by stál první krok.",
+      "faq.old.q": "Pracujete i se starými budovami?",
+      "faq.old.a": "Je to polovina naší práce. Co už stojí, bývá lepší začátek.",
+      "ask.title": "Napište nám",
+      "ask.description": "Povězte Spot Height o svém projektu: dům, veřejná stavba, čtvrť.",
+      "ask.heading": "Co byste chtěli postavit?",
+      "ask.lead": "Odpovíme do týdne. První schůzka nic nestojí.",
+      "request.name": "Vaše jméno",
+      "request.contact": "Vaše e-mailová adresa",
+      "request.kind": "Co to je?",
+      "request.place": "Kde to stojí?",
+      "request.stage": "Jak jste daleko?",
+      "request.note": "Co by to mělo umět?",
+      "request.send": "Odeslat do kanceláře",
+      "request.done": "Děkujeme. Odpovíme vám do týdne.",
+      "visit.title": "Zastavte se",
+      "visit.text": "Depot Street, přístavní čtvrť. Modely stojí ve výloze.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "±0,00",
+      "missing.text": "Na této adrese se nic nepostavilo.",
+      "missing.home": "Zpět na začátek",
+      "footer.line": "Depot Street, přístavní čtvrť",
+      "footer.credits": "Fotografie vytvořené pomocí ChatGPT pro tuto šablonu. Budovy jsou vymyšlené.",
+      "hours.1.day": "Pondělí až čtvrtek",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Pátek",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "Víkend",
+      "hours.3.time": "Zavřeno",
+      "hero.alt": "Dlouhá nízká knihovna ze světlého betonu na rovném poli pod šedou oblohou, kolem jde někdo v červeném kabátě",
+      "coast.alt": "Černý dřevěný dům na holé skále u moře za soumraku, v dlouhém okně se svítí",
+      "town.alt": "Úzký dům z tmavých cihel mezi dvěma starými bílými, se čtyřmi velkými čtvercovými okny",
+      "blocks.alt": "Šest obytných bloků shora, každý kolem zeleného dvora, v ulici mezi nimi tramvaj",
+      "stair.alt": "Zakřivené betonové schodiště stoupá ke kruhovému otvoru plnému oblohy",
+      "pool.alt": "Plavecká hala ze světlého betonu, mezi trámy dopadá na vodu denní světlo",
+      "model.alt": "Dvě ruce kladou dům do bílého modelu města",
+      "school.alt": "Škola z bílého betonu s velkými okny a jedněmi jasně červenými dveřmi",
+      "bridge.alt": "Štíhlá bílá lávka přes přístav v modré hodině, přecházejí po ní čtyři lidé",
+      "chair.alt": "Holá místnost z betonu a světlého jasanu, před velmi širokým oknem červené křeslo",
+      "studio.alt": "Kancelář: dlouhý stůl se srolovanými výkresy, vysoká okna a regály plné bílých modelů",
+      "detail.alt": "Roh okna zblízka: beton s otiskem prken, světlý jasan a sklo s kapkami deště",
+      "site.alt": "Betonový skelet na staveništi, vedle něj červený jeřáb, dva lidé s výkresem",
+      "rows.31-40": "+31,40",
+      "rows.21-50": "+21,50",
+      "rows.18-00": "+18,00",
+      "rows.13-20": "+13,20",
+      "rows.11-70": "+11,70",
+      "rows.8-90": "+8,90",
+      "rows.6-80": "+6,80",
+      "rows.5-10": "+5,10",
+      "rows.3-60": "+3,60",
+      "rows.0-00": "±0,00",
+      "rows.3-40": "−3,40",
+      "rows.harbour-tower": "Přístavní věž",
+      "rows.quarter-at-the-tram-depot": "Čtvrť u tramvajové vozovny",
+      "rows.museum-stair": "Muzejní schodiště",
+      "rows.town-house-gate-street": "Městský dům, Gate Street",
+      "rows.school-on-the-square": "Škola na náměstí",
+      "rows.library-in-the-fields": "Knihovna v polích",
+      "rows.harbour-footbridge": "Přístavní lávka",
+      "rows.house-on-the-skerries": "Dům na skaliscích",
+      "rows.house-with-a-red-chair": "Dům s červeným křeslem",
+      "rows.market-square": "Tržní náměstí",
+      "rows.swimming-hall": "Plavecká hala",
+      "rows.public-building": "Veřejná stavba",
+      "rows.quarter": "Čtvrť",
+      "rows.house": "Dům",
+      "rows.a-house": "Dům",
+      "rows.a-public-building": "Veřejná stavba",
+      "rows.a-quarter": "Čtvrť",
+      "rows.an-old-building": "Stará budova",
+      "rows.an-idea": "Máme nápad",
+      "rows.we-have-the-land": "Máme pozemek",
+      "rows.there-are-drawings": "Máme výkresy"
+    },
+    "da": {
+      "site.name": "Spot Height",
+      "home.title": "Forside",
+      "home.description": "Spot Height er en tegnestue for huse, offentlige bygninger og bykvarterer.",
+      "hero.title": "Vi begynder med jorden",
+      "hero.lead": "Spot Height tegner huse, offentlige bygninger og bykvarterer. På en tegning fortæller ét lille mærke, hvor højt noget ligger. Det tegner vi først.",
+      "hero.ask": "Spørg om et projekt",
+      "hero.all": "Alle projekter",
+      "list.title": "Elleve projekter, fra det højeste til det laveste",
+      "list.text": "Meter over eller under gaden.",
+      "coast.name": "Huset på skærene",
+      "coast.level": "+5,10",
+      "coast.text": "Sort træ på den bare klippe. Intet blev sprængt væk.",
+      "chair.name": "Huset med den røde stol",
+      "chair.level": "+3,60",
+      "chair.text": "Ét langt rum, én etage, ét vindue så bredt som haven.",
+      "town.name": "Byhus, Gate Street",
+      "town.level": "+13,20",
+      "town.text": "Fire rum oven på hinanden på en grund, der er fem meter bred.",
+      "stair.name": "Trappe i museet",
+      "stair.level": "+18,00",
+      "stair.text": "Én omgang, én cirkel af himmel.",
+      "pool.name": "Svømmehallen",
+      "pool.level": "−3,40",
+      "pool.text": "Vandet ligger under gaden, dagslyset kommer ovenfra.",
+      "school.name": "Skolen på pladsen",
+      "school.level": "+11,70",
+      "school.text": "Atten klasselokaler og én dør, ingen kan overse.",
+      "bridge.name": "Havnebroen",
+      "bridge.level": "+6,80",
+      "bridge.text": "Halvfjerds meter til folk til fods, højt nok til bådene.",
+      "blocks.title": "Seks karréer og en sporvogn",
+      "blocks.text": "Vi tegnede gårdene før husene. 640 lejligheder ser ud på træer, og gaden beholder sine butikker.",
+      "blocks.level": "+21,50",
+      "blocks.name": "Kvarteret ved remisen",
+      "method.title": "En model før et billede",
+      "method.text": "Hvert projekt står på vores bord i hvidt karton, før nogen ser et computerbillede. Du kan løfte taget af, flytte en væg og se, hvad naboerne kommer til at se.",
+      "method.link": "Sådan arbejder vi",
+      "call.title": "Du har en grund, en bygning eller et spørgsmål",
+      "call.text": "Skriv fem linjer til os. Tegnestuen læser dem og svarer inden for en uge.",
+      "call.ask": "Spørg om et projekt",
+      "projects.title": "Projekter",
+      "projects.description": "Huse, offentlige bygninger og kvarterer af Spot Height, ordnet efter højde.",
+      "projects.heading": "Projekter efter højde",
+      "projects.lead": "Fra et tag i +31,40 til et bassin i −3,40.",
+      "office.title": "Tegnestuen",
+      "office.description": "Sådan arbejder Spot Height, fra det første besøg til nøglen.",
+      "office.heading": "Fjorten mennesker og ét langt bord",
+      "office.lead": "Ni af os tegner huse, to planlægger byer, to leder byggepladser, og én bygger modellerne. Den, der tegner din bygning, står også på din byggeplads.",
+      "phase.1.name": "Jorden",
+      "phase.1.text": "Vi besøger stedet, måler op og lytter. Du får en tegning af det, der er der, og hvad reglerne tillader.",
+      "phase.1.takes": "4 uger",
+      "phase.2.name": "Modellen",
+      "phase.2.text": "Tre forslag i hvidt karton. Du vælger ét eller dele af dem alle tre.",
+      "phase.2.takes": "8 uger",
+      "phase.3.name": "Tegningerne",
+      "phase.3.text": "Tilladelse, økonomi og hver detalje ned til vinduesgrebet.",
+      "phase.3.takes": "5 måneder",
+      "phase.4.name": "Byggeriet",
+      "phase.4.text": "Vi er der hver uge, til du har nøglen, og én gang til et år senere.",
+      "phase.4.takes": "Til det står",
+      "phases.title": "Fire trin",
+      "detail.title": "Tre materialer er nok",
+      "detail.text": "Vi vælger det, der bliver smukkere af regn, sol og hænder. Beton, der viser sine brædder, ask, der bliver grå, stål, der kan males igen.",
+      "faq.title": "Ofte spurgt",
+      "faq.small.q": "Tager I små projekter?",
+      "faq.small.a": "Ja. Et tag, en trappe eller ét rum, når der mangler en idé.",
+      "faq.cost.q": "Hvad koster den første samtale?",
+      "faq.cost.a": "Ingenting. Bagefter ved du, om vi passer sammen, og hvad det første trin vil koste.",
+      "faq.old.q": "Arbejder I med gamle bygninger?",
+      "faq.old.a": "Det er halvdelen af vores arbejde. Det, der allerede står, er som regel den bedste begyndelse.",
+      "ask.title": "Spørg os",
+      "ask.description": "Fortæl Spot Height om dit projekt: et hus, en offentlig bygning, et kvarter.",
+      "ask.heading": "Hvad vil du gerne bygge?",
+      "ask.lead": "Vi svarer inden for en uge. Den første samtale koster ikke noget.",
+      "request.name": "Dit navn",
+      "request.contact": "Din e-mailadresse",
+      "request.kind": "Hvad er det?",
+      "request.place": "Hvor ligger det?",
+      "request.stage": "Hvor langt er du?",
+      "request.note": "Hvad skal det kunne?",
+      "request.send": "Send til tegnestuen",
+      "request.done": "Tak. Vi svarer dig inden for en uge.",
+      "visit.title": "Kig forbi",
+      "visit.text": "Depot Street, havnekvarteret. Modellerne står i vinduet.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "±0,00",
+      "missing.text": "Der er ikke bygget noget på denne adresse.",
+      "missing.home": "Tilbage til start",
+      "footer.line": "Depot Street, havnekvarteret",
+      "footer.credits": "Fotografier lavet med ChatGPT til denne skabelon. Bygningerne er opdigtede.",
+      "hours.1.day": "Mandag til torsdag",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Fredag",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "Weekend",
+      "hours.3.time": "Lukket",
+      "hero.alt": "Et langt, lavt bibliotek i lys beton på en flad mark under en grå himmel, en person i rød frakke går forbi",
+      "coast.alt": "Et sort træhus på den bare klippe ved havet i skumringen, med lys i det lange vindue",
+      "town.alt": "Et smalt hus i mørke mursten mellem to gamle hvide, med fire store kvadratiske vinduer",
+      "blocks.alt": "Seks boligkarréer set fra oven, hver om en grøn gård, med en sporvogn på gaden imellem",
+      "stair.alt": "En buet betontrappe stiger op mod en rund åbning fuld af himmel",
+      "pool.alt": "En svømmehal i lys beton, hvor dagslyset falder ned på vandet mellem bjælkerne",
+      "model.alt": "To hænder sætter et hus ned i en hvid bymodel",
+      "school.alt": "En skole i hvid beton med store vinduer og én knaldrød dør",
+      "bridge.alt": "En slank hvid gangbro over en havn i den blå time, fire personer går over",
+      "chair.alt": "Et enkelt rum i beton og lys ask med én rød stol foran et meget bredt vindue",
+      "studio.alt": "Tegnestuen: et langt bord med rullede tegninger, høje vinduer og reoler fulde af hvide modeller",
+      "detail.alt": "Hjørnet af et vindue, tæt på: beton med aftryk af brædder, lys ask og glas med regndråber",
+      "site.alt": "Et betonskelet på en byggeplads, en rød kran ved siden af, to personer med en tegning",
+      "rows.31-40": "+31,40",
+      "rows.21-50": "+21,50",
+      "rows.18-00": "+18,00",
+      "rows.13-20": "+13,20",
+      "rows.11-70": "+11,70",
+      "rows.8-90": "+8,90",
+      "rows.6-80": "+6,80",
+      "rows.5-10": "+5,10",
+      "rows.3-60": "+3,60",
+      "rows.0-00": "±0,00",
+      "rows.3-40": "−3,40",
+      "rows.harbour-tower": "Havnetårnet",
+      "rows.quarter-at-the-tram-depot": "Kvarteret ved remisen",
+      "rows.museum-stair": "Trappe i museet",
+      "rows.town-house-gate-street": "Byhus, Gate Street",
+      "rows.school-on-the-square": "Skolen på pladsen",
+      "rows.library-in-the-fields": "Biblioteket på marken",
+      "rows.harbour-footbridge": "Havnebroen",
+      "rows.house-on-the-skerries": "Huset på skærene",
+      "rows.house-with-a-red-chair": "Huset med den røde stol",
+      "rows.market-square": "Torvet",
+      "rows.swimming-hall": "Svømmehallen",
+      "rows.public-building": "Offentlig bygning",
+      "rows.quarter": "Kvarter",
+      "rows.house": "Hus",
+      "rows.a-house": "Et hus",
+      "rows.a-public-building": "En offentlig bygning",
+      "rows.a-quarter": "Et kvarter",
+      "rows.an-old-building": "En gammel bygning",
+      "rows.an-idea": "En idé",
+      "rows.we-have-the-land": "Vi har grunden",
+      "rows.there-are-drawings": "Der er tegninger"
+    },
+    "ar": {
+      "site.name": "Spot Height",
+      "home.title": "الرئيسية",
+      "home.description": "Spot Height مكتب معماري للمنازل والمباني العامة والأحياء السكنية.",
+      "hero.title": "نبدأ من الأرض",
+      "hero.lead": "يصمم Spot Height المنازل والمباني العامة والأحياء. في كل رسم علامة صغيرة تبيّن ارتفاع الشيء، ونحن نرسمها أولًا.",
+      "hero.ask": "اسأل عن مشروع",
+      "hero.all": "كل المشاريع",
+      "list.title": "أحد عشر مشروعًا، من الأعلى إلى الأدنى",
+      "list.text": "بالأمتار فوق الشارع أو تحته.",
+      "coast.name": "منزل على الجزر الصخرية",
+      "coast.level": "+5.10",
+      "coast.text": "خشب أسود على صخر عارٍ، ولم نفجّر شيئًا.",
+      "chair.name": "منزل الكرسي الأحمر",
+      "chair.level": "+3.60",
+      "chair.text": "غرفة طويلة واحدة، وطابق واحد، ونافذة بعرض الحديقة.",
+      "town.name": "منزل في شارع غيت",
+      "town.level": "+13.20",
+      "town.text": "أربع غرف بعضها فوق بعض على قطعة أرض عرضها خمسة أمتار.",
+      "stair.name": "درج المتحف",
+      "stair.level": "+18.00",
+      "stair.text": "لفّة واحدة، ودائرة من السماء.",
+      "pool.name": "صالة السباحة",
+      "pool.level": "−3.40",
+      "pool.text": "الماء تحت مستوى الشارع، وضوء النهار يأتي من الأعلى.",
+      "school.name": "مدرسة الساحة",
+      "school.level": "+11.70",
+      "school.text": "ثمانية عشر صفًا وباب واحد لا يخطئه أحد.",
+      "bridge.name": "جسر الميناء للمشاة",
+      "bridge.level": "+6.80",
+      "bridge.text": "سبعون مترًا للمشاة، بارتفاع يكفي لمرور القوارب.",
+      "blocks.title": "ستة مربعات وخط ترام",
+      "blocks.text": "رسمنا الأفنية قبل البيوت. تطل 640 شقة على الأشجار، وتبقى المتاجر على الشارع.",
+      "blocks.level": "+21.50",
+      "blocks.name": "حي مستودع الترام",
+      "method.title": "المجسّم قبل الصورة",
+      "method.text": "يقف كل مشروع على طاولتنا مجسّمًا من الكرتون الأبيض قبل أن يرى أحد صورة حاسوبية. يمكنك رفع السقف وتحريك جدار ورؤية ما سيراه الجيران.",
+      "method.link": "كيف نعمل",
+      "call.title": "لديك أرض أو مبنى أو سؤال",
+      "call.text": "اكتب لنا خمسة أسطر، نقرؤها في المكتب ونرد خلال أسبوع.",
+      "call.ask": "اسأل عن مشروع",
+      "projects.title": "المشاريع",
+      "projects.description": "منازل ومبانٍ عامة وأحياء من Spot Height، مرتبة حسب ارتفاعها.",
+      "projects.heading": "المشاريع حسب الارتفاع",
+      "projects.lead": "من سقف على ارتفاع +31.40 إلى مسبح على عمق −3.40.",
+      "office.title": "المكتب",
+      "office.description": "كيف يعمل Spot Height، من الزيارة الأولى حتى تسليم المفتاح.",
+      "office.heading": "أربعة عشر شخصًا وطاولة طويلة واحدة",
+      "office.lead": "تسعة منا يعملون في العمارة، واثنان في تخطيط المدن، واثنان في إدارة المواقع، وواحد في صنع المجسّمات. ومن يرسم مبناك يقف أيضًا في موقع بنائه.",
+      "phase.1.name": "الأرض",
+      "phase.1.text": "نزور المكان ونقيس ونستمع. تحصل على رسم لما هو قائم وما تسمح به القواعد.",
+      "phase.1.takes": "4 أسابيع",
+      "phase.2.name": "المجسّم",
+      "phase.2.text": "ثلاثة تصاميم من الكرتون الأبيض، تختار واحدًا منها أو أجزاء من الثلاثة.",
+      "phase.2.takes": "8 أسابيع",
+      "phase.3.name": "الرسومات",
+      "phase.3.text": "الترخيص والتكاليف وكل تفصيل حتى مقبض النافذة.",
+      "phase.3.takes": "5 أشهر",
+      "phase.4.name": "الموقع",
+      "phase.4.text": "نحضر كل أسبوع حتى تستلم المفتاح، ومرة أخرى بعد عام.",
+      "phase.4.takes": "حتى يكتمل البناء",
+      "phases.title": "أربع خطوات",
+      "detail.title": "ثلاث مواد تكفي",
+      "detail.text": "نختار ما يزداد جمالًا مع المطر والشمس ولمس الأيدي: خرسانة تُظهر أثر ألواحها، وخشب دردار يكسوه الرمادي، وفولاذ يمكن طلاؤه من جديد.",
+      "faq.title": "أسئلة متكررة",
+      "faq.small.q": "هل تقبلون المشاريع الصغيرة؟",
+      "faq.small.a": "نعم. سقف أو درج أو غرفة واحدة، إن كانت تحتاج إلى فكرة.",
+      "faq.cost.q": "كم تكلف المحادثة الأولى؟",
+      "faq.cost.a": "لا شيء. وبعدها تعرف إن كنا مناسبين لك، وكم ستكلف الخطوة الأولى.",
+      "faq.old.q": "هل تعملون على المباني القديمة؟",
+      "faq.old.a": "نصف عملنا كذلك. وما هو قائم أصلًا يكون غالبًا البداية الأفضل.",
+      "ask.title": "اسألنا",
+      "ask.description": "حدّث Spot Height عن مشروعك: منزل أو مبنى عام أو حي.",
+      "ask.heading": "ماذا تودّ أن تبني؟",
+      "ask.lead": "نرد خلال أسبوع، والمحادثة الأولى مجانية.",
+      "request.name": "اسمك",
+      "request.contact": "بريدك الإلكتروني",
+      "request.kind": "ما هو المشروع؟",
+      "request.place": "أين يقع؟",
+      "request.stage": "إلى أين وصلت؟",
+      "request.note": "ما الذي ينبغي أن يؤديه؟",
+      "request.send": "أرسل إلى المكتب",
+      "request.done": "شكرًا لك. نرد عليك خلال أسبوع.",
+      "visit.title": "زرنا",
+      "visit.text": "شارع ديبو، حي الميناء. المجسّمات في الواجهة.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "±0.00",
+      "missing.text": "لم يُبنَ شيء في هذا العنوان.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "شارع ديبو، حي الميناء",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب. المباني من وحي الخيال.",
+      "hours.1.day": "من الاثنين إلى الخميس",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "الجمعة",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "عطلة نهاية الأسبوع",
+      "hours.3.time": "مغلق",
+      "hero.alt": "مكتبة طويلة منخفضة من الخرسانة الفاتحة في حقل مستوٍ تحت سماء رمادية، يمر أمامها شخص بمعطف أحمر",
+      "coast.alt": "منزل من الخشب الأسود على صخر عارٍ عند البحر وقت الغسق، والضوء في نافذته الطويلة",
+      "town.alt": "منزل ضيق من الطوب الداكن بين منزلين أبيضين قديمين، بأربع نوافذ مربعة كبيرة",
+      "blocks.alt": "ستة مربعات سكنية من الأعلى، كل منها حول فناء أخضر، وبينها ترام في الشارع",
+      "stair.alt": "درج خرساني منحنٍ يصعد نحو فتحة دائرية تملؤها السماء",
+      "pool.alt": "صالة سباحة من الخرسانة الفاتحة يسقط ضوء النهار بين عوارضها على الماء",
+      "model.alt": "يدان تضعان منزلًا في مجسّم أبيض لمدينة",
+      "school.alt": "مدرسة من الخرسانة البيضاء بنوافذ كبيرة وباب أحمر زاهٍ",
+      "bridge.alt": "جسر مشاة أبيض نحيل فوق ميناء في الساعة الزرقاء، يعبره أربعة أشخاص",
+      "chair.alt": "غرفة بسيطة من الخرسانة وخشب الدردار الفاتح، فيها كرسي أحمر أمام نافذة عريضة جدًا",
+      "studio.alt": "المكتب: طاولة طويلة عليها رسومات ملفوفة، ونوافذ عالية، ورفوف مليئة بمجسّمات بيضاء",
+      "detail.alt": "زاوية نافذة عن قرب: خرسانة عليها أثر الألواح، وخشب دردار فاتح، وزجاج عليه قطرات مطر",
+      "site.alt": "هيكل خرساني في موقع بناء، بجانبه رافعة حمراء وشخصان يحملان مخططًا",
+      "rows.31-40": "+31.40",
+      "rows.21-50": "+21.50",
+      "rows.18-00": "+18.00",
+      "rows.13-20": "+13.20",
+      "rows.11-70": "+11.70",
+      "rows.8-90": "+8.90",
+      "rows.6-80": "+6.80",
+      "rows.5-10": "+5.10",
+      "rows.3-60": "+3.60",
+      "rows.0-00": "±0.00",
+      "rows.3-40": "−3.40",
+      "rows.harbour-tower": "برج الميناء",
+      "rows.quarter-at-the-tram-depot": "حي مستودع الترام",
+      "rows.museum-stair": "درج المتحف",
+      "rows.town-house-gate-street": "منزل في شارع غيت",
+      "rows.school-on-the-square": "مدرسة الساحة",
+      "rows.library-in-the-fields": "مكتبة الحقول",
+      "rows.harbour-footbridge": "جسر الميناء للمشاة",
+      "rows.house-on-the-skerries": "منزل على الجزر الصخرية",
+      "rows.house-with-a-red-chair": "منزل الكرسي الأحمر",
+      "rows.market-square": "ساحة السوق",
+      "rows.swimming-hall": "صالة السباحة",
+      "rows.public-building": "مبنى عام",
+      "rows.quarter": "حي",
+      "rows.house": "منزل",
+      "rows.a-house": "منزل",
+      "rows.a-public-building": "مبنى عام",
+      "rows.a-quarter": "حي",
+      "rows.an-old-building": "مبنى قديم",
+      "rows.an-idea": "فكرة",
+      "rows.we-have-the-land": "لدينا الأرض",
+      "rows.there-are-drawings": "توجد رسومات"
+    },
+    "zh-CN": {
+      "site.name": "Spot Height",
+      "home.title": "首页",
+      "home.description": "Spot Height 是一家建筑事务所，设计住宅、公共建筑和城市街区。",
+      "hero.title": "我们从地面开始",
+      "hero.lead": "Spot Height 设计住宅、公共建筑和城市街区。图纸上有一个小小的记号，标明高度。我们最先画的就是它。",
+      "hero.ask": "咨询项目",
+      "hero.all": "全部项目",
+      "list.title": "十一个项目，由高到低",
+      "list.text": "高于或低于街面的米数。",
+      "coast.name": "礁岛上的房子",
+      "coast.level": "+5.10",
+      "coast.text": "黑色木屋立在裸露的岩石上。没有炸掉一块石头。",
+      "chair.name": "有红椅子的家",
+      "chair.level": "+3.60",
+      "chair.text": "一间长长的屋子，一层楼，一扇和花园一样宽的窗。",
+      "town.name": "Gate Street 联排住宅",
+      "town.level": "+13.20",
+      "town.text": "五米宽的地块上，四个房间层层相叠。",
+      "stair.name": "博物馆楼梯",
+      "stair.level": "+18.00",
+      "stair.text": "转一圈，见一轮天空。",
+      "pool.name": "游泳馆",
+      "pool.level": "−3.40",
+      "pool.text": "水面低于街道，日光从上方落下。",
+      "school.name": "广场边的学校",
+      "school.level": "+11.70",
+      "school.text": "十八间教室，和一扇谁都不会错过的门。",
+      "bridge.name": "港口步行桥",
+      "bridge.level": "+6.80",
+      "bridge.text": "七十米，只供步行，高度足够船只通过。",
+      "blocks.title": "六个街坊，一条电车线",
+      "blocks.text": "我们先画院子，再画房子。640 户人家望得见树，商铺留在街上。",
+      "blocks.level": "+21.50",
+      "blocks.name": "电车厂街区",
+      "method.title": "先有模型，再有效果图",
+      "method.text": "每个项目都先以白卡纸模型立在我们的桌上，之后才有效果图。您可以掀开屋顶、挪动一堵墙，看看邻居将会看到什么。",
+      "method.link": "我们怎样工作",
+      "call.title": "您有一块地、一栋楼，或一个问题",
+      "call.text": "写五行字告诉我们。事务所会读，并在一周内回复。",
+      "call.ask": "咨询项目",
+      "projects.title": "项目",
+      "projects.description": "Spot Height 设计的住宅、公共建筑和街区，按高度排列。",
+      "projects.heading": "项目，按高度排列",
+      "projects.lead": "从 +31.40 的屋顶，到 −3.40 的泳池。",
+      "office.title": "事务所",
+      "office.description": "Spot Height 的工作方式：从第一次到访到交钥匙。",
+      "office.heading": "十四个人，一张长桌",
+      "office.lead": "我们有九人做建筑设计，两人做城市规划，两人管工地，一人做模型。画您房子的人，也会站在您的工地上。",
+      "phase.1.name": "地面",
+      "phase.1.text": "我们上门、测量、倾听。您会得到一张现状图，以及规范允许做什么。",
+      "phase.1.takes": "4 周",
+      "phase.2.name": "模型",
+      "phase.2.text": "三个白卡纸方案。您选一个，或各取一部分。",
+      "phase.2.takes": "8 周",
+      "phase.3.name": "图纸",
+      "phase.3.text": "报批、造价，细到窗把手的每个细节。",
+      "phase.3.takes": "5 个月",
+      "phase.4.name": "工地",
+      "phase.4.text": "我们每周都在现场，直到您拿到钥匙；一年后再来一次。",
+      "phase.4.takes": "直到建成",
+      "phases.title": "四个步骤",
+      "detail.title": "三种材料就够",
+      "detail.text": "我们选用经得起雨淋、日晒和触摸，越久越好看的材料：留着木模纹的混凝土、会变灰的白蜡木、能重新上漆的钢。",
+      "faq.title": "常见问题",
+      "faq.small.q": "小项目也接吗？",
+      "faq.small.a": "接。一个屋顶、一段楼梯、一间房，只要它需要一个想法。",
+      "faq.cost.q": "第一次面谈收费吗？",
+      "faq.cost.a": "不收。谈过之后，您会知道我们是否合适，以及第一步要花多少钱。",
+      "faq.old.q": "你们做老房子吗？",
+      "faq.old.a": "我们一半的工作就是老房子。已经立着的，往往是更好的起点。",
+      "ask.title": "咨询",
+      "ask.description": "向 Spot Height 介绍您的项目：一座住宅、一栋公共建筑、一片街区。",
+      "ask.heading": "您想建什么？",
+      "ask.lead": "我们一周内回复。第一次面谈免费。",
+      "request.name": "您的姓名",
+      "request.contact": "您的邮箱地址",
+      "request.kind": "是什么项目？",
+      "request.place": "在哪里？",
+      "request.stage": "进行到哪一步了？",
+      "request.note": "您希望它能做什么？",
+      "request.send": "发给事务所",
+      "request.done": "谢谢。我们会在一周内回复您。",
+      "visit.title": "欢迎来访",
+      "visit.text": "港区 Depot Street。模型就摆在橱窗里。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "±0.00",
+      "missing.text": "这个地址上什么也没建。",
+      "missing.home": "回到首页",
+      "footer.line": "港区 Depot Street",
+      "footer.credits": "照片由 ChatGPT 为此模板制作。建筑均为虚构。",
+      "hours.1.day": "周一至周四",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "周五",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "周末",
+      "hours.3.time": "休息",
+      "hero.alt": "灰色天空下，平坦草地上一座低矮修长的浅色混凝土图书馆，一个穿红大衣的人走过",
+      "coast.alt": "黄昏时海边裸岩上的黑色木屋，长窗里亮着灯",
+      "town.alt": "两栋白色老房之间的深色砖砌窄楼，有四扇大方窗",
+      "blocks.alt": "俯瞰六个住宅街坊，每个围着一片绿院，中间街上驶过一辆电车",
+      "stair.alt": "弧形混凝土楼梯盘旋而上，通向一个满是天空的圆洞",
+      "pool.alt": "浅色混凝土游泳馆，日光从梁间洒在水面上",
+      "model.alt": "一双手把一座房子放进白色的城市模型",
+      "school.alt": "白色混凝土学校，大窗户，一扇鲜红的门",
+      "bridge.alt": "蓝调时刻，一座纤细的白色步行桥横跨港口，四个人正在过桥",
+      "chair.alt": "混凝土与浅色白蜡木的素净房间，宽大的窗前放着一把红椅子",
+      "studio.alt": "事务所：长桌上放着卷起的图纸，高大的窗户，架子上摆满白色模型",
+      "detail.alt": "窗角特写：木模纹混凝土、浅色白蜡木，玻璃上挂着雨滴",
+      "site.alt": "工地上的混凝土框架，旁边是红色塔吊，两个人拿着图纸",
+      "rows.31-40": "+31.40",
+      "rows.21-50": "+21.50",
+      "rows.18-00": "+18.00",
+      "rows.13-20": "+13.20",
+      "rows.11-70": "+11.70",
+      "rows.8-90": "+8.90",
+      "rows.6-80": "+6.80",
+      "rows.5-10": "+5.10",
+      "rows.3-60": "+3.60",
+      "rows.0-00": "±0.00",
+      "rows.3-40": "−3.40",
+      "rows.harbour-tower": "港口塔楼",
+      "rows.quarter-at-the-tram-depot": "电车厂街区",
+      "rows.museum-stair": "博物馆楼梯",
+      "rows.town-house-gate-street": "Gate Street 联排住宅",
+      "rows.school-on-the-square": "广场边的学校",
+      "rows.library-in-the-fields": "田野里的图书馆",
+      "rows.harbour-footbridge": "港口步行桥",
+      "rows.house-on-the-skerries": "礁岛上的房子",
+      "rows.house-with-a-red-chair": "有红椅子的家",
+      "rows.market-square": "市集广场",
+      "rows.swimming-hall": "游泳馆",
+      "rows.public-building": "公共建筑",
+      "rows.quarter": "街区",
+      "rows.house": "住宅",
+      "rows.a-house": "住宅",
+      "rows.a-public-building": "公共建筑",
+      "rows.a-quarter": "街区",
+      "rows.an-old-building": "老建筑",
+      "rows.an-idea": "只有想法",
+      "rows.we-have-the-land": "已有土地",
+      "rows.there-are-drawings": "已有图纸"
+    },
+    "zh-TW": {
+      "site.name": "Spot Height",
+      "home.title": "首頁",
+      "home.description": "Spot Height 是一家建築事務所，設計住宅、公共建築和城市街區。",
+      "hero.title": "我們從地面開始",
+      "hero.lead": "Spot Height 設計住宅、公共建築和城市街區。圖紙上有一個小小的記號，標明高度。我們最先畫的就是它。",
+      "hero.ask": "洽詢專案",
+      "hero.all": "全部專案",
+      "list.title": "十一個專案，由高到低",
+      "list.text": "高於或低於街面的公尺數。",
+      "coast.name": "礁島上的房子",
+      "coast.level": "+5.10",
+      "coast.text": "黑色木屋立在裸露的岩石上。沒有炸掉一塊石頭。",
+      "chair.name": "有紅椅子的家",
+      "chair.level": "+3.60",
+      "chair.text": "一間長長的屋子，一層樓，一扇和花園一樣寬的窗。",
+      "town.name": "Gate Street 連棟住宅",
+      "town.level": "+13.20",
+      "town.text": "五公尺寬的基地上，四個房間層層相疊。",
+      "stair.name": "博物館樓梯",
+      "stair.level": "+18.00",
+      "stair.text": "轉一圈，見一輪天空。",
+      "pool.name": "游泳館",
+      "pool.level": "−3.40",
+      "pool.text": "水面低於街道，日光從上方落下。",
+      "school.name": "廣場邊的學校",
+      "school.level": "+11.70",
+      "school.text": "十八間教室，和一扇誰都不會錯過的門。",
+      "bridge.name": "港口人行橋",
+      "bridge.level": "+6.80",
+      "bridge.text": "七十公尺，只供步行，高度足夠船隻通過。",
+      "blocks.title": "六個街廓，一條電車線",
+      "blocks.text": "我們先畫院子，再畫房子。640 戶人家望得見樹，商店留在街上。",
+      "blocks.level": "+21.50",
+      "blocks.name": "電車廠街區",
+      "method.title": "先有模型，再有效果圖",
+      "method.text": "每個專案都先以白卡紙模型立在我們的桌上，之後才有效果圖。您可以掀開屋頂、挪動一堵牆，看看鄰居將會看到什麼。",
+      "method.link": "我們怎樣工作",
+      "call.title": "您有一塊地、一棟樓，或一個問題",
+      "call.text": "寫五行字告訴我們。事務所會讀，並在一週內回覆。",
+      "call.ask": "洽詢專案",
+      "projects.title": "專案",
+      "projects.description": "Spot Height 設計的住宅、公共建築和街區，按高度排列。",
+      "projects.heading": "專案，按高度排列",
+      "projects.lead": "從 +31.40 的屋頂，到 −3.40 的泳池。",
+      "office.title": "事務所",
+      "office.description": "Spot Height 的工作方式：從第一次到訪到交鑰匙。",
+      "office.heading": "十四個人，一張長桌",
+      "office.lead": "我們有九人做建築設計，兩人做城市規劃，兩人管工地，一人做模型。畫您房子的人，也會站在您的工地上。",
+      "phase.1.name": "地面",
+      "phase.1.text": "我們上門、測量、傾聽。您會得到一張現況圖，以及法規允許做什麼。",
+      "phase.1.takes": "4 週",
+      "phase.2.name": "模型",
+      "phase.2.text": "三個白卡紙方案。您選一個，或各取一部分。",
+      "phase.2.takes": "8 週",
+      "phase.3.name": "圖紙",
+      "phase.3.text": "報批、造價，細到窗把手的每個細節。",
+      "phase.3.takes": "5 個月",
+      "phase.4.name": "工地",
+      "phase.4.text": "我們每週都在現場，直到您拿到鑰匙；一年後再來一次。",
+      "phase.4.takes": "直到建成",
+      "phases.title": "四個步驟",
+      "detail.title": "三種材料就夠",
+      "detail.text": "我們選用經得起雨淋、日曬和觸摸，越久越好看的材料：留著木模紋的混凝土、會變灰的白蠟木、能重新上漆的鋼。",
+      "faq.title": "常見問題",
+      "faq.small.q": "小案子也接嗎？",
+      "faq.small.a": "接。一個屋頂、一段樓梯、一間房，只要它需要一個想法。",
+      "faq.cost.q": "第一次面談收費嗎？",
+      "faq.cost.a": "不收。談過之後，您會知道我們是否合適，以及第一步要花多少錢。",
+      "faq.old.q": "你們做老房子嗎？",
+      "faq.old.a": "我們一半的工作就是老房子。已經立著的，往往是更好的起點。",
+      "ask.title": "洽詢",
+      "ask.description": "向 Spot Height 介紹您的專案：一座住宅、一棟公共建築、一片街區。",
+      "ask.heading": "您想蓋什麼？",
+      "ask.lead": "我們一週內回覆。第一次面談免費。",
+      "request.name": "您的姓名",
+      "request.contact": "您的電子郵件地址",
+      "request.kind": "是什麼專案？",
+      "request.place": "在哪裡？",
+      "request.stage": "進行到哪一步了？",
+      "request.note": "您希望它能做什麼？",
+      "request.send": "傳給事務所",
+      "request.done": "謝謝。我們會在一週內回覆您。",
+      "visit.title": "歡迎來訪",
+      "visit.text": "港區 Depot Street。模型就擺在櫥窗裡。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "±0.00",
+      "missing.text": "這個地址上什麼也沒蓋。",
+      "missing.home": "回到首頁",
+      "footer.line": "港區 Depot Street",
+      "footer.credits": "照片由 ChatGPT 為此範本製作。建築均為虛構。",
+      "hours.1.day": "週一至週四",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "週五",
+      "hours.2.time": "9:00–14:00",
+      "hours.3.day": "週末",
+      "hours.3.time": "休息",
+      "hero.alt": "灰色天空下，平坦草地上一座低矮修長的淺色混凝土圖書館，一個穿紅大衣的人走過",
+      "coast.alt": "黃昏時海邊裸岩上的黑色木屋，長窗裡亮著燈",
+      "town.alt": "兩棟白色老屋之間的深色磚砌窄樓，有四扇大方窗",
+      "blocks.alt": "俯瞰六個住宅街廓，每個圍著一片綠院，中間街上駛過一輛電車",
+      "stair.alt": "弧形混凝土樓梯盤旋而上，通向一個滿是天空的圓洞",
+      "pool.alt": "淺色混凝土游泳館，日光從樑間灑在水面上",
+      "model.alt": "一雙手把一座房子放進白色的城市模型",
+      "school.alt": "白色混凝土學校，大窗戶，一扇鮮紅的門",
+      "bridge.alt": "藍調時刻，一座纖細的白色人行橋橫跨港口，四個人正在過橋",
+      "chair.alt": "混凝土與淺色白蠟木的素淨房間，寬大的窗前放著一把紅椅子",
+      "studio.alt": "事務所：長桌上放著捲起的圖紙，高大的窗戶，架子上擺滿白色模型",
+      "detail.alt": "窗角特寫：木模紋混凝土、淺色白蠟木，玻璃上掛著雨滴",
+      "site.alt": "工地上的混凝土框架，旁邊是紅色塔吊，兩個人拿著圖紙",
+      "rows.31-40": "+31.40",
+      "rows.21-50": "+21.50",
+      "rows.18-00": "+18.00",
+      "rows.13-20": "+13.20",
+      "rows.11-70": "+11.70",
+      "rows.8-90": "+8.90",
+      "rows.6-80": "+6.80",
+      "rows.5-10": "+5.10",
+      "rows.3-60": "+3.60",
+      "rows.0-00": "±0.00",
+      "rows.3-40": "−3.40",
+      "rows.harbour-tower": "港口塔樓",
+      "rows.quarter-at-the-tram-depot": "電車廠街區",
+      "rows.museum-stair": "博物館樓梯",
+      "rows.town-house-gate-street": "Gate Street 連棟住宅",
+      "rows.school-on-the-square": "廣場邊的學校",
+      "rows.library-in-the-fields": "田野裡的圖書館",
+      "rows.harbour-footbridge": "港口人行橋",
+      "rows.house-on-the-skerries": "礁島上的房子",
+      "rows.house-with-a-red-chair": "有紅椅子的家",
+      "rows.market-square": "市集廣場",
+      "rows.swimming-hall": "游泳館",
+      "rows.public-building": "公共建築",
+      "rows.quarter": "街區",
+      "rows.house": "住宅",
+      "rows.a-house": "住宅",
+      "rows.a-public-building": "公共建築",
+      "rows.a-quarter": "街區",
+      "rows.an-old-building": "老建築",
+      "rows.an-idea": "只有想法",
+      "rows.we-have-the-land": "已有土地",
+      "rows.there-are-drawings": "已有圖紙"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ref": "seven-till-eight-materials",
+  "template": "page-crud",
+  "title": {
+    "key": "seven-till-eight.materials",
+    "fallback": "Materials"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "layers",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "materials"
+  }
+}

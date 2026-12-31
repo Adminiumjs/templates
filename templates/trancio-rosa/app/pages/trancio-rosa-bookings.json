@@ -1,0 +1,16 @@
+{
+  "ref": "trancio-rosa-bookings",
+  "template": "page-crud",
+  "title": {
+    "key": "trancio-rosa.bookings",
+    "fallback": "Tray orders"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "bookings"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "a building on flat ground",
+    "search": "modern library colonnade",
+    "file": "hero-701945b2.webp",
+    "alt": "A long low library of pale concrete on a flat field under a grey sky, one person in a red coat walking past",
+    "decorative": false
+  },
+  "coast": {
+    "label": "Coast",
+    "shape": "wide",
+    "shows": "a house",
+    "search": "black timber house coast",
+    "file": "coast-63f7e09d.webp",
+    "alt": "A black timber house on bare rock by the sea at dusk, light in its long window",
+    "decorative": false
+  },
+  "chair": {
+    "label": "Chair",
+    "shape": "tall",
+    "shows": "a room",
+    "search": "concrete living room",
+    "file": "chair-fe4ef7c7.webp",
+    "alt": "A bare room of concrete and pale ash with one red chair in front of a very wide window",
+    "decorative": false
+  },
+  "town": {
+    "label": "Town",
+    "shape": "tall",
+    "shows": "a town house",
+    "search": "narrow town house brick",
+    "file": "town-655ba614.webp",
+    "alt": "A narrow house of dark brick between two old white ones, with four large square windows",
+    "decorative": false
+  },
+  "stair": {
+    "label": "Stair",
+    "shape": "tall",
+    "shows": "a stair",
+    "search": "spiral concrete stair",
+    "file": "stair-3b3a81f3.webp",
+    "alt": "A curved concrete stair rising to a round opening full of sky",
+    "decorative": false
+  },
+  "pool": {
+    "label": "Pool",
+    "shape": "wide",
+    "shows": "a public hall",
+    "search": "swimming hall concrete",
+    "file": "pool-2680a4be.webp",
+    "alt": "A swimming hall of pale concrete with daylight falling between the beams onto the water",
+    "decorative": false
+  },
+  "school": {
+    "label": "School",
+    "shape": "tall",
+    "shows": "a public building",
+    "search": "school facade",
+    "file": "school-6fe13b8d.webp",
+    "alt": "A white concrete school with large windows and one bright red door",
+    "decorative": false
+  },
+  "bridge": {
+    "label": "Bridge",
+    "shape": "wide",
+    "shows": "a bridge",
+    "search": "footbridge harbour",
+    "file": "bridge-a947cd44.webp",
+    "alt": "A thin white footbridge across a harbour at blue hour, four people crossing",
+    "decorative": false
+  },
+  "blocks": {
+    "label": "Blocks",
+    "shape": "wide",
+    "shows": "a quarter from above",
+    "search": "housing blocks aerial",
+    "file": "blocks-22cfc625.webp",
+    "alt": "Six housing blocks from above, each around a green yard, a tram on the street between them",
+    "decorative": false
+  },
+  "model": {
+    "label": "Model",
+    "shape": "square",
+    "shows": "the model",
+    "search": "architecture model",
+    "file": "model-f5db84ae.webp",
+    "alt": "Two hands place a house in a white card model of a town",
+    "decorative": false
+  },
+  "studio": {
+    "label": "Studio",
+    "shape": "wide",
+    "shows": "the office",
+    "search": "architecture studio",
+    "file": "studio-7e3db7c1.webp",
+    "alt": "The office: a long table with rolled drawings, tall windows and shelves full of white models",
+    "decorative": false
+  },
+  "detail": {
+    "label": "Detail",
+    "shape": "tall",
+    "shows": "a detail",
+    "search": "concrete window detail",
+    "file": "detail-1d19f6c1.webp",
+    "alt": "The corner of a window, close: board-marked concrete, pale ash and glass with raindrops",
+    "decorative": false
+  },
+  "site": {
+    "label": "Site",
+    "shape": "wide",
+    "shows": "the building site",
+    "search": "construction site crane",
+    "file": "site-e2436e49.webp",
+    "alt": "A concrete frame on a building site, a red crane beside it, two people with a plan",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-07e3a64c.webp",
+    "alt": "The logo: contour lines round a red point, and the name Spot Height",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo in white",
+    "search": "",
+    "file": "logo-pale-039819b8.webp",
+    "alt": "The logo: contour lines round a point, and the name Spot Height",
+    "decorative": false
+  }
+}

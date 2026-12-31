@@ -1,0 +1,131 @@
+{
+  "format": "adminium.sample/1",
+  "app": "trancio-rosa",
+  "tables": [
+    {
+      "ref": "dishes",
+      "rows": [
+        {
+          "name": "Tomato and oregano",
+          "description": "No cheese, a lot of oil",
+          "price": 1.4,
+          "section": "Red"
+        },
+        {
+          "name": "Margherita",
+          "description": "Tomato, mozzarella, basil",
+          "price": 1.7,
+          "section": "Red"
+        },
+        {
+          "name": "Alla Norma",
+          "description": "Tomato, roasted aubergine, salted ricotta",
+          "price": 2.1,
+          "section": "Red"
+        },
+        {
+          "name": "Potato and rosemary",
+          "description": "Thin potatoes, rosemary, salt",
+          "price": 1.8,
+          "section": "White"
+        },
+        {
+          "name": "Burrata and pistachio",
+          "description": "Topped cold, with rocket",
+          "price": 2.6,
+          "section": "White"
+        },
+        {
+          "name": "Courgette flowers",
+          "description": "Courgette flowers, mozzarella, anchovy",
+          "price": 2.3,
+          "section": "White"
+        },
+        {
+          "name": "Four cheeses",
+          "description": "With a little black pepper",
+          "price": 2.2,
+          "section": "White"
+        },
+        {
+          "name": "Apple and cinnamon",
+          "description": "Warm, with brown sugar",
+          "price": 1.9,
+          "section": "Sweet"
+        },
+        {
+          "name": "Hazelnut cream",
+          "description": "Folded like a sandwich",
+          "price": 2.2,
+          "section": "Sweet"
+        },
+        {
+          "name": "Blood orange soda",
+          "description": "A small bottle",
+          "price": 2.8,
+          "section": "Drinks"
+        },
+        {
+          "name": "Still or sparkling water",
+          "description": "Half a litre",
+          "price": 1.8,
+          "section": "Drinks"
+        },
+        {
+          "name": "Lemon soda",
+          "description": "A small bottle, cold",
+          "price": 3.4,
+          "section": "Drinks"
+        }
+      ]
+    },
+    {
+      "ref": "bookings",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "date": "2027-01-14",
+          "time": "12:30",
+          "people": 12,
+          "note": "Two trays: half potato, half tomato.",
+          "confirmed": true
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "date": "2027-01-15",
+          "time": "19:00",
+          "people": 6,
+          "note": "All four kinds, please.",
+          "confirmed": false
+        },
+        {
+          "name": "Eva Example",
+          "contact": "eva@example.com",
+          "date": "2027-01-16",
+          "time": "13:00",
+          "people": 8,
+          "note": "No meat.",
+          "confirmed": false
+        }
+      ]
+    },
+    {
+      "ref": "messages",
+      "rows": [
+        {
+          "name": "Dev Example",
+          "email": "dev@example.com",
+          "message": "Would you bring your oven to our street party in May?"
+        },
+        {
+          "name": "Eva Sample",
+          "email": "eva@example.org",
+          "message": "Did somebody find a blue umbrella on Tuesday?",
+          "handled": true
+        }
+      ]
+    }
+  ]
+}

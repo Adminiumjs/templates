@@ -1,0 +1,114 @@
+{
+  "format": "adminium.sample/1",
+  "app": "seven-till-eight",
+  "tables": [
+    {
+      "ref": "visits",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "place": "Linden Street, Old Town",
+          "room": "An old kitchen is still in it",
+          "day": "2027-01-19",
+          "part": "Seven to eleven",
+          "note": "The window stays. The tiles can go, all of them."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "place": "Harbour Lane, Old Town",
+          "room": "Empty, bare walls",
+          "day": "2027-01-21",
+          "part": "Three to eight",
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "place": "Mill Road, Riverside",
+          "room": "Not built yet",
+          "day": "2027-02-02",
+          "part": "Eleven to three",
+          "note": "The walls come in March. I cook with my left hand."
+        }
+      ]
+    },
+    {
+      "ref": "kitchens",
+      "rows": [
+        {
+          "name": "Linden Street",
+          "notes": "Two metres ten, for three people and a cat",
+          "price": 11800,
+          "rank": 10
+        },
+        {
+          "name": "The baker’s flat",
+          "notes": "A stone top as long as the wall, because she takes work home",
+          "price": 19400,
+          "rank": 20
+        },
+        {
+          "name": "Harbour Lane",
+          "notes": "One island, no wall cupboards, all the light",
+          "price": 24600,
+          "rank": 30
+        },
+        {
+          "name": "A house with five children",
+          "notes": "Fourteen drawers, and every child has one",
+          "price": 27900,
+          "rank": 40
+        },
+        {
+          "name": "Mill Road",
+          "notes": "Old boxes, new fronts, half the price",
+          "price": 9200,
+          "rank": 50
+        },
+        {
+          "name": "The left-handed cook",
+          "notes": "Everything the other way round",
+          "price": 21700,
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "ref": "materials",
+      "rows": [
+        {
+          "name": "Petrol paint",
+          "notes": "Four coats on birch board. A scratch is repaired in place, with a brush",
+          "life": "25 years",
+          "rank": 10
+        },
+        {
+          "name": "Grey stone",
+          "notes": "No shine and no stains, not even beetroot. We tried",
+          "life": "For good",
+          "rank": 20
+        },
+        {
+          "name": "Oak",
+          "notes": "Inside the drawers, where your hands are",
+          "life": "For good",
+          "rank": 30
+        },
+        {
+          "name": "Brass",
+          "notes": "Not varnished. It gets darker where it is touched",
+          "life": "Longer than you",
+          "rank": 40
+        },
+        {
+          "name": "Hinges and runners",
+          "notes": "Tested with a full drawer, eighty thousand times",
+          "life": "30 years",
+          "rank": 50
+        }
+      ]
+    }
+  ]
+}

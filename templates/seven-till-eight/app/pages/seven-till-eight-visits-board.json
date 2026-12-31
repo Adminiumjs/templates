@@ -1,0 +1,22 @@
+{
+  "ref": "seven-till-eight-visits-board",
+  "template": "page-board",
+  "title": {
+    "key": "seven-till-eight.visits-board",
+    "fallback": "Visits"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "ruler",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "visits"
+  },
+  "config": {
+    "board": {
+      "column": "state",
+      "title": "name"
+    }
+  }
+}

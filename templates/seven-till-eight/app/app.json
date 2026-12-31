@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "seven-till-eight",
+  "name": "Seven Till Eight",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "seven-till-eight.description",
+    "fallback": "A kitchens company: built kitchens with prices, materials, the way from the first visit to the first dinner, and home visits to book."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.27"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Seven Till Eight"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}
