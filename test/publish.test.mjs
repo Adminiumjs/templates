@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 
-import { build, changesAFolder, foldersToPublish, listingShots } from '../scripts/publish.mjs';
+import { build, changesAFolder, foldersToPublish, inTurns, listingShots } from '../scripts/publish.mjs';
 import { readPackageEntries } from '../scripts/lib/package-reader.mjs';
 import { cafeFiles, fakeRuns } from './helpers.mjs';
 
@@ -73,4 +73,22 @@ test('listing shots come from the released bytes and go under the release', asyn
   assert.equal(JSON.parse(readFileSync(join(runs.calls[0][1], 'manifest.json'), 'utf8')).version, '1.0.0');
   assert.deepEqual(urls, ['https://shots.example/templates/template-corner-cafe/1.0.0/home-desktop-light.png']);
   assert.deepEqual(put, [['templates/template-corner-cafe/1.0.0/home-desktop-light.png', 'png', 'public, max-age=31536000, immutable']]);
+});
+
+test('several at a time, never more than the width; a failure starts no new one and lets the others finish', async () => {
+  let now = 0;
+  let most = 0;
+  const done = [];
+  const job = async (n) => {
+    most = Math.max(most, ++now);
+    await new Promise((r) => setTimeout(r, 5));
+    now -= 1;
+    if (n === 'bad') throw new Error('bad');
+    done.push(n);
+  };
+  await inTurns([1, 2, 3, 4, 5], 2, job);
+  assert.deepEqual([done, most], [[1, 2, 3, 4, 5], 2]);
+  done.length = 0;
+  await assert.rejects(inTurns(['bad', 2, 3, 4], 2, job), /bad/);
+  assert.deepEqual(done, [2]);
 });

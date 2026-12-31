@@ -80,6 +80,28 @@ export async function build({ slugs, root = '.', ledger, lock, work = 'work', ru
   return releases;
 }
 
+/** How many templates are uploaded and shot at the same time: a shoot mostly waits for its page. */
+const AT_ONCE = 3;
+/** A shoot beside two others may need longer than a step's usual quarter of an hour. */
+const SHOOT_TIMEOUT_MS = 40 * 60_000;
+
+/** Runs `job` on every item, `width` at a time. After a failure no new one starts; those under way finish, then it throws. */
+export async function inTurns(items, width, job) {
+  const queue = [...items];
+  const failures = [];
+  const worker = async () => {
+    while (queue.length > 0 && failures.length === 0) {
+      try {
+        await job(queue.shift());
+      } catch (err) {
+        failures.push(err);
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: width }, worker));
+  if (failures.length > 0) throw failures[0];
+}
+
 /** The listing's shots of one release, from its released bytes, read back as the website reads them. */
 export async function listingShots(release, { work = 'work', cfg, runs = steps, putImpl = putShot, env = process.env, log = console.log }) {
   const checked = await checkTemplatePackage(release.bytes);
@@ -94,7 +116,7 @@ export async function listingShots(release, { work = 'work', cfg, runs = steps, 
   } finally {
     checked.dispose();
   }
-  const shot = stepOf('shoot', await runs.shoot(dir, shotsDir, { env }));
+  const shot = stepOf('shoot', await runs.shoot(dir, shotsDir, { env, timeout: SHOOT_TIMEOUT_MS }));
   for (const f of shot.findings ?? []) if (f.level === 'must-fix') log(`! ${release.key} ${release.version}: ${f.code} ${f.where}: ${f.words}`);
   const urls = [];
   for (const name of readdirSync(shotsDir).filter((n) => n.endsWith('.png')).sort()) {
@@ -125,7 +147,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   const config = r2ConfigFromEnv(env);
   const shotsCfg = shotsConfigFromEnv('LISTING_SHOTS', env);
   let next = ledger;
-  for (const r of releases) {
+  await inTurns(releases, AT_ONCE, async (r) => {
     const put = await publishObject({ config, kind: 'add-on', key: r.key, version: r.version, bytes: r.bytes, log: console.log });
     let shots = [];
     if (shotsCfg === null) console.log(`! ${r.key}: no listing-shots bucket set up (LISTING_SHOTS_*); no shots`);
@@ -136,10 +158,11 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
         console.log(`! ${r.key}: the listing shots failed: ${err.message}`);
       }
     }
+    // Written after each one, so a run that is stopped still leaves the rows of what it finished.
     next = withRow(next, r, publishedAtOf(put.lastModified), shots.length > 0 ? { shots } : {});
     writeFileSync('RELEASES.json', `${JSON.stringify(next, null, 2)}\n`);
     console.log(`✓ published ${r.key} ${r.version}: ${put.url}`);
-  }
+  });
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
