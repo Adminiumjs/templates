@@ -1,0 +1,16 @@
+{
+  "ref": "arms-length-works",
+  "template": "page-crud",
+  "title": {
+    "key": "arms-length.works",
+    "fallback": "Works"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "image",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "works"
+  }
+}

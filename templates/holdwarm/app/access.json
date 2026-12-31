@@ -1,0 +1,68 @@
+{
+  "publicAccess": [
+    {
+      "table": "orders",
+      "key": "forms",
+      "methods": [
+        "POST"
+      ],
+      "writable": [
+        "name",
+        "contact",
+        "bottle",
+        "colour",
+        "copies",
+        "print",
+        "day",
+        "note"
+      ],
+      "requires": [
+        "name",
+        "contact",
+        "bottle",
+        "colour",
+        "copies",
+        "print",
+        "day"
+      ],
+      "anonymous": {
+        "perIpHour": 20,
+        "perValue": {
+          "columns": [
+            "name",
+            "contact"
+          ],
+          "n": 3
+        },
+        "plainText": [
+          "name",
+          {
+            "column": "note",
+            "max": 200,
+            "digits": 4
+          }
+        ]
+      }
+    },
+    {
+      "table": "bottles",
+      "key": "site",
+      "methods": [
+        "GET"
+      ],
+      "select": [
+        "id",
+        "rank",
+        "name",
+        "notes",
+        "holds",
+        "price"
+      ],
+      "pagination": {
+        "defaultLimit": 50,
+        "maxLimit": 50,
+        "order": "rank.asc"
+      }
+    }
+  ]
+}

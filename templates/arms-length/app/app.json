@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "arms-length",
+  "name": "Arm’s Length",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "arms-length.description",
+    "fallback": "A gallery for painting: the works it shows with sizes and prices, its shows, visits and questions about a work."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.31"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Arm’s Length"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

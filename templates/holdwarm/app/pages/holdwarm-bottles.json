@@ -1,0 +1,16 @@
+{
+  "ref": "holdwarm-bottles",
+  "template": "page-crud",
+  "title": {
+    "key": "holdwarm.bottles",
+    "fallback": "Bottles"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "thermometer",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "bottles"
+  }
+}

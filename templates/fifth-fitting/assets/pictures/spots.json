@@ -1,0 +1,209 @@
+{
+  "fit-1": {
+    "label": "Fit-1",
+    "shape": "tall",
+    "shows": "fitting 1",
+    "search": "",
+    "file": "fit-1-9ee26b4f.webp",
+    "alt": "A navy jacket on a dummy at the first fitting: a jacket without sleeves, sewn with white thread",
+    "decorative": false
+  },
+  "fit-2": {
+    "label": "Fit-2",
+    "shape": "tall",
+    "shows": "fitting 2",
+    "search": "",
+    "file": "fit-2-1cb3a641.webp",
+    "alt": "A navy jacket on a dummy at the second fitting: one sleeve is pinned on",
+    "decorative": false
+  },
+  "fit-3": {
+    "label": "Fit-3",
+    "shape": "tall",
+    "shows": "fitting 3",
+    "search": "",
+    "file": "fit-3-93306c18.webp",
+    "alt": "A navy jacket on a dummy at the third fitting: a collar and red thread along the edge",
+    "decorative": false
+  },
+  "fit-4": {
+    "label": "Fit-4",
+    "shape": "tall",
+    "shows": "fitting 4",
+    "search": "",
+    "file": "fit-4-08754897.webp",
+    "alt": "A navy jacket on a dummy at the fourth fitting: the red lining shows",
+    "decorative": false
+  },
+  "fit-5": {
+    "label": "Fit-5",
+    "shape": "tall",
+    "shows": "fitting 5",
+    "search": "",
+    "file": "fit-5-42b5b1ef.webp",
+    "alt": "A navy jacket on a dummy at the fifth fitting: the finished jacket",
+    "decorative": false
+  },
+  "chalk": {
+    "label": "Chalk",
+    "shape": "wide",
+    "shows": "the table",
+    "search": "",
+    "file": "chalk-9b91c283.webp",
+    "alt": "A tailor with short white hair draws a chalk line on navy cloth, a red thread beside her",
+    "decorative": false
+  },
+  "mirror": {
+    "label": "Mirror",
+    "shape": "wide",
+    "shows": "the mirror",
+    "search": "",
+    "file": "mirror-a66e4426.webp",
+    "alt": "The tailor pins the back of a jacket while a man looks into three mirrors",
+    "decorative": false
+  },
+  "needle": {
+    "label": "Needle",
+    "shape": "tall",
+    "shows": "the needle",
+    "search": "",
+    "file": "needle-e5952b41.webp",
+    "alt": "A needle with red thread in navy cloth",
+    "decorative": false
+  },
+  "cloth": {
+    "label": "Cloth",
+    "shape": "wide",
+    "shows": "the shelf",
+    "search": "",
+    "file": "cloth-b143e888.webp",
+    "alt": "Shelves full of rolls of blue and grey cloth, and a single red one",
+    "decorative": false
+  },
+  "shop": {
+    "label": "Shop",
+    "shape": "tall",
+    "shows": "the shop",
+    "search": "",
+    "file": "shop-cba3b76d.webp",
+    "alt": "A dark blue shop in an old stone street at dusk, one jacket lit in its window",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-9e614c27.webp",
+    "alt": "The logo: Fifth Fitting, written with a red thread that ends in its needle",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo for dark grounds",
+    "search": "",
+    "file": "logo-pale-a4a4ee89.webp",
+    "alt": "The logo: Fifth Fitting, written with a red thread that ends in its needle",
+    "decorative": false
+  },
+  "twill": {
+    "label": "Twill",
+    "shape": "wide",
+    "shows": "navy cloth",
+    "search": "",
+    "file": "twill-f6ab81c1.webp",
+    "alt": "Navy twill",
+    "decorative": false
+  },
+  "table": {
+    "label": "Table",
+    "shape": "wide",
+    "shows": "cloth with chalk marks",
+    "search": "",
+    "file": "table-6ddce058.webp",
+    "alt": "Navy cloth with a jacket drawn on it in chalk",
+    "decorative": false
+  },
+  "paper": {
+    "label": "Paper",
+    "shape": "wide",
+    "shows": "pattern paper",
+    "search": "",
+    "file": "paper-acfc9bfd.webp",
+    "alt": "Pattern paper with the parts of a jacket",
+    "decorative": false
+  },
+  "paper-2": {
+    "label": "Paper-2",
+    "shape": "wide",
+    "shows": "more pattern paper",
+    "search": "",
+    "file": "paper-2-3fff531e.webp",
+    "alt": "Pattern paper with the parts of a jacket",
+    "decorative": false
+  },
+  "tape": {
+    "label": "Tape",
+    "shape": "wide",
+    "shows": "the measuring tape",
+    "search": "",
+    "file": "tape-a70cf3ba.webp",
+    "alt": "A measuring tape",
+    "decorative": false
+  },
+  "seam": {
+    "label": "Seam",
+    "shape": "wide",
+    "shows": "a seam",
+    "search": "",
+    "file": "seam-65d1cb26.webp",
+    "alt": "A row of stitches in red thread",
+    "decorative": false
+  },
+  "thread-a": {
+    "label": "Thread-a",
+    "shape": "wide",
+    "shows": "the red thread, part a",
+    "search": "",
+    "file": "thread-a-2348da95.webp",
+    "alt": "A red thread",
+    "decorative": false
+  },
+  "thread-b": {
+    "label": "Thread-b",
+    "shape": "wide",
+    "shows": "the red thread, part b",
+    "search": "",
+    "file": "thread-b-943dd04e.webp",
+    "alt": "A red thread",
+    "decorative": false
+  },
+  "thread-c": {
+    "label": "Thread-c",
+    "shape": "wide",
+    "shows": "the red thread, part c",
+    "search": "",
+    "file": "thread-c-a5a9d974.webp",
+    "alt": "A red thread",
+    "decorative": false
+  },
+  "thread-d": {
+    "label": "Thread-d",
+    "shape": "wide",
+    "shows": "the red thread, part d",
+    "search": "",
+    "file": "thread-d-63ca6a8f.webp",
+    "alt": "A red thread",
+    "decorative": false
+  },
+  "thread-e": {
+    "label": "Thread-e",
+    "shape": "wide",
+    "shows": "the red thread, part e",
+    "search": "",
+    "file": "thread-e-22ab3947.webp",
+    "alt": "A red thread",
+    "decorative": false
+  }
+}

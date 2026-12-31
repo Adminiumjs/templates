@@ -1,0 +1,344 @@
+{
+  "flaskturn-2": {
+    "label": "Flaskturn-2",
+    "shape": "tall",
+    "shows": "the same bottle, part 2",
+    "search": "",
+    "file": "flaskturn-2-39c70311.webp",
+    "alt": "The bottle goes on turning",
+    "decorative": false
+  },
+  "flaskturn-3": {
+    "label": "Flaskturn-3",
+    "shape": "tall",
+    "shows": "the same bottle, part 3",
+    "search": "",
+    "file": "flaskturn-3-979ff1cc.webp",
+    "alt": "The bottle goes on turning",
+    "decorative": false
+  },
+  "flaskturn-4": {
+    "label": "Flaskturn-4",
+    "shape": "tall",
+    "shows": "the same bottle, part 4",
+    "search": "",
+    "file": "flaskturn-4-4e1d47a9.webp",
+    "alt": "The bottle goes on turning",
+    "decorative": false
+  },
+  "flaskapart-2": {
+    "label": "Flaskapart-2",
+    "shape": "wide",
+    "shows": "the bottle in parts, part 2",
+    "search": "",
+    "file": "flaskapart-2-617b48e2.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "flaskapart-3": {
+    "label": "Flaskapart-3",
+    "shape": "wide",
+    "shows": "the bottle in parts, part 3",
+    "search": "",
+    "file": "flaskapart-3-5b2080ed.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "flaskapart-4": {
+    "label": "Flaskapart-4",
+    "shape": "wide",
+    "shows": "the bottle in parts, part 4",
+    "search": "",
+    "file": "flaskapart-4-9a4f8000.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "flaskapart-5": {
+    "label": "Flaskapart-5",
+    "shape": "wide",
+    "shows": "the bottle in parts, part 5",
+    "search": "",
+    "file": "flaskapart-5-b1d991d5.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "flaskapart-6": {
+    "label": "Flaskapart-6",
+    "shape": "wide",
+    "shows": "the bottle in parts, part 6",
+    "search": "",
+    "file": "flaskapart-6-41ab286f.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "flaskapart-7": {
+    "label": "Flaskapart-7",
+    "shape": "wide",
+    "shows": "the bottle in parts, part 7",
+    "search": "",
+    "file": "flaskapart-7-ce708d1d.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "flaskturn-moves": {
+    "label": "Flaskturn-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskturn-moves-fab8c1c3.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskturn-2-moves": {
+    "label": "Flaskturn-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskturn-2-moves-f782f1f1.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskturn-3-moves": {
+    "label": "Flaskturn-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskturn-3-moves-0b45bab5.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskturn-4-moves": {
+    "label": "Flaskturn-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskturn-4-moves-6e3b0312.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskapart-moves": {
+    "label": "Flaskapart-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskapart-moves-87b201ed.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskapart-2-moves": {
+    "label": "Flaskapart-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskapart-2-moves-e2d46370.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskapart-3-moves": {
+    "label": "Flaskapart-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskapart-3-moves-3676c5fd.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskapart-4-moves": {
+    "label": "Flaskapart-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskapart-4-moves-da62234f.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskapart-5-moves": {
+    "label": "Flaskapart-5-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskapart-5-moves-bc22fdd3.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskapart-6-moves": {
+    "label": "Flaskapart-6-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskapart-6-moves-85fe8b74.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskapart-7-moves": {
+    "label": "Flaskapart-7-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "flaskapart-7-moves-7cfe36aa.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "flaskturn": {
+    "label": "Flaskturn",
+    "shape": "tall",
+    "shows": "the bottle that turns",
+    "search": "",
+    "file": "flaskturn-8a2f5690.webp",
+    "alt": "A matt red steel bottle that leans and turns with the pointer",
+    "decorative": false
+  },
+  "flaskapart": {
+    "label": "Flaskapart",
+    "shape": "wide",
+    "shows": "the bottle that comes apart",
+    "search": "",
+    "file": "flaskapart-bb0b3a65.webp",
+    "alt": "A red steel bottle that comes apart: lid, blue ring, outer wall, copper inner bottle, foot",
+    "decorative": false
+  },
+  "pour": {
+    "label": "Pour",
+    "shape": "wide",
+    "shows": "the lake",
+    "search": "",
+    "file": "pour-aa0a6d02.webp",
+    "alt": "A woman in a woollen hat pours steaming coffee from a red bottle on a frozen lake at sunrise",
+    "decorative": false
+  },
+  "rowers": {
+    "label": "Rowers",
+    "shape": "wide",
+    "shows": "the rowers",
+    "search": "",
+    "file": "rowers-85377c47.webp",
+    "alt": "Eight rowers sit on a jetty and laugh, each with a red bottle",
+    "decorative": false
+  },
+  "builder": {
+    "label": "Builder",
+    "shape": "tall",
+    "shows": "on the scaffold",
+    "search": "",
+    "file": "builder-8b6b29f5.webp",
+    "alt": "A builder drinks from a red bottle on a frosty scaffold above the city",
+    "decorative": false
+  },
+  "frost": {
+    "label": "Frost",
+    "shape": "tall",
+    "shows": "in the snow",
+    "search": "",
+    "file": "frost-2ae65177.webp",
+    "alt": "A red bottle covered in frost stands in the snow",
+    "decorative": false
+  },
+  "ice": {
+    "label": "Ice",
+    "shape": "tall",
+    "shows": "ice water",
+    "search": "",
+    "file": "ice-adedaed8.webp",
+    "alt": "Water and ice cubes splash into an open red bottle",
+    "decorative": false
+  },
+  "five": {
+    "label": "Five",
+    "shape": "wide",
+    "shows": "five colours",
+    "search": "",
+    "file": "five-340b40f5.webp",
+    "alt": "Five bottles in a row: red, white, ice blue, bare steel and night blue",
+    "decorative": false
+  },
+  "engrave": {
+    "label": "Engrave",
+    "shape": "tall",
+    "shows": "the engraver",
+    "search": "",
+    "file": "engrave-09cf6e35.webp",
+    "alt": "A young man engraves a circle into a red bottle",
+    "decorative": false
+  },
+  "nurse": {
+    "label": "Nurse",
+    "shape": "wide",
+    "shows": "the night shift",
+    "search": "",
+    "file": "nurse-e983570e.webp",
+    "alt": "A nurse with a steaming red bottle looks out over the city before sunrise",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-092dbe47.webp",
+    "alt": "The logo: a round robin, and the name",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo for dark grounds",
+    "search": "",
+    "file": "logo-pale-c871254e.webp",
+    "alt": "The logo: a round robin, and the name",
+    "decorative": false
+  },
+  "hem": {
+    "label": "Hem",
+    "shape": "wide",
+    "shows": "the hem of the menu",
+    "search": "",
+    "file": "hem-a86edf9e.webp",
+    "alt": "A knitted hem",
+    "decorative": false
+  },
+  "knit-navy": {
+    "label": "Knit-navy",
+    "shape": "wide",
+    "shows": "the blue jumper at night",
+    "search": "",
+    "file": "knit-navy-b8794862.webp",
+    "alt": "Knitted rows of robins on night blue",
+    "decorative": false
+  },
+  "knit-blue": {
+    "label": "Knit-blue",
+    "shape": "wide",
+    "shows": "the blue jumper",
+    "search": "",
+    "file": "knit-blue-bdf5d1c2.webp",
+    "alt": "Knitted rows of robins on ice blue",
+    "decorative": false
+  },
+  "wool-red": {
+    "label": "Wool-red",
+    "shape": "wide",
+    "shows": "plain wool, red",
+    "search": "",
+    "file": "wool-red-ee8dfe36.webp",
+    "alt": "Knitted wool with small dots",
+    "decorative": false
+  },
+  "wool-blue": {
+    "label": "Wool-blue",
+    "shape": "wide",
+    "shows": "plain wool, blue",
+    "search": "",
+    "file": "wool-blue-32123995.webp",
+    "alt": "Knitted wool with small dots",
+    "decorative": false
+  },
+  "wool-navy": {
+    "label": "Wool-navy",
+    "shape": "wide",
+    "shows": "plain wool, navy",
+    "search": "",
+    "file": "wool-navy-9651a601.webp",
+    "alt": "Knitted wool with small dots",
+    "decorative": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ref": "quiet-part-products",
+  "template": "page-crud",
+  "title": {
+    "key": "quiet-part.products",
+    "fallback": "Products"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "headphones",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "products"
+  }
+}

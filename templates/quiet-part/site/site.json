@@ -1,0 +1,3752 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#c6ccd1",
+        "surface-2": "#dde1e4",
+        "fg": "#15181b",
+        "fg-muted": "#495057",
+        "border": "#15181b",
+        "accent": "#0b3dff",
+        "accent-fg": "#ffffff",
+        "accent-2": "#22262a",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#c6ccd1",
+        "surface-2": "#dde1e4",
+        "fg": "#15181b",
+        "fg-muted": "#495057",
+        "border": "#15181b",
+        "accent": "#0b3dff",
+        "accent-fg": "#ffffff",
+        "accent-2": "#22262a",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Rethink Sans",
+          "weights": [
+            400,
+            500
+          ]
+        }
+      ],
+      "heading": "Rethink Sans",
+      "body": "Rethink Sans"
+    },
+    "radius": "s",
+    "shadow": "none",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "The remote",
+    "style": {
+      "place": "start",
+      "width": "narrow",
+      "content": "full",
+      "background": "none",
+      "color": "accent-2-fg"
+    },
+    "children": [
+      {
+        "id": "remote",
+        "kind": "stack",
+        "style": {
+          "gap": "none",
+          "width": "full"
+        },
+        "children": [
+          {
+            "id": "remote-p",
+            "kind": "picture",
+            "picture": {
+              "src": "remote",
+              "decorative": true
+            },
+            "style": {
+              "ratio": "auto",
+              "radius": "none",
+              "background": "none"
+            }
+          },
+          {
+            "id": "remote-in",
+            "kind": "stack",
+            "style": {
+              "layer": "front",
+              "gap": "l",
+              "align": "center",
+              "padding": "xl",
+              "paddingBlock": "2xl"
+            },
+            "children": [
+              {
+                "id": "header-home",
+                "kind": "link",
+                "label": "site.name",
+                "link": {
+                  "kind": "page",
+                  "page": "home"
+                },
+                "logo": {
+                  "src": "logo"
+                },
+                "style": {
+                  "textSize": "4xl"
+                }
+              },
+              {
+                "id": "header-nav",
+                "kind": "nav",
+                "look": "pads",
+                "pages": [
+                  "home",
+                  "range",
+                  "parts",
+                  "repair"
+                ],
+                "style": {
+                  "font": "heading",
+                  "textSize": "m",
+                  "width": "full"
+                }
+              }
+            ]
+          }
+        ],
+        "tablet": {
+          "visible": false
+        }
+      },
+      {
+        "id": "header-home-s",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo-pale"
+        },
+        "style": {
+          "textSize": "l",
+          "visible": false
+        },
+        "tablet": {
+          "visible": true
+        },
+        "phone": {
+          "visible": false
+        }
+      },
+      {
+        "id": "header-home-p",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo-cat"
+        },
+        "style": {
+          "textSize": "l",
+          "visible": false
+        },
+        "phone": {
+          "visible": true
+        }
+      },
+      {
+        "id": "header-nav-s",
+        "kind": "nav",
+        "look": "pads",
+        "pages": [
+          "range",
+          "parts",
+          "repair"
+        ],
+        "style": {
+          "visible": false,
+          "font": "heading",
+          "textSize": "m"
+        },
+        "tablet": {
+          "visible": true
+        }
+      }
+    ],
+    "tablet": {
+      "place": "bottom",
+      "width": "full",
+      "background": "accent-2"
+    },
+    "phone": {
+      "place": "bottom",
+      "width": "full",
+      "background": "accent-2"
+    }
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "The back page",
+    "style": {
+      "content": "full",
+      "paddingBlock": "none",
+      "background": "accent-2",
+      "color": "accent-2-fg"
+    },
+    "children": [
+      {
+        "id": "footer-paper",
+        "kind": "picture",
+        "picture": {
+          "src": "sheet-dark",
+          "decorative": true
+        },
+        "style": {
+          "layer": "behind"
+        }
+      },
+      {
+        "id": "footer-in",
+        "kind": "stack",
+        "style": {
+          "padding": "xl",
+          "paddingBlock": "2xl",
+          "gap": "xl"
+        },
+        "children": [
+          {
+            "id": "footer-h",
+            "kind": "text",
+            "as": "heading",
+            "level": 2,
+            "text": "footer.keep",
+            "style": {
+              "textSize": "4xl",
+              "weight": "medium"
+            },
+            "phone": {
+              "textSize": "3xl"
+            }
+          },
+          {
+            "id": "signs",
+            "kind": "grid",
+            "style": {
+              "columns": 4,
+              "gap": "xl"
+            },
+            "children": [
+              {
+                "id": "sign-driver",
+                "kind": "stack",
+                "style": {
+                  "gap": "m",
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "sign-driver-p",
+                    "kind": "picture",
+                    "picture": {
+                      "src": "sign-driver",
+                      "alt": "sign-driver.alt"
+                    },
+                    "style": {
+                      "ratio": "square",
+                      "width": "full"
+                    }
+                  },
+                  {
+                    "id": "sign-driver-t",
+                    "kind": "text",
+                    "as": "paragraph",
+                    "text": "sign.driver",
+                    "style": {
+                      "textSize": "l"
+                    },
+                    "phone": {
+                      "textSize": "m"
+                    }
+                  }
+                ],
+                "motion": {
+                  "hover": "zoom"
+                }
+              },
+              {
+                "id": "sign-cat",
+                "kind": "stack",
+                "style": {
+                  "gap": "m",
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "sign-cat-p",
+                    "kind": "picture",
+                    "picture": {
+                      "src": "sign-cat",
+                      "alt": "sign-cat.alt"
+                    },
+                    "style": {
+                      "ratio": "square",
+                      "width": "full"
+                    }
+                  },
+                  {
+                    "id": "sign-cat-t",
+                    "kind": "text",
+                    "as": "paragraph",
+                    "text": "sign.cat",
+                    "style": {
+                      "textSize": "l"
+                    },
+                    "phone": {
+                      "textSize": "m"
+                    }
+                  }
+                ],
+                "motion": {
+                  "hover": "zoom"
+                }
+              },
+              {
+                "id": "sign-glue",
+                "kind": "stack",
+                "style": {
+                  "gap": "m",
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "sign-glue-p",
+                    "kind": "picture",
+                    "picture": {
+                      "src": "sign-glue",
+                      "alt": "sign-glue.alt"
+                    },
+                    "style": {
+                      "ratio": "square",
+                      "width": "full"
+                    }
+                  },
+                  {
+                    "id": "sign-glue-t",
+                    "kind": "text",
+                    "as": "paragraph",
+                    "text": "sign.glue",
+                    "style": {
+                      "textSize": "l"
+                    },
+                    "phone": {
+                      "textSize": "m"
+                    }
+                  }
+                ],
+                "motion": {
+                  "hover": "zoom"
+                }
+              },
+              {
+                "id": "sign-bin",
+                "kind": "stack",
+                "style": {
+                  "gap": "m",
+                  "align": "start"
+                },
+                "children": [
+                  {
+                    "id": "sign-bin-p",
+                    "kind": "picture",
+                    "picture": {
+                      "src": "sign-bin",
+                      "alt": "sign-bin.alt"
+                    },
+                    "style": {
+                      "ratio": "square",
+                      "width": "full"
+                    }
+                  },
+                  {
+                    "id": "sign-bin-t",
+                    "kind": "text",
+                    "as": "paragraph",
+                    "text": "sign.bin",
+                    "style": {
+                      "textSize": "l"
+                    },
+                    "phone": {
+                      "textSize": "m"
+                    }
+                  }
+                ],
+                "motion": {
+                  "hover": "zoom"
+                }
+              }
+            ],
+            "tablet": {
+              "columns": 2,
+              "gap": "l"
+            },
+            "phone": {
+              "columns": 2,
+              "gap": "l"
+            }
+          },
+          {
+            "id": "footer-r",
+            "kind": "divider"
+          },
+          {
+            "id": "footer-credits",
+            "kind": "text",
+            "as": "paragraph",
+            "text": "footer.credits",
+            "style": {
+              "textSize": "s"
+            }
+          }
+        ],
+        "phone": {
+          "padding": "l",
+          "paddingBlock": "xl"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "cover",
+          "kind": "section",
+          "name": "The cover",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "cover-p",
+              "kind": "picture",
+              "picture": {
+                "src": "hero",
+                "alt": "hero.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "focus": "center"
+              },
+              "tablet": {
+                "visible": false
+              },
+              "phone": {
+                "visible": false
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "cover-in",
+              "kind": "stack",
+              "style": {
+                "height": "screen",
+                "justify": "between",
+                "padding": "xl",
+                "mirror": false
+              },
+              "children": [
+                {
+                  "id": "cover-top",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "hero.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "columns": 1
+                  },
+                  "phone": {
+                    "columns": 1
+                  }
+                },
+                {
+                  "id": "cover-pp",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hero",
+                    "decorative": true
+                  },
+                  "style": {
+                    "ratio": "square",
+                    "radius": "none",
+                    "focus": "end",
+                    "visible": false
+                  },
+                  "tablet": {
+                    "visible": true
+                  },
+                  "phone": {
+                    "visible": true
+                  }
+                },
+                {
+                  "id": "cover-foot",
+                  "kind": "grid",
+                  "style": {
+                    "split": "1-2",
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hero.text",
+                      "style": {
+                        "textSize": "l"
+                      },
+                      "tablet": {
+                        "textSize": "m"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "columns": 1,
+                    "gap": "l"
+                  },
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "open-up",
+          "kind": "section",
+          "name": "Take it apart",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "open-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "sheet",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "open-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "none",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "open-side",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "open-steps",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "part-0",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "part-0-no",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.0.no",
+                              "style": {
+                                "textSize": "7xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "part-0-h",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "part-0-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.0.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "part-0-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.0.price",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "part-0-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.0.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part-1",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "part-1-no",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.1.no",
+                              "style": {
+                                "textSize": "7xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "part-1-h",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "part-1-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.1.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "part-1-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.1.price",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "part-1-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.1.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part-2",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "part-2-no",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.2.no",
+                              "style": {
+                                "textSize": "7xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "part-2-h",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "part-2-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.2.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "part-2-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.2.price",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "part-2-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.2.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part-3",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "part-3-no",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.3.no",
+                              "style": {
+                                "textSize": "7xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "part-3-h",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "part-3-n",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "part.3.name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "part-3-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "part.3.price",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "part-3-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "part.3.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "scroll": "steps"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "open-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "cup",
+                    "alt": "cup.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "photo"
+                  },
+                  "film": {
+                    "columns": 4,
+                    "count": 64,
+                    "sheets": [
+                      "cup-2",
+                      "cup-3",
+                      "cup-4",
+                      "cup-5",
+                      "cup-6",
+                      "cup-7",
+                      "cup-8"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "cup-moves",
+                        "cup-2-moves",
+                        "cup-3-moves",
+                        "cup-4-moves",
+                        "cup-5-moves",
+                        "cup-6-moves",
+                        "cup-7-moves",
+                        "cup-8-moves"
+                      ],
+                      "reach": 0.018
+                    }
+                  },
+                  "motion": {
+                    "scroll": "play"
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 2
+              },
+              "phone": {
+                "columns": 1
+              }
+            }
+          ],
+          "motion": {
+            "scroll": "hold"
+          }
+        },
+        {
+          "id": "flat-top",
+          "kind": "section",
+          "name": "The drawing",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "flat-g-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "parts-ground",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "flat-top-s",
+              "kind": "stack",
+              "style": {
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "flat-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "parts-numbered",
+                    "alt": "parts.alt"
+                  },
+                  "style": {
+                    "ratio": "photo",
+                    "radius": "none"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flat",
+          "kind": "section",
+          "name": "The parts and their prices",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "bg"
+          },
+          "children": [
+            {
+              "id": "flat-w",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "xl",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "flat-s",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m",
+                    "sticky": true,
+                    "align": "start",
+                    "paddingBlock": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "flat-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "flat.title",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      }
+                    },
+                    {
+                      "id": "flat-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "flat.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "sticky": false
+                  }
+                },
+                {
+                  "id": "flat-rows",
+                  "kind": "rows",
+                  "entry": "parts",
+                  "style": {
+                    "columns": 1,
+                    "gap": "none",
+                    "background": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "flat-rows-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "l",
+                        "align": "end",
+                        "paddingBlock": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "flat-rows-l",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "flat-rows-k",
+                              "kind": "field",
+                              "column": "rank",
+                              "style": {
+                                "textSize": "xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "flat-rows-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "flat-rows-n",
+                                  "kind": "field",
+                                  "column": "name",
+                                  "style": {
+                                    "textSize": "xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "l"
+                                  }
+                                },
+                                {
+                                  "id": "flat-rows-t",
+                                  "kind": "field",
+                                  "column": "notes",
+                                  "style": {
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "gap": "s"
+                          }
+                        },
+                        {
+                          "id": "flat-rows-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "l",
+                            "font": "heading",
+                            "weight": "medium",
+                            "textAlign": "end",
+                            "color": "accent"
+                          },
+                          "tablet": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "gap": "s"
+                      }
+                    },
+                    {
+                      "id": "flat-rows-r",
+                      "kind": "divider"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l",
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "use",
+          "kind": "section",
+          "name": "How to use it",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "use-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "sheet",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "use-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "paddingBlock": "2xl",
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "use-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "use.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "medium"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "use-grid",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "do-1",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none",
+                        "background": "bg",
+                        "color": "fg",
+                        "border": true
+                      },
+                      "children": [
+                        {
+                          "id": "do-1-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "train",
+                            "alt": "train.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none",
+                            "focus": "top"
+                          }
+                        },
+                        {
+                          "id": "do-1-w",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "padding": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "do-1-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "do.1.no",
+                              "style": {
+                                "textSize": "6xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "5xl"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "do-1-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "do-1-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "train.title",
+                                  "style": {
+                                    "textSize": "xl",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "do-1-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "train.text"
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "zoom",
+                        "appear": "unveil"
+                      }
+                    },
+                    {
+                      "id": "do-2",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none",
+                        "background": "bg",
+                        "color": "fg",
+                        "border": true
+                      },
+                      "children": [
+                        {
+                          "id": "do-2-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "cushion",
+                            "alt": "cushion.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "do-2-w",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "padding": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "do-2-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "do.2.no",
+                              "style": {
+                                "textSize": "6xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "5xl"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "do-2-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "do-2-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "cushion.title",
+                                  "style": {
+                                    "textSize": "xl",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "do-2-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "cushion.text"
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "zoom",
+                        "appear": "unveil"
+                      }
+                    },
+                    {
+                      "id": "do-3",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none",
+                        "background": "bg",
+                        "color": "fg",
+                        "border": true
+                      },
+                      "children": [
+                        {
+                          "id": "do-3-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "bench",
+                            "alt": "bench.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none",
+                            "focus": "top"
+                          }
+                        },
+                        {
+                          "id": "do-3-w",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "padding": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "do-3-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "do.3.no",
+                              "style": {
+                                "textSize": "6xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "5xl"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "do-3-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "do-3-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "bench.title",
+                                  "style": {
+                                    "textSize": "xl",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "do-3-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "bench.text"
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "zoom",
+                        "appear": "unveil"
+                      }
+                    },
+                    {
+                      "id": "do-4",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none",
+                        "background": "bg",
+                        "color": "fg",
+                        "border": true
+                      },
+                      "children": [
+                        {
+                          "id": "do-4-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "counter",
+                            "alt": "counter.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "do-4-w",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "padding": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "do-4-n",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "do.4.no",
+                              "style": {
+                                "textSize": "6xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "5xl"
+                              },
+                              "phone": {
+                                "textSize": "5xl"
+                              }
+                            },
+                            {
+                              "id": "do-4-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "do-4-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 3,
+                                  "text": "counter.title",
+                                  "style": {
+                                    "textSize": "xl",
+                                    "weight": "medium"
+                                  }
+                                },
+                                {
+                                  "id": "do-4-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "counter.text"
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "zoom",
+                        "appear": "unveil"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "range",
+      "address": "range",
+      "title": "range.title",
+      "description": "range.description",
+      "sections": [
+        {
+          "id": "range-top",
+          "kind": "section",
+          "name": "The range",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "range-g-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "range-ground",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "range-s",
+              "kind": "stack",
+              "style": {
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "range-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "range-lettered",
+                    "alt": "range.alt"
+                  },
+                  "style": {
+                    "ratio": "wide",
+                    "radius": "none"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "range-list",
+          "kind": "section",
+          "name": "What they cost",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "range-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "sheet",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "range-in",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "xl",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "range-w",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "range-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "range.heading",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "medium"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "range-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "range.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "range-rows",
+                  "kind": "rows",
+                  "entry": "products",
+                  "style": {
+                    "columns": 1,
+                    "gap": "none",
+                    "background": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "range-rows-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "l",
+                        "align": "end",
+                        "paddingBlock": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "range-rows-l",
+                          "kind": "grid",
+                          "style": {
+                            "split": "1-3",
+                            "gap": "m",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "range-rows-k",
+                              "kind": "field",
+                              "column": "rank",
+                              "style": {
+                                "textSize": "2xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "color": "accent"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "range-rows-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "range-rows-n",
+                                  "kind": "field",
+                                  "column": "name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium"
+                                  },
+                                  "tablet": {
+                                    "textSize": "xl"
+                                  },
+                                  "phone": {
+                                    "textSize": "l"
+                                  }
+                                },
+                                {
+                                  "id": "range-rows-t",
+                                  "kind": "field",
+                                  "column": "notes",
+                                  "style": {
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "gap": "s"
+                          }
+                        },
+                        {
+                          "id": "range-rows-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "xl",
+                            "font": "heading",
+                            "weight": "medium",
+                            "textAlign": "end",
+                            "color": "accent"
+                          },
+                          "tablet": {
+                            "textSize": "m"
+                          },
+                          "phone": {
+                            "textSize": "m"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "gap": "s"
+                      }
+                    },
+                    {
+                      "id": "range-rows-r",
+                      "kind": "divider"
+                    }
+                  ]
+                }
+              ],
+              "tablet": {
+                "columns": 1
+              },
+              "phone": {
+                "columns": 1,
+                "gap": "l",
+                "padding": "m",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "speaker",
+          "kind": "section",
+          "name": "The speaker",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "speaker-p",
+              "kind": "picture",
+              "picture": {
+                "src": "speaker",
+                "alt": "speaker.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "pointer": "far"
+              }
+            },
+            {
+              "id": "speaker-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "speaker-c",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "border": true,
+                    "padding": "l",
+                    "gap": "s",
+                    "width": "narrow",
+                    "self": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "speaker-h",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "speaker.title",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "medium"
+                      }
+                    },
+                    {
+                      "id": "speaker-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "speaker.text"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "m"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parts",
+      "address": "parts",
+      "title": "parts.title",
+      "description": "parts.description",
+      "sections": [
+        {
+          "id": "parts-list",
+          "kind": "section",
+          "name": "Every part",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "parts-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "sheet",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "parts-grid",
+              "kind": "grid",
+              "style": {
+                "columns": 2,
+                "gap": "none",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "parts-side",
+                  "kind": "stack",
+                  "style": {
+                    "sticky": true,
+                    "height": "screen",
+                    "justify": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "parts-film",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "cup",
+                        "alt": "cup.alt"
+                      },
+                      "style": {
+                        "background": "none",
+                        "radius": "none",
+                        "ratio": "photo"
+                      },
+                      "film": {
+                        "columns": 4,
+                        "count": 64,
+                        "sheets": [
+                          "cup-2",
+                          "cup-3",
+                          "cup-4",
+                          "cup-5",
+                          "cup-6",
+                          "cup-7",
+                          "cup-8"
+                        ],
+                        "moves": {
+                          "pictures": [
+                            "cup-moves",
+                            "cup-2-moves",
+                            "cup-3-moves",
+                            "cup-4-moves",
+                            "cup-5-moves",
+                            "cup-6-moves",
+                            "cup-7-moves",
+                            "cup-8-moves"
+                          ],
+                          "reach": 0.018
+                        }
+                      },
+                      "motion": {
+                        "idle": "play"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "sticky": false,
+                    "height": "auto"
+                  },
+                  "phone": {
+                    "sticky": false,
+                    "height": "auto"
+                  }
+                },
+                {
+                  "id": "parts-w",
+                  "kind": "stack",
+                  "style": {
+                    "padding": "xl",
+                    "paddingBlock": "2xl",
+                    "gap": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "parts-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "parts.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "parts-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "parts.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "parts-rows",
+                      "kind": "rows",
+                      "entry": "parts",
+                      "style": {
+                        "columns": 1,
+                        "gap": "none",
+                        "background": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "parts-rows-g",
+                          "kind": "grid",
+                          "style": {
+                            "split": "2-1",
+                            "gap": "l",
+                            "align": "end",
+                            "paddingBlock": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "parts-rows-l",
+                              "kind": "grid",
+                              "style": {
+                                "split": "1-3",
+                                "gap": "m",
+                                "align": "start"
+                              },
+                              "children": [
+                                {
+                                  "id": "parts-rows-k",
+                                  "kind": "field",
+                                  "column": "rank",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "weight": "medium",
+                                    "color": "accent"
+                                  },
+                                  "phone": {
+                                    "textSize": "xl"
+                                  }
+                                },
+                                {
+                                  "id": "parts-rows-w",
+                                  "kind": "stack",
+                                  "style": {
+                                    "gap": "none"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "parts-rows-n",
+                                      "kind": "field",
+                                      "column": "name",
+                                      "style": {
+                                        "textSize": "2xl",
+                                        "font": "heading",
+                                        "weight": "medium"
+                                      },
+                                      "tablet": {
+                                        "textSize": "xl"
+                                      },
+                                      "phone": {
+                                        "textSize": "l"
+                                      }
+                                    },
+                                    {
+                                      "id": "parts-rows-t",
+                                      "kind": "field",
+                                      "column": "notes",
+                                      "style": {
+                                        "color": "fg-muted"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "phone": {
+                                "gap": "s"
+                              }
+                            },
+                            {
+                              "id": "parts-rows-p",
+                              "kind": "field",
+                              "column": "price",
+                              "as": "money",
+                              "style": {
+                                "textSize": "xl",
+                                "font": "heading",
+                                "weight": "medium",
+                                "textAlign": "end",
+                                "color": "accent"
+                              },
+                              "tablet": {
+                                "textSize": "m"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ],
+                          "phone": {
+                            "gap": "s"
+                          }
+                        },
+                        {
+                          "id": "parts-rows-r",
+                          "kind": "divider"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "parts-b",
+                      "kind": "button",
+                      "label": "counter.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "repair"
+                      },
+                      "style": {
+                        "self": "start"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 1
+              },
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "address": "repair",
+      "title": "repair.title",
+      "description": "repair.description",
+      "sections": [
+        {
+          "id": "repair-form",
+          "kind": "section",
+          "name": "The repair ticket",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent",
+            "color": "accent-fg"
+          },
+          "children": [
+            {
+              "id": "repair-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "sheet-blue",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "repair-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "ticket",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "none",
+                    "shadow": "lifted"
+                  },
+                  "children": [
+                    {
+                      "id": "ticket-top",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "none",
+                        "align": "stretch"
+                      },
+                      "children": [
+                        {
+                          "id": "ticket-w",
+                          "kind": "stack",
+                          "style": {
+                            "padding": "xl",
+                            "gap": "m",
+                            "justify": "end"
+                          },
+                          "children": [
+                            {
+                              "id": "repair-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 1,
+                              "text": "repair.heading",
+                              "style": {
+                                "textSize": "5xl",
+                                "weight": "medium"
+                              },
+                              "tablet": {
+                                "textSize": "4xl"
+                              },
+                              "phone": {
+                                "textSize": "4xl"
+                              },
+                              "motion": {
+                                "appear": "words"
+                              }
+                            },
+                            {
+                              "id": "repair-lead",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "repair.lead",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ],
+                          "phone": {
+                            "padding": "l"
+                          }
+                        },
+                        {
+                          "id": "ticket-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "repair",
+                            "alt": "repair.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none",
+                            "focus": "top"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1
+                      }
+                    },
+                    {
+                      "id": "ticket-f",
+                      "kind": "stack",
+                      "style": {
+                        "padding": "xl"
+                      },
+                      "children": [
+                        {
+                          "id": "ask",
+                          "kind": "form",
+                          "entry": "repairs",
+                          "fields": [
+                            {
+                              "column": "thing",
+                              "label": "ask.thing",
+                              "kind": "choice",
+                              "required": true
+                            },
+                            {
+                              "column": "fault",
+                              "label": "ask.fault",
+                              "kind": "choice",
+                              "required": true
+                            },
+                            {
+                              "column": "wish",
+                              "label": "ask.wish",
+                              "kind": "choice",
+                              "required": true
+                            },
+                            {
+                              "column": "day",
+                              "label": "ask.day",
+                              "kind": "date",
+                              "required": true
+                            },
+                            {
+                              "column": "name",
+                              "label": "ask.name",
+                              "kind": "text",
+                              "required": true
+                            },
+                            {
+                              "column": "contact",
+                              "label": "ask.contact",
+                              "kind": "email",
+                              "required": true
+                            },
+                            {
+                              "column": "note",
+                              "label": "ask.note",
+                              "kind": "long"
+                            }
+                          ],
+                          "submit": "ask.send",
+                          "done": "ask.done",
+                          "look": "tiles"
+                        }
+                      ],
+                      "phone": {
+                        "padding": "l"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "m",
+                "paddingBlock": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "faq-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "sheet",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "faq-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "paddingBlock": "2xl",
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "4xl",
+                    "weight": "medium"
+                  },
+                  "phone": {
+                    "textSize": "3xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-warranty",
+                      "kind": "disclosure",
+                      "summary": "faq.warranty.q",
+                      "children": [
+                        {
+                          "id": "faq-warranty-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.warranty.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-old",
+                      "kind": "disclosure",
+                      "summary": "faq.old.q",
+                      "children": [
+                        {
+                          "id": "faq-old-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.old.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-other",
+                      "kind": "disclosure",
+                      "summary": "faq.other.q",
+                      "children": [
+                        {
+                          "id": "faq-other-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.other.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-wet",
+                      "kind": "disclosure",
+                      "summary": "faq.wet.q",
+                      "children": [
+                        {
+                          "id": "faq-wet-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.wet.a"
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "missing-paper",
+              "kind": "picture",
+              "picture": {
+                "src": "sheet",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "missing-grid",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "none",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "missing-words",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start",
+                    "padding": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "missing-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "missing.heading",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "medium"
+                      },
+                      "tablet": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "missing-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "missing.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "missing-home",
+                      "kind": "button",
+                      "label": "missing.home",
+                      "link": {
+                        "kind": "page",
+                        "page": "home"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                },
+                {
+                  "id": "missing-film",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "cup",
+                    "alt": "cup.alt"
+                  },
+                  "style": {
+                    "background": "none",
+                    "radius": "none",
+                    "ratio": "photo"
+                  },
+                  "film": {
+                    "columns": 4,
+                    "count": 64,
+                    "sheets": [
+                      "cup-2",
+                      "cup-3",
+                      "cup-4",
+                      "cup-5",
+                      "cup-6",
+                      "cup-7",
+                      "cup-8"
+                    ],
+                    "moves": {
+                      "pictures": [
+                        "cup-moves",
+                        "cup-2-moves",
+                        "cup-3-moves",
+                        "cup-4-moves",
+                        "cup-5-moves",
+                        "cup-6-moves",
+                        "cup-7-moves",
+                        "cup-8-moves"
+                      ],
+                      "reach": 0.018
+                    }
+                  },
+                  "motion": {
+                    "pointer": "play"
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 2
+              },
+              "phone": {
+                "columns": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Quiet Part",
+      "home.title": "Start",
+      "home.description": "Quiet Part makes headphones and speakers you can open with one screwdriver, and sells every part inside.",
+      "hero.title": "Three screws. That’s the feature.",
+      "hero.text": "Headphones you can open, repair and keep. The screwdriver is in the box.",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "If you get stuck, Kenji doesn’t",
+      "bench.text": "Send it in. He opens it, hums, and it comes back within the week.",
+      "use.title": "Then live with it",
+      "footer.keep": "Please keep this page",
+      "sign.driver": "Open it. You are allowed to.",
+      "sign.cat": "Safe for cats. Not safe from cats.",
+      "sign.glue": "No glue. Not one drop.",
+      "sign.bin": "Never this. Send it to us.",
+      "part.0.name": "Outer plate",
+      "part.0.price": "€9",
+      "part.0.text": "Scratched it on a train door? Three screws, two minutes, done.",
+      "part.1.name": "Battery",
+      "part.1.price": "€14",
+      "part.1.text": "It gets old before everything else. In other headphones, that is the end. Here it is a Tuesday.",
+      "part.2.name": "Driver",
+      "part.2.price": "€22",
+      "part.2.text": "The bit that makes the sound. It clicks in one way only, so you can’t do it wrong. People have tried.",
+      "part.3.name": "Cushion",
+      "part.3.price": "€12",
+      "part.3.text": "Pull, and it is off. Push, and it is new. Do it once a year, your ears notice first.",
+      "train.title": "What do they sound like? Like the rain has stopped.",
+      "train.text": "We tuned them for eleven months, mostly by leaving things out. No app, no voice telling you that it is on.",
+      "flat.title": "Everything. Really everything.",
+      "flat.text": "Two of each, one cable, one band. Numbers 3 and 5 are shy and sit behind number 4.",
+      "counter.title": "Nine hundred drawers, one of them open",
+      "counter.text": "Every part of everything we have ever sold is in this wall. Priya finds it in under a minute. She has a system, and it is not written down.",
+      "counter.link": "Bring something broken",
+      "range.title": "Range",
+      "range.description": "The headphones, speaker, charging plate and earphones of Quiet Part, with prices.",
+      "range.heading": "Four things. We’ll stop there.",
+      "range.lead": "We don’t bring out a new one every autumn. When something gets better, you can buy the part.",
+      "speaker.title": "It sits in the window and minds its business",
+      "speaker.text": "Loud enough for a kitchen, polite enough for a wall you share. Ten screws, because it is bigger.",
+      "parts.title": "Parts",
+      "parts.description": "Every spare part of Quiet Part with its price.",
+      "parts.heading": "Buy it one piece at a time",
+      "parts.lead": "All of these together cost less than a new pair. We checked, and we were a little embarrassed.",
+      "cushion.title": "You need this one tool",
+      "cushion.text": "It comes with everything we sell. Lost it? Any small cross-head screwdriver fits. We could have invented our own screw. We thought about you instead.",
+      "repair.title": "Repair",
+      "repair.description": "Ask Quiet Part for a spare part or a repair.",
+      "repair.heading": "What did you do to it?",
+      "repair.lead": "No judgement. Kenji once sat on his own prototype.",
+      "ask.name": "Your name",
+      "ask.contact": "Your e-mail address",
+      "ask.thing": "Which one is it?",
+      "ask.fault": "What is wrong with it?",
+      "ask.wish": "What would you like?",
+      "ask.day": "Which day suits you?",
+      "ask.note": "How did it happen? You may leave out details.",
+      "ask.send": "Send it to the bench",
+      "ask.done": "Thank you. Kenji writes back today and tells you what it costs, before he does anything.",
+      "faq.title": "Often asked",
+      "faq.warranty.q": "Do I lose the warranty if I open it?",
+      "faq.warranty.a": "No. You would lose it if you didn’t, if we had our way.",
+      "faq.old.q": "How long will you have parts?",
+      "faq.old.a": "Fifteen years after the last pair is sold. Then we put the drawings online for everybody.",
+      "faq.other.q": "Can you repair another brand?",
+      "faq.other.a": "We look at it, sigh, and try. The glue is usually the problem.",
+      "faq.wet.q": "It fell into the bath.",
+      "faq.wet.a": "Take it out, take it apart, dry it for two days, put it together. That is the nice thing about screws.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "This part is missing",
+      "missing.text": "It is the only one we don’t have in a drawer.",
+      "missing.home": "Back to the start",
+      "footer.credits": "Photographs made with ChatGPT for this template, the opened ear cup, the menu and the four pictures above drawn in Blender. The people and the products are invented.",
+      "sign-driver.alt": "A blue screwdriver stands in one of the three screws of an ear cup, two more screws beside it",
+      "sign-cat.alt": "An ear cushion with four long scratches, its foam coming out",
+      "sign-glue.alt": "A crumpled red tube of glue, stuck in its own dried puddle",
+      "sign-bin.alt": "An ear cup in a steel bin between crumpled paper, its blue cable hanging over the rim",
+      "hero.alt": "Large matt graphite headphones with three screws and a blue cable, floating on aluminium grey",
+      "cup.alt": "An ear cup that comes apart: screws, plate, blue circuit board, battery, ring, driver, mesh and cushion",
+      "parts.alt": "Every part of the headphones laid out on grey, numbered one to eight",
+      "train.alt": "A woman with grey curls listens with her eyes closed beside a rainy train window",
+      "cushion.alt": "Two hands pull the cushion off an ear cup, a blue screwdriver beside them",
+      "bench.alt": "A man in a blue apron looks at a driver under a lamp with a magnifying glass",
+      "counter.alt": "Two people talk across a steel counter before a wall of small drawers, one of them open and blue inside",
+      "range.alt": "Headphones, speaker, charging plate and earphones, numbered one to four",
+      "speaker.alt": "A round graphite speaker with a blue cable on a window sill above the city",
+      "repair.alt": "A man in a blue apron looks at a driver under a lamp with a magnifying glass",
+      "rows.headphones": "Headphones",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "Over the ear, thirty hours, three screws a side",
+      "rows.window-speaker": "Window speaker",
+      "rows.for-a-room-and-a-half": "For a room and a half",
+      "rows.charging-plate": "Charging plate",
+      "rows.for-all-three-and-for-your-phone": "For all three, and for your phone",
+      "rows.earphones": "Earphones",
+      "rows.smaller-you-can-still-open-them-with-better": "Smaller. You can still open them, with better light",
+      "rows.outer-plate": "Outer plate",
+      "rows.matt-graphite-three-holes-one-cat": "Matt graphite, three holes, one cat",
+      "rows.cushion": "Cushion",
+      "rows.pull-off-push-on": "Pull off, push on",
+      "rows.battery": "Battery",
+      "rows.thirty-hours-about-four-years": "Thirty hours, about four years",
+      "rows.driver": "Driver",
+      "rows.left-and-right-are-the-same": "Left and right are the same",
+      "rows.circuit-board": "Circuit board",
+      "rows.for-the-brave-we-help-on-the-phone": "For the brave. We help on the phone",
+      "rows.blue-cable": "Blue cable",
+      "rows.1-5-metres-it-is-blue-so-you": "1.5 metres. It is blue so you find it",
+      "rows.head-band": "Head band",
+      "rows.bends-comes-back": "Bends, comes back",
+      "rows.six-screws": "Six screws",
+      "rows.you-will-lose-two": "You will lose two",
+      "rows.one-side-is-silent": "One side is silent",
+      "rows.it-crackles": "It crackles",
+      "rows.the-battery-is-tired": "The battery is tired",
+      "rows.a-cushion-is-worn": "A cushion is worn",
+      "rows.it-got-wet": "It got wet",
+      "rows.i-dropped-it": "I dropped it",
+      "rows.i-would-like-to-look-inside": "I would like to look inside",
+      "rows.send-me-the-part": "Send me the part",
+      "rows.repair-it-for-me": "Repair it for me",
+      "rows.show-me-how-at-the-counter": "Show me how, at the counter",
+      "rows.asked": "Asked",
+      "rows.part-sent": "Part sent",
+      "rows.on-the-bench": "On the bench",
+      "rows.back-home": "Back home"
+    },
+    "de": {
+      "site.name": "Quiet Part",
+      "home.title": "Start",
+      "home.description": "Quiet Part baut Kopfhörer und Lautsprecher, die man mit einem Schraubendreher öffnet, und verkauft jedes Teil darin.",
+      "hero.title": "Drei Schrau­ben. Das ist das Beson­dere.",
+      "hero.text": "Kopfhörer zum Öffnen, Reparieren und Behalten. Der Schraubendreher liegt in der Schachtel.",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "Sie hängen fest? Kenji nicht",
+      "bench.text": "Schicken Sie es ein. Er öffnet es, summt, und innerhalb einer Woche ist es zurück.",
+      "use.title": "Dann leben Sie damit",
+      "footer.keep": "Bitte bewahren Sie diese Seite auf",
+      "sign.driver": "Aufmachen. Sie dürfen das.",
+      "sign.cat": "Sicher für Katzen. Nicht sicher vor Katzen.",
+      "sign.glue": "Kein Kleber. Nicht ein Tropfen.",
+      "sign.bin": "Das nie. Schicken Sie es uns.",
+      "part.0.name": "Deckplatte",
+      "part.0.price": "9 €",
+      "part.0.text": "An einer Zugtür verkratzt? Drei Schrau­ben, zwei Minuten, fertig.",
+      "part.1.name": "Akku",
+      "part.1.price": "14 €",
+      "part.1.text": "Er altert vor allem anderen. Bei anderen Kopfhörern ist das das Ende. Hier ist es ein Dienstag.",
+      "part.2.name": "Treiber",
+      "part.2.price": "22 €",
+      "part.2.text": "Das Teil, das klingt. Es rastet nur in einer Richtung ein, falsch geht also nicht. Man hat es versucht.",
+      "part.3.name": "Polster",
+      "part.3.price": "12 €",
+      "part.3.text": "Ziehen, und es ist ab. Drücken, und es ist neu. Einmal im Jahr, Ihre Ohren merken es zuerst.",
+      "train.title": "Wie sie klingen? Als hätte der Regen aufgehört.",
+      "train.text": "Wir haben sie elf Monate lang abgestimmt, vor allem durch Weglassen. Keine App, keine Stimme, die Ihnen sagt, dass sie an sind.",
+      "flat.title": "Alles. Wirklich alles.",
+      "flat.text": "Zwei von allem, ein Kabel, ein Bügel. Nummer 3 und 5 sind schüchtern und sitzen hinter Nummer 4.",
+      "counter.title": "900 Schub­laden, eine davon offen",
+      "counter.text": "Jedes Teil von allem, was wir je verkauft haben, steckt in dieser Wand. Priya findet es in unter einer Minute. Sie hat ein System, und es steht nirgends.",
+      "counter.link": "Etwas Kaputtes vorbeibringen",
+      "range.title": "Sortiment",
+      "range.description": "Kopfhörer, Lautsprecher, Ladeplatte und Ohrhörer von Quiet Part, mit Preisen.",
+      "range.heading": "Vier Dinge. Dabei bleibt es.",
+      "range.lead": "Wir bringen nicht jeden Herbst etwas Neues heraus. Wird etwas besser, können Sie das Teil kaufen.",
+      "speaker.title": "Er steht im Fenster und kümmert sich um seinen Kram",
+      "speaker.text": "Laut genug für eine Küche, höflich genug für eine gemeinsame Wand. Zehn Schrauben, weil er größer ist.",
+      "parts.title": "Teile",
+      "parts.description": "Jedes Ersatzteil von Quiet Part mit seinem Preis.",
+      "parts.heading": "Kaufen Sie sie Stück für Stück",
+      "parts.lead": "Alles zusammen kostet weniger als ein neues Paar. Wir haben nachgerechnet, und es war uns ein bisschen peinlich.",
+      "cushion.title": "Sie brauchen nur dieses eine Werkzeug",
+      "cushion.text": "Es liegt allem bei, was wir verkaufen. Verloren? Jeder kleine Kreuzschlitz passt. Wir hätten eine eigene Schraube erfinden können. Wir haben lieber an Sie gedacht.",
+      "repair.title": "Reparatur",
+      "repair.description": "Fragen Sie Quiet Part nach einem Ersatzteil oder einer Reparatur.",
+      "repair.heading": "Was fehlt ihm denn?",
+      "repair.lead": "Wir urteilen nicht. Kenji hat sich einmal auf seinen eigenen Prototyp gesetzt.",
+      "ask.name": "Ihr Name",
+      "ask.contact": "Ihre E-Mail-Adresse",
+      "ask.thing": "Um welches Gerät geht es?",
+      "ask.fault": "Was fehlt ihm?",
+      "ask.wish": "Was wünschen Sie sich?",
+      "ask.day": "Welcher Tag passt Ihnen?",
+      "ask.note": "Wie ist es passiert? Einzelheiten dürfen Sie weglassen.",
+      "ask.send": "An die Werkbank schicken",
+      "ask.done": "Danke. Kenji antwortet heute noch und nennt Ihnen den Preis, bevor er etwas anfasst.",
+      "faq.title": "Oft gefragt",
+      "faq.warranty.q": "Verliere ich die Garantie, wenn ich es öffne?",
+      "faq.warranty.a": "Nein. Ginge es nach uns, würden Sie sie verlieren, wenn Sie es nicht tun.",
+      "faq.old.q": "Wie lange gibt es Teile?",
+      "faq.old.a": "Fünfzehn Jahre nach dem letzten verkauften Paar. Dann stellen wir die Zeichnungen für alle ins Netz.",
+      "faq.other.q": "Reparieren Sie auch andere Marken?",
+      "faq.other.a": "Wir sehen es uns an, seufzen und versuchen es. Meist ist der Kleber das Problem.",
+      "faq.wet.q": "Es ist in die Badewanne gefallen.",
+      "faq.wet.a": "Herausnehmen, auseinandernehmen, zwei Tage trocknen, zusammensetzen. Das ist das Schöne an Schrauben.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Dieses Teil fehlt",
+      "missing.text": "Es ist das einzige, das wir nicht in einer Schublade haben.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.credits": "Fotos mit ChatGPT für diese Vorlage erstellt, die geöffnete Ohrmuschel, das Menü und die vier Bilder oben in Blender gezeichnet. Menschen und Produkte sind erfunden.",
+      "sign-driver.alt": "Ein blauer Schraubendreher steckt in einer der drei Schrauben einer Ohrmuschel, daneben zwei weitere Schrauben",
+      "sign-cat.alt": "Ein Ohrpolster mit vier langen Kratzern, aus denen der Schaum quillt",
+      "sign-glue.alt": "Eine zerdrückte rote Klebstofftube, festgeklebt in ihrer eigenen Pfütze",
+      "sign-bin.alt": "Eine Ohrmuschel in einem Stahlkorb zwischen zerknülltem Papier, das blaue Kabel hängt über den Rand",
+      "hero.alt": "Große mattgraue Kopfhörer mit drei Schrauben und blauem Kabel, schwebend vor Aluminiumgrau",
+      "cup.alt": "Eine Ohrmuschel, die auseinandergeht: Schrauben, Platte, blaue Platine, Akku, Ring, Treiber, Gitter und Polster",
+      "parts.alt": "Alle Teile der Kopfhörer auf Grau ausgelegt, nummeriert von eins bis acht",
+      "train.alt": "Eine Frau mit grauen Locken hört mit geschlossenen Augen neben einem verregneten Zugfenster zu",
+      "cushion.alt": "Zwei Hände ziehen das Polster von einer Ohrmuschel, daneben ein blauer Schraubendreher",
+      "bench.alt": "Ein Mann mit blauer Schürze betrachtet unter einer Lampe einen Treiber durch die Lupe",
+      "counter.alt": "Zwei Menschen reden über eine Stahltheke vor einer Wand kleiner Schubladen, eine davon offen und innen blau",
+      "range.alt": "Kopfhörer, Lautsprecher, Ladeplatte und Ohrhörer, nummeriert von eins bis vier",
+      "speaker.alt": "Ein runder graphitgrauer Lautsprecher mit blauem Kabel auf einer Fensterbank über der Stadt",
+      "repair.alt": "Ein Mann mit blauer Schürze betrachtet unter einer Lampe einen Treiber durch die Lupe",
+      "rows.headphones": "Kopf­hörer",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "Ohr­um­schließend, dreißig Stunden, drei Schrau­ben pro Seite",
+      "rows.window-speaker": "Fenster­laut­sprecher",
+      "rows.for-a-room-and-a-half": "Für anderthalb Zimmer",
+      "rows.charging-plate": "Lade­platte",
+      "rows.for-all-three-and-for-your-phone": "Für alle drei und für Ihr Telefon",
+      "rows.earphones": "Ohr­hörer",
+      "rows.smaller-you-can-still-open-them-with-better": "Kleiner. Man kann sie trotzdem öffnen, bei besserem Licht",
+      "rows.outer-plate": "Außen­platte",
+      "rows.matt-graphite-three-holes-one-cat": "Mattes Graphit, drei Löcher, eine Katze",
+      "rows.cushion": "Polster",
+      "rows.pull-off-push-on": "Abziehen, aufdrücken",
+      "rows.battery": "Akku",
+      "rows.thirty-hours-about-four-years": "Dreißig Stunden, etwa vier Jahre",
+      "rows.driver": "Treiber",
+      "rows.left-and-right-are-the-same": "Links und rechts sind gleich",
+      "rows.circuit-board": "Platine",
+      "rows.for-the-brave-we-help-on-the-phone": "Für Mutige. Wir helfen am Telefon",
+      "rows.blue-cable": "Blaues Kabel",
+      "rows.1-5-metres-it-is-blue-so-you": "1,5 Meter. Es ist blau, damit man es findet",
+      "rows.head-band": "Kopf­bügel",
+      "rows.bends-comes-back": "Biegt sich, kommt zurück",
+      "rows.six-screws": "Sechs Schrau­ben",
+      "rows.you-will-lose-two": "Zwei werden Sie verlieren",
+      "rows.one-side-is-silent": "Eine Seite ist stumm",
+      "rows.it-crackles": "Es knistert",
+      "rows.the-battery-is-tired": "Der Akku ist müde",
+      "rows.a-cushion-is-worn": "Ein Polster ist abgenutzt",
+      "rows.it-got-wet": "Es ist nass geworden",
+      "rows.i-dropped-it": "Es ist heruntergefallen",
+      "rows.i-would-like-to-look-inside": "Ich möchte hineinschauen",
+      "rows.send-me-the-part": "Schicken Sie mir das Teil",
+      "rows.repair-it-for-me": "Reparieren Sie es für mich",
+      "rows.show-me-how-at-the-counter": "Zeigen Sie es mir an der Theke",
+      "rows.asked": "Angefragt",
+      "rows.part-sent": "Teil verschickt",
+      "rows.on-the-bench": "Auf der Werkbank",
+      "rows.back-home": "Wieder zu Hause"
+    },
+    "fr": {
+      "site.name": "Quiet Part",
+      "home.title": "Accueil",
+      "home.description": "Quiet Part fabrique des casques et des enceintes qui s’ouvrent avec un tournevis, et vend chaque pièce.",
+      "hero.title": "Trois vis. Tout est là.",
+      "hero.text": "Un casque à ouvrir, à réparer et à garder. Le tournevis est dans la boîte.",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "Si vous êtes bloqué, Kenji ne l’est pas",
+      "bench.text": "Envoyez-le. Il l’ouvre, fredonne, et tout revient dans la semaine.",
+      "use.title": "Ensuite, vivez avec",
+      "footer.keep": "Merci de conserver cette page",
+      "sign.driver": "Ouvrez. Vous avez le droit.",
+      "sign.cat": "Sans danger pour les chats. Pas à l’abri des chats.",
+      "sign.glue": "Pas de colle. Pas une goutte.",
+      "sign.bin": "Jamais ça. Envoyez-le-nous.",
+      "part.0.name": "Plaque extérieure",
+      "part.0.price": "9 €",
+      "part.0.text": "Rayée par une porte de train ? Trois vis, deux minutes, c’est fait.",
+      "part.1.name": "Batterie",
+      "part.1.price": "14 €",
+      "part.1.text": "Elle vieillit avant tout le reste. Dans d’autres casques, c’est la fin. Ici, c’est un mardi.",
+      "part.2.name": "Haut-parleur",
+      "part.2.price": "22 €",
+      "part.2.text": "La pièce qui fait le son. Elle ne s’enclenche que dans un sens, impossible de se tromper. Certains ont essayé.",
+      "part.3.name": "Coussinet",
+      "part.3.price": "12 €",
+      "part.3.text": "Tirez, il est parti. Poussez, il est neuf. Une fois par an, vos oreilles le remarquent d’abord.",
+      "train.title": "Quel son ont-ils ? Comme si la pluie s’était arrêtée.",
+      "train.text": "Nous les avons réglés pendant onze mois, surtout en retirant des choses. Pas d’application, pas de voix pour dire que c’est allumé.",
+      "flat.title": "Tout. Vraiment tout.",
+      "flat.text": "Tout en double, un câble, un arceau. Les numéros 3 et 5 sont timides et se cachent derrière le numéro 4.",
+      "counter.title": "Neuf cents tiroirs, dont un ouvert",
+      "counter.text": "Chaque pièce de tout ce que nous avons vendu est dans ce mur. Priya la trouve en moins d’une minute. Elle a un système, et il n’est écrit nulle part.",
+      "counter.link": "Apporter un objet cassé",
+      "range.title": "Gamme",
+      "range.description": "Le casque, l’enceinte, le socle de charge et les écouteurs de Quiet Part, avec les prix.",
+      "range.heading": "Quatre objets. Et c’est tout.",
+      "range.lead": "Nous n’en sortons pas un nouveau chaque automne. Quand quelque chose s’améliore, vous pouvez acheter la pièce.",
+      "speaker.title": "Elle est à la fenêtre et s’occupe de ses affaires",
+      "speaker.text": "Assez forte pour une cuisine, assez polie pour un mur mitoyen. Dix vis, parce qu’elle est plus grande.",
+      "parts.title": "Pièces",
+      "parts.description": "Chaque pièce détachée de Quiet Part avec son prix.",
+      "parts.heading": "Achetez-le pièce par pièce",
+      "parts.lead": "Toutes ensemble, elles coûtent moins qu’un casque neuf. Nous avons vérifié, un peu gênés.",
+      "cushion.title": "Un seul outil suffit",
+      "cushion.text": "Il est livré avec tout ce que nous vendons. Perdu ? N’importe quel petit tournevis cruciforme convient. Nous aurions pu inventer notre propre vis. Nous avons plutôt pensé à vous.",
+      "repair.title": "Réparer",
+      "repair.description": "Demandez à Quiet Part une pièce ou une réparation.",
+      "repair.heading": "Qu’est-ce que vous lui avez fait ?",
+      "repair.lead": "Aucun jugement. Kenji s’est un jour assis sur son propre prototype.",
+      "ask.name": "Votre nom",
+      "ask.contact": "Votre adresse e-mail",
+      "ask.thing": "De quel appareil s’agit-il ?",
+      "ask.fault": "Qu’est-ce qui ne va pas ?",
+      "ask.wish": "Que souhaitez-vous ?",
+      "ask.day": "Quel jour vous convient ?",
+      "ask.note": "Comment est-ce arrivé ? Vous pouvez passer les détails.",
+      "ask.send": "Envoyer à l’atelier",
+      "ask.done": "Merci. Kenji répond aujourd’hui et vous donne le prix avant de toucher à quoi que ce soit.",
+      "faq.title": "Bon à savoir",
+      "faq.warranty.q": "Est-ce que je perds la garantie si je l’ouvre ?",
+      "faq.warranty.a": "Non. Si cela ne tenait qu’à nous, vous la perdriez en ne l’ouvrant pas.",
+      "faq.old.q": "Combien de temps aurez-vous des pièces ?",
+      "faq.old.a": "Quinze ans après la dernière vente. Ensuite, nous mettons les plans en ligne pour tout le monde.",
+      "faq.other.q": "Réparez-vous d’autres marques ?",
+      "faq.other.a": "Nous regardons, nous soupirons, et nous essayons. Le problème, c’est en général la colle.",
+      "faq.wet.q": "Il est tombé dans le bain.",
+      "faq.wet.a": "Sortez-le, démontez-le, séchez-le deux jours, remontez-le. C’est l’avantage des vis.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Cette pièce est partie",
+      "missing.text": "C’est la seule que nous n’ayons pas dans un tiroir.",
+      "missing.home": "Retour au début",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle, écouteur ouvert, menu et quatre images ci-dessus dessinés dans Blender. Les personnes et les produits sont inventés.",
+      "sign-driver.alt": "Un tournevis bleu est planté dans l’une des trois vis d’un écouteur, deux autres vis à côté",
+      "sign-cat.alt": "Un coussinet avec quatre longues griffures, la mousse qui sort",
+      "sign-glue.alt": "Un tube de colle rouge écrasé, collé dans sa propre flaque sèche",
+      "sign-bin.alt": "Un écouteur dans une corbeille en acier entre des papiers froissés, son câble bleu pendant au bord",
+      "hero.alt": "Un grand casque graphite mat à trois vis et câble bleu, flottant sur un gris aluminium",
+      "cup.alt": "Un écouteur qui se démonte : vis, plaque, circuit bleu, batterie, anneau, haut-parleur, grille et coussinet",
+      "parts.alt": "Toutes les pièces du casque étalées sur fond gris, numérotées de un à huit",
+      "train.alt": "Une femme aux boucles grises écoute les yeux fermés près d’une vitre de train mouillée de pluie",
+      "cushion.alt": "Deux mains retirent le coussinet d’un écouteur, un tournevis bleu à côté",
+      "bench.alt": "Un homme en tablier bleu examine un haut-parleur à la loupe sous une lampe",
+      "counter.alt": "Deux personnes parlent de part et d’autre d’un comptoir en acier devant un mur de petits tiroirs, dont un ouvert, bleu à l’intérieur",
+      "range.alt": "Casque, enceinte, socle de charge et écouteurs, numérotés de un à quatre",
+      "speaker.alt": "Une enceinte ronde graphite au câble bleu sur un rebord de fenêtre au-dessus de la ville",
+      "repair.alt": "Un homme en tablier bleu examine un haut-parleur à la loupe sous une lampe",
+      "rows.headphones": "Casque",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "Circum-aural, trente heures, trois vis par côté",
+      "rows.window-speaker": "Enceinte de fenêtre",
+      "rows.for-a-room-and-a-half": "Pour une pièce et demie",
+      "rows.charging-plate": "Socle de charge",
+      "rows.for-all-three-and-for-your-phone": "Pour les trois, et pour votre téléphone",
+      "rows.earphones": "Écouteurs",
+      "rows.smaller-you-can-still-open-them-with-better": "Plus petits. Ils s’ouvrent aussi, avec un meilleur éclairage",
+      "rows.outer-plate": "Plaque extérieure",
+      "rows.matt-graphite-three-holes-one-cat": "Graphite mat, trois trous, un chat",
+      "rows.cushion": "Coussinet",
+      "rows.pull-off-push-on": "Tirez pour ôter, poussez pour remettre",
+      "rows.battery": "Batterie",
+      "rows.thirty-hours-about-four-years": "Trente heures, environ quatre ans",
+      "rows.driver": "Haut-parleur",
+      "rows.left-and-right-are-the-same": "Gauche et droite identiques",
+      "rows.circuit-board": "Circuit imprimé",
+      "rows.for-the-brave-we-help-on-the-phone": "Pour les courageux. Nous aidons au téléphone",
+      "rows.blue-cable": "Câble bleu",
+      "rows.1-5-metres-it-is-blue-so-you": "1,5 mètre. Il est bleu pour qu’on le trouve",
+      "rows.head-band": "Arceau",
+      "rows.bends-comes-back": "Se plie, revient",
+      "rows.six-screws": "Six vis",
+      "rows.you-will-lose-two": "Vous en perdrez deux",
+      "rows.one-side-is-silent": "Un côté est muet",
+      "rows.it-crackles": "Ça grésille",
+      "rows.the-battery-is-tired": "La batterie est fatiguée",
+      "rows.a-cushion-is-worn": "Un coussinet est usé",
+      "rows.it-got-wet": "Il a pris l’eau",
+      "rows.i-dropped-it": "Je l’ai fait tomber",
+      "rows.i-would-like-to-look-inside": "J’aimerais voir l’intérieur",
+      "rows.send-me-the-part": "Envoyez-moi la pièce",
+      "rows.repair-it-for-me": "Réparez-le pour moi",
+      "rows.show-me-how-at-the-counter": "Montrez-moi, au comptoir",
+      "rows.asked": "Demandé",
+      "rows.part-sent": "Pièce envoyée",
+      "rows.on-the-bench": "À l’atelier",
+      "rows.back-home": "De retour à la maison"
+    },
+    "cs": {
+      "site.name": "Quiet Part",
+      "home.title": "Domů",
+      "home.description": "Quiet Part vyrábí sluchátka a reproduktory, které otevřete jedním šroubovákem, a prodává každý díl uvnitř.",
+      "hero.title": "Tři šrouby. V tom je to celé.",
+      "hero.text": "Sluchátka, která můžete otevřít, opravit a nechat si. Šroubovák je v krabici.",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "Když nevíte jak dál, Kenji ví",
+      "bench.text": "Pošlete je. Otevře je, brouká si a do týdne jsou zpátky.",
+      "use.title": "A pak s nimi žijte",
+      "footer.keep": "Tuto stránku si prosím uschovejte",
+      "sign.driver": "Otevřete je. Smíte.",
+      "sign.cat": "Bezpečné pro kočky. Ne před kočkami.",
+      "sign.glue": "Žádné lepidlo. Ani kapka.",
+      "sign.bin": "Tohle nikdy. Pošlete je nám.",
+      "part.0.name": "Vnější deska",
+      "part.0.price": "9 €",
+      "part.0.text": "Poškrábaná o dveře vlaku? Tři šrouby, dvě minuty, hotovo.",
+      "part.1.name": "Baterie",
+      "part.1.price": "14 €",
+      "part.1.text": "Zestárne dřív než všechno ostatní. U jiných sluchátek je to konec. Tady je to úterý.",
+      "part.2.name": "Měnič",
+      "part.2.price": "22 €",
+      "part.2.text": "Ten kousek, který hraje. Zacvakne jen jedním směrem, takže to nejde udělat špatně. Lidé to zkoušeli.",
+      "part.3.name": "Náušník",
+      "part.3.price": "12 €",
+      "part.3.text": "Zatáhněte a je dole. Přitlačte a je nový. Jednou za rok, uši si toho všimnou první.",
+      "train.title": "Jak hrají? Jako když přestane pršet.",
+      "train.text": "Ladili jsme je jedenáct měsíců, hlavně vynecháváním. Žádná aplikace, žádný hlas, který vám oznámí, že jsou zapnutá.",
+      "flat.title": "Všechno. Opravdu všechno.",
+      "flat.text": "Ode všeho dva kusy, jeden kabel, jeden oblouk. Čísla 3 a 5 se stydí a sedí za číslem 4.",
+      "counter.title": "Devět set zásuvek, jedna otevřená",
+      "counter.text": "V téhle stěně je každý díl všeho, co jsme kdy prodali. Priya ho najde do minuty. Má systém a ten není nikde zapsaný.",
+      "counter.link": "Přinést něco rozbitého",
+      "range.title": "Nabídka",
+      "range.description": "Sluchátka, reproduktor, nabíjecí deska a špunty Quiet Part s cenami.",
+      "range.heading": "Čtyři věci. A dost.",
+      "range.lead": "Nevydáváme každý podzim nový model. Když se něco zlepší, koupíte si ten díl.",
+      "speaker.title": "Stojí v okně a hledí si svého",
+      "speaker.text": "Dost hlasitý pro kuchyň, dost zdvořilý pro společnou zeď. Deset šroubů, protože je větší.",
+      "parts.title": "Díly",
+      "parts.description": "Každý náhradní díl Quiet Part s cenou.",
+      "parts.heading": "Kupte si je kousek po kousku",
+      "parts.lead": "Všechny dohromady stojí méně než nová sluchátka. Přepočítali jsme to a trochu jsme se styděli.",
+      "cushion.title": "Stačí jeden nástroj",
+      "cushion.text": "Je u všeho, co prodáváme. Ztratil se? Stačí jakýkoli malý křížový šroubovák. Mohli jsme vymyslet vlastní šroub. Radši jsme mysleli na vás.",
+      "repair.title": "Oprava",
+      "repair.description": "Požádejte Quiet Part o náhradní díl nebo opravu.",
+      "repair.heading": "Co se mu stalo?",
+      "repair.lead": "Nesoudíme. Kenji si jednou sedl na vlastní prototyp.",
+      "ask.name": "Vaše jméno",
+      "ask.contact": "Vaše e-mailová adresa",
+      "ask.thing": "O co jde?",
+      "ask.fault": "Co s tím je?",
+      "ask.wish": "Co byste si přáli?",
+      "ask.day": "Který den se vám hodí?",
+      "ask.note": "Jak se to stalo? Podrobnosti můžete vynechat.",
+      "ask.send": "Poslat na dílnu",
+      "ask.done": "Děkujeme. Kenji ještě dnes odepíše a řekne vám cenu, než na cokoli sáhne.",
+      "faq.title": "Často se ptáte",
+      "faq.warranty.q": "Přijdu o záruku, když je otevřu?",
+      "faq.warranty.a": "Ne. Kdyby bylo po našem, přišli byste o ni, když je neotevřete.",
+      "faq.old.q": "Jak dlouho budete mít díly?",
+      "faq.old.a": "Patnáct let po prodeji posledního kusu. Pak dáme výkresy na internet pro všechny.",
+      "faq.other.q": "Opravíte i jinou značku?",
+      "faq.other.a": "Podíváme se, povzdechneme si a zkusíme to. Problém bývá lepidlo.",
+      "faq.wet.q": "Spadla mi do vany.",
+      "faq.wet.a": "Vytáhněte je, rozeberte, dva dny sušte a složte. To je na šroubech to pěkné.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Tenhle díl chybí",
+      "missing.text": "Je to jediný, který nemáme v zásuvce.",
+      "missing.home": "Zpět na úvod",
+      "footer.credits": "Fotografie vznikly pomocí ChatGPT pro tuto šablonu, otevřená mušle, menu a čtyři obrázky nahoře v Blenderu. Lidé i výrobky jsou vymyšlení.",
+      "sign-driver.alt": "Modrý šroubovák stojí v jednom ze tří šroubů mušle, vedle další dva šrouby",
+      "sign-cat.alt": "Náušník se čtyřmi dlouhými škrábanci, ze kterých leze pěna",
+      "sign-glue.alt": "Pomačkaná červená tuba lepidla, přilepená ve vlastní zaschlé kaluži",
+      "sign-bin.alt": "Mušle v ocelovém koši mezi zmačkaným papírem, modrý kabel visí přes okraj",
+      "hero.alt": "Velká matná grafitová sluchátka se třemi šrouby a modrým kabelem na hliníkově šedé",
+      "cup.alt": "Mušle, která se rozkládá: šrouby, deska, modrý plošný spoj, baterie, kroužek, měnič, síťka a náušník",
+      "parts.alt": "Všechny díly sluchátek rozložené na šedé, očíslované od jedné do osmi",
+      "train.alt": "Žena s šedými kudrnami poslouchá se zavřenýma očima u okna vlaku v dešti",
+      "cushion.alt": "Dvě ruce sundávají náušník z mušle, vedle modrý šroubovák",
+      "bench.alt": "Muž v modré zástěře si pod lampou prohlíží měnič lupou",
+      "counter.alt": "Dva lidé si povídají přes ocelový pult před stěnou malých zásuvek, jedna je otevřená a uvnitř modrá",
+      "range.alt": "Sluchátka, reproduktor, nabíjecí deska a špunty, očíslované od jedné do čtyř",
+      "speaker.alt": "Kulatý grafitový reproduktor s modrým kabelem na parapetu nad městem",
+      "repair.alt": "Muž v modré zástěře si pod lampou prohlíží měnič lupou",
+      "rows.headphones": "Sluchátka",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "Přes uši, třicet hodin, tři šrouby na každé straně",
+      "rows.window-speaker": "Okenní repro­duktor",
+      "rows.for-a-room-and-a-half": "Na jeden a půl pokoje",
+      "rows.charging-plate": "Nabíjecí deska",
+      "rows.for-all-three-and-for-your-phone": "Pro všechny tři i pro váš telefon",
+      "rows.earphones": "Špunty",
+      "rows.smaller-you-can-still-open-them-with-better": "Menší. Otevřít jdou taky, při lepším světle",
+      "rows.outer-plate": "Vnější deska",
+      "rows.matt-graphite-three-holes-one-cat": "Matný grafit, tři dírky, jedna kočka",
+      "rows.cushion": "Náušník",
+      "rows.pull-off-push-on": "Stáhnout, nasadit",
+      "rows.battery": "Baterie",
+      "rows.thirty-hours-about-four-years": "Třicet hodin, asi čtyři roky",
+      "rows.driver": "Měnič",
+      "rows.left-and-right-are-the-same": "Levý a pravý jsou stejné",
+      "rows.circuit-board": "Plošný spoj",
+      "rows.for-the-brave-we-help-on-the-phone": "Pro odvážné. Pomůžeme po telefonu",
+      "rows.blue-cable": "Modrý kabel",
+      "rows.1-5-metres-it-is-blue-so-you": "1,5 metru. Je modrý, abyste ho našli",
+      "rows.head-band": "Hlavový oblouk",
+      "rows.bends-comes-back": "Ohne se a vrátí se",
+      "rows.six-screws": "Šest šroubů",
+      "rows.you-will-lose-two": "Dva ztratíte",
+      "rows.one-side-is-silent": "Jedna strana mlčí",
+      "rows.it-crackles": "Praská to",
+      "rows.the-battery-is-tired": "Baterie je unavená",
+      "rows.a-cushion-is-worn": "Náušník je ošoupaný",
+      "rows.it-got-wet": "Namočilo se to",
+      "rows.i-dropped-it": "Spadlo mi to",
+      "rows.i-would-like-to-look-inside": "Chci se podívat dovnitř",
+      "rows.send-me-the-part": "Pošlete mi díl",
+      "rows.repair-it-for-me": "Opravte mi to",
+      "rows.show-me-how-at-the-counter": "Ukažte mi to u pultu",
+      "rows.asked": "Poptáno",
+      "rows.part-sent": "Díl odeslán",
+      "rows.on-the-bench": "Na dílně",
+      "rows.back-home": "Zpátky doma"
+    },
+    "da": {
+      "site.name": "Quiet Part",
+      "home.title": "Start",
+      "home.description": "Quiet Part laver hovedtelefoner og højttalere, du kan åbne med én skruetrækker, og sælger hver eneste del.",
+      "hero.title": "Tre skruer. Det er hele finessen.",
+      "hero.text": "Hovedtelefoner, du kan åbne, reparere og beholde. Skruetrækkeren ligger i æsken.",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "Går du i stå, gør Kenji ikke",
+      "bench.text": "Send dem ind. Han åbner dem, nynner, og de er hjemme igen inden for en uge.",
+      "use.title": "Lev så med dem",
+      "footer.keep": "Gem venligst denne side",
+      "sign.driver": "Åbn dem. Du må godt.",
+      "sign.cat": "Sikker for katte. Ikke sikker mod katte.",
+      "sign.glue": "Ingen lim. Ikke en dråbe.",
+      "sign.bin": "Aldrig det her. Send dem til os.",
+      "part.0.name": "Yderplade",
+      "part.0.price": "9 €",
+      "part.0.text": "Ridset på en togdør? Tre skruer, to minutter, færdig.",
+      "part.1.name": "Batteri",
+      "part.1.price": "14 €",
+      "part.1.text": "Det bliver gammelt før alt andet. I andre hovedtelefoner er det slut. Her er det en tirsdag.",
+      "part.2.name": "Enhed",
+      "part.2.price": "22 €",
+      "part.2.text": "Den del, der laver lyden. Den klikker kun i på én måde, så du kan ikke gøre det forkert. Folk har prøvet.",
+      "part.3.name": "Pude",
+      "part.3.price": "12 €",
+      "part.3.text": "Træk, og den er af. Tryk, og den er ny. Gør det en gang om året, dine ører mærker det først.",
+      "train.title": "Hvordan de lyder? Som om regnen er holdt op.",
+      "train.text": "Vi har stemt dem i elleve måneder, mest ved at udelade ting. Ingen app og ingen stemme, der fortæller, at de er tændt.",
+      "flat.title": "Alt. Virkelig alt.",
+      "flat.text": "To af hver, et kabel, en bøjle. Nummer 3 og 5 er generte og sidder bag nummer 4.",
+      "counter.title": "Ni hundrede skuffer, en af dem åben",
+      "counter.text": "Hver del af alt, vi nogensinde har solgt, ligger i denne væg. Priya finder den på under et minut. Hun har et system, og det er ikke skrevet ned.",
+      "counter.link": "Kom med noget i stykker",
+      "range.title": "Udvalg",
+      "range.description": "Hovedtelefoner, højttaler, ladeplade og øretelefoner fra Quiet Part med priser.",
+      "range.heading": "Fire ting. Der stopper vi.",
+      "range.lead": "Vi udgiver ikke en ny hvert efterår. Når noget bliver bedre, kan du købe delen.",
+      "speaker.title": "Den står i vinduet og passer sig selv",
+      "speaker.text": "Høj nok til et køkken, høflig nok til en fælles væg. Ti skruer, fordi den er større.",
+      "parts.title": "Dele",
+      "parts.description": "Hver reservedel fra Quiet Part med pris.",
+      "parts.heading": "Køb dem ét stykke ad gangen",
+      "parts.lead": "Alle sammen koster mindre end et nyt par. Vi har regnet efter, og vi blev lidt flove.",
+      "cushion.title": "Du skal kun bruge dette ene værktøj",
+      "cushion.text": "Den følger med alt, vi sælger. Tabt? Enhver lille skruetrækker med kryds passer. Vi kunne have opfundet vores egen skrue. Vi tænkte på dig i stedet.",
+      "repair.title": "Reparer",
+      "repair.description": "Bed Quiet Part om en reservedel eller en reparation.",
+      "repair.heading": "Hvad har du gjort ved dem?",
+      "repair.lead": "Vi dømmer ikke. Kenji satte sig engang på sin egen prototype.",
+      "ask.name": "Dit navn",
+      "ask.contact": "Din e-mailadresse",
+      "ask.thing": "Hvilken er det?",
+      "ask.fault": "Hvad er der galt?",
+      "ask.wish": "Hvad vil du gerne have?",
+      "ask.day": "Hvilken dag passer dig?",
+      "ask.note": "Hvordan skete det? Du må gerne udelade detaljer.",
+      "ask.send": "Send til værkstedet",
+      "ask.done": "Tak. Kenji svarer i dag og siger, hvad det koster, før han gør noget.",
+      "faq.title": "Ofte spurgt",
+      "faq.warranty.q": "Mister jeg garantien, hvis jeg åbner dem?",
+      "faq.warranty.a": "Nej. Stod det til os, mistede du den, hvis du lod være.",
+      "faq.old.q": "Hvor længe har I dele?",
+      "faq.old.a": "Femten år efter det sidste solgte par. Så lægger vi tegningerne på nettet til alle.",
+      "faq.other.q": "Kan I reparere et andet mærke?",
+      "faq.other.a": "Vi ser på det, sukker og prøver. Limen er som regel problemet.",
+      "faq.wet.q": "De faldt i badet.",
+      "faq.wet.a": "Tag dem op, skil dem ad, tør dem i to dage, saml dem. Det er det gode ved skruer.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Denne del mangler",
+      "missing.text": "Det er den eneste, vi ikke har i en skuffe.",
+      "missing.home": "Tilbage til starten",
+      "footer.credits": "Fotografierne er lavet med ChatGPT til denne skabelon, den åbne ørekop, menuen og de fire billeder ovenfor er tegnet i Blender. Personer og produkter er opdigtede.",
+      "sign-driver.alt": "En blå skruetrækker står i en af de tre skruer i en ørekop med to skruer ved siden af",
+      "sign-cat.alt": "En ørepude med fire lange kradsemærker, hvor skummet kommer ud",
+      "sign-glue.alt": "En krøllet rød limtube, der sidder fast i sin egen tørrede pyt",
+      "sign-bin.alt": "En ørekop i en stålspand mellem krøllet papir med det blå kabel hængende ud over kanten",
+      "hero.alt": "Store matte grafitgrå hovedtelefoner med tre skruer og blåt kabel, svævende på aluminiumsgråt",
+      "cup.alt": "En ørekop, der skilles ad: skruer, plade, blåt printkort, batteri, ring, enhed, net og pude",
+      "parts.alt": "Alle dele af hovedtelefonerne lagt ud på gråt, nummereret fra et til otte",
+      "train.alt": "En kvinde med grå krøller lytter med lukkede øjne ved et regnvådt togvindue",
+      "cushion.alt": "To hænder trækker puden af en ørekop med en blå skruetrækker ved siden af",
+      "bench.alt": "En mand i blåt forklæde ser på en enhed med et forstørrelsesglas under en lampe",
+      "counter.alt": "To mennesker taler over en ståldisk foran en væg af små skuffer, hvoraf en er åben og blå indeni",
+      "range.alt": "Hovedtelefoner, højttaler, ladeplade og øretelefoner, nummereret fra et til fire",
+      "speaker.alt": "En rund grafitgrå højttaler med blåt kabel i en vindueskarm over byen",
+      "repair.alt": "En mand i blåt forklæde ser på en enhed med et forstørrelsesglas under en lampe",
+      "rows.headphones": "Hoved­telefoner",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "Over øret, tredive timer, tre skruer i hver side",
+      "rows.window-speaker": "Vindues­højttaler",
+      "rows.for-a-room-and-a-half": "Til halvandet rum",
+      "rows.charging-plate": "Ladeplade",
+      "rows.for-all-three-and-for-your-phone": "Til alle tre og til din telefon",
+      "rows.earphones": "Øre­telefoner",
+      "rows.smaller-you-can-still-open-them-with-better": "Mindre. Du kan stadig åbne dem, i bedre lys",
+      "rows.outer-plate": "Yderplade",
+      "rows.matt-graphite-three-holes-one-cat": "Mat grafit, tre huller, én kat",
+      "rows.cushion": "Pude",
+      "rows.pull-off-push-on": "Træk af, tryk på",
+      "rows.battery": "Batteri",
+      "rows.thirty-hours-about-four-years": "Tredive timer, omkring fire år",
+      "rows.driver": "Enhed",
+      "rows.left-and-right-are-the-same": "Venstre og højre er ens",
+      "rows.circuit-board": "Printkort",
+      "rows.for-the-brave-we-help-on-the-phone": "For de modige. Vi hjælper over telefonen",
+      "rows.blue-cable": "Blåt kabel",
+      "rows.1-5-metres-it-is-blue-so-you": "1,5 meter. Det er blåt, så du kan finde det",
+      "rows.head-band": "Hoved­bøjle",
+      "rows.bends-comes-back": "Bøjer sig, kommer tilbage",
+      "rows.six-screws": "Seks skruer",
+      "rows.you-will-lose-two": "Du kommer til at tabe to",
+      "rows.one-side-is-silent": "Den ene side er tavs",
+      "rows.it-crackles": "Det knitrer",
+      "rows.the-battery-is-tired": "Batteriet er træt",
+      "rows.a-cushion-is-worn": "En pude er slidt",
+      "rows.it-got-wet": "Det er blevet vådt",
+      "rows.i-dropped-it": "Jeg har tabt det",
+      "rows.i-would-like-to-look-inside": "Jeg vil gerne se indeni",
+      "rows.send-me-the-part": "Send mig delen",
+      "rows.repair-it-for-me": "Reparer det for mig",
+      "rows.show-me-how-at-the-counter": "Vis mig hvordan ved disken",
+      "rows.asked": "Forespurgt",
+      "rows.part-sent": "Del sendt",
+      "rows.on-the-bench": "På værkstedet",
+      "rows.back-home": "Hjemme igen"
+    },
+    "ar": {
+      "site.name": "Quiet Part",
+      "home.title": "البداية",
+      "home.description": "تصنع Quiet Part سماعات ومكبرات صوت تُفتح بمفك واحد، وتبيع كل قطعة في داخلها.",
+      "hero.title": "ثلاثة براغٍ. هذه هي الميزة.",
+      "hero.text": "سماعات تفتحها وتصلحها وتحتفظ بها. المفك في العلبة.",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "إن تعثّرت فكينجي لا يتعثّر",
+      "bench.text": "أرسلها إلينا. يفتحها وهو يدندن، وتعود خلال أسبوع.",
+      "use.title": "ثم عِش معها",
+      "footer.keep": "يُرجى الاحتفاظ بهذه الصفحة",
+      "sign.driver": "افتحها. مسموح لك.",
+      "sign.cat": "آمنة للقطط. غير آمنة من القطط.",
+      "sign.glue": "لا غراء. ولا قطرة واحدة.",
+      "sign.bin": "لا تفعل هذا أبدًا. أرسلها إلينا.",
+      "part.0.name": "اللوحة الخارجية",
+      "part.0.price": "9 €",
+      "part.0.text": "خدشها باب قطار؟ ثلاثة براغٍ ودقيقتان وانتهى الأمر.",
+      "part.1.name": "البطارية",
+      "part.1.price": "14 €",
+      "part.1.text": "تشيخ قبل كل شيء. في سماعات أخرى هذه هي النهاية. هنا مجرد يوم ثلاثاء.",
+      "part.2.name": "وحدة الصوت",
+      "part.2.price": "22 €",
+      "part.2.text": "القطعة التي تصنع الصوت. تنطبق باتجاه واحد فقط فلا يمكنك أن تخطئ. حاول بعضهم.",
+      "part.3.name": "الوسادة",
+      "part.3.price": "12 €",
+      "part.3.text": "اسحبها فتنفصل. اضغطها فتصير جديدة. افعل ذلك مرة في السنة وستلاحظ أذناك أولًا.",
+      "train.title": "كيف صوتها؟ كأن المطر توقف.",
+      "train.text": "ضبطناها أحد عشر شهرًا، بالحذف في الغالب. لا تطبيق ولا صوت يخبرك بأنها تعمل.",
+      "flat.title": "كل شيء. كل شيء فعلًا.",
+      "flat.text": "اثنان من كل شيء، وكابل واحد، وطوق واحد. الرقمان 3 و5 خجولان ويجلسان خلف الرقم 4.",
+      "counter.title": "تسعمئة درج، أحدها مفتوح",
+      "counter.text": "كل قطعة من كل ما بعناه يومًا في هذا الجدار. تجدها بريا في أقل من دقيقة. لديها نظام، وهو غير مكتوب.",
+      "counter.link": "أحضر شيئًا معطوبًا",
+      "range.title": "المنتجات",
+      "range.description": "سماعات الرأس ومكبر الصوت ولوح الشحن وسماعات الأذن من Quiet Part مع الأسعار.",
+      "range.heading": "أربعة أشياء. وسنكتفي بها.",
+      "range.lead": "لا نطرح جديدًا كل خريف. حين يتحسن شيء يمكنك شراء القطعة.",
+      "speaker.title": "يجلس في النافذة ولا يتدخل في شؤون أحد",
+      "speaker.text": "عالٍ بما يكفي لمطبخ، ومهذّب بما يكفي لجدار مشترك. عشرة براغٍ لأنه أكبر.",
+      "parts.title": "القطع",
+      "parts.description": "كل قطع غيار Quiet Part مع أسعارها.",
+      "parts.heading": "اشترها قطعة قطعة",
+      "parts.lead": "كلها معًا أرخص من سماعات جديدة. تحققنا من ذلك وشعرنا ببعض الحرج.",
+      "cushion.title": "تحتاج إلى هذه الأداة وحدها",
+      "cushion.text": "تأتي مع كل ما نبيعه. ضاعت؟ أي مفك صغير متصالب يناسبها. كان بوسعنا اختراع برغي خاص بنا، لكننا فكّرنا فيك بدلًا من ذلك.",
+      "repair.title": "الإصلاح",
+      "repair.description": "اطلب من Quiet Part قطعة غيار أو إصلاحًا.",
+      "repair.heading": "ماذا فعلت بها؟",
+      "repair.lead": "لا نحكم على أحد. جلس كينجي مرة على نموذجه الأولي.",
+      "ask.name": "اسمك",
+      "ask.contact": "بريدك الإلكتروني",
+      "ask.thing": "أي منتج هو؟",
+      "ask.fault": "ما المشكلة؟",
+      "ask.wish": "ماذا تريد؟",
+      "ask.day": "أي يوم يناسبك؟",
+      "ask.note": "كيف حدث ذلك؟ يمكنك حذف التفاصيل.",
+      "ask.send": "أرسلها إلى الورشة",
+      "ask.done": "شكرًا. يرد كينجي اليوم ويخبرك بالتكلفة قبل أن يفعل أي شيء.",
+      "faq.title": "أسئلة متكررة",
+      "faq.warranty.q": "هل أفقد الضمان إذا فتحتها؟",
+      "faq.warranty.a": "لا. لو كان الأمر بيدنا لفقدته إن لم تفتحها.",
+      "faq.old.q": "إلى متى ستتوفر القطع؟",
+      "faq.old.a": "خمسة عشر عامًا بعد بيع آخر سماعة. ثم ننشر الرسوم على الإنترنت للجميع.",
+      "faq.other.q": "هل تصلحون علامة أخرى؟",
+      "faq.other.a": "ننظر إليها ونتنهد ونحاول. المشكلة عادةً هي الغراء.",
+      "faq.wet.q": "سقطت في حوض الاستحمام.",
+      "faq.wet.a": "أخرجها وفكّكها وجفّفها يومين ثم ركّبها. هذا أجمل ما في البراغي.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "هذه القطعة ناقصة",
+      "missing.text": "إنها الوحيدة التي ليست في أدراجنا.",
+      "missing.home": "العودة إلى البداية",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب، وكأس الأذن المفتوحة والقائمة والصور الأربع أعلاه مرسومة في Blender. الأشخاص والمنتجات من نسج الخيال.",
+      "sign-driver.alt": "مفك أزرق في أحد البراغي الثلاثة لكأس أذن وبجانبه برغيان آخران",
+      "sign-cat.alt": "وسادة أذن فيها أربعة خدوش طويلة يخرج منها الإسفنج",
+      "sign-glue.alt": "أنبوب غراء أحمر مجعّد ملتصق ببركته الجافة",
+      "sign-bin.alt": "كأس أذن في سلة فولاذية بين أوراق مجعّدة وكابلها الأزرق يتدلى من الحافة",
+      "hero.alt": "سماعات كبيرة بلون غرافيتي مطفأ بثلاثة براغٍ وكابل أزرق تطفو على خلفية رمادية",
+      "cup.alt": "كأس أذن تتفكك: براغٍ ولوحة ودارة زرقاء وبطارية وحلقة ووحدة صوت وشبكة ووسادة",
+      "parts.alt": "كل قطع السماعات مرتبة على خلفية رمادية ومرقمة من واحد إلى ثمانية",
+      "train.alt": "امرأة بشعر رمادي مجعد تستمع مغمضة العينين قرب نافذة قطار ممطرة",
+      "cushion.alt": "يدان تنزعان الوسادة عن كأس أذن وبجانبهما مفك أزرق",
+      "bench.alt": "رجل بمئزر أزرق يفحص وحدة صوت بعدسة مكبّرة تحت مصباح",
+      "counter.alt": "شخصان يتحدثان عبر طاولة فولاذية أمام جدار من الأدراج الصغيرة، أحدها مفتوح وأزرق من الداخل",
+      "range.alt": "سماعات رأس ومكبر صوت ولوح شحن وسماعات أذن مرقمة من واحد إلى أربعة",
+      "speaker.alt": "مكبر صوت غرافيتي مستدير بكابل أزرق على حافة نافذة فوق المدينة",
+      "repair.alt": "رجل بمئزر أزرق يفحص وحدة صوت بعدسة مكبّرة تحت مصباح",
+      "rows.headphones": "سماعات الرأس",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "تحيط بالأذن، ثلاثون ساعة، ثلاثة براغٍ في كل جهة",
+      "rows.window-speaker": "مكبر النافذة",
+      "rows.for-a-room-and-a-half": "لغرفة ونصف",
+      "rows.charging-plate": "لوح الشحن",
+      "rows.for-all-three-and-for-your-phone": "للثلاثة ولهاتفك",
+      "rows.earphones": "سماعات الأذن",
+      "rows.smaller-you-can-still-open-them-with-better": "أصغر. ما زال بإمكانك فتحها بإضاءة أفضل",
+      "rows.outer-plate": "اللوحة الخارجية",
+      "rows.matt-graphite-three-holes-one-cat": "غرافيت مطفأ وثلاثة ثقوب وقطة واحدة",
+      "rows.cushion": "الوسادة",
+      "rows.pull-off-push-on": "اسحبها ثم اضغطها",
+      "rows.battery": "البطارية",
+      "rows.thirty-hours-about-four-years": "ثلاثون ساعة، نحو أربع سنوات",
+      "rows.driver": "وحدة الصوت",
+      "rows.left-and-right-are-the-same": "اليسرى واليمنى متطابقتان",
+      "rows.circuit-board": "لوحة الدارة",
+      "rows.for-the-brave-we-help-on-the-phone": "للشجعان. نساعدك هاتفيًا",
+      "rows.blue-cable": "الكابل الأزرق",
+      "rows.1-5-metres-it-is-blue-so-you": "1.5 متر. أزرق كي تجده",
+      "rows.head-band": "طوق الرأس",
+      "rows.bends-comes-back": "ينثني ثم يعود",
+      "rows.six-screws": "ستة براغٍ",
+      "rows.you-will-lose-two": "ستفقد اثنين منها",
+      "rows.one-side-is-silent": "جهة واحدة صامتة",
+      "rows.it-crackles": "فيها طقطقة",
+      "rows.the-battery-is-tired": "البطارية متعبة",
+      "rows.a-cushion-is-worn": "وسادة بالية",
+      "rows.it-got-wet": "تبللت",
+      "rows.i-dropped-it": "أسقطتها",
+      "rows.i-would-like-to-look-inside": "أود أن أرى ما بداخلها",
+      "rows.send-me-the-part": "أرسلوا لي القطعة",
+      "rows.repair-it-for-me": "أصلحوها لي",
+      "rows.show-me-how-at-the-counter": "أروني كيف عند الطاولة",
+      "rows.asked": "قيد الطلب",
+      "rows.part-sent": "أُرسلت القطعة",
+      "rows.on-the-bench": "على طاولة العمل",
+      "rows.back-home": "عادت إلى البيت"
+    },
+    "zh-CN": {
+      "site.name": "Quiet Part",
+      "home.title": "首页",
+      "home.description": "Quiet Part 制作用一把螺丝刀就能打开的耳机和音箱，里面每个零件都单卖。",
+      "hero.title": "三颗螺丝，这就是亮点。",
+      "hero.text": "能打开、能修、能一直用的耳机。螺丝刀就在盒子里。",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "您卡住了，Kenji 不会",
+      "bench.text": "寄过来吧。他打开它，哼着歌，一周内就寄回给您。",
+      "use.title": "然后，好好用它",
+      "footer.keep": "请妥善保存本页",
+      "sign.driver": "打开吧，这是允许的。",
+      "sign.cat": "对猫安全。猫对它不安全。",
+      "sign.glue": "没有胶水，一滴也没有。",
+      "sign.bin": "千万别扔，寄给我们。",
+      "part.0.name": "外盖板",
+      "part.0.price": "€9",
+      "part.0.text": "被车门刮花了？三颗螺丝，两分钟，搞定。",
+      "part.1.name": "电池",
+      "part.1.price": "€14",
+      "part.1.text": "它最先老化。换作别的耳机，这就是终点；在这里，不过是个星期二。",
+      "part.2.name": "发声单元",
+      "part.2.price": "€22",
+      "part.2.text": "出声的就是它。只能朝一个方向卡入，装不错。有人试过。",
+      "part.3.name": "耳垫",
+      "part.3.price": "€12",
+      "part.3.text": "一拉就下来，一按就是新的。一年换一次，耳朵最先知道。",
+      "train.title": "听起来怎么样？像雨停了。",
+      "train.text": "我们调音调了十一个月，多半是在做减法。没有应用，也没有声音告诉您“已开机”。",
+      "flat.title": "全部，真的是全部。",
+      "flat.text": "每样两个，一根线，一条头梁。3 号和 5 号害羞，躲在 4 号后面。",
+      "counter.title": "九百个抽屉，开着一个",
+      "counter.text": "我们卖过的所有产品，每个零件都在这面墙里。Priya 不到一分钟就能找到。她有一套方法，但没写下来。",
+      "counter.link": "带坏掉的东西来",
+      "range.title": "产品",
+      "range.description": "Quiet Part 的头戴耳机、音箱、充电板和入耳耳机，附价格。",
+      "range.heading": "四样东西，到此为止。",
+      "range.lead": "我们不会每年秋天都出新款。哪里改进了，您买那个零件就行。",
+      "speaker.title": "它待在窗边，安分守己",
+      "speaker.text": "够响，能充满厨房；够礼貌，不惹隔壁。十颗螺丝，因为它更大。",
+      "parts.title": "零件",
+      "parts.description": "Quiet Part 的全部备件及价格。",
+      "parts.heading": "一件一件地买",
+      "parts.lead": "全部加起来，比买一副新的还便宜。我们算过，有点不好意思。",
+      "cushion.title": "您只需要这一件工具",
+      "cushion.text": "我们卖的每件产品都附带它。丢了？任何小号十字螺丝刀都行。我们本可以发明自己的螺丝，但我们先想到了您。",
+      "repair.title": "维修",
+      "repair.description": "向 Quiet Part 索取备件或申请维修。",
+      "repair.heading": "您对它做了什么？",
+      "repair.lead": "我们不评判。Kenji 自己就坐坏过样机。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的邮箱地址",
+      "ask.thing": "是哪件产品？",
+      "ask.fault": "哪里出了问题？",
+      "ask.wish": "您希望怎么处理？",
+      "ask.day": "哪天方便？",
+      "ask.note": "怎么弄的？细节可以略过。",
+      "ask.send": "送上工作台",
+      "ask.done": "谢谢。Kenji 今天就回复，动手之前会先告诉您价格。",
+      "faq.title": "常见问题",
+      "faq.warranty.q": "自己打开会失去保修吗？",
+      "faq.warranty.a": "不会。要是由我们说了算，不打开才会失去保修。",
+      "faq.old.q": "零件能供应多久？",
+      "faq.old.a": "最后一副售出后十五年。之后我们会把图纸公开给所有人。",
+      "faq.other.q": "能修别的牌子吗？",
+      "faq.other.a": "我们看一看，叹口气，然后试试。问题通常出在胶水上。",
+      "faq.wet.q": "掉进浴缸了。",
+      "faq.wet.a": "捞出来，拆开，晾两天，再装回去。这就是螺丝的好处。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "缺了这个零件",
+      "missing.text": "唯一一个我们抽屉里没有的。",
+      "missing.home": "回到开头",
+      "footer.credits": "照片由 ChatGPT 为此模板制作，拆开的耳罩、菜单和上方四幅图用 Blender 绘制。人物和产品均为虚构。",
+      "sign-driver.alt": "一把蓝色螺丝刀插在耳罩三颗螺丝之一上，旁边还有两颗",
+      "sign-cat.alt": "一只耳垫上有四道长长的抓痕，海绵露了出来",
+      "sign-glue.alt": "一支捏皱的红色胶水，粘在自己干掉的一滩里",
+      "sign-bin.alt": "钢制废纸篓里，一只耳罩躺在纸团中间，蓝色线缆搭在边沿",
+      "hero.alt": "哑光石墨色大耳机，三颗螺丝、蓝色线缆，悬浮在铝灰色背景上",
+      "cup.alt": "一只拆开的耳罩：螺丝、盖板、蓝色电路板、电池、圆环、发声单元、网罩和耳垫",
+      "parts.alt": "耳机的所有零件摊在灰色背景上，编号一到八",
+      "train.alt": "一位灰色卷发的女士在挂着雨水的车窗旁闭眼聆听",
+      "cushion.alt": "两只手正从耳罩上取下耳垫，旁边是一把蓝色螺丝刀",
+      "bench.alt": "系蓝围裙的男士在灯下用放大镜查看发声单元",
+      "counter.alt": "两人隔着钢制柜台交谈，身后是一墙小抽屉，其中一个开着，里面是蓝色",
+      "range.alt": "头戴耳机、音箱、充电板和入耳耳机，编号一到四",
+      "speaker.alt": "圆形石墨色音箱配蓝色线缆，摆在俯瞰城市的窗台上",
+      "repair.alt": "系蓝围裙的男士在灯下用放大镜查看发声单元",
+      "rows.headphones": "头戴耳机",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "包耳式，三十小时，每侧三颗螺丝",
+      "rows.window-speaker": "窗台音箱",
+      "rows.for-a-room-and-a-half": "够一间半房间用",
+      "rows.charging-plate": "充电板",
+      "rows.for-all-three-and-for-your-phone": "三样都能充，手机也行",
+      "rows.earphones": "入耳耳机",
+      "rows.smaller-you-can-still-open-them-with-better": "更小，照样能打开，只是要亮一点的灯",
+      "rows.outer-plate": "外盖板",
+      "rows.matt-graphite-three-holes-one-cat": "哑光石墨色，三个孔，一只猫",
+      "rows.cushion": "耳垫",
+      "rows.pull-off-push-on": "拉下，按上",
+      "rows.battery": "电池",
+      "rows.thirty-hours-about-four-years": "三十小时，约四年",
+      "rows.driver": "发声单元",
+      "rows.left-and-right-are-the-same": "左右通用",
+      "rows.circuit-board": "电路板",
+      "rows.for-the-brave-we-help-on-the-phone": "给勇敢的人。我们电话指导",
+      "rows.blue-cable": "蓝色线缆",
+      "rows.1-5-metres-it-is-blue-so-you": "1.5 米，蓝色，好找",
+      "rows.head-band": "头梁",
+      "rows.bends-comes-back": "能弯，会弹回",
+      "rows.six-screws": "六颗螺丝",
+      "rows.you-will-lose-two": "您会弄丢两颗",
+      "rows.one-side-is-silent": "一边没声音",
+      "rows.it-crackles": "有杂音",
+      "rows.the-battery-is-tired": "电池不行了",
+      "rows.a-cushion-is-worn": "耳垫磨损",
+      "rows.it-got-wet": "进水了",
+      "rows.i-dropped-it": "摔了",
+      "rows.i-would-like-to-look-inside": "想看看里面",
+      "rows.send-me-the-part": "把零件寄给我",
+      "rows.repair-it-for-me": "帮我修好",
+      "rows.show-me-how-at-the-counter": "到柜台教我修",
+      "rows.asked": "已询问",
+      "rows.part-sent": "零件已寄出",
+      "rows.on-the-bench": "正在维修",
+      "rows.back-home": "已送回"
+    },
+    "zh-TW": {
+      "site.name": "Quiet Part",
+      "home.title": "首頁",
+      "home.description": "Quiet Part 製作用一把螺絲起子就能打開的耳機和喇叭，裡面每個零件都單賣。",
+      "hero.title": "三顆螺絲，這就是亮點。",
+      "hero.text": "能打開、能修、能一直用的耳機。螺絲起子就在盒子裡。",
+      "part.0.no": "1",
+      "part.1.no": "2",
+      "part.2.no": "3",
+      "part.3.no": "4",
+      "do.1.no": "1",
+      "do.2.no": "2",
+      "do.3.no": "3",
+      "do.4.no": "4",
+      "bench.title": "您卡住了，Kenji 不會",
+      "bench.text": "寄過來吧。他打開它，哼著歌，一週內就寄回給您。",
+      "use.title": "然後，好好用它",
+      "footer.keep": "請妥善保存本頁",
+      "sign.driver": "打開吧，這是允許的。",
+      "sign.cat": "對貓安全。貓對它不安全。",
+      "sign.glue": "沒有膠水，一滴也沒有。",
+      "sign.bin": "千萬別丟，寄給我們。",
+      "part.0.name": "外蓋板",
+      "part.0.price": "€9",
+      "part.0.text": "被車門刮花了？三顆螺絲，兩分鐘，搞定。",
+      "part.1.name": "電池",
+      "part.1.price": "€14",
+      "part.1.text": "它最先老化。換作別的耳機，這就是終點；在這裡，不過是個星期二。",
+      "part.2.name": "發聲單體",
+      "part.2.price": "€22",
+      "part.2.text": "出聲的就是它。只能朝一個方向卡入，裝不錯。有人試過。",
+      "part.3.name": "耳墊",
+      "part.3.price": "€12",
+      "part.3.text": "一拉就下來，一按就是新的。一年換一次，耳朵最先知道。",
+      "train.title": "聽起來怎麼樣？像雨停了。",
+      "train.text": "我們調音調了十一個月，多半是在做減法。沒有應用程式，也沒有聲音告訴您「已開機」。",
+      "flat.title": "全部，真的是全部。",
+      "flat.text": "每樣兩個，一條線，一條頭帶。3 號和 5 號害羞，躲在 4 號後面。",
+      "counter.title": "九百個抽屜，開著一個",
+      "counter.text": "我們賣過的所有產品，每個零件都在這面牆裡。Priya 不到一分鐘就能找到。她有一套方法，但沒寫下來。",
+      "counter.link": "帶壞掉的東西來",
+      "range.title": "產品",
+      "range.description": "Quiet Part 的頭戴耳機、喇叭、充電板和入耳耳機，附價格。",
+      "range.heading": "四樣東西，到此為止。",
+      "range.lead": "我們不會每年秋天都出新款。哪裡改進了，您買那個零件就行。",
+      "speaker.title": "它待在窗邊，安分守己",
+      "speaker.text": "夠響，能充滿廚房；夠禮貌，不惹隔壁。十顆螺絲，因為它更大。",
+      "parts.title": "零件",
+      "parts.description": "Quiet Part 的全部備件及價格。",
+      "parts.heading": "一件一件地買",
+      "parts.lead": "全部加起來，比買一副新的還便宜。我們算過，有點不好意思。",
+      "cushion.title": "您只需要這一件工具",
+      "cushion.text": "我們賣的每件產品都附帶它。丟了？任何小號十字螺絲起子都行。我們本可以發明自己的螺絲，但我們先想到了您。",
+      "repair.title": "維修",
+      "repair.description": "向 Quiet Part 索取備件或申請維修。",
+      "repair.heading": "您對它做了什麼？",
+      "repair.lead": "我們不評判。Kenji 自己就坐壞過樣機。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的電子郵件地址",
+      "ask.thing": "是哪件產品？",
+      "ask.fault": "哪裡出了問題？",
+      "ask.wish": "您希望怎麼處理？",
+      "ask.day": "哪天方便？",
+      "ask.note": "怎麼弄的？細節可以略過。",
+      "ask.send": "送上工作台",
+      "ask.done": "謝謝。Kenji 今天就回覆，動手之前會先告訴您價格。",
+      "faq.title": "常見問題",
+      "faq.warranty.q": "自己打開會失去保固嗎？",
+      "faq.warranty.a": "不會。要是由我們說了算，不打開才會失去保固。",
+      "faq.old.q": "零件能供應多久？",
+      "faq.old.a": "最後一副售出後十五年。之後我們會把圖紙公開給所有人。",
+      "faq.other.q": "能修別的牌子嗎？",
+      "faq.other.a": "我們看一看，嘆口氣，然後試試。問題通常出在膠水上。",
+      "faq.wet.q": "掉進浴缸了。",
+      "faq.wet.a": "撈出來，拆開，晾兩天，再裝回去。這就是螺絲的好處。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "缺了這個零件",
+      "missing.text": "唯一一個我們抽屜裡沒有的。",
+      "missing.home": "回到開頭",
+      "footer.credits": "照片由 ChatGPT 為此範本製作，拆開的耳罩、選單和上方四幅圖以 Blender 繪製。人物和產品均為虛構。",
+      "sign-driver.alt": "一把藍色螺絲起子插在耳罩三顆螺絲之一上，旁邊還有兩顆",
+      "sign-cat.alt": "一只耳墊上有四道長長的抓痕，海綿露了出來",
+      "sign-glue.alt": "一支捏皺的紅色膠水，黏在自己乾掉的一灘裡",
+      "sign-bin.alt": "鋼製廢紙簍裡，一只耳罩躺在紙團中間，藍色線纜搭在邊沿",
+      "hero.alt": "霧面石墨色大耳機，三顆螺絲、藍色線纜，懸浮在鋁灰色背景上",
+      "cup.alt": "一只拆開的耳罩：螺絲、蓋板、藍色電路板、電池、圓環、發聲單體、網罩和耳墊",
+      "parts.alt": "耳機的所有零件攤在灰色背景上，編號一到八",
+      "train.alt": "一位灰色捲髮的女士在掛著雨水的車窗旁閉眼聆聽",
+      "cushion.alt": "兩只手正從耳罩上取下耳墊，旁邊是一把藍色螺絲起子",
+      "bench.alt": "繫藍圍裙的男士在燈下用放大鏡查看發聲單體",
+      "counter.alt": "兩人隔著鋼製櫃台交談，身後是一牆小抽屜，其中一個開著，裡面是藍色",
+      "range.alt": "頭戴耳機、喇叭、充電板和入耳耳機，編號一到四",
+      "speaker.alt": "圓形石墨色喇叭配藍色線纜，擺在俯瞰城市的窗台上",
+      "repair.alt": "繫藍圍裙的男士在燈下用放大鏡查看發聲單體",
+      "rows.headphones": "頭戴耳機",
+      "rows.over-the-ear-thirty-hours-three-screws-a": "包耳式，三十小時，每側三顆螺絲",
+      "rows.window-speaker": "窗台喇叭",
+      "rows.for-a-room-and-a-half": "夠一間半房間用",
+      "rows.charging-plate": "充電板",
+      "rows.for-all-three-and-for-your-phone": "三樣都能充，手機也行",
+      "rows.earphones": "入耳耳機",
+      "rows.smaller-you-can-still-open-them-with-better": "更小，照樣能打開，只是要亮一點的燈",
+      "rows.outer-plate": "外蓋板",
+      "rows.matt-graphite-three-holes-one-cat": "霧面石墨色，三個孔，一只貓",
+      "rows.cushion": "耳墊",
+      "rows.pull-off-push-on": "拉下，按上",
+      "rows.battery": "電池",
+      "rows.thirty-hours-about-four-years": "三十小時，約四年",
+      "rows.driver": "發聲單體",
+      "rows.left-and-right-are-the-same": "左右通用",
+      "rows.circuit-board": "電路板",
+      "rows.for-the-brave-we-help-on-the-phone": "給勇敢的人。我們電話指導",
+      "rows.blue-cable": "藍色線纜",
+      "rows.1-5-metres-it-is-blue-so-you": "1.5 公尺，藍色，好找",
+      "rows.head-band": "頭帶",
+      "rows.bends-comes-back": "能彎，會彈回",
+      "rows.six-screws": "六顆螺絲",
+      "rows.you-will-lose-two": "您會弄丟兩顆",
+      "rows.one-side-is-silent": "一邊沒聲音",
+      "rows.it-crackles": "有雜音",
+      "rows.the-battery-is-tired": "電池不行了",
+      "rows.a-cushion-is-worn": "耳墊磨損",
+      "rows.it-got-wet": "進水了",
+      "rows.i-dropped-it": "摔了",
+      "rows.i-would-like-to-look-inside": "想看看裡面",
+      "rows.send-me-the-part": "把零件寄給我",
+      "rows.repair-it-for-me": "幫我修好",
+      "rows.show-me-how-at-the-counter": "到櫃台教我修",
+      "rows.asked": "已詢問",
+      "rows.part-sent": "零件已寄出",
+      "rows.on-the-bench": "正在維修",
+      "rows.back-home": "已送回"
+    }
+  }
+}

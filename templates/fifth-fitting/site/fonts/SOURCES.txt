@@ -1,0 +1,2 @@
+jost-400.woff2 https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf
+jost-500.woff2 https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf

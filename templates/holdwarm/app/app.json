@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "holdwarm",
+  "name": "Holdwarm",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "holdwarm.description",
+    "fallback": "A maker of insulated bottles: its bottles with prices and hours, and orders for teams with a print."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.31"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Holdwarm"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

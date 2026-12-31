@@ -1,0 +1,4123 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#dfe4e7",
+        "surface-2": "#c9d0d4",
+        "fg": "#111314",
+        "fg-muted": "#565d61",
+        "border": "#111314",
+        "accent": "#111314",
+        "accent-fg": "#ffffff",
+        "accent-2": "#1c3f9e",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#dfe4e7",
+        "surface-2": "#c9d0d4",
+        "fg": "#111314",
+        "fg-muted": "#565d61",
+        "border": "#111314",
+        "accent": "#111314",
+        "accent-fg": "#ffffff",
+        "accent-2": "#1c3f9e",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Newsreader 72pt",
+          "weights": [
+            300
+          ]
+        },
+        {
+          "family": "Libre Franklin",
+          "weights": [
+            400,
+            600
+          ]
+        }
+      ],
+      "heading": "Newsreader 72pt",
+      "body": "Libre Franklin"
+    },
+    "radius": "none",
+    "shadow": "lifted",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "The label",
+    "style": {
+      "place": "bottom",
+      "width": "narrow",
+      "content": "full",
+      "background": "bg",
+      "color": "fg"
+    },
+    "children": [
+      {
+        "id": "header-home",
+        "kind": "link",
+        "label": "site.name",
+        "link": {
+          "kind": "page",
+          "page": "home"
+        },
+        "logo": {
+          "src": "logo"
+        },
+        "style": {
+          "textSize": "3xl"
+        },
+        "phone": {
+          "textSize": "xl"
+        }
+      },
+      {
+        "id": "header-nav",
+        "kind": "nav",
+        "look": "list",
+        "pages": [
+          "works",
+          "shows",
+          "visit"
+        ],
+        "style": {
+          "font": "heading",
+          "textSize": "xl"
+        },
+        "tablet": {
+          "visible": false
+        }
+      },
+      {
+        "id": "header-nav-phone",
+        "kind": "nav",
+        "pages": [
+          "works",
+          "shows",
+          "visit"
+        ],
+        "style": {
+          "visible": false,
+          "font": "heading",
+          "textSize": "m"
+        },
+        "tablet": {
+          "visible": true,
+          "textSize": "xl"
+        },
+        "phone": {
+          "visible": true,
+          "textSize": "m"
+        }
+      }
+    ],
+    "tablet": {
+      "place": "bottom",
+      "width": "full"
+    },
+    "phone": {
+      "place": "bottom",
+      "width": "full"
+    }
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "The floor plan",
+    "style": {
+      "content": "full",
+      "paddingBlock": "none",
+      "background": "accent-2",
+      "color": "accent-2-fg"
+    },
+    "children": [
+      {
+        "id": "footer-wall",
+        "kind": "picture",
+        "picture": {
+          "src": "wall-blue",
+          "decorative": true
+        },
+        "style": {
+          "layer": "behind"
+        }
+      },
+      {
+        "id": "footer-in",
+        "kind": "stack",
+        "style": {
+          "padding": "xl",
+          "paddingBlock": "2xl"
+        },
+        "children": [
+          {
+            "id": "footer-grid",
+            "kind": "grid",
+            "style": {
+              "split": "1-3",
+              "gap": "2xl",
+              "align": "start"
+            },
+            "children": [
+              {
+                "id": "footer-title",
+                "kind": "text",
+                "as": "heading",
+                "level": 2,
+                "text": "footer.title",
+                "style": {
+                  "textSize": "3xl",
+                  "weight": "regular"
+                },
+                "tablet": {
+                  "textSize": "xl"
+                }
+              },
+              {
+                "id": "footer-main",
+                "kind": "stack",
+                "style": {
+                  "gap": "xl"
+                },
+                "children": [
+                  {
+                    "id": "footer-plan",
+                    "kind": "picture",
+                    "picture": {
+                      "src": "plan",
+                      "alt": "plan.alt"
+                    },
+                    "style": {
+                      "ratio": "wide",
+                      "fit": "contain",
+                      "background": "none",
+                      "radius": "none"
+                    }
+                  },
+                  {
+                    "id": "footer-words",
+                    "kind": "grid",
+                    "style": {
+                      "columns": 2,
+                      "gap": "2xl"
+                    },
+                    "children": [
+                      {
+                        "id": "open-list",
+                        "kind": "stack",
+                        "style": {
+                          "gap": "s"
+                        },
+                        "children": [
+                          {
+                            "id": "open-list-1",
+                            "kind": "stack",
+                            "style": {
+                              "direction": "row",
+                              "justify": "between",
+                              "gap": "m",
+                              "wrap": true
+                            },
+                            "children": [
+                              {
+                                "id": "open-list-1-day",
+                                "kind": "text",
+                                "as": "paragraph",
+                                "text": "hours.1.day"
+                              },
+                              {
+                                "id": "open-list-1-time",
+                                "kind": "text",
+                                "as": "paragraph",
+                                "text": "hours.1.time",
+                                "style": {
+                                  "weight": "bold"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "open-list-r1",
+                            "kind": "divider"
+                          },
+                          {
+                            "id": "open-list-2",
+                            "kind": "stack",
+                            "style": {
+                              "direction": "row",
+                              "justify": "between",
+                              "gap": "m",
+                              "wrap": true
+                            },
+                            "children": [
+                              {
+                                "id": "open-list-2-day",
+                                "kind": "text",
+                                "as": "paragraph",
+                                "text": "hours.2.day"
+                              },
+                              {
+                                "id": "open-list-2-time",
+                                "kind": "text",
+                                "as": "paragraph",
+                                "text": "hours.2.time",
+                                "style": {
+                                  "weight": "bold"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "open-list-r2",
+                            "kind": "divider"
+                          },
+                          {
+                            "id": "open-list-3",
+                            "kind": "stack",
+                            "style": {
+                              "direction": "row",
+                              "justify": "between",
+                              "gap": "m",
+                              "wrap": true
+                            },
+                            "children": [
+                              {
+                                "id": "open-list-3-day",
+                                "kind": "text",
+                                "as": "paragraph",
+                                "text": "hours.3.day"
+                              },
+                              {
+                                "id": "open-list-3-time",
+                                "kind": "text",
+                                "as": "paragraph",
+                                "text": "hours.3.time",
+                                "style": {
+                                  "weight": "bold"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "footer-small",
+                        "kind": "stack",
+                        "style": {
+                          "gap": "m"
+                        },
+                        "children": [
+                          {
+                            "id": "footer-line",
+                            "kind": "text",
+                            "as": "paragraph",
+                            "text": "footer.line",
+                            "style": {
+                              "textSize": "l"
+                            }
+                          },
+                          {
+                            "id": "footer-credits",
+                            "kind": "text",
+                            "as": "paragraph",
+                            "text": "footer.credits",
+                            "style": {
+                              "textSize": "s"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "phone": {
+                      "columns": 1,
+                      "gap": "l"
+                    }
+                  }
+                ]
+              }
+            ],
+            "phone": {
+              "columns": 1,
+              "gap": "l"
+            }
+          }
+        ],
+        "phone": {
+          "padding": "l",
+          "paddingBlock": "xl"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "back",
+          "kind": "section",
+          "name": "Step back",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "back-film",
+              "kind": "picture",
+              "picture": {
+                "src": "step",
+                "alt": "step.alt"
+              },
+              "style": {
+                "background": "none",
+                "radius": "none",
+                "layer": "behind"
+              },
+              "film": {
+                "columns": 4,
+                "count": 32,
+                "sheets": [
+                  "step-2",
+                  "step-3",
+                  "step-4"
+                ],
+                "moves": {
+                  "pictures": [
+                    "step-moves",
+                    "step-2-moves",
+                    "step-3-moves",
+                    "step-4-moves"
+                  ],
+                  "reach": 0.036
+                }
+              },
+              "motion": {
+                "scroll": "play"
+              }
+            },
+            {
+              "id": "back-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "back-label",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "l",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted"
+                  },
+                  "children": [
+                    {
+                      "id": "hero-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "hero.title",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "back-steps",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "step-0",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "step-0-d",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.0.far",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "step-0-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.0.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "step-1",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "step-1-d",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.1.far",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "step-1-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.1.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "step-2",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "step-2-d",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.2.far",
+                              "style": {
+                                "textSize": "3xl",
+                                "font": "heading",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "step-2-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "step.2.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "scroll": "steps"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "gap": "m",
+                    "padding": "m"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "m",
+                "paddingBlock": "2xl"
+              }
+            }
+          ],
+          "motion": {
+            "scroll": "hold"
+          }
+        },
+        {
+          "id": "near-coat",
+          "kind": "section",
+          "name": "coat",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "near-coat-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "near-coat-p",
+              "kind": "picture",
+              "picture": {
+                "src": "coat",
+                "alt": "coat.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "focus": "top",
+                "shadow": "lifted"
+              },
+              "motion": {
+                "scroll": "grow"
+              }
+            },
+            {
+              "id": "near-coat-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "near-coat-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "xs",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "near-coat-l-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "coat.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "near-coat-l-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "coat.label",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "near-coat-l-b",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "near-coat-l-s",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "coat.size"
+                        },
+                        {
+                          "id": "near-coat-l-p",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "coat.price",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "m"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "m",
+                "paddingBlock": "2xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "near-pool",
+          "kind": "section",
+          "name": "pool",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "near-pool-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "near-pool-p",
+              "kind": "picture",
+              "picture": {
+                "src": "pool",
+                "alt": "pool.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "shadow": "lifted"
+              },
+              "motion": {
+                "scroll": "grow"
+              }
+            },
+            {
+              "id": "near-pool-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "near-pool-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "xs",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "near-pool-l-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "pool.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "near-pool-l-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "pool.label",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "near-pool-l-b",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "near-pool-l-s",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "pool.size"
+                        },
+                        {
+                          "id": "near-pool-l-p",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "pool.price",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "m"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "m",
+                "paddingBlock": "2xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "near-dog",
+          "kind": "section",
+          "name": "dog",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "near-dog-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "near-dog-p",
+              "kind": "picture",
+              "picture": {
+                "src": "dog",
+                "alt": "dog.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "shadow": "lifted"
+              },
+              "motion": {
+                "scroll": "grow"
+              }
+            },
+            {
+              "id": "near-dog-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "near-dog-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "xs",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "near-dog-l-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "dog.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "near-dog-l-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "dog.label",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "near-dog-l-b",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "near-dog-l-s",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "dog.size"
+                        },
+                        {
+                          "id": "near-dog-l-p",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "dog.price",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "m"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "m",
+                "paddingBlock": "2xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "near-chair",
+          "kind": "section",
+          "name": "chair",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "near-chair-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "near-chair-p",
+              "kind": "picture",
+              "picture": {
+                "src": "chair",
+                "alt": "chair.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "shadow": "lifted"
+              },
+              "motion": {
+                "scroll": "grow"
+              }
+            },
+            {
+              "id": "near-chair-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "near-chair-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "xs",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "near-chair-l-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "chair.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "near-chair-l-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "chair.label",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "near-chair-l-b",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "near-chair-l-s",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "chair.size"
+                        },
+                        {
+                          "id": "near-chair-l-p",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "chair.price",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "m"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "m",
+                "paddingBlock": "2xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "near-jug",
+          "kind": "section",
+          "name": "jug",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "near-jug-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "near-jug-p",
+              "kind": "picture",
+              "picture": {
+                "src": "jug",
+                "alt": "jug.alt"
+              },
+              "style": {
+                "layer": "behind",
+                "shadow": "lifted"
+              },
+              "motion": {
+                "scroll": "grow"
+              }
+            },
+            {
+              "id": "near-jug-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "near-jug-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "xs",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "near-jug-l-n",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "jug.name",
+                      "style": {
+                        "textSize": "2xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "xl"
+                      }
+                    },
+                    {
+                      "id": "near-jug-l-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "jug.label",
+                      "style": {
+                        "color": "fg-muted"
+                      }
+                    },
+                    {
+                      "id": "near-jug-l-b",
+                      "kind": "stack",
+                      "style": {
+                        "direction": "row",
+                        "gap": "l",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "near-jug-l-s",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "jug.size"
+                        },
+                        {
+                          "id": "near-jug-l-p",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "jug.price",
+                          "style": {
+                            "weight": "bold"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "m"
+                  },
+                  "motion": {
+                    "appear": "fade"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "m",
+                "paddingBlock": "2xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "scale",
+          "kind": "section",
+          "name": "Side by side",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "scale-s",
+              "kind": "stack",
+              "style": {
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "scale-wall",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "wall",
+                    "decorative": true
+                  },
+                  "style": {
+                    "layer": "behind"
+                  }
+                },
+                {
+                  "id": "scale-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "scale",
+                    "alt": "scale.alt"
+                  },
+                  "style": {
+                    "ratio": "panorama",
+                    "radius": "none",
+                    "focus": "start"
+                  }
+                },
+                {
+                  "id": "scale-in",
+                  "kind": "stack",
+                  "style": {
+                    "layer": "front",
+                    "padding": "l",
+                    "gap": "m"
+                  },
+                  "children": [
+                    {
+                      "id": "scale-h",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "scale.title",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "regular",
+                        "textAlign": "end"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "scale-b",
+                      "kind": "button",
+                      "label": "on.link",
+                      "link": {
+                        "kind": "page",
+                        "page": "works"
+                      },
+                      "style": {
+                        "self": "end"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "layer": "flow",
+                    "order": "first"
+                  },
+                  "phone": {
+                    "layer": "flow",
+                    "order": "first"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "address": "works",
+      "title": "works.title",
+      "description": "works.description",
+      "sections": [
+        {
+          "id": "works-list",
+          "kind": "section",
+          "name": "The labels",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "works-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "works-in",
+              "kind": "grid",
+              "style": {
+                "split": "1-3",
+                "padding": "xl",
+                "paddingBlock": "2xl",
+                "gap": "xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "works-head",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "sticky": true,
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "works-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "works.heading",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "works-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "works.lead"
+                    }
+                  ],
+                  "tablet": {
+                    "sticky": false
+                  },
+                  "phone": {
+                    "sticky": false
+                  }
+                },
+                {
+                  "id": "salon",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "2xl",
+                    "align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "hung-harbour",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "hung-harbour-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "harbour",
+                            "alt": "harbour.alt"
+                          },
+                          "style": {
+                            "ratio": "photo",
+                            "radius": "none",
+                            "shadow": "lifted"
+                          }
+                        },
+                        {
+                          "id": "hung-harbour-l",
+                          "kind": "stack",
+                          "style": {
+                            "background": "bg",
+                            "color": "fg",
+                            "gap": "xs",
+                            "padding": "l",
+                            "width": "narrow",
+                            "self": "end",
+                            "shadow": "lifted",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "hung-harbour-l-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "harbour.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "hung-harbour-l-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "harbour.label",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            },
+                            {
+                              "id": "hung-harbour-l-b",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "gap": "l",
+                                "align": "end"
+                              },
+                              "children": [
+                                {
+                                  "id": "hung-harbour-l-s",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "harbour.size"
+                                },
+                                {
+                                  "id": "hung-harbour-l-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "harbour.price",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "appear": "unveil",
+                        "hover": "zoom"
+                      }
+                    },
+                    {
+                      "id": "hung-coat",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "hung-coat-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "coat",
+                            "alt": "coat.alt"
+                          },
+                          "style": {
+                            "ratio": "portrait",
+                            "radius": "none",
+                            "shadow": "lifted"
+                          }
+                        },
+                        {
+                          "id": "hung-coat-l",
+                          "kind": "stack",
+                          "style": {
+                            "background": "bg",
+                            "color": "fg",
+                            "gap": "xs",
+                            "padding": "l",
+                            "width": "narrow",
+                            "self": "end",
+                            "shadow": "lifted",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "hung-coat-l-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "coat.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "hung-coat-l-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "coat.label",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            },
+                            {
+                              "id": "hung-coat-l-b",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "gap": "l",
+                                "align": "end"
+                              },
+                              "children": [
+                                {
+                                  "id": "hung-coat-l-s",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "coat.size"
+                                },
+                                {
+                                  "id": "hung-coat-l-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "coat.price",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "appear": "unveil",
+                        "hover": "zoom"
+                      }
+                    },
+                    {
+                      "id": "hung-pool",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "hung-pool-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "pool",
+                            "alt": "pool.alt"
+                          },
+                          "style": {
+                            "ratio": "photo",
+                            "radius": "none",
+                            "shadow": "lifted"
+                          }
+                        },
+                        {
+                          "id": "hung-pool-l",
+                          "kind": "stack",
+                          "style": {
+                            "background": "bg",
+                            "color": "fg",
+                            "gap": "xs",
+                            "padding": "l",
+                            "width": "narrow",
+                            "self": "end",
+                            "shadow": "lifted",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "hung-pool-l-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "pool.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "hung-pool-l-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "pool.label",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            },
+                            {
+                              "id": "hung-pool-l-b",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "gap": "l",
+                                "align": "end"
+                              },
+                              "children": [
+                                {
+                                  "id": "hung-pool-l-s",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "pool.size"
+                                },
+                                {
+                                  "id": "hung-pool-l-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "pool.price",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "appear": "unveil",
+                        "hover": "zoom"
+                      }
+                    },
+                    {
+                      "id": "hung-chair",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "hung-chair-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "chair",
+                            "alt": "chair.alt"
+                          },
+                          "style": {
+                            "ratio": "portrait",
+                            "radius": "none",
+                            "shadow": "lifted"
+                          }
+                        },
+                        {
+                          "id": "hung-chair-l",
+                          "kind": "stack",
+                          "style": {
+                            "background": "bg",
+                            "color": "fg",
+                            "gap": "xs",
+                            "padding": "l",
+                            "width": "narrow",
+                            "self": "end",
+                            "shadow": "lifted",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "hung-chair-l-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "chair.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "hung-chair-l-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "chair.label",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            },
+                            {
+                              "id": "hung-chair-l-b",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "gap": "l",
+                                "align": "end"
+                              },
+                              "children": [
+                                {
+                                  "id": "hung-chair-l-s",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "chair.size"
+                                },
+                                {
+                                  "id": "hung-chair-l-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "chair.price",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "appear": "unveil",
+                        "hover": "zoom"
+                      }
+                    },
+                    {
+                      "id": "hung-jug",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "hung-jug-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "jug",
+                            "alt": "jug.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none",
+                            "shadow": "lifted"
+                          }
+                        },
+                        {
+                          "id": "hung-jug-l",
+                          "kind": "stack",
+                          "style": {
+                            "background": "bg",
+                            "color": "fg",
+                            "gap": "xs",
+                            "padding": "l",
+                            "width": "narrow",
+                            "self": "end",
+                            "shadow": "lifted",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "hung-jug-l-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "jug.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "hung-jug-l-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "jug.label",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            },
+                            {
+                              "id": "hung-jug-l-b",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "gap": "l",
+                                "align": "end"
+                              },
+                              "children": [
+                                {
+                                  "id": "hung-jug-l-s",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "jug.size"
+                                },
+                                {
+                                  "id": "hung-jug-l-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "jug.price",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "appear": "unveil",
+                        "hover": "zoom"
+                      }
+                    },
+                    {
+                      "id": "hung-dog",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "hung-dog-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "dog",
+                            "alt": "dog.alt"
+                          },
+                          "style": {
+                            "ratio": "square",
+                            "radius": "none",
+                            "shadow": "lifted"
+                          }
+                        },
+                        {
+                          "id": "hung-dog-l",
+                          "kind": "stack",
+                          "style": {
+                            "background": "bg",
+                            "color": "fg",
+                            "gap": "xs",
+                            "padding": "l",
+                            "width": "narrow",
+                            "self": "end",
+                            "shadow": "lifted",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "hung-dog-l-n",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "dog.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "xl"
+                              }
+                            },
+                            {
+                              "id": "hung-dog-l-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "dog.label",
+                              "style": {
+                                "color": "fg-muted"
+                              }
+                            },
+                            {
+                              "id": "hung-dog-l-b",
+                              "kind": "stack",
+                              "style": {
+                                "direction": "row",
+                                "gap": "l",
+                                "align": "end"
+                              },
+                              "children": [
+                                {
+                                  "id": "hung-dog-l-s",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "dog.size"
+                                },
+                                {
+                                  "id": "hung-dog-l-p",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "dog.price",
+                                  "style": {
+                                    "weight": "bold"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "m"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "appear": "unveil",
+                        "hover": "zoom"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "gap": "l"
+                  },
+                  "phone": {
+                    "columns": 1,
+                    "gap": "xl"
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 1
+              },
+              "phone": {
+                "columns": 1,
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "works-prices",
+          "kind": "section",
+          "name": "The price list",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "prices-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "prices-in",
+              "kind": "grid",
+              "style": {
+                "split": "1-3",
+                "gap": "xl",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "prices-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "on.link",
+                  "style": {
+                    "textSize": "3xl",
+                    "weight": "regular"
+                  }
+                },
+                {
+                  "id": "works-rows",
+                  "kind": "rows",
+                  "entry": "works",
+                  "style": {
+                    "columns": 1,
+                    "gap": "none",
+                    "background": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "row",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "none"
+                      },
+                      "children": [
+                        {
+                          "id": "row-g",
+                          "kind": "grid",
+                          "style": {
+                            "split": "2-1",
+                            "gap": "l",
+                            "align": "end",
+                            "paddingBlock": "m"
+                          },
+                          "children": [
+                            {
+                              "id": "row-w",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none"
+                              },
+                              "children": [
+                                {
+                                  "id": "row-n",
+                                  "kind": "field",
+                                  "column": "name",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading"
+                                  },
+                                  "phone": {
+                                    "textSize": "xl"
+                                  }
+                                },
+                                {
+                                  "id": "row-t",
+                                  "kind": "field",
+                                  "column": "notes",
+                                  "style": {
+                                    "color": "fg-muted"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "row-e",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "none",
+                                "align": "end"
+                              },
+                              "children": [
+                                {
+                                  "id": "row-p",
+                                  "kind": "field",
+                                  "column": "price",
+                                  "as": "money",
+                                  "style": {
+                                    "textSize": "2xl",
+                                    "font": "heading",
+                                    "textAlign": "end"
+                                  },
+                                  "phone": {
+                                    "textSize": "l"
+                                  }
+                                },
+                                {
+                                  "id": "row-s",
+                                  "kind": "field",
+                                  "column": "size",
+                                  "style": {
+                                    "color": "fg-muted",
+                                    "textAlign": "end"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "row-r",
+                          "kind": "divider"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l",
+                "padding": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hang",
+          "kind": "section",
+          "name": "Hanging",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "hang-g",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "none",
+                "align": "stretch",
+                "height": "screen"
+              },
+              "children": [
+                {
+                  "id": "hang-air",
+                  "kind": "stack",
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "hang-wall",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "wall",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "visible": false
+                  }
+                },
+                {
+                  "id": "hang-p",
+                  "kind": "picture",
+                  "picture": {
+                    "src": "hang",
+                    "alt": "hang.alt"
+                  },
+                  "style": {
+                    "ratio": "fill",
+                    "radius": "none",
+                    "focus": "top"
+                  },
+                  "phone": {
+                    "ratio": "portrait"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "height": "auto"
+              }
+            },
+            {
+              "id": "hang-in",
+              "kind": "stack",
+              "style": {
+                "layer": "front",
+                "padding": "xl",
+                "justify": "end",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "hang-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "m",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted"
+                  },
+                  "children": [
+                    {
+                      "id": "hang-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "hang.title",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "hang-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "hang.text"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "layer": "flow",
+                "padding": "m"
+              }
+            }
+          ],
+          "phone": {
+            "height": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shows",
+      "address": "shows",
+      "title": "shows.title",
+      "description": "shows.description",
+      "sections": [
+        {
+          "id": "shows-top",
+          "kind": "section",
+          "name": "Shows",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "shows-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "shows-in",
+              "kind": "grid",
+              "style": {
+                "split": "1-3",
+                "padding": "xl",
+                "paddingBlock": "2xl",
+                "gap": "xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "shows-head",
+                  "kind": "stack",
+                  "style": {
+                    "sticky": true,
+                    "paddingBlock": "l"
+                  },
+                  "children": [
+                    {
+                      "id": "shows-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "shows.heading",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    }
+                  ],
+                  "tablet": {
+                    "sticky": false
+                  },
+                  "phone": {
+                    "sticky": false
+                  }
+                },
+                {
+                  "id": "posters",
+                  "kind": "grid",
+                  "style": {
+                    "columns": 2,
+                    "gap": "xl",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "poster-0",
+                      "kind": "stack",
+                      "style": {
+                        "background": "bg",
+                        "color": "fg",
+                        "gap": "none",
+                        "shadow": "lifted"
+                      },
+                      "children": [
+                        {
+                          "id": "poster-0-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "harbour",
+                            "alt": "harbour.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "poster-0-w",
+                          "kind": "stack",
+                          "style": {
+                            "padding": "l",
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "poster-0-h",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "show.0.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              }
+                            },
+                            {
+                              "id": "poster-0-d",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.0.when",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            },
+                            {
+                              "id": "poster-0-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.0.text",
+                              "style": {
+                                "textSize": "s"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "hover": "lift",
+                        "appear": "slide-up"
+                      }
+                    },
+                    {
+                      "id": "poster-1",
+                      "kind": "stack",
+                      "style": {
+                        "background": "bg",
+                        "color": "fg",
+                        "gap": "none",
+                        "shadow": "lifted"
+                      },
+                      "children": [
+                        {
+                          "id": "poster-1-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "chair",
+                            "alt": "chair.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "poster-1-w",
+                          "kind": "stack",
+                          "style": {
+                            "padding": "l",
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "poster-1-h",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "show.1.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              }
+                            },
+                            {
+                              "id": "poster-1-d",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.1.when",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            },
+                            {
+                              "id": "poster-1-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.1.text",
+                              "style": {
+                                "textSize": "s"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "hover": "lift",
+                        "appear": "slide-up"
+                      }
+                    },
+                    {
+                      "id": "poster-2",
+                      "kind": "stack",
+                      "style": {
+                        "background": "bg",
+                        "color": "fg",
+                        "gap": "none",
+                        "shadow": "lifted"
+                      },
+                      "children": [
+                        {
+                          "id": "poster-2-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "pool",
+                            "alt": "pool.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "poster-2-w",
+                          "kind": "stack",
+                          "style": {
+                            "padding": "l",
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "poster-2-h",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "show.2.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              }
+                            },
+                            {
+                              "id": "poster-2-d",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.2.when",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            },
+                            {
+                              "id": "poster-2-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.2.text",
+                              "style": {
+                                "textSize": "s"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "hover": "lift",
+                        "appear": "slide-up"
+                      }
+                    },
+                    {
+                      "id": "poster-3",
+                      "kind": "stack",
+                      "style": {
+                        "background": "bg",
+                        "color": "fg",
+                        "gap": "none",
+                        "shadow": "lifted"
+                      },
+                      "children": [
+                        {
+                          "id": "poster-3-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "coat",
+                            "alt": "coat.alt"
+                          },
+                          "style": {
+                            "ratio": "tall",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "poster-3-w",
+                          "kind": "stack",
+                          "style": {
+                            "padding": "l",
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "poster-3-h",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 2,
+                              "text": "show.3.name",
+                              "style": {
+                                "textSize": "2xl",
+                                "weight": "regular"
+                              }
+                            },
+                            {
+                              "id": "poster-3-d",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.3.when",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            },
+                            {
+                              "id": "poster-3-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "show.3.text",
+                              "style": {
+                                "textSize": "s"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "motion": {
+                        "hover": "lift",
+                        "appear": "slide-up"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1
+                  }
+                }
+              ],
+              "tablet": {
+                "columns": 1
+              },
+              "phone": {
+                "columns": 1,
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "studio",
+          "kind": "section",
+          "name": "The studio",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "studio-p",
+              "kind": "picture",
+              "picture": {
+                "src": "studio",
+                "alt": "studio.alt"
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "studio-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "studio-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "m",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted"
+                  },
+                  "children": [
+                    {
+                      "id": "studio-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 2,
+                      "text": "studio.title",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "regular"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "studio-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "studio.text"
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "m"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "address": "visit",
+      "title": "visit.title",
+      "description": "visit.description",
+      "sections": [
+        {
+          "id": "visit-form",
+          "kind": "section",
+          "name": "The guest book",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "visit-p",
+              "kind": "picture",
+              "picture": {
+                "src": "near",
+                "alt": "near.alt"
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "visit-g",
+              "kind": "grid",
+              "style": {
+                "split": "1-2",
+                "gap": "none",
+                "padding": "xl"
+              },
+              "children": [
+                {
+                  "id": "visit-air",
+                  "kind": "stack",
+                  "style": {},
+                  "children": [],
+                  "phone": {
+                    "visible": false
+                  }
+                },
+                {
+                  "id": "book",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "l",
+                    "padding": "2xl",
+                    "shadow": "lifted"
+                  },
+                  "children": [
+                    {
+                      "id": "visit-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "visit.heading",
+                      "style": {
+                        "textSize": "5xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "3xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "visit-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "visit.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "ask",
+                      "kind": "form",
+                      "entry": "visits",
+                      "fields": [
+                        {
+                          "column": "name",
+                          "label": "ask.name",
+                          "kind": "text",
+                          "required": true
+                        },
+                        {
+                          "column": "reason",
+                          "label": "ask.reason",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "day",
+                          "label": "ask.day",
+                          "kind": "date",
+                          "required": true
+                        },
+                        {
+                          "column": "time",
+                          "label": "ask.time",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "people",
+                          "label": "ask.people",
+                          "kind": "choice",
+                          "required": true
+                        },
+                        {
+                          "column": "contact",
+                          "label": "ask.contact",
+                          "kind": "email",
+                          "required": true
+                        },
+                        {
+                          "column": "note",
+                          "label": "ask.note",
+                          "kind": "long"
+                        }
+                      ],
+                      "submit": "ask.send",
+                      "done": "ask.done",
+                      "look": "lines"
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "padding": "m"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "faq-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "faq-g",
+              "kind": "grid",
+              "style": {
+                "split": "1-3",
+                "gap": "xl",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "3xl",
+                    "weight": "regular"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "xl"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-cost",
+                      "kind": "disclosure",
+                      "summary": "faq.cost.q",
+                      "children": [
+                        {
+                          "id": "faq-cost-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.cost.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-kids",
+                      "kind": "disclosure",
+                      "summary": "faq.kids.q",
+                      "children": [
+                        {
+                          "id": "faq-kids-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.kids.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-photo",
+                      "kind": "disclosure",
+                      "summary": "faq.photo.q",
+                      "children": [
+                        {
+                          "id": "faq-photo-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.photo.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-wheel",
+                      "kind": "disclosure",
+                      "summary": "faq.wheel.q",
+                      "children": [
+                        {
+                          "id": "faq-wheel-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.wheel.a"
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "l",
+                "padding": "l"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "paddingBlock": "none"
+          },
+          "children": [
+            {
+              "id": "missing-wall",
+              "kind": "picture",
+              "picture": {
+                "src": "wall",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "missing-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "missing-l",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "gap": "m",
+                    "padding": "l",
+                    "width": "narrow",
+                    "self": "end",
+                    "shadow": "lifted",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "missing-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "missing.heading",
+                      "style": {
+                        "textSize": "3xl",
+                        "weight": "regular"
+                      }
+                    },
+                    {
+                      "id": "missing-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "missing.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "missing-home",
+                      "kind": "button",
+                      "label": "missing.home",
+                      "link": {
+                        "kind": "page",
+                        "page": "home"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "m"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Arm’s Length",
+      "home.title": "Home",
+      "home.description": "Arm’s Length is a gallery for large and small paintings by living painters.",
+      "hero.title": "Step back",
+      "step.0.far": "Five centimetres",
+      "step.0.text": "Paint. A lot of it. Somebody used a kitchen spatula.",
+      "step.1.far": "Two metres",
+      "step.1.text": "Rain over a harbour, and one ship that is on fire or just very well lit.",
+      "step.2.far": "Eleven metres",
+      "step.2.text": "A painting, a room, and a man who has been told not to lean.",
+      "on.link": "All works and prices",
+      "jug.size": "40 × 40 cm",
+      "jug.price": "€1,150",
+      "coat.size": "120 × 150 cm",
+      "coat.price": "€9,400",
+      "pool.size": "180 × 120 cm",
+      "pool.price": "€7,800",
+      "chair.size": "80 × 100 cm",
+      "chair.price": "€3,200",
+      "dog.size": "50 × 50 cm",
+      "dog.price": "€1,400",
+      "harbour.size": "500 × 310 cm",
+      "harbour.price": "€48,000",
+      "scale.title": "All six, at their real sizes",
+      "footer.title": "You are here, near number one",
+      "jug.name": "Three lemons, one of them difficult",
+      "jug.label": "Wilma Tarrant, 2026. Oil on board",
+      "coat.name": "My mother does not want to be painted",
+      "coat.label": "Jun Okabe, 2025. Oil on canvas",
+      "pool.name": "Closed on Mondays",
+      "pool.label": "Teodor Vance, 2026. Oil on canvas",
+      "chair.name": "The chair he always took",
+      "chair.label": "Marit Solheim, 2026. Oil on canvas",
+      "dog.name": "Not asleep",
+      "dog.label": "Wilma Tarrant, 2025. Oil on board",
+      "harbour.name": "Harbour, weather",
+      "harbour.label": "Idris Calloway, 2026. Oil on canvas",
+      "studio.title": "Idris paints one a year",
+      "studio.text": "Harbour, weather took eleven months, forty kilos of paint and a crane. We visited in May and he asked us to leave. It was the right decision.",
+      "works.title": "Works",
+      "works.description": "The works in the gallery with painter, year, size and price.",
+      "works.heading": "The prices are on the wall, too",
+      "works.lead": "Nobody here will ask what your budget is. You can pay in ten parts, and take it home after the first.",
+      "hang.title": "We bring it and we hang it",
+      "hang.text": "Magda comes with a level, two screws and an opinion about your sofa. It hangs straight before she leaves. If it still looks wrong after a month, we swap it.",
+      "shows.title": "Shows",
+      "shows.description": "What hangs now, what comes next and what hung before.",
+      "shows.heading": "Four shows a year, never five",
+      "show.0.when": "Until 28 March",
+      "show.0.name": "Harbour, weather",
+      "show.0.text": "One very large painting by Idris Calloway, and five smaller ones that hold their own.",
+      "show.1.when": "10 April to 30 June",
+      "show.1.name": "Things people sat on",
+      "show.1.text": "Marit Solheim has painted ninety chairs. We show the thirty she can’t part with.",
+      "show.2.when": "11 July to 26 September",
+      "show.2.name": "Pools, at night, without swimmers",
+      "show.2.text": "Teodor Vance, and the best place in town to be in August. It is cool in here.",
+      "show.3.when": "From 9 October",
+      "show.3.name": "Portraits of people who said no",
+      "show.3.text": "Jun Okabe asked fifty neighbours. Twelve gave in.",
+      "visit.title": "Visit",
+      "visit.description": "Book a visit to Arm’s Length, or ask about a work.",
+      "visit.heading": "When would you like to look?",
+      "visit.lead": "You can also just come in. With a time, someone is free to turn on the good lights and answer questions.",
+      "ask.name": "Your name",
+      "ask.contact": "Your e-mail address",
+      "ask.day": "Which day?",
+      "ask.time": "What time?",
+      "ask.people": "How many of you?",
+      "ask.reason": "What brings you?",
+      "ask.note": "Which work, or anything else",
+      "ask.send": "Book the visit",
+      "ask.done": "Thank you. We write back today, and the lights will be on.",
+      "hours.1.day": "Wednesday to Friday",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "Saturday and Sunday",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "Monday and Tuesday",
+      "hours.3.time": "The paintings rest",
+      "faq.title": "Often asked",
+      "faq.cost.q": "Does it cost anything to come in?",
+      "faq.cost.a": "No. And nobody follows you around either, except Bea’s eyes.",
+      "faq.kids.q": "Can I bring children?",
+      "faq.kids.a": "Please do. They see the dog first and the prices last.",
+      "faq.photo.q": "May I take photos?",
+      "faq.photo.a": "Yes, without a flash. Look at it for one minute before, it changes the picture.",
+      "faq.wheel.q": "Is there a step at the door?",
+      "faq.wheel.a": "None. The hall was a garage for buses, everything is level and wide.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Sold, or never painted",
+      "missing.text": "There is a nail here, but no picture.",
+      "missing.home": "Back to the start",
+      "footer.line": "The old bus garage, Tollgate Lane",
+      "footer.credits": "Pictures and paintings made with ChatGPT for this template. The painters, the visitors and the works are invented.",
+      "plan.alt": "A floor plan with four rooms, six numbered works and a dotted way through them",
+      "step.alt": "Thick orange and blue paint from very near, then the whole painting of a harbour in the rain, then the large room it hangs in",
+      "coat.alt": "A painted portrait of an old woman with short grey hair in a yellow raincoat",
+      "pool.alt": "A painting of a lit swimming pool at night",
+      "dog.alt": "A painting of a black dog curled up on a red and white striped blanket",
+      "chair.alt": "A painting of a red chair with a blue shadow",
+      "jug.alt": "A painting of a blue jug and three lemons on green",
+      "scale.alt": "Six paintings side by side on a grey wall: one five metres wide, the smallest forty centimetres",
+      "harbour.alt": "A painting of a harbour in a storm in blue, white, black and orange",
+      "hang.alt": "A woman in white gloves hangs the painting of the red chair straight with a level",
+      "studio.alt": "A painter wipes his knife in front of an unfinished canvas",
+      "near.alt": "Five visitors stand at five distances from a very large painting",
+      "rows.harbour-weather": "Harbour, weather",
+      "rows.idris-calloway-2026-oil-on-canvas": "Idris Calloway, 2026. Oil on canvas",
+      "rows.my-mother-does-not-want-to-be-painted": "My mother does not want to be painted",
+      "rows.jun-okabe-2025-oil-on-canvas": "Jun Okabe, 2025. Oil on canvas",
+      "rows.closed-on-mondays": "Closed on Mondays",
+      "rows.teodor-vance-2026-oil-on-canvas": "Teodor Vance, 2026. Oil on canvas",
+      "rows.the-chair-he-always-took": "The chair he always took",
+      "rows.marit-solheim-2026-oil-on-canvas": "Marit Solheim, 2026. Oil on canvas",
+      "rows.three-lemons-one-of-them-difficult": "Three lemons, one of them difficult",
+      "rows.wilma-tarrant-2026-oil-on-board": "Wilma Tarrant, 2026. Oil on board",
+      "rows.not-asleep": "Not asleep",
+      "rows.wilma-tarrant-2025-oil-on-board": "Wilma Tarrant, 2025. Oil on board",
+      "rows.just-me": "Just me",
+      "rows.two": "Two",
+      "rows.three-to-five": "Three to five",
+      "rows.a-school-class": "A school class",
+      "rows.just-looking": "Just looking",
+      "rows.one-work-in-particular": "One work in particular",
+      "rows.i-would-like-to-buy": "I would like to buy",
+      "rows.i-paint": "I paint",
+      "rows.asked": "Asked",
+      "rows.confirmed": "Confirmed",
+      "rows.been-here": "Been here"
+    },
+    "de": {
+      "site.name": "Arm’s Length",
+      "home.title": "Startseite",
+      "home.description": "Arm’s Length ist eine Galerie für große und kleine Bilder lebender Malerinnen und Maler.",
+      "hero.title": "Treten Sie zurück",
+      "step.0.far": "Fünf Zentimeter",
+      "step.0.text": "Farbe. Sehr viel davon. Jemand hat einen Teigschaber benutzt.",
+      "step.1.far": "Zwei Meter",
+      "step.1.text": "Regen über einem Hafen und ein Schiff, das brennt oder nur sehr gut beleuchtet ist.",
+      "step.2.far": "Elf Meter",
+      "step.2.text": "Ein Bild, ein Raum und ein Mann, dem man gesagt hat, er solle sich nicht anlehnen.",
+      "on.link": "Alle Werke und Preise",
+      "jug.size": "40 × 40 cm",
+      "jug.price": "1.150 €",
+      "coat.size": "120 × 150 cm",
+      "coat.price": "9.400 €",
+      "pool.size": "180 × 120 cm",
+      "pool.price": "7.800 €",
+      "chair.size": "80 × 100 cm",
+      "chair.price": "3.200 €",
+      "dog.size": "50 × 50 cm",
+      "dog.price": "1.400 €",
+      "harbour.size": "500 × 310 cm",
+      "harbour.price": "48.000 €",
+      "scale.title": "Alle sechs in ihrer wahren Größe",
+      "footer.title": "Sie sind hier, gleich neben der Eins",
+      "jug.name": "Drei Zitronen, eine davon schwierig",
+      "jug.label": "Wilma Tarrant, 2026. Öl auf Holz",
+      "coat.name": "Meine Mutter will nicht gemalt werden",
+      "coat.label": "Jun Okabe, 2025. Öl auf Leinwand",
+      "pool.name": "Montags geschlossen",
+      "pool.label": "Teodor Vance, 2026. Öl auf Leinwand",
+      "chair.name": "Der Stuhl, den er immer nahm",
+      "chair.label": "Marit Solheim, 2026. Öl auf Leinwand",
+      "dog.name": "Schläft nicht",
+      "dog.label": "Wilma Tarrant, 2025. Öl auf Holz",
+      "harbour.name": "Hafen, Wetter",
+      "harbour.label": "Idris Calloway, 2026. Öl auf Leinwand",
+      "studio.title": "Idris malt eins im Jahr",
+      "studio.text": "„Hafen, Wetter“ brauchte elf Monate, vierzig Kilo Farbe und einen Kran. Wir haben ihn im Mai besucht, und er bat uns zu gehen. Es war die richtige Entscheidung.",
+      "works.title": "Werke",
+      "works.description": "Die Werke der Galerie mit Künstler, Jahr, Größe und Preis.",
+      "works.heading": "Die Preise hängen auch an der Wand",
+      "works.lead": "Hier fragt niemand nach Ihrem Budget. Sie können in zehn Raten zahlen und das Bild nach der ersten mitnehmen.",
+      "hang.title": "Wir bringen es, und wir hängen es auf",
+      "hang.text": "Magda kommt mit Wasserwaage, zwei Schrauben und einer Meinung zu Ihrem Sofa. Bevor sie geht, hängt es gerade. Sieht es nach einem Monat immer noch falsch aus, tauschen wir es um.",
+      "shows.title": "Ausstellungen",
+      "shows.description": "Was gerade hängt, was als Nächstes kommt und was davor hing.",
+      "shows.heading": "Vier Schauen im Jahr, nie fünf",
+      "show.0.when": "Bis 28. März",
+      "show.0.name": "Hafen, Wetter",
+      "show.0.text": "Ein sehr großes Bild von Idris Calloway und fünf kleinere, die sich behaupten.",
+      "show.1.when": "10. April bis 30. Juni",
+      "show.1.name": "Worauf Leute saßen",
+      "show.1.text": "Marit Solheim hat neunzig Stühle gemalt. Wir zeigen die dreißig, von denen sie sich nicht trennen kann.",
+      "show.2.when": "11. Juli bis 26. September",
+      "show.2.name": "Pools bei Nacht, niemand darin",
+      "show.2.text": "Teodor Vance und der beste Ort der Stadt im August. Hier drin ist es kühl.",
+      "show.3.when": "Ab 9. Oktober",
+      "show.3.name": "Porträts von Leuten, die Nein sagten",
+      "show.3.text": "Jun Okabe hat fünfzig Nachbarn gefragt. Zwölf haben nachgegeben.",
+      "visit.title": "Besuch",
+      "visit.description": "Buchen Sie einen Besuch bei Arm’s Length oder fragen Sie nach einem Werk.",
+      "visit.heading": "Wann passt es Ihnen?",
+      "visit.lead": "Sie können auch einfach hereinkommen. Mit Termin hat jemand Zeit, das gute Licht einzuschalten und Fragen zu beantworten.",
+      "ask.name": "Ihr Name",
+      "ask.contact": "Ihre E-Mail-Adresse",
+      "ask.day": "Welcher Tag?",
+      "ask.time": "Um wie viel Uhr?",
+      "ask.people": "Wie viele sind Sie?",
+      "ask.reason": "Was führt Sie her?",
+      "ask.note": "Welches Werk, oder etwas anderes",
+      "ask.send": "Besuch buchen",
+      "ask.done": "Danke. Wir antworten heute noch, und das Licht wird brennen.",
+      "hours.1.day": "Mittwoch bis Freitag",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "Samstag und Sonntag",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "Montag und Dienstag",
+      "hours.3.time": "Die Bilder ruhen",
+      "faq.title": "Oft gefragt",
+      "faq.cost.q": "Kostet der Eintritt etwas?",
+      "faq.cost.a": "Nein. Und es läuft Ihnen auch niemand nach, außer Beas Augen.",
+      "faq.kids.q": "Darf ich Kinder mitbringen?",
+      "faq.kids.a": "Bitte. Sie sehen zuerst den Hund und zuletzt die Preise.",
+      "faq.photo.q": "Darf ich fotografieren?",
+      "faq.photo.a": "Ja, ohne Blitz. Schauen Sie vorher eine Minute hin, das verändert das Bild.",
+      "faq.wheel.q": "Gibt es eine Stufe am Eingang?",
+      "faq.wheel.a": "Keine. Die Halle war eine Busgarage, alles ist eben und breit.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Verkauft, oder nie gemalt",
+      "missing.text": "Hier ist ein Nagel, aber kein Bild.",
+      "missing.home": "Zurück zum Anfang",
+      "footer.line": "Die alte Busgarage, Tollgate Lane",
+      "footer.credits": "Bilder und Gemälde mit ChatGPT für diese Vorlage erstellt. Malerinnen und Maler, Besucher und Werke sind erfunden.",
+      "plan.alt": "Ein Grundriss mit vier Räumen, sechs nummerierten Werken und einem gepunkteten Weg hindurch",
+      "step.alt": "Dicke orange und blaue Farbe von ganz nah, dann das ganze Bild eines Hafens im Regen, dann der große Raum, in dem es hängt",
+      "coat.alt": "Gemaltes Porträt einer alten Frau mit kurzem grauem Haar in einem gelben Regenmantel",
+      "pool.alt": "Gemälde eines beleuchteten Schwimmbeckens bei Nacht",
+      "dog.alt": "Gemälde eines schwarzen Hundes, eingerollt auf einer rot-weiß gestreiften Decke",
+      "chair.alt": "Gemälde eines roten Stuhls mit blauem Schatten",
+      "jug.alt": "Gemälde eines blauen Krugs und dreier Zitronen auf Grün",
+      "scale.alt": "Sechs Gemälde nebeneinander an einer grauen Wand: eins fünf Meter breit, das kleinste vierzig Zentimeter",
+      "harbour.alt": "Gemälde eines Hafens im Sturm in Blau, Weiß, Schwarz und Orange",
+      "hang.alt": "Eine Frau mit weißen Handschuhen richtet das Gemälde des roten Stuhls mit einer Wasserwaage aus",
+      "studio.alt": "Ein Maler wischt sein Messer vor einer unfertigen Leinwand ab",
+      "near.alt": "Fünf Besucher stehen in fünf Abständen vor einem sehr großen Gemälde",
+      "rows.harbour-weather": "Hafen, Wetter",
+      "rows.idris-calloway-2026-oil-on-canvas": "Idris Calloway, 2026. Öl auf Leinwand",
+      "rows.my-mother-does-not-want-to-be-painted": "Meine Mutter will nicht gemalt werden",
+      "rows.jun-okabe-2025-oil-on-canvas": "Jun Okabe, 2025. Öl auf Leinwand",
+      "rows.closed-on-mondays": "Montags geschlossen",
+      "rows.teodor-vance-2026-oil-on-canvas": "Teodor Vance, 2026. Öl auf Leinwand",
+      "rows.the-chair-he-always-took": "Der Stuhl, den er immer nahm",
+      "rows.marit-solheim-2026-oil-on-canvas": "Marit Solheim, 2026. Öl auf Leinwand",
+      "rows.three-lemons-one-of-them-difficult": "Drei Zitronen, eine davon schwierig",
+      "rows.wilma-tarrant-2026-oil-on-board": "Wilma Tarrant, 2026. Öl auf Holz",
+      "rows.not-asleep": "Schläft nicht",
+      "rows.wilma-tarrant-2025-oil-on-board": "Wilma Tarrant, 2025. Öl auf Holz",
+      "rows.just-me": "Nur ich",
+      "rows.two": "Zwei",
+      "rows.three-to-five": "Drei bis fünf",
+      "rows.a-school-class": "Eine Schulklasse",
+      "rows.just-looking": "Nur schauen",
+      "rows.one-work-in-particular": "Ein bestimmtes Werk",
+      "rows.i-would-like-to-buy": "Ich möchte kaufen",
+      "rows.i-paint": "Ich male selbst",
+      "rows.asked": "Angefragt",
+      "rows.confirmed": "Bestätigt",
+      "rows.been-here": "War da"
+    },
+    "fr": {
+      "site.name": "Arm’s Length",
+      "home.title": "Accueil",
+      "home.description": "Arm’s Length est une galerie de grands et petits tableaux de peintres vivants.",
+      "hero.title": "Reculez",
+      "step.0.far": "Cinq centimètres",
+      "step.0.text": "De la peinture. Beaucoup. Quelqu’un a pris une spatule de cuisine.",
+      "step.1.far": "Deux mètres",
+      "step.1.text": "De la pluie sur un port, et un bateau en feu, ou simplement très bien éclairé.",
+      "step.2.far": "Onze mètres",
+      "step.2.text": "Un tableau, une salle, et un homme à qui l’on a dit de ne pas s’appuyer.",
+      "on.link": "Toutes les œuvres et les prix",
+      "jug.size": "40 × 40 cm",
+      "jug.price": "1 150 €",
+      "coat.size": "120 × 150 cm",
+      "coat.price": "9 400 €",
+      "pool.size": "180 × 120 cm",
+      "pool.price": "7 800 €",
+      "chair.size": "80 × 100 cm",
+      "chair.price": "3 200 €",
+      "dog.size": "50 × 50 cm",
+      "dog.price": "1 400 €",
+      "harbour.size": "500 × 310 cm",
+      "harbour.price": "48 000 €",
+      "scale.title": "Les six, à leur vraie taille",
+      "footer.title": "Vous êtes ici, tout près du numéro un",
+      "jug.name": "Trois citrons, dont un difficile",
+      "jug.label": "Wilma Tarrant, 2026. Huile sur panneau",
+      "coat.name": "Ma mère ne veut pas être peinte",
+      "coat.label": "Jun Okabe, 2025. Huile sur toile",
+      "pool.name": "Fermé le lundi",
+      "pool.label": "Teodor Vance, 2026. Huile sur toile",
+      "chair.name": "La chaise qu’il prenait toujours",
+      "chair.label": "Marit Solheim, 2026. Huile sur toile",
+      "dog.name": "Ne dort pas",
+      "dog.label": "Wilma Tarrant, 2025. Huile sur panneau",
+      "harbour.name": "Port, météo",
+      "harbour.label": "Idris Calloway, 2026. Huile sur toile",
+      "studio.title": "Idris en peint un par an",
+      "studio.text": "« Port, météo » a pris onze mois, quarante kilos de peinture et une grue. Nous sommes passés en mai, et il nous a demandé de partir. C’était la bonne décision.",
+      "works.title": "Œuvres",
+      "works.description": "Les œuvres de la galerie avec peintre, année, format et prix.",
+      "works.heading": "Les prix sont aussi au mur",
+      "works.lead": "Personne ici ne vous demandera votre budget. Vous pouvez payer en dix fois et l’emporter après la première.",
+      "hang.title": "Nous l’apportons et nous l’accrochons",
+      "hang.text": "Magda vient avec un niveau, deux vis et un avis sur votre canapé. Il est droit avant qu’elle parte. S’il ne va toujours pas au bout d’un mois, nous l’échangeons.",
+      "shows.title": "Expositions",
+      "shows.description": "Ce qui est accroché, ce qui vient et ce qui a précédé.",
+      "shows.heading": "Quatre par an, jamais cinq",
+      "show.0.when": "Jusqu’au 28 mars",
+      "show.0.name": "Port, météo",
+      "show.0.text": "Un très grand tableau d’Idris Calloway, et cinq plus petits qui lui tiennent tête.",
+      "show.1.when": "Du 10 avril au 30 juin",
+      "show.1.name": "Ce sur quoi on s’est assis",
+      "show.1.text": "Marit Solheim a peint quatre-vingt-dix chaises. Nous montrons les trente dont elle ne peut se séparer.",
+      "show.2.when": "Du 11 juillet au 26 septembre",
+      "show.2.name": "Piscines, la nuit, sans nageurs",
+      "show.2.text": "Teodor Vance, et le meilleur endroit de la ville en août. Il fait frais ici.",
+      "show.3.when": "À partir du 9 octobre",
+      "show.3.name": "Portraits de gens qui ont dit non",
+      "show.3.text": "Jun Okabe a demandé à cinquante voisins. Douze ont cédé.",
+      "visit.title": "Visite",
+      "visit.description": "Réservez une visite chez Arm’s Length ou posez une question sur une œuvre.",
+      "visit.heading": "Quand voulez-vous regarder ?",
+      "visit.lead": "Vous pouvez aussi entrer sans rendez-vous. Avec une heure, quelqu’un est libre pour allumer les belles lumières et répondre aux questions.",
+      "ask.name": "Votre nom",
+      "ask.contact": "Votre adresse e-mail",
+      "ask.day": "Quel jour ?",
+      "ask.time": "À quelle heure ?",
+      "ask.people": "Combien serez-vous ?",
+      "ask.reason": "Qu’est-ce qui vous amène ?",
+      "ask.note": "Quelle œuvre, ou autre chose",
+      "ask.send": "Réserver la visite",
+      "ask.done": "Merci. Nous répondons aujourd’hui, et les lumières seront allumées.",
+      "hours.1.day": "Du mercredi au vendredi",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "Samedi et dimanche",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "Lundi et mardi",
+      "hours.3.time": "Les tableaux se reposent",
+      "faq.title": "Bon à savoir",
+      "faq.cost.q": "L’entrée est-elle payante ?",
+      "faq.cost.a": "Non. Et personne ne vous suit, à part les yeux de Bea.",
+      "faq.kids.q": "Puis-je venir avec des enfants ?",
+      "faq.kids.a": "Avec plaisir. Ils voient d’abord le chien, et les prix en dernier.",
+      "faq.photo.q": "Puis-je prendre des photos ?",
+      "faq.photo.a": "Oui, sans flash. Regardez-le une minute avant, cela change le tableau.",
+      "faq.wheel.q": "Y a-t-il une marche à l’entrée ?",
+      "faq.wheel.a": "Aucune. La salle était un garage à autobus, tout est plat et large.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Vendu, ou jamais peint",
+      "missing.text": "Il y a un clou ici, mais pas de tableau.",
+      "missing.home": "Retour au début",
+      "footer.line": "L’ancien garage à autobus, Tollgate Lane",
+      "footer.credits": "Images et tableaux créés avec ChatGPT pour ce modèle. Les peintres, les visiteurs et les œuvres sont inventés.",
+      "plan.alt": "Un plan avec quatre salles, six œuvres numérotées et un chemin en pointillé",
+      "step.alt": "De la peinture épaisse orange et bleue vue de tout près, puis le tableau entier d’un port sous la pluie, puis la grande salle où il est accroché",
+      "coat.alt": "Portrait peint d’une vieille femme aux cheveux gris courts en ciré jaune",
+      "pool.alt": "Un tableau d’une piscine éclairée la nuit",
+      "dog.alt": "Un tableau d’un chien noir roulé en boule sur une couverture rayée rouge et blanc",
+      "chair.alt": "Un tableau d’une chaise rouge à l’ombre bleue",
+      "jug.alt": "Un tableau d’un pichet bleu et de trois citrons sur fond vert",
+      "scale.alt": "Six tableaux côte à côte sur un mur gris : l’un large de cinq mètres, le plus petit de quarante centimètres",
+      "harbour.alt": "Un tableau d’un port dans la tempête, en bleu, blanc, noir et orange",
+      "hang.alt": "Une femme en gants blancs met le tableau de la chaise rouge droit avec un niveau",
+      "studio.alt": "Un peintre essuie son couteau devant une toile inachevée",
+      "near.alt": "Cinq visiteurs se tiennent à cinq distances d’un très grand tableau",
+      "rows.harbour-weather": "Port, météo",
+      "rows.idris-calloway-2026-oil-on-canvas": "Idris Calloway, 2026. Huile sur toile",
+      "rows.my-mother-does-not-want-to-be-painted": "Ma mère ne veut pas être peinte",
+      "rows.jun-okabe-2025-oil-on-canvas": "Jun Okabe, 2025. Huile sur toile",
+      "rows.closed-on-mondays": "Fermé le lundi",
+      "rows.teodor-vance-2026-oil-on-canvas": "Teodor Vance, 2026. Huile sur toile",
+      "rows.the-chair-he-always-took": "La chaise qu’il prenait toujours",
+      "rows.marit-solheim-2026-oil-on-canvas": "Marit Solheim, 2026. Huile sur toile",
+      "rows.three-lemons-one-of-them-difficult": "Trois citrons, dont un difficile",
+      "rows.wilma-tarrant-2026-oil-on-board": "Wilma Tarrant, 2026. Huile sur panneau",
+      "rows.not-asleep": "Ne dort pas",
+      "rows.wilma-tarrant-2025-oil-on-board": "Wilma Tarrant, 2025. Huile sur panneau",
+      "rows.just-me": "Moi seulement",
+      "rows.two": "Deux",
+      "rows.three-to-five": "De trois à cinq",
+      "rows.a-school-class": "Une classe d’école",
+      "rows.just-looking": "Je regarde seulement",
+      "rows.one-work-in-particular": "Une œuvre en particulier",
+      "rows.i-would-like-to-buy": "Je voudrais acheter",
+      "rows.i-paint": "Je peins",
+      "rows.asked": "Demandé",
+      "rows.confirmed": "Confirmé",
+      "rows.been-here": "Est venu"
+    },
+    "cs": {
+      "site.name": "Arm’s Length",
+      "home.title": "Domů",
+      "home.description": "Arm’s Length je galerie velkých i malých obrazů žijících malířů.",
+      "hero.title": "Ustupte o krok",
+      "step.0.far": "Pět centimetrů",
+      "step.0.text": "Barva. Spousta barvy. Někdo si vzal kuchyňskou stěrku.",
+      "step.1.far": "Dva metry",
+      "step.1.text": "Déšť nad přístavem a loď, která hoří, nebo je jen velmi dobře osvětlená.",
+      "step.2.far": "Jedenáct metrů",
+      "step.2.text": "Obraz, místnost a muž, kterému řekli, ať se neopírá.",
+      "on.link": "Všech­na díla a ceny",
+      "jug.size": "40 × 40 cm",
+      "jug.price": "1 150 €",
+      "coat.size": "120 × 150 cm",
+      "coat.price": "9 400 €",
+      "pool.size": "180 × 120 cm",
+      "pool.price": "7 800 €",
+      "chair.size": "80 × 100 cm",
+      "chair.price": "3 200 €",
+      "dog.size": "50 × 50 cm",
+      "dog.price": "1 400 €",
+      "harbour.size": "500 × 310 cm",
+      "harbour.price": "48 000 €",
+      "scale.title": "Šest obrazů, skutečná velikost",
+      "footer.title": "Jste tady, hned vedle čísla jedna",
+      "jug.name": "Tři citrony, jeden obtížný",
+      "jug.label": "Wilma Tarrant, 2026. Olej na desce",
+      "coat.name": "Moje matka nechce být nama­lovaná",
+      "coat.label": "Jun Okabe, 2025. Olej na plátně",
+      "pool.name": "V pondělí zavřeno",
+      "pool.label": "Teodor Vance, 2026. Olej na plátně",
+      "chair.name": "Židle, na kterou si vždycky sedal",
+      "chair.label": "Marit Solheim, 2026. Olej na plátně",
+      "dog.name": "Nespí",
+      "dog.label": "Wilma Tarrant, 2025. Olej na desce",
+      "harbour.name": "Přístav, počasí",
+      "harbour.label": "Idris Calloway, 2026. Olej na plátně",
+      "studio.title": "Idris namaluje jeden za rok",
+      "studio.text": "„Přístav, počasí“ zabral jedenáct měsíců, čtyřicet kilo barvy a jeřáb. V květnu jsme ho navštívili a požádal nás, ať jdeme. Bylo to správné rozhodnutí.",
+      "works.title": "Díla",
+      "works.description": "Díla v galerii s autorem, rokem, rozměrem a cenou.",
+      "works.heading": "Ceny visí taky na zdi",
+      "works.lead": "Nikdo se vás tu nezeptá na rozpočet. Můžete platit na deset částí a odnést si ho po první.",
+      "hang.title": "Přivezeme ho a pověsíme",
+      "hang.text": "Magda přijde s vodováhou, dvěma šrouby a názorem na váš gauč. Než odejde, visí rovně. Když i po měsíci vypadá špatně, vyměníme ho.",
+      "shows.title": "Výstavy",
+      "shows.description": "Co visí teď, co přijde a co viselo předtím.",
+      "shows.heading": "Čtyři výstavy za rok, nikdy pět",
+      "show.0.when": "Do 28. března",
+      "show.0.name": "Přístav, počasí",
+      "show.0.text": "Jeden velmi velký obraz Idrise Callowaye a pět menších, které se vedle něj neztratí.",
+      "show.1.when": "10. dubna až 30. června",
+      "show.1.name": "Na čem lidé seděli",
+      "show.1.text": "Marit Solheim namalovala devadesát židlí. Ukazujeme třicet, se kterými se nedokáže rozloučit.",
+      "show.2.when": "11. července až 26. září",
+      "show.2.name": "Bazény, v noci, bez plavců",
+      "show.2.text": "Teodor Vance a nejlepší místo ve městě v srpnu. Je tu chládek.",
+      "show.3.when": "Od 9. října",
+      "show.3.name": "Portréty lidí, kteří řekli ne",
+      "show.3.text": "Jun Okabe se zeptal padesáti sousedů. Dvanáct povolilo.",
+      "visit.title": "Návštěva",
+      "visit.description": "Objednejte si návštěvu v Arm’s Length nebo se zeptejte na dílo.",
+      "visit.heading": "Kdy se chcete dívat?",
+      "visit.lead": "Můžete taky prostě přijít. S domluveným časem má někdo volno, rozsvítí dobrá světla a odpoví na otázky.",
+      "ask.name": "Vaše jméno",
+      "ask.contact": "Vaše e-mailová adresa",
+      "ask.day": "Který den?",
+      "ask.time": "V kolik hodin?",
+      "ask.people": "Kolik vás bude?",
+      "ask.reason": "Co vás k nám vede?",
+      "ask.note": "Které dílo, nebo cokoli jiného",
+      "ask.send": "Objednat návštěvu",
+      "ask.done": "Děkujeme. Ozveme se ještě dnes a světla budou svítit.",
+      "hours.1.day": "Středa až pátek",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "Sobota a neděle",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "Pondělí a úterý",
+      "hours.3.time": "Obrazy odpočívají",
+      "faq.title": "Často se ptáte",
+      "faq.cost.q": "Platí se vstupné?",
+      "faq.cost.a": "Ne. A nikdo za vámi ani nechodí, jen Beiny oči.",
+      "faq.kids.q": "Můžu vzít děti?",
+      "faq.kids.a": "Prosím. Nejdřív vidí psa a ceny až nakonec.",
+      "faq.photo.q": "Můžu fotit?",
+      "faq.photo.a": "Ano, bez blesku. Předtím se minutu dívejte, obraz se tím změní.",
+      "faq.wheel.q": "Je u dveří schod?",
+      "faq.wheel.a": "Žádný. Hala byla garáž pro autobusy, všechno je v rovině a široké.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Prodáno, nebo nikdy nebylo",
+      "missing.text": "Je tu hřebík, ale žádný obraz.",
+      "missing.home": "Zpátky na začátek",
+      "footer.line": "Stará autobusová garáž, Tollgate Lane",
+      "footer.credits": "Snímky i obrazy vznikly pomocí ChatGPT pro tuto šablonu. Malíři, návštěvníci i díla jsou vymyšlení.",
+      "plan.alt": "Půdorys se čtyřmi místnostmi, šesti očíslovanými díly a tečkovanou cestou",
+      "step.alt": "Hustá oranžová a modrá barva zblízka, pak celý obraz přístavu v dešti, pak velký sál, kde visí",
+      "coat.alt": "Malovaný portrét staré ženy s krátkými šedými vlasy ve žlutém plášti",
+      "pool.alt": "Obraz osvětleného bazénu v noci",
+      "dog.alt": "Obraz černého psa stočeného na červeno-bíle pruhované dece",
+      "chair.alt": "Obraz červené židle s modrým stínem",
+      "jug.alt": "Obraz modrého džbánu a tří citronů na zelené",
+      "scale.alt": "Šest obrazů vedle sebe na šedé zdi: jeden pět metrů široký, nejmenší čtyřicet centimetrů",
+      "harbour.alt": "Obraz přístavu v bouři v modré, bílé, černé a oranžové",
+      "hang.alt": "Žena v bílých rukavicích rovná obraz červené židle podle vodováhy",
+      "studio.alt": "Malíř otírá špachtli před nedokončeným plátnem",
+      "near.alt": "Pět návštěvníků stojí v pěti vzdálenostech od velmi velkého obrazu",
+      "rows.harbour-weather": "Přístav, počasí",
+      "rows.idris-calloway-2026-oil-on-canvas": "Idris Calloway, 2026. Olej na plátně",
+      "rows.my-mother-does-not-want-to-be-painted": "Moje matka nechce být nama­lovaná",
+      "rows.jun-okabe-2025-oil-on-canvas": "Jun Okabe, 2025. Olej na plátně",
+      "rows.closed-on-mondays": "V pondělí zavřeno",
+      "rows.teodor-vance-2026-oil-on-canvas": "Teodor Vance, 2026. Olej na plátně",
+      "rows.the-chair-he-always-took": "Židle, na kterou si vždycky sedal",
+      "rows.marit-solheim-2026-oil-on-canvas": "Marit Solheim, 2026. Olej na plátně",
+      "rows.three-lemons-one-of-them-difficult": "Tři citrony, jeden obtížný",
+      "rows.wilma-tarrant-2026-oil-on-board": "Wilma Tarrant, 2026. Olej na desce",
+      "rows.not-asleep": "Nespí",
+      "rows.wilma-tarrant-2025-oil-on-board": "Wilma Tarrant, 2025. Olej na desce",
+      "rows.just-me": "Jen já",
+      "rows.two": "Dva",
+      "rows.three-to-five": "Tři až pět",
+      "rows.a-school-class": "Školní třída",
+      "rows.just-looking": "Jen se dívám",
+      "rows.one-work-in-particular": "Jedno určité dílo",
+      "rows.i-would-like-to-buy": "Chci koupit",
+      "rows.i-paint": "Sám maluju",
+      "rows.asked": "Poptáno",
+      "rows.confirmed": "Potvrzeno",
+      "rows.been-here": "Byl tu"
+    },
+    "da": {
+      "site.name": "Arm’s Length",
+      "home.title": "Forside",
+      "home.description": "Arm’s Length er et galleri for store og små malerier af nulevende malere.",
+      "hero.title": "Træd et skridt tilbage",
+      "step.0.far": "Fem centimeter",
+      "step.0.text": "Maling. Meget af den. Nogen har brugt en dejskraber.",
+      "step.1.far": "To meter",
+      "step.1.text": "Regn over en havn og et skib, der enten brænder eller bare er meget godt oplyst.",
+      "step.2.far": "Elleve meter",
+      "step.2.text": "Et maleri, et rum og en mand, der har fået at vide, at han ikke må læne sig.",
+      "on.link": "Alle værker og priser",
+      "jug.size": "40 × 40 cm",
+      "jug.price": "1.150 €",
+      "coat.size": "120 × 150 cm",
+      "coat.price": "9.400 €",
+      "pool.size": "180 × 120 cm",
+      "pool.price": "7.800 €",
+      "chair.size": "80 × 100 cm",
+      "chair.price": "3.200 €",
+      "dog.size": "50 × 50 cm",
+      "dog.price": "1.400 €",
+      "harbour.size": "500 × 310 cm",
+      "harbour.price": "48.000 €",
+      "scale.title": "Alle seks i deres rigtige størrelse",
+      "footer.title": "Du er her, lige ved siden af et ettal",
+      "jug.name": "Tre citroner, den ene besværlig",
+      "jug.label": "Wilma Tarrant, 2026. Olie på plade",
+      "coat.name": "Min mor vil ikke males",
+      "coat.label": "Jun Okabe, 2025. Olie på lærred",
+      "pool.name": "Lukket om mandagen",
+      "pool.label": "Teodor Vance, 2026. Olie på lærred",
+      "chair.name": "Stolen, han altid tog",
+      "chair.label": "Marit Solheim, 2026. Olie på lærred",
+      "dog.name": "Sover ikke",
+      "dog.label": "Wilma Tarrant, 2025. Olie på plade",
+      "harbour.name": "Havn, vejr",
+      "harbour.label": "Idris Calloway, 2026. Olie på lærred",
+      "studio.title": "Idris maler ét om året",
+      "studio.text": "„Havn, vejr“ tog elleve måneder, fyrre kilo maling og en kran. Vi besøgte ham i maj, og han bad os gå. Det var den rigtige beslutning.",
+      "works.title": "Værker",
+      "works.description": "Galleriets værker med maler, år, størrelse og pris.",
+      "works.heading": "Priserne hænger også på væggen",
+      "works.lead": "Ingen her spørger til dit budget. Du kan betale i ti rater og tage det med hjem efter den første.",
+      "hang.title": "Vi kommer med det og hænger det op",
+      "hang.text": "Magda kommer med et vaterpas, to skruer og en mening om din sofa. Det hænger lige, før hun går. Ser det stadig forkert ud efter en måned, bytter vi det.",
+      "shows.title": "Udstillinger",
+      "shows.description": "Hvad der hænger nu, hvad der kommer, og hvad der hang før.",
+      "shows.heading": "Fire om året, aldrig fem",
+      "show.0.when": "Til 28. marts",
+      "show.0.name": "Havn, vejr",
+      "show.0.text": "Et meget stort maleri af Idris Calloway og fem mindre, der godt kan stå distancen.",
+      "show.1.when": "10. april til 30. juni",
+      "show.1.name": "Ting, folk har siddet på",
+      "show.1.text": "Marit Solheim har malet halvfems stole. Vi viser de tredive, hun ikke kan skille sig af med.",
+      "show.2.when": "11. juli til 26. september",
+      "show.2.name": "Pools, om natten, uden svømmere",
+      "show.2.text": "Teodor Vance og byens bedste sted i august. Her er køligt.",
+      "show.3.when": "Fra 9. oktober",
+      "show.3.name": "Portrætter af folk, der sagde nej",
+      "show.3.text": "Jun Okabe spurgte halvtreds naboer. Tolv gav efter.",
+      "visit.title": "Besøg",
+      "visit.description": "Bestil et besøg hos Arm’s Length, eller spørg til et værk.",
+      "visit.heading": "Hvornår vil du kigge?",
+      "visit.lead": "Du kan også bare komme ind. Med en tid er der en, der kan tænde det gode lys og svare på spørgsmål.",
+      "ask.name": "Dit navn",
+      "ask.contact": "Din e-mailadresse",
+      "ask.day": "Hvilken dag?",
+      "ask.time": "Hvad tid?",
+      "ask.people": "Hvor mange er I?",
+      "ask.reason": "Hvad bringer dig herhen?",
+      "ask.note": "Hvilket værk, eller noget andet",
+      "ask.send": "Bestil besøget",
+      "ask.done": "Tak. Vi svarer i dag, og lyset er tændt.",
+      "hours.1.day": "Onsdag til fredag",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "Lørdag og søndag",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "Mandag og tirsdag",
+      "hours.3.time": "Malerierne hviler",
+      "faq.title": "Ofte spurgt",
+      "faq.cost.q": "Koster det noget at komme ind?",
+      "faq.cost.a": "Nej. Og ingen følger efter dig, bortset fra Beas øjne.",
+      "faq.kids.q": "Må jeg tage børn med?",
+      "faq.kids.a": "Endelig. De ser hunden først og priserne sidst.",
+      "faq.photo.q": "Må jeg tage billeder?",
+      "faq.photo.a": "Ja, uden blitz. Se på det i et minut først, det ændrer billedet.",
+      "faq.wheel.q": "Er der et trin ved døren?",
+      "faq.wheel.a": "Intet. Hallen var en garage for busser, alt er plant og bredt.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Solgt, eller aldrig malet",
+      "missing.text": "Her er et søm, men intet billede.",
+      "missing.home": "Tilbage til starten",
+      "footer.line": "Den gamle busgarage, Tollgate Lane",
+      "footer.credits": "Billeder og malerier er lavet med ChatGPT til denne skabelon. Malerne, gæsterne og værkerne er opdigtede.",
+      "plan.alt": "En plantegning med fire rum, seks nummererede værker og en prikket vej igennem",
+      "step.alt": "Tyk orange og blå maling helt tæt på, så hele maleriet af en havn i regn, så det store rum, det hænger i",
+      "coat.alt": "Malet portræt af en gammel kvinde med kort gråt hår i gul regnfrakke",
+      "pool.alt": "Et maleri af et oplyst svømmebassin om natten",
+      "dog.alt": "Et maleri af en sort hund rullet sammen på et rød- og hvidstribet tæppe",
+      "chair.alt": "Et maleri af en rød stol med blå skygge",
+      "jug.alt": "Et maleri af en blå kande og tre citroner på grønt",
+      "scale.alt": "Seks malerier side om side på en grå væg: ét fem meter bredt, det mindste fyrre centimeter",
+      "harbour.alt": "Et maleri af en havn i storm i blåt, hvidt, sort og orange",
+      "hang.alt": "En kvinde med hvide handsker hænger maleriet af den røde stol lige med et vaterpas",
+      "studio.alt": "En maler tørrer sin kniv af foran et ufærdigt lærred",
+      "near.alt": "Fem gæster står i fem afstande fra et meget stort maleri",
+      "rows.harbour-weather": "Havn, vejr",
+      "rows.idris-calloway-2026-oil-on-canvas": "Idris Calloway, 2026. Olie på lærred",
+      "rows.my-mother-does-not-want-to-be-painted": "Min mor vil ikke males",
+      "rows.jun-okabe-2025-oil-on-canvas": "Jun Okabe, 2025. Olie på lærred",
+      "rows.closed-on-mondays": "Lukket om mandagen",
+      "rows.teodor-vance-2026-oil-on-canvas": "Teodor Vance, 2026. Olie på lærred",
+      "rows.the-chair-he-always-took": "Stolen, han altid tog",
+      "rows.marit-solheim-2026-oil-on-canvas": "Marit Solheim, 2026. Olie på lærred",
+      "rows.three-lemons-one-of-them-difficult": "Tre citroner, den ene besværlig",
+      "rows.wilma-tarrant-2026-oil-on-board": "Wilma Tarrant, 2026. Olie på plade",
+      "rows.not-asleep": "Sover ikke",
+      "rows.wilma-tarrant-2025-oil-on-board": "Wilma Tarrant, 2025. Olie på plade",
+      "rows.just-me": "Kun mig",
+      "rows.two": "To",
+      "rows.three-to-five": "Tre til fem",
+      "rows.a-school-class": "En skoleklasse",
+      "rows.just-looking": "Jeg kigger bare",
+      "rows.one-work-in-particular": "Et bestemt værk",
+      "rows.i-would-like-to-buy": "Jeg vil gerne købe",
+      "rows.i-paint": "Jeg maler selv",
+      "rows.asked": "Forespurgt",
+      "rows.confirmed": "Bekræftet",
+      "rows.been-here": "Har været her"
+    },
+    "ar": {
+      "site.name": "Arm’s Length",
+      "home.title": "الرئيسية",
+      "home.description": "معرض Arm’s Length للوحات كبيرة وصغيرة لرسامين أحياء.",
+      "hero.title": "تراجع خطوة",
+      "step.0.far": "خمسة سنتيمترات",
+      "step.0.text": "طلاء. الكثير منه. استخدم أحدهم ملعقة مطبخ مسطحة.",
+      "step.1.far": "متران",
+      "step.1.text": "مطر فوق ميناء، وسفينة تحترق أو أنها مضاءة جيدًا فحسب.",
+      "step.2.far": "أحد عشر مترًا",
+      "step.2.text": "لوحة وقاعة ورجل قيل له ألا يستند إلى الجدار.",
+      "on.link": "كل الأعمال وأسعارها",
+      "jug.size": "40 × 40 سم",
+      "jug.price": "1,150 €",
+      "coat.size": "120 × 150 سم",
+      "coat.price": "9,400 €",
+      "pool.size": "180 × 120 سم",
+      "pool.price": "7,800 €",
+      "chair.size": "80 × 100 سم",
+      "chair.price": "3,200 €",
+      "dog.size": "50 × 50 سم",
+      "dog.price": "1,400 €",
+      "harbour.size": "500 × 310 سم",
+      "harbour.price": "48,000 €",
+      "scale.title": "الستة كلها بأحجامها الحقيقية",
+      "footer.title": "أنت هنا، قرب الرقم واحد",
+      "jug.name": "ثلاث ليمونات، إحداها صعبة المراس",
+      "jug.label": "ويلما تارانت، 2026. زيت على لوح",
+      "coat.name": "أمي لا تريد أن تُرسم",
+      "coat.label": "جون أوكابي، 2025. زيت على قماش",
+      "pool.name": "مغلق أيام الاثنين",
+      "pool.label": "تيودور فانس، 2026. زيت على قماش",
+      "chair.name": "الكرسي الذي كان يختاره دائمًا",
+      "chair.label": "ماريت سولهايم، 2026. زيت على قماش",
+      "dog.name": "ليس نائمًا",
+      "dog.label": "ويلما تارانت، 2025. زيت على لوح",
+      "harbour.name": "ميناء، طقس",
+      "harbour.label": "إدريس كالواي، 2026. زيت على قماش",
+      "studio.title": "يرسم إدريس لوحة واحدة في السنة",
+      "studio.text": "استغرقت لوحة «ميناء، طقس» أحد عشر شهرًا وأربعين كيلوغرامًا من الطلاء ورافعة. زرناه في مايو فطلب منا الانصراف. وكان قرارًا صائبًا.",
+      "works.title": "الأعمال",
+      "works.description": "أعمال المعرض مع اسم الرسام والسنة والمقاس والسعر.",
+      "works.heading": "الأسعار أيضًا معلّقة على الجدار",
+      "works.lead": "لن يسألك أحد هنا عن ميزانيتك. يمكنك الدفع على عشر دفعات وأخذ اللوحة إلى بيتك بعد الأولى.",
+      "hang.title": "نوصّلها ونعلّقها",
+      "hang.text": "تأتي ماغدا بميزان تسوية وبرغيين ورأي في أريكتك. لا تغادر قبل أن تستقيم اللوحة. وإن بدت غير مناسبة بعد شهر بدّلناها.",
+      "shows.title": "المعارض",
+      "shows.description": "ما هو معلّق الآن وما سيأتي وما سبق.",
+      "shows.heading": "أربعة معارض في السنة، لا خمسة أبدًا",
+      "show.0.when": "حتى 28 مارس",
+      "show.0.name": "ميناء، طقس",
+      "show.0.text": "لوحة كبيرة جدًا لإدريس كالواي، وخمس أصغر منها لا تقل عنها حضورًا.",
+      "show.1.when": "من 10 أبريل إلى 30 يونيو",
+      "show.1.name": "أشياء جلس عليها الناس",
+      "show.1.text": "رسمت ماريت سولهايم تسعين كرسيًا. نعرض الثلاثين التي لا تقدر على فراقها.",
+      "show.2.when": "من 11 يوليو إلى 26 سبتمبر",
+      "show.2.name": "مسابح ليلًا بلا سبّاحين",
+      "show.2.text": "تيودور فانس، وأفضل مكان في المدينة في أغسطس. الجو بارد هنا.",
+      "show.3.when": "ابتداءً من 9 أكتوبر",
+      "show.3.name": "صور لأشخاص قالوا لا",
+      "show.3.text": "سأل جون أوكابي خمسين من جيرانه. رضخ منهم اثنا عشر.",
+      "visit.title": "الزيارة",
+      "visit.description": "احجز زيارة إلى Arm’s Length أو اسأل عن عمل.",
+      "visit.heading": "متى تود أن تنظر؟",
+      "visit.lead": "يمكنك أيضًا أن تدخل ببساطة. وبموعد يكون أحدنا متفرغًا ليشعل الأضواء الجيدة ويجيب عن أسئلتك.",
+      "ask.name": "اسمك",
+      "ask.contact": "بريدك الإلكتروني",
+      "ask.day": "أي يوم؟",
+      "ask.time": "في أي ساعة؟",
+      "ask.people": "كم عددكم؟",
+      "ask.reason": "ما الذي يأتي بك؟",
+      "ask.note": "أي عمل، أو أي شيء آخر",
+      "ask.send": "احجز الزيارة",
+      "ask.done": "شكرًا. نرد عليك اليوم، وستكون الأضواء مشتعلة.",
+      "hours.1.day": "من الأربعاء إلى الجمعة",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "السبت والأحد",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "الاثنين والثلاثاء",
+      "hours.3.time": "اللوحات تستريح",
+      "faq.title": "أسئلة متكررة",
+      "faq.cost.q": "هل الدخول بمقابل؟",
+      "faq.cost.a": "لا. ولن يتبعك أحد أيضًا سوى عيني بيا.",
+      "faq.kids.q": "هل أصطحب الأطفال؟",
+      "faq.kids.a": "تفضّل. يرون الكلب أولًا والأسعار أخيرًا.",
+      "faq.photo.q": "هل يمكنني التصوير؟",
+      "faq.photo.a": "نعم، من دون فلاش. انظر إليها دقيقة قبل ذلك، فهذا يغيّر الصورة.",
+      "faq.wheel.q": "هل عند الباب درجة؟",
+      "faq.wheel.a": "لا توجد. كانت القاعة مرآبًا للحافلات، وكل شيء فيها مستوٍ وواسع.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "بيعت، أو لم تُرسم قط",
+      "missing.text": "هنا مسمار، لكن لا لوحة.",
+      "missing.home": "العودة إلى البداية",
+      "footer.line": "مرآب الحافلات القديم، Tollgate Lane",
+      "footer.credits": "الصور واللوحات مصنوعة باستخدام ChatGPT لهذا القالب. الرسامون والزوار والأعمال من نسج الخيال.",
+      "plan.alt": "مخطط فيه أربع قاعات وستة أعمال مرقّمة ومسار منقّط بينها",
+      "step.alt": "طلاء سميك برتقالي وأزرق عن قرب شديد، ثم لوحة كاملة لميناء تحت المطر، ثم القاعة الكبيرة التي عُلّقت فيها",
+      "coat.alt": "صورة مرسومة لامرأة مسنّة بشعر رمادي قصير ومعطف مطر أصفر",
+      "pool.alt": "لوحة لمسبح مضاء ليلًا",
+      "dog.alt": "لوحة لكلب أسود متكوّر على بطانية مخططة بالأحمر والأبيض",
+      "chair.alt": "لوحة لكرسي أحمر بظل أزرق",
+      "jug.alt": "لوحة لإبريق أزرق وثلاث ليمونات على خلفية خضراء",
+      "scale.alt": "ست لوحات متجاورة على جدار رمادي: إحداها بعرض خمسة أمتار وأصغرها أربعون سنتيمترًا",
+      "harbour.alt": "لوحة لميناء في عاصفة بالأزرق والأبيض والأسود والبرتقالي",
+      "hang.alt": "امرأة بقفازين أبيضين تعلّق لوحة الكرسي الأحمر مستقيمة بميزان تسوية",
+      "studio.alt": "رسام يمسح سكينه أمام قماشة لم تكتمل",
+      "near.alt": "خمسة زوار يقفون على خمس مسافات من لوحة كبيرة جدًا",
+      "rows.harbour-weather": "ميناء، طقس",
+      "rows.idris-calloway-2026-oil-on-canvas": "إدريس كالواي، 2026. زيت على قماش",
+      "rows.my-mother-does-not-want-to-be-painted": "أمي لا تريد أن تُرسم",
+      "rows.jun-okabe-2025-oil-on-canvas": "جون أوكابي، 2025. زيت على قماش",
+      "rows.closed-on-mondays": "مغلق أيام الاثنين",
+      "rows.teodor-vance-2026-oil-on-canvas": "تيودور فانس، 2026. زيت على قماش",
+      "rows.the-chair-he-always-took": "الكرسي الذي كان يختاره دائمًا",
+      "rows.marit-solheim-2026-oil-on-canvas": "ماريت سولهايم، 2026. زيت على قماش",
+      "rows.three-lemons-one-of-them-difficult": "ثلاث ليمونات، إحداها صعبة المراس",
+      "rows.wilma-tarrant-2026-oil-on-board": "ويلما تارانت، 2026. زيت على لوح",
+      "rows.not-asleep": "ليس نائمًا",
+      "rows.wilma-tarrant-2025-oil-on-board": "ويلما تارانت، 2025. زيت على لوح",
+      "rows.just-me": "أنا وحدي",
+      "rows.two": "اثنان",
+      "rows.three-to-five": "من ثلاثة إلى خمسة",
+      "rows.a-school-class": "صف مدرسي",
+      "rows.just-looking": "أتفرّج فقط",
+      "rows.one-work-in-particular": "عمل محدد",
+      "rows.i-would-like-to-buy": "أود الشراء",
+      "rows.i-paint": "أنا أرسم",
+      "rows.asked": "قيد الطلب",
+      "rows.confirmed": "مؤكد",
+      "rows.been-here": "تمت الزيارة"
+    },
+    "zh-CN": {
+      "site.name": "Arm’s Length",
+      "home.title": "首页",
+      "home.description": "Arm’s Length 画廊，展出在世画家的大小画作。",
+      "hero.title": "退后一步",
+      "step.0.far": "五厘米",
+      "step.0.text": "颜料，很多颜料。有人用了厨房的刮刀。",
+      "step.1.far": "两米",
+      "step.1.text": "港口的雨，还有一艘船，要么着火了，要么灯光打得太好。",
+      "step.2.far": "十一米",
+      "step.2.text": "一幅画，一个展厅，还有一位被提醒不要倚靠的先生。",
+      "on.link": "全部作品与价格",
+      "jug.size": "40 × 40 厘米",
+      "jug.price": "€1,150",
+      "coat.size": "120 × 150 厘米",
+      "coat.price": "€9,400",
+      "pool.size": "180 × 120 厘米",
+      "pool.price": "€7,800",
+      "chair.size": "80 × 100 厘米",
+      "chair.price": "€3,200",
+      "dog.size": "50 × 50 厘米",
+      "dog.price": "€1,400",
+      "harbour.size": "500 × 310 厘米",
+      "harbour.price": "€48,000",
+      "scale.title": "六幅作品，真实大小",
+      "footer.title": "您在这里，就在一号旁边",
+      "jug.name": "三个柠檬，其中一个很难搞",
+      "jug.label": "Wilma Tarrant，2026 年，木板油画",
+      "coat.name": "我妈妈不想被画",
+      "coat.label": "Jun Okabe，2025 年，布面油画",
+      "pool.name": "周一休息",
+      "pool.label": "Teodor Vance，2026 年，布面油画",
+      "chair.name": "他总坐的那把椅子",
+      "chair.label": "Marit Solheim，2026 年，布面油画",
+      "dog.name": "没睡着",
+      "dog.label": "Wilma Tarrant，2025 年，木板油画",
+      "harbour.name": "港口，天气",
+      "harbour.label": "Idris Calloway，2026 年，布面油画",
+      "studio.title": "Idris 一年只画一幅",
+      "studio.text": "《港口，天气》用了十一个月、四十公斤颜料和一台吊车。五月我们去看他，他请我们离开。这个决定是对的。",
+      "works.title": "作品",
+      "works.description": "画廊作品，附画家、年份、尺寸和价格。",
+      "works.heading": "价格也写在墙上",
+      "works.lead": "这里没人会问您的预算。可以分十期付款，付完第一期就能带回家。",
+      "hang.title": "我们送货，也负责挂好",
+      "hang.text": "Magda 会带着水平尺、两颗螺丝，以及对您沙发的看法上门。她走之前，画一定是正的。一个月后还觉得不对，我们给您换。",
+      "shows.title": "展览",
+      "shows.description": "正在展出、即将展出和已经结束的展览。",
+      "shows.heading": "一年四场展览，绝不办第五场",
+      "show.0.when": "至 3 月 28 日",
+      "show.0.name": "港口，天气",
+      "show.0.text": "Idris Calloway 的一幅巨作，和五幅毫不逊色的小画。",
+      "show.1.when": "4 月 10 日至 6 月 30 日",
+      "show.1.name": "人们坐过的东西",
+      "show.1.text": "Marit Solheim 画过九十把椅子。我们展出她舍不得的三十把。",
+      "show.2.when": "7 月 11 日至 9 月 26 日",
+      "show.2.name": "夜晚的泳池，没有泳者",
+      "show.2.text": "Teodor Vance，以及八月里全城最舒服的地方。这里很凉快。",
+      "show.3.when": "10 月 9 日起",
+      "show.3.name": "说“不”的人的肖像",
+      "show.3.text": "Jun Okabe 问了五十位邻居，十二位让步了。",
+      "visit.title": "参观",
+      "visit.description": "预约参观 Arm’s Length，或咨询某件作品。",
+      "visit.heading": "您想什么时候来看？",
+      "visit.lead": "直接进来也行。预约的话，会有人专门打开好灯，回答您的问题。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的邮箱地址",
+      "ask.day": "哪一天？",
+      "ask.time": "几点？",
+      "ask.people": "几位？",
+      "ask.reason": "您为何而来？",
+      "ask.note": "哪件作品，或其他事项",
+      "ask.send": "预约参观",
+      "ask.done": "谢谢。我们今天回复，灯会为您亮着。",
+      "hours.1.day": "周三至周五",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "周六和周日",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "周一和周二",
+      "hours.3.time": "画作休息",
+      "faq.title": "常见问题",
+      "faq.cost.q": "参观要收费吗？",
+      "faq.cost.a": "不收费。也没人跟着您，除了 Bea 的目光。",
+      "faq.kids.q": "可以带孩子吗？",
+      "faq.kids.a": "欢迎。他们最先看到狗，最后才看到价格。",
+      "faq.photo.q": "可以拍照吗？",
+      "faq.photo.a": "可以，请勿用闪光灯。先看上一分钟，照片会不一样。",
+      "faq.wheel.q": "门口有台阶吗？",
+      "faq.wheel.a": "没有。这里以前是公交车库，处处平坦宽敞。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "已售出，或从未画过",
+      "missing.text": "这里有一颗钉子，但没有画。",
+      "missing.home": "回到开头",
+      "footer.line": "旧公交车库，Tollgate Lane",
+      "footer.credits": "图片和画作由 ChatGPT 为此模板制作。画家、访客和作品均为虚构。",
+      "plan.alt": "平面图：四个展厅、六件编号作品和一条虚线路线",
+      "step.alt": "先是近看的厚重橙蓝颜料，再是雨中港口的整幅画，最后是挂着它的大展厅",
+      "coat.alt": "一幅肖像画：灰色短发的老妇人穿着黄色雨衣",
+      "pool.alt": "一幅画：夜里亮着灯的泳池",
+      "dog.alt": "一幅画：黑狗蜷在红白条纹毯子上",
+      "chair.alt": "一幅画：红椅子和蓝色影子",
+      "jug.alt": "一幅画：绿底上的蓝色水壶和三个柠檬",
+      "scale.alt": "灰墙上并排六幅画：一幅宽五米，最小的四十厘米",
+      "harbour.alt": "一幅画：暴风雨中的港口，蓝、白、黑、橙四色",
+      "hang.alt": "一位戴白手套的女士用水平尺把红椅子那幅画挂正",
+      "studio.alt": "画家在未完成的画布前擦拭画刀",
+      "near.alt": "五位访客站在离巨幅画作五种不同的距离上",
+      "rows.harbour-weather": "港口，天气",
+      "rows.idris-calloway-2026-oil-on-canvas": "Idris Calloway，2026 年，布面油画",
+      "rows.my-mother-does-not-want-to-be-painted": "我妈妈不想被画",
+      "rows.jun-okabe-2025-oil-on-canvas": "Jun Okabe，2025 年，布面油画",
+      "rows.closed-on-mondays": "周一休息",
+      "rows.teodor-vance-2026-oil-on-canvas": "Teodor Vance，2026 年，布面油画",
+      "rows.the-chair-he-always-took": "他总坐的那把椅子",
+      "rows.marit-solheim-2026-oil-on-canvas": "Marit Solheim，2026 年，布面油画",
+      "rows.three-lemons-one-of-them-difficult": "三个柠檬，其中一个很难搞",
+      "rows.wilma-tarrant-2026-oil-on-board": "Wilma Tarrant，2026 年，木板油画",
+      "rows.not-asleep": "没睡着",
+      "rows.wilma-tarrant-2025-oil-on-board": "Wilma Tarrant，2025 年，木板油画",
+      "rows.just-me": "就我一个",
+      "rows.two": "两位",
+      "rows.three-to-five": "三到五位",
+      "rows.a-school-class": "一个班的学生",
+      "rows.just-looking": "随便看看",
+      "rows.one-work-in-particular": "某一件作品",
+      "rows.i-would-like-to-buy": "我想购买",
+      "rows.i-paint": "我自己也画画",
+      "rows.asked": "已询问",
+      "rows.confirmed": "已确认",
+      "rows.been-here": "已来过"
+    },
+    "zh-TW": {
+      "site.name": "Arm’s Length",
+      "home.title": "首頁",
+      "home.description": "Arm’s Length 畫廊，展出在世畫家的大小畫作。",
+      "hero.title": "退後一步",
+      "step.0.far": "五公分",
+      "step.0.text": "顏料，很多顏料。有人用了廚房的刮刀。",
+      "step.1.far": "兩公尺",
+      "step.1.text": "港口的雨，還有一艘船，要嘛著火了，要嘛燈光打得太好。",
+      "step.2.far": "十一公尺",
+      "step.2.text": "一幅畫，一個展廳，還有一位被提醒不要倚靠的先生。",
+      "on.link": "全部作品與價格",
+      "jug.size": "40 × 40 公分",
+      "jug.price": "€1,150",
+      "coat.size": "120 × 150 公分",
+      "coat.price": "€9,400",
+      "pool.size": "180 × 120 公分",
+      "pool.price": "€7,800",
+      "chair.size": "80 × 100 公分",
+      "chair.price": "€3,200",
+      "dog.size": "50 × 50 公分",
+      "dog.price": "€1,400",
+      "harbour.size": "500 × 310 公分",
+      "harbour.price": "€48,000",
+      "scale.title": "六幅作品，真實大小",
+      "footer.title": "您在這裡，就在一號旁邊",
+      "jug.name": "三顆檸檬，其中一顆很難搞",
+      "jug.label": "Wilma Tarrant，2026 年，木板油畫",
+      "coat.name": "我媽媽不想被畫",
+      "coat.label": "Jun Okabe，2025 年，布面油畫",
+      "pool.name": "週一休息",
+      "pool.label": "Teodor Vance，2026 年，布面油畫",
+      "chair.name": "他總坐的那把椅子",
+      "chair.label": "Marit Solheim，2026 年，布面油畫",
+      "dog.name": "沒睡著",
+      "dog.label": "Wilma Tarrant，2025 年，木板油畫",
+      "harbour.name": "港口，天氣",
+      "harbour.label": "Idris Calloway，2026 年，布面油畫",
+      "studio.title": "Idris 一年只畫一幅",
+      "studio.text": "《港口，天氣》用了十一個月、四十公斤顏料和一台吊車。五月我們去看他，他請我們離開。這個決定是對的。",
+      "works.title": "作品",
+      "works.description": "畫廊作品，附畫家、年份、尺寸和價格。",
+      "works.heading": "價格也寫在牆上",
+      "works.lead": "這裡沒人會問您的預算。可以分十期付款，付完第一期就能帶回家。",
+      "hang.title": "我們送貨，也負責掛好",
+      "hang.text": "Magda 會帶著水平尺、兩顆螺絲，以及對您沙發的看法上門。她走之前，畫一定是正的。一個月後還覺得不對，我們給您換。",
+      "shows.title": "展覽",
+      "shows.description": "正在展出、即將展出和已經結束的展覽。",
+      "shows.heading": "一年四場展覽，絕不辦第五場",
+      "show.0.when": "至 3 月 28 日",
+      "show.0.name": "港口，天氣",
+      "show.0.text": "Idris Calloway 的一幅巨作，和五幅毫不遜色的小畫。",
+      "show.1.when": "4 月 10 日至 6 月 30 日",
+      "show.1.name": "人們坐過的東西",
+      "show.1.text": "Marit Solheim 畫過九十把椅子。我們展出她捨不得的三十把。",
+      "show.2.when": "7 月 11 日至 9 月 26 日",
+      "show.2.name": "夜晚的泳池，沒有泳者",
+      "show.2.text": "Teodor Vance，以及八月裡全城最舒服的地方。這裡很涼快。",
+      "show.3.when": "10 月 9 日起",
+      "show.3.name": "說「不」的人的肖像",
+      "show.3.text": "Jun Okabe 問了五十位鄰居，十二位讓步了。",
+      "visit.title": "參觀",
+      "visit.description": "預約參觀 Arm’s Length，或洽詢某件作品。",
+      "visit.heading": "您想什麼時候來看？",
+      "visit.lead": "直接進來也行。預約的話，會有人專門打開好燈，回答您的問題。",
+      "ask.name": "您的姓名",
+      "ask.contact": "您的電子郵件地址",
+      "ask.day": "哪一天？",
+      "ask.time": "幾點？",
+      "ask.people": "幾位？",
+      "ask.reason": "您為何而來？",
+      "ask.note": "哪件作品，或其他事項",
+      "ask.send": "預約參觀",
+      "ask.done": "謝謝。我們今天回覆，燈會為您亮著。",
+      "hours.1.day": "週三至週五",
+      "hours.1.time": "11:00–18:00",
+      "hours.2.day": "週六和週日",
+      "hours.2.time": "11:00–17:00",
+      "hours.3.day": "週一和週二",
+      "hours.3.time": "畫作休息",
+      "faq.title": "常見問題",
+      "faq.cost.q": "參觀要收費嗎？",
+      "faq.cost.a": "不收費。也沒人跟著您，除了 Bea 的目光。",
+      "faq.kids.q": "可以帶孩子嗎？",
+      "faq.kids.a": "歡迎。他們最先看到狗，最後才看到價格。",
+      "faq.photo.q": "可以拍照嗎？",
+      "faq.photo.a": "可以，請勿用閃光燈。先看上一分鐘，照片會不一樣。",
+      "faq.wheel.q": "門口有台階嗎？",
+      "faq.wheel.a": "沒有。這裡以前是公車車庫，處處平坦寬敞。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "已售出，或從未畫過",
+      "missing.text": "這裡有一顆釘子，但沒有畫。",
+      "missing.home": "回到開頭",
+      "footer.line": "舊公車車庫，Tollgate Lane",
+      "footer.credits": "圖片和畫作由 ChatGPT 為此範本製作。畫家、訪客和作品均為虛構。",
+      "plan.alt": "平面圖：四個展廳、六件編號作品和一條虛線路線",
+      "step.alt": "先是近看的厚重橙藍顏料，再是雨中港口的整幅畫，最後是掛著它的大展廳",
+      "coat.alt": "一幅肖像畫：灰色短髮的老婦人穿著黃色雨衣",
+      "pool.alt": "一幅畫：夜裡亮著燈的泳池",
+      "dog.alt": "一幅畫：黑狗蜷在紅白條紋毯子上",
+      "chair.alt": "一幅畫：紅椅子和藍色影子",
+      "jug.alt": "一幅畫：綠底上的藍色水壺和三顆檸檬",
+      "scale.alt": "灰牆上並排六幅畫：一幅寬五公尺，最小的四十公分",
+      "harbour.alt": "一幅畫：暴風雨中的港口，藍、白、黑、橙四色",
+      "hang.alt": "一位戴白手套的女士用水平尺把紅椅子那幅畫掛正",
+      "studio.alt": "畫家在未完成的畫布前擦拭畫刀",
+      "near.alt": "五位訪客站在離巨幅畫作五種不同的距離上",
+      "rows.harbour-weather": "港口，天氣",
+      "rows.idris-calloway-2026-oil-on-canvas": "Idris Calloway，2026 年，布面油畫",
+      "rows.my-mother-does-not-want-to-be-painted": "我媽媽不想被畫",
+      "rows.jun-okabe-2025-oil-on-canvas": "Jun Okabe，2025 年，布面油畫",
+      "rows.closed-on-mondays": "週一休息",
+      "rows.teodor-vance-2026-oil-on-canvas": "Teodor Vance，2026 年，布面油畫",
+      "rows.the-chair-he-always-took": "他總坐的那把椅子",
+      "rows.marit-solheim-2026-oil-on-canvas": "Marit Solheim，2026 年，布面油畫",
+      "rows.three-lemons-one-of-them-difficult": "三顆檸檬，其中一顆很難搞",
+      "rows.wilma-tarrant-2026-oil-on-board": "Wilma Tarrant，2026 年，木板油畫",
+      "rows.not-asleep": "沒睡著",
+      "rows.wilma-tarrant-2025-oil-on-board": "Wilma Tarrant，2025 年，木板油畫",
+      "rows.just-me": "就我一個",
+      "rows.two": "兩位",
+      "rows.three-to-five": "三到五位",
+      "rows.a-school-class": "一個班的學生",
+      "rows.just-looking": "隨便看看",
+      "rows.one-work-in-particular": "某一件作品",
+      "rows.i-would-like-to-buy": "我想購買",
+      "rows.i-paint": "我自己也畫畫",
+      "rows.asked": "已詢問",
+      "rows.confirmed": "已確認",
+      "rows.been-here": "已來過"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ref": "quiet-part-parts",
+  "template": "page-crud",
+  "title": {
+    "key": "quiet-part.parts",
+    "fallback": "Parts"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "puzzle",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "parts"
+  }
+}

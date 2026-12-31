@@ -1,0 +1,16 @@
+{
+  "ref": "fifth-fitting-prices",
+  "template": "page-crud",
+  "title": {
+    "key": "fifth-fitting.prices",
+    "fallback": "Prices"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "shirt",
+    "order": 1
+  },
+  "bindings": {
+    "rows": "prices"
+  }
+}

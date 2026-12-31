@@ -1,0 +1,344 @@
+{
+  "cup-2": {
+    "label": "Cup-2",
+    "shape": "wide",
+    "shows": "the ear cup, part 2",
+    "search": "",
+    "file": "cup-2-1c0175b0.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "cup-3": {
+    "label": "Cup-3",
+    "shape": "wide",
+    "shows": "the ear cup, part 3",
+    "search": "",
+    "file": "cup-3-04d19b23.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "cup-4": {
+    "label": "Cup-4",
+    "shape": "wide",
+    "shows": "the ear cup, part 4",
+    "search": "",
+    "file": "cup-4-41a9a4fb.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "cup-5": {
+    "label": "Cup-5",
+    "shape": "wide",
+    "shows": "the ear cup, part 5",
+    "search": "",
+    "file": "cup-5-842aca55.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "cup-6": {
+    "label": "Cup-6",
+    "shape": "wide",
+    "shows": "the ear cup, part 6",
+    "search": "",
+    "file": "cup-6-265b5769.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "cup-7": {
+    "label": "Cup-7",
+    "shape": "wide",
+    "shows": "the ear cup, part 7",
+    "search": "",
+    "file": "cup-7-a91e88c5.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "cup-8": {
+    "label": "Cup-8",
+    "shape": "wide",
+    "shows": "the ear cup, part 8",
+    "search": "",
+    "file": "cup-8-6098b06e.webp",
+    "alt": "It goes on coming apart",
+    "decorative": false
+  },
+  "cup-moves": {
+    "label": "Cup-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-moves-087c2691.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup-2-moves": {
+    "label": "Cup-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-2-moves-ec0d501d.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup-3-moves": {
+    "label": "Cup-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-3-moves-c1c36532.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup-4-moves": {
+    "label": "Cup-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-4-moves-406d86f8.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup-5-moves": {
+    "label": "Cup-5-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-5-moves-c823113d.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup-6-moves": {
+    "label": "Cup-6-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-6-moves-0a6def1b.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup-7-moves": {
+    "label": "Cup-7-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-7-moves-1209ff28.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup-8-moves": {
+    "label": "Cup-8-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "cup-8-moves-229799bc.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "cup": {
+    "label": "Cup",
+    "shape": "wide",
+    "shows": "the ear cup that comes apart",
+    "search": "",
+    "file": "cup-be7db32f.webp",
+    "alt": "An ear cup that comes apart: screws, plate, blue circuit board, battery, ring, driver, mesh and cushion",
+    "decorative": false
+  },
+  "hero": {
+    "label": "Hero",
+    "shape": "wide",
+    "shows": "the headphones",
+    "search": "",
+    "file": "hero-fa342653.webp",
+    "alt": "Large matt graphite headphones with three screws and a blue cable, floating on aluminium grey",
+    "decorative": false
+  },
+  "train": {
+    "label": "Train",
+    "shape": "tall",
+    "shows": "on the train",
+    "search": "",
+    "file": "train-43821920.webp",
+    "alt": "A woman with grey curls listens with her eyes closed beside a rainy train window",
+    "decorative": false
+  },
+  "cushion": {
+    "label": "Cushion",
+    "shape": "tall",
+    "shows": "the cushion",
+    "search": "",
+    "file": "cushion-68ad4ef1.webp",
+    "alt": "Two hands pull the cushion off an ear cup, a blue screwdriver beside them",
+    "decorative": false
+  },
+  "repair": {
+    "label": "Repair",
+    "shape": "tall",
+    "shows": "the bench",
+    "search": "",
+    "file": "repair-b15c4801.webp",
+    "alt": "A man in a blue apron looks at a driver under a lamp with a magnifying glass",
+    "decorative": false
+  },
+  "speaker": {
+    "label": "Speaker",
+    "shape": "tall",
+    "shows": "the speaker",
+    "search": "",
+    "file": "speaker-a81424ea.webp",
+    "alt": "A round graphite speaker with a blue cable on a window sill above the city",
+    "decorative": false
+  },
+  "counter": {
+    "label": "Counter",
+    "shape": "wide",
+    "shows": "the counter",
+    "search": "",
+    "file": "counter-dbcac93a.webp",
+    "alt": "Two people talk across a steel counter before a wall of small drawers, one of them open and blue inside",
+    "decorative": false
+  },
+  "bench": {
+    "label": "Bench",
+    "shape": "tall",
+    "shows": "the bench, close",
+    "search": "",
+    "file": "bench-b15c4801.webp",
+    "alt": "A man in a blue apron looks at a driver under a lamp with a magnifying glass",
+    "decorative": false
+  },
+  "sheet": {
+    "label": "Sheet",
+    "shape": "wide",
+    "shows": "the manual’s paper",
+    "search": "",
+    "file": "sheet-eba1b460.webp",
+    "alt": "Paper with a fine grid",
+    "decorative": false
+  },
+  "sheet-blue": {
+    "label": "Sheet-blue",
+    "shape": "wide",
+    "shows": "blue paper",
+    "search": "",
+    "file": "sheet-blue-ed029092.webp",
+    "alt": "Blue paper with a fine grid",
+    "decorative": false
+  },
+  "sheet-dark": {
+    "label": "Sheet-dark",
+    "shape": "wide",
+    "shows": "dark paper",
+    "search": "",
+    "file": "sheet-dark-aa9987ef.webp",
+    "alt": "Dark paper with a fine grid",
+    "decorative": false
+  },
+  "parts-numbered": {
+    "label": "Parts-numbered",
+    "shape": "wide",
+    "shows": "all parts, numbered",
+    "search": "",
+    "file": "parts-numbered-3af01b3e.webp",
+    "alt": "Every part of the headphones laid out on grey, numbered one to eight",
+    "decorative": false
+  },
+  "range-lettered": {
+    "label": "Range-lettered",
+    "shape": "wide",
+    "shows": "the range, numbered",
+    "search": "",
+    "file": "range-lettered-fcd0aa51.webp",
+    "alt": "Headphones, speaker, charging plate and earphones, numbered one to four",
+    "decorative": false
+  },
+  "sign-driver": {
+    "label": "Sign-driver",
+    "shape": "square",
+    "shows": "the last page: driver",
+    "search": "",
+    "file": "sign-driver-df71e1ac.webp",
+    "alt": "A blue screwdriver stands in one of the three screws of an ear cup, two more screws beside it",
+    "decorative": false
+  },
+  "sign-cat": {
+    "label": "Sign-cat",
+    "shape": "square",
+    "shows": "the last page: cat",
+    "search": "",
+    "file": "sign-cat-30ab1b6e.webp",
+    "alt": "An ear cushion with four long scratches, its foam coming out",
+    "decorative": false
+  },
+  "sign-glue": {
+    "label": "Sign-glue",
+    "shape": "square",
+    "shows": "the last page: glue",
+    "search": "",
+    "file": "sign-glue-f85544d0.webp",
+    "alt": "A crumpled red tube of glue, stuck in its own dried puddle",
+    "decorative": false
+  },
+  "sign-bin": {
+    "label": "Sign-bin",
+    "shape": "square",
+    "shows": "the last page: bin",
+    "search": "",
+    "file": "sign-bin-a2853a3a.webp",
+    "alt": "An ear cup in a steel bin between crumpled paper, its blue cable hanging over the rim",
+    "decorative": false
+  },
+  "remote": {
+    "label": "Remote",
+    "shape": "tall",
+    "shows": "the menu’s remote",
+    "search": "",
+    "file": "remote-ca55e24c.webp",
+    "alt": "A graphite remote on a blue cable",
+    "decorative": false
+  },
+  "logo-cat": {
+    "label": "Logo-cat",
+    "shape": "square",
+    "shows": "the logo without the name",
+    "search": "",
+    "file": "logo-cat-8b8cfc7b.webp",
+    "alt": "The logo: a sleeping cat’s face with blue headphones",
+    "decorative": false
+  },
+  "range-ground": {
+    "label": "Range-ground",
+    "shape": "wide",
+    "shows": "the ground of the range",
+    "search": "",
+    "file": "range-ground-591061c7.webp",
+    "alt": "Grey",
+    "decorative": false
+  },
+  "parts-ground": {
+    "label": "Parts-ground",
+    "shape": "wide",
+    "shows": "the ground of the parts",
+    "search": "",
+    "file": "parts-ground-ccd28072.webp",
+    "alt": "Grey",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-ebd53298.webp",
+    "alt": "The logo: a sleeping cat’s face with blue headphones, and the name",
+    "decorative": false
+  },
+  "logo-pale": {
+    "label": "Logo-pale",
+    "shape": "wide",
+    "shows": "the logo for dark grounds",
+    "search": "",
+    "file": "logo-pale-2339a024.webp",
+    "alt": "The logo: a sleeping cat’s face with blue headphones, and the name",
+    "decorative": false
+  }
+}

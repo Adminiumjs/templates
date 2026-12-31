@@ -1,0 +1,3417 @@
+{
+  "v": 2,
+  "rev": 1,
+  "name": "site.name",
+  "defaultLanguage": "en",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "cs",
+    "da",
+    "ar",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "home": "home",
+  "notFound": "missing",
+  "theme": {
+    "colors": {
+      "light": {
+        "bg": "#ffffff",
+        "surface": "#e6ebf0",
+        "surface-2": "#d3dae2",
+        "fg": "#14213d",
+        "fg-muted": "#51607a",
+        "border": "#14213d",
+        "accent": "#e02235",
+        "accent-fg": "#ffffff",
+        "accent-2": "#14213d",
+        "accent-2-fg": "#ffffff"
+      },
+      "dark": {
+        "bg": "#ffffff",
+        "surface": "#e6ebf0",
+        "surface-2": "#d3dae2",
+        "fg": "#14213d",
+        "fg-muted": "#51607a",
+        "border": "#14213d",
+        "accent": "#e02235",
+        "accent-fg": "#ffffff",
+        "accent-2": "#14213d",
+        "accent-2-fg": "#ffffff"
+      }
+    },
+    "fonts": {
+      "faces": [
+        {
+          "family": "Jost",
+          "weights": [
+            400,
+            500
+          ]
+        }
+      ],
+      "heading": "Jost",
+      "body": "Jost"
+    },
+    "radius": "none",
+    "shadow": "none",
+    "density": "m",
+    "scale": "l"
+  },
+  "header": {
+    "id": "header",
+    "kind": "section",
+    "name": "The tape",
+    "style": {
+      "sticky": true,
+      "content": "full",
+      "paddingBlock": "none",
+      "background": "bg",
+      "color": "fg"
+    },
+    "children": [
+      {
+        "id": "tape",
+        "kind": "stack",
+        "style": {
+          "gap": "none"
+        },
+        "children": [
+          {
+            "id": "tape-words",
+            "kind": "stack",
+            "style": {
+              "padding": "l",
+              "paddingBlock": "s"
+            },
+            "children": [
+              {
+                "id": "header-nav",
+                "kind": "nav",
+                "pages": [
+                  "home",
+                  "prices",
+                  "cloth",
+                  "shop",
+                  "book"
+                ],
+                "style": {
+                  "justify": "between",
+                  "width": "full",
+                  "font": "heading",
+                  "textSize": "l"
+                },
+                "phone": {
+                  "textSize": "m"
+                }
+              }
+            ],
+            "phone": {
+              "padding": "none"
+            }
+          },
+          {
+            "id": "tape-marks",
+            "kind": "picture",
+            "picture": {
+              "src": "tape",
+              "decorative": true
+            },
+            "style": {
+              "ratio": "auto",
+              "radius": "none"
+            },
+            "phone": {
+              "visible": false
+            }
+          }
+        ]
+      }
+    ],
+    "phone": {
+      "place": "bottom"
+    }
+  },
+  "footer": {
+    "id": "footer",
+    "kind": "section",
+    "name": "The label",
+    "style": {
+      "content": "full",
+      "paddingBlock": "none",
+      "background": "accent-2",
+      "color": "accent-2-fg"
+    },
+    "children": [
+      {
+        "id": "footer-ground",
+        "kind": "picture",
+        "picture": {
+          "src": "table",
+          "decorative": true
+        },
+        "style": {
+          "layer": "behind"
+        }
+      },
+      {
+        "id": "footer-in",
+        "kind": "stack",
+        "style": {
+          "padding": "xl",
+          "paddingBlock": "2xl",
+          "align": "center"
+        },
+        "children": [
+          {
+            "id": "label",
+            "kind": "stack",
+            "style": {
+              "background": "bg",
+              "color": "fg",
+              "padding": "xl",
+              "gap": "m",
+              "width": "narrow",
+              "align": "center",
+              "shadow": "lifted"
+            },
+            "children": [
+              {
+                "id": "label-logo",
+                "kind": "picture",
+                "picture": {
+                  "src": "logo",
+                  "decorative": true
+                },
+                "style": {
+                  "ratio": "photo",
+                  "fit": "contain",
+                  "background": "none",
+                  "radius": "none"
+                }
+              },
+              {
+                "id": "label-r",
+                "kind": "divider"
+              },
+              {
+                "id": "label-g",
+                "kind": "grid",
+                "style": {
+                  "columns": 3,
+                  "gap": "m",
+                  "width": "full"
+                },
+                "children": [
+                  {
+                    "id": "label-a",
+                    "kind": "stack",
+                    "style": {
+                      "gap": "none",
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "id": "label-a1",
+                        "kind": "text",
+                        "as": "paragraph",
+                        "text": "label.size",
+                        "style": {
+                          "textSize": "s"
+                        }
+                      },
+                      {
+                        "id": "label-a2",
+                        "kind": "text",
+                        "as": "paragraph",
+                        "text": "label.size.v",
+                        "style": {
+                          "textSize": "xl",
+                          "font": "heading",
+                          "weight": "regular",
+                          "textAlign": "center"
+                        },
+                        "phone": {
+                          "textSize": "m"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "label-b",
+                    "kind": "stack",
+                    "style": {
+                      "gap": "none",
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "id": "label-b1",
+                        "kind": "text",
+                        "as": "paragraph",
+                        "text": "label.cloth",
+                        "style": {
+                          "textSize": "s"
+                        }
+                      },
+                      {
+                        "id": "label-b2",
+                        "kind": "text",
+                        "as": "paragraph",
+                        "text": "label.cloth.v",
+                        "style": {
+                          "textSize": "xl",
+                          "font": "heading",
+                          "weight": "regular",
+                          "textAlign": "center"
+                        },
+                        "phone": {
+                          "textSize": "m"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "label-c",
+                    "kind": "stack",
+                    "style": {
+                      "gap": "none",
+                      "align": "center"
+                    },
+                    "children": [
+                      {
+                        "id": "label-c1",
+                        "kind": "text",
+                        "as": "paragraph",
+                        "text": "label.wash",
+                        "style": {
+                          "textSize": "s"
+                        }
+                      },
+                      {
+                        "id": "label-c2",
+                        "kind": "text",
+                        "as": "paragraph",
+                        "text": "label.wash.v",
+                        "style": {
+                          "textSize": "xl",
+                          "font": "heading",
+                          "weight": "regular",
+                          "textAlign": "center"
+                        },
+                        "phone": {
+                          "textSize": "m"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "label-r2",
+                "kind": "divider"
+              },
+              {
+                "id": "footer-line",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.line",
+                "style": {
+                  "textAlign": "center"
+                }
+              },
+              {
+                "id": "footer-credits",
+                "kind": "text",
+                "as": "paragraph",
+                "text": "footer.credits",
+                "style": {
+                  "textSize": "s",
+                  "textAlign": "center",
+                  "color": "fg-muted"
+                }
+              }
+            ],
+            "phone": {
+              "padding": "l"
+            }
+          }
+        ],
+        "phone": {
+          "padding": "l",
+          "paddingBlock": "xl"
+        }
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "address": "home",
+      "title": "home.title",
+      "description": "home.description",
+      "sections": [
+        {
+          "id": "length",
+          "kind": "section",
+          "name": "The length of cloth",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "row",
+              "kind": "stack",
+              "style": {
+                "gap": "none"
+              },
+              "children": [
+                {
+                  "id": "start",
+                  "kind": "stack",
+                  "style": {
+                    "width": "full",
+                    "height": "screen",
+                    "justify": "center",
+                    "padding": "xl",
+                    "paddingBlock": "2xl",
+                    "color": "accent-2-fg",
+                    "shade": "start",
+                    "mirror": false
+                  },
+                  "children": [
+                    {
+                      "id": "start-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "chalk",
+                        "alt": "chalk.alt"
+                      },
+                      "style": {
+                        "layer": "behind",
+                        "focus": "end"
+                      }
+                    },
+                    {
+                      "id": "start-g",
+                      "kind": "grid",
+                      "style": {
+                        "columns": 2,
+                        "gap": "xl"
+                      },
+                      "children": [
+                        {
+                          "id": "start-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "start-logo",
+                              "kind": "picture",
+                              "picture": {
+                                "src": "logo-pale",
+                                "alt": "logo-pale.alt"
+                              },
+                              "style": {
+                                "ratio": "panorama",
+                                "fit": "contain",
+                                "background": "none",
+                                "radius": "none",
+                                "width": "full"
+                              },
+                              "phone": {
+                                "ratio": "wide"
+                              }
+                            },
+                            {
+                              "id": "hero-title",
+                              "kind": "text",
+                              "as": "heading",
+                              "level": 1,
+                              "text": "hero.title",
+                              "style": {
+                                "textSize": "4xl",
+                                "weight": "regular"
+                              },
+                              "phone": {
+                                "textSize": "3xl"
+                              },
+                              "motion": {
+                                "appear": "words"
+                              }
+                            },
+                            {
+                              "id": "hero-text",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hero.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "paddingBlock": "2xl",
+                    "shade": "bottom",
+                    "justify": "end"
+                  }
+                },
+                {
+                  "id": "fit-0",
+                  "kind": "stack",
+                  "style": {
+                    "width": "medium",
+                    "height": "screen",
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "fit-0-ground",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "twill",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    },
+                    {
+                      "id": "fit-0-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-2",
+                        "gap": "none",
+                        "align": "stretch",
+                        "height": "screen"
+                      },
+                      "children": [
+                        {
+                          "id": "fit-0-w",
+                          "kind": "stack",
+                          "style": {
+                            "justify": "between",
+                            "padding": "l",
+                            "paddingBlock": "2xl"
+                          },
+                          "children": [
+                            {
+                              "id": "fit-0-top",
+                              "kind": "stack",
+                              "style": {
+                                "paddingBlock": "l"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-0-no",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.0.no",
+                                  "style": {
+                                    "textSize": "7xl",
+                                    "font": "heading",
+                                    "weight": "regular",
+                                    "color": "accent"
+                                  },
+                                  "phone": {
+                                    "textSize": "5xl"
+                                  }
+                                }
+                              ],
+                              "phone": {
+                                "paddingBlock": "none"
+                              }
+                            },
+                            {
+                              "id": "fit-0-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-0-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 2,
+                                  "text": "fit.0.name",
+                                  "style": {
+                                    "textSize": "3xl",
+                                    "weight": "regular"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "fit-0-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.0.text",
+                                  "style": {},
+                                  "phone": {
+                                    "textSize": "m"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "l",
+                            "paddingBlock": "m",
+                            "gap": "s",
+                            "justify": "start"
+                          }
+                        },
+                        {
+                          "id": "fit-0-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "fit-1",
+                            "alt": "fit-1.alt"
+                          },
+                          "style": {
+                            "ratio": "fill",
+                            "radius": "none",
+                            "focus": "top"
+                          },
+                          "phone": {
+                            "ratio": "square",
+                            "order": "first"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "align": "start"
+                      }
+                    },
+                    {
+                      "id": "fit-0-l",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "thread-a",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "front",
+                        "background": "none",
+                        "fit": "contain"
+                      },
+                      "phone": {
+                        "visible": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "fit-1",
+                  "kind": "stack",
+                  "style": {
+                    "width": "medium",
+                    "height": "screen",
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "fit-1-ground",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "twill",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    },
+                    {
+                      "id": "fit-1-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-2",
+                        "gap": "none",
+                        "align": "stretch",
+                        "height": "screen"
+                      },
+                      "children": [
+                        {
+                          "id": "fit-1-w",
+                          "kind": "stack",
+                          "style": {
+                            "justify": "between",
+                            "padding": "l",
+                            "paddingBlock": "2xl"
+                          },
+                          "children": [
+                            {
+                              "id": "fit-1-top",
+                              "kind": "stack",
+                              "style": {
+                                "paddingBlock": "l"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-1-no",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.1.no",
+                                  "style": {
+                                    "textSize": "7xl",
+                                    "font": "heading",
+                                    "weight": "regular",
+                                    "color": "accent"
+                                  },
+                                  "phone": {
+                                    "textSize": "5xl"
+                                  }
+                                }
+                              ],
+                              "phone": {
+                                "paddingBlock": "none"
+                              }
+                            },
+                            {
+                              "id": "fit-1-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-1-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 2,
+                                  "text": "fit.1.name",
+                                  "style": {
+                                    "textSize": "3xl",
+                                    "weight": "regular"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "fit-1-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.1.text",
+                                  "style": {},
+                                  "phone": {
+                                    "textSize": "m"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "l",
+                            "paddingBlock": "m",
+                            "gap": "s",
+                            "justify": "start"
+                          }
+                        },
+                        {
+                          "id": "fit-1-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "fit-2",
+                            "alt": "fit-2.alt"
+                          },
+                          "style": {
+                            "ratio": "fill",
+                            "radius": "none",
+                            "focus": "top"
+                          },
+                          "phone": {
+                            "ratio": "square",
+                            "order": "first"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "align": "start"
+                      }
+                    },
+                    {
+                      "id": "fit-1-l",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "thread-b",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "front",
+                        "background": "none",
+                        "fit": "contain"
+                      },
+                      "phone": {
+                        "visible": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "fit-2",
+                  "kind": "stack",
+                  "style": {
+                    "width": "medium",
+                    "height": "screen",
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "fit-2-ground",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "twill",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    },
+                    {
+                      "id": "fit-2-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-2",
+                        "gap": "none",
+                        "align": "stretch",
+                        "height": "screen"
+                      },
+                      "children": [
+                        {
+                          "id": "fit-2-w",
+                          "kind": "stack",
+                          "style": {
+                            "justify": "between",
+                            "padding": "l",
+                            "paddingBlock": "2xl"
+                          },
+                          "children": [
+                            {
+                              "id": "fit-2-top",
+                              "kind": "stack",
+                              "style": {
+                                "paddingBlock": "l"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-2-no",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.2.no",
+                                  "style": {
+                                    "textSize": "7xl",
+                                    "font": "heading",
+                                    "weight": "regular",
+                                    "color": "accent"
+                                  },
+                                  "phone": {
+                                    "textSize": "5xl"
+                                  }
+                                }
+                              ],
+                              "phone": {
+                                "paddingBlock": "none"
+                              }
+                            },
+                            {
+                              "id": "fit-2-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-2-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 2,
+                                  "text": "fit.2.name",
+                                  "style": {
+                                    "textSize": "3xl",
+                                    "weight": "regular"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "fit-2-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.2.text",
+                                  "style": {},
+                                  "phone": {
+                                    "textSize": "m"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "l",
+                            "paddingBlock": "m",
+                            "gap": "s",
+                            "justify": "start"
+                          }
+                        },
+                        {
+                          "id": "fit-2-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "fit-3",
+                            "alt": "fit-3.alt"
+                          },
+                          "style": {
+                            "ratio": "fill",
+                            "radius": "none",
+                            "focus": "top"
+                          },
+                          "phone": {
+                            "ratio": "square",
+                            "order": "first"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "align": "start"
+                      }
+                    },
+                    {
+                      "id": "fit-2-l",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "thread-c",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "front",
+                        "background": "none",
+                        "fit": "contain"
+                      },
+                      "phone": {
+                        "visible": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "fit-3",
+                  "kind": "stack",
+                  "style": {
+                    "width": "medium",
+                    "height": "screen",
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "fit-3-ground",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "twill",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    },
+                    {
+                      "id": "fit-3-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-2",
+                        "gap": "none",
+                        "align": "stretch",
+                        "height": "screen"
+                      },
+                      "children": [
+                        {
+                          "id": "fit-3-w",
+                          "kind": "stack",
+                          "style": {
+                            "justify": "between",
+                            "padding": "l",
+                            "paddingBlock": "2xl"
+                          },
+                          "children": [
+                            {
+                              "id": "fit-3-top",
+                              "kind": "stack",
+                              "style": {
+                                "paddingBlock": "l"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-3-no",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.3.no",
+                                  "style": {
+                                    "textSize": "7xl",
+                                    "font": "heading",
+                                    "weight": "regular",
+                                    "color": "accent"
+                                  },
+                                  "phone": {
+                                    "textSize": "5xl"
+                                  }
+                                }
+                              ],
+                              "phone": {
+                                "paddingBlock": "none"
+                              }
+                            },
+                            {
+                              "id": "fit-3-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-3-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 2,
+                                  "text": "fit.3.name",
+                                  "style": {
+                                    "textSize": "3xl",
+                                    "weight": "regular"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "fit-3-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.3.text",
+                                  "style": {},
+                                  "phone": {
+                                    "textSize": "m"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "l",
+                            "paddingBlock": "m",
+                            "gap": "s",
+                            "justify": "start"
+                          }
+                        },
+                        {
+                          "id": "fit-3-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "fit-4",
+                            "alt": "fit-4.alt"
+                          },
+                          "style": {
+                            "ratio": "fill",
+                            "radius": "none",
+                            "focus": "top"
+                          },
+                          "phone": {
+                            "ratio": "square",
+                            "order": "first"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "align": "start"
+                      }
+                    },
+                    {
+                      "id": "fit-3-l",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "thread-b",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "front",
+                        "background": "none",
+                        "fit": "contain"
+                      },
+                      "phone": {
+                        "visible": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "fit-4",
+                  "kind": "stack",
+                  "style": {
+                    "width": "medium",
+                    "height": "screen",
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "fit-4-ground",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "twill",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    },
+                    {
+                      "id": "fit-4-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "1-2",
+                        "gap": "none",
+                        "align": "stretch",
+                        "height": "screen"
+                      },
+                      "children": [
+                        {
+                          "id": "fit-4-w",
+                          "kind": "stack",
+                          "style": {
+                            "justify": "between",
+                            "padding": "l",
+                            "paddingBlock": "2xl"
+                          },
+                          "children": [
+                            {
+                              "id": "fit-4-top",
+                              "kind": "stack",
+                              "style": {
+                                "paddingBlock": "l"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-4-no",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.4.no",
+                                  "style": {
+                                    "textSize": "7xl",
+                                    "font": "heading",
+                                    "weight": "regular",
+                                    "color": "accent"
+                                  },
+                                  "phone": {
+                                    "textSize": "5xl"
+                                  }
+                                }
+                              ],
+                              "phone": {
+                                "paddingBlock": "none"
+                              }
+                            },
+                            {
+                              "id": "fit-4-s",
+                              "kind": "stack",
+                              "style": {
+                                "gap": "s"
+                              },
+                              "children": [
+                                {
+                                  "id": "fit-4-h",
+                                  "kind": "text",
+                                  "as": "heading",
+                                  "level": 2,
+                                  "text": "fit.4.name",
+                                  "style": {
+                                    "textSize": "3xl",
+                                    "weight": "regular"
+                                  },
+                                  "phone": {
+                                    "textSize": "2xl"
+                                  }
+                                },
+                                {
+                                  "id": "fit-4-t",
+                                  "kind": "text",
+                                  "as": "paragraph",
+                                  "text": "fit.4.text",
+                                  "style": {},
+                                  "phone": {
+                                    "textSize": "m"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "phone": {
+                            "padding": "l",
+                            "paddingBlock": "m",
+                            "gap": "s",
+                            "justify": "start"
+                          }
+                        },
+                        {
+                          "id": "fit-4-p",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "fit-5",
+                            "alt": "fit-5.alt"
+                          },
+                          "style": {
+                            "ratio": "fill",
+                            "radius": "none",
+                            "focus": "top"
+                          },
+                          "phone": {
+                            "ratio": "square",
+                            "order": "first"
+                          }
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "align": "start"
+                      }
+                    },
+                    {
+                      "id": "fit-4-l",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "thread-c",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "front",
+                        "background": "none",
+                        "fit": "contain"
+                      },
+                      "phone": {
+                        "visible": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "red",
+                  "kind": "stack",
+                  "style": {
+                    "width": "narrow",
+                    "height": "screen",
+                    "justify": "between",
+                    "padding": "xl",
+                    "paddingBlock": "2xl",
+                    "background": "accent-2",
+                    "color": "accent-2-fg"
+                  },
+                  "children": [
+                    {
+                      "id": "red-ground",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "twill",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    },
+                    {
+                      "id": "red-top",
+                      "kind": "stack",
+                      "style": {
+                        "paddingBlock": "l"
+                      },
+                      "children": [
+                        {
+                          "id": "red-h",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "thread.title",
+                          "style": {
+                            "textSize": "4xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "3xl"
+                          },
+                          "phone": {
+                            "textSize": "3xl"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "red-t",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "thread.text",
+                      "style": {
+                        "textSize": "l",
+                        "width": "auto"
+                      },
+                      "phone": {
+                        "textSize": "m"
+                      }
+                    },
+                    {
+                      "id": "red-l",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "thread-d",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "front",
+                        "background": "none",
+                        "fit": "contain"
+                      },
+                      "phone": {
+                        "visible": false
+                      }
+                    },
+                    {
+                      "id": "red-m",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "thread-e",
+                        "decorative": true
+                      },
+                      "style": {
+                        "layer": "front",
+                        "background": "none",
+                        "fit": "contain",
+                        "visible": false
+                      },
+                      "phone": {
+                        "visible": true
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "paddingBlock": "2xl"
+                  }
+                },
+                {
+                  "id": "eye",
+                  "kind": "stack",
+                  "style": {
+                    "width": "narrow",
+                    "height": "screen"
+                  },
+                  "children": [
+                    {
+                      "id": "eye-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "needle",
+                        "alt": "needle.alt"
+                      },
+                      "style": {
+                        "layer": "behind"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "end",
+                  "kind": "stack",
+                  "style": {
+                    "width": "full",
+                    "height": "screen",
+                    "justify": "end",
+                    "padding": "xl",
+                    "paddingBlock": "2xl",
+                    "color": "accent-2-fg",
+                    "shade": "bottom"
+                  },
+                  "children": [
+                    {
+                      "id": "end-p",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "mirror",
+                        "alt": "mirror.alt"
+                      },
+                      "style": {
+                        "layer": "behind",
+                        "focus": "end"
+                      }
+                    },
+                    {
+                      "id": "end-g",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "xl",
+                        "align": "end"
+                      },
+                      "children": [
+                        {
+                          "id": "end-h",
+                          "kind": "text",
+                          "as": "heading",
+                          "level": 2,
+                          "text": "mirror.title",
+                          "style": {
+                            "textSize": "4xl",
+                            "weight": "regular"
+                          },
+                          "tablet": {
+                            "textSize": "3xl"
+                          },
+                          "phone": {
+                            "textSize": "3xl"
+                          }
+                        },
+                        {
+                          "id": "end-s",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "l",
+                            "align": "start"
+                          },
+                          "children": [
+                            {
+                              "id": "end-t",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "mirror.text",
+                              "style": {
+                                "textSize": "l"
+                              },
+                              "phone": {
+                                "textSize": "m"
+                              }
+                            },
+                            {
+                              "id": "end-b",
+                              "kind": "button",
+                              "label": "mirror.link",
+                              "link": {
+                                "kind": "page",
+                                "page": "book"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "phone": {
+                        "columns": 1,
+                        "gap": "m"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l",
+                    "paddingBlock": "2xl"
+                  }
+                }
+              ],
+              "motion": {
+                "scroll": "across"
+              }
+            }
+          ],
+          "motion": {
+            "scroll": "hold"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prices",
+      "address": "prices",
+      "title": "prices.title",
+      "description": "prices.description",
+      "sections": [
+        {
+          "id": "prices-top",
+          "kind": "section",
+          "name": "Prices",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "prices-ground",
+              "kind": "picture",
+              "picture": {
+                "src": "paper",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "prices-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "paddingBlock": "2xl",
+                "gap": "2xl"
+              },
+              "children": [
+                {
+                  "id": "prices-head",
+                  "kind": "grid",
+                  "style": {
+                    "split": "2-1",
+                    "gap": "xl",
+                    "align": "end"
+                  },
+                  "children": [
+                    {
+                      "id": "prices-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "prices.heading",
+                      "style": {
+                        "textSize": "6xl",
+                        "weight": "regular"
+                      },
+                      "tablet": {
+                        "textSize": "4xl"
+                      },
+                      "phone": {
+                        "textSize": "4xl"
+                      },
+                      "motion": {
+                        "appear": "words"
+                      }
+                    },
+                    {
+                      "id": "prices-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "prices.lead",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    }
+                  ],
+                  "phone": {
+                    "columns": 1,
+                    "gap": "l"
+                  }
+                },
+                {
+                  "id": "prices-rows",
+                  "kind": "rows",
+                  "entry": "prices",
+                  "style": {
+                    "columns": 3,
+                    "gap": "l",
+                    "background": "none"
+                  },
+                  "tablet": {
+                    "columns": 2
+                  },
+                  "phone": {
+                    "columns": 1
+                  },
+                  "children": [
+                    {
+                      "id": "prices-rows-i",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "m",
+                        "background": "bg",
+                        "color": "fg",
+                        "padding": "l",
+                        "radius": "s",
+                        "shadow": "lifted"
+                      },
+                      "children": [
+                        {
+                          "id": "prices-rows-seam",
+                          "kind": "picture",
+                          "picture": {
+                            "src": "seam",
+                            "decorative": true
+                          },
+                          "style": {
+                            "ratio": "auto",
+                            "background": "none",
+                            "radius": "none"
+                          }
+                        },
+                        {
+                          "id": "prices-rows-p",
+                          "kind": "field",
+                          "column": "price",
+                          "as": "money",
+                          "style": {
+                            "textSize": "3xl",
+                            "font": "heading",
+                            "weight": "regular",
+                            "color": "accent",
+                            "textAlign": "center"
+                          },
+                          "tablet": {
+                            "textSize": "2xl"
+                          }
+                        },
+                        {
+                          "id": "prices-rows-n",
+                          "kind": "field",
+                          "column": "name",
+                          "style": {
+                            "textSize": "xl",
+                            "font": "heading",
+                            "weight": "regular",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "id": "prices-rows-r",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "prices-rows-t",
+                          "kind": "field",
+                          "column": "notes",
+                          "style": {
+                            "textAlign": "center"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "lift"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloth",
+      "address": "cloth",
+      "title": "cloth.title",
+      "description": "cloth.description",
+      "sections": [
+        {
+          "id": "cloth-top",
+          "kind": "section",
+          "name": "The shelf",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "end",
+            "paddingBlock": "none",
+            "color": "accent-2-fg",
+            "shade": "bottom"
+          },
+          "children": [
+            {
+              "id": "cloth-p",
+              "kind": "picture",
+              "picture": {
+                "src": "cloth",
+                "alt": "cloth.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "idle": "breathe"
+              }
+            },
+            {
+              "id": "cloth-g",
+              "kind": "grid",
+              "style": {
+                "split": "2-1",
+                "gap": "xl",
+                "align": "end",
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "cloth-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "cloth.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "cloth-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "cloth.lead",
+                  "style": {
+                    "textSize": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "columns": 1,
+                "gap": "m",
+                "padding": "l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cloth-list",
+          "kind": "section",
+          "name": "The rolls",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "rolls-ground",
+              "kind": "picture",
+              "picture": {
+                "src": "twill",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "rolls-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "paddingBlock": "2xl"
+              },
+              "children": [
+                {
+                  "id": "rolls",
+                  "kind": "rows",
+                  "entry": "cloths",
+                  "style": {
+                    "columns": 1,
+                    "gap": "none",
+                    "background": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "roll",
+                      "kind": "grid",
+                      "style": {
+                        "split": "2-1",
+                        "gap": "l",
+                        "align": "end",
+                        "paddingBlock": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "roll-w",
+                          "kind": "stack",
+                          "style": {
+                            "gap": "none"
+                          },
+                          "children": [
+                            {
+                              "id": "roll-n",
+                              "kind": "field",
+                              "column": "name",
+                              "style": {
+                                "textSize": "5xl",
+                                "font": "heading",
+                                "weight": "regular"
+                              },
+                              "tablet": {
+                                "textSize": "3xl"
+                              },
+                              "phone": {
+                                "textSize": "2xl"
+                              }
+                            },
+                            {
+                              "id": "roll-t",
+                              "kind": "field",
+                              "column": "notes",
+                              "style": {
+                                "textSize": "l"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "roll-g",
+                          "kind": "field",
+                          "column": "weight",
+                          "style": {
+                            "textSize": "2xl",
+                            "font": "heading",
+                            "weight": "regular",
+                            "color": "accent",
+                            "textAlign": "end"
+                          },
+                          "phone": {
+                            "textSize": "xl"
+                          }
+                        }
+                      ],
+                      "motion": {
+                        "hover": "grow"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "address": "book",
+      "title": "book.title",
+      "description": "book.description",
+      "sections": [
+        {
+          "id": "book-form",
+          "kind": "section",
+          "name": "Book",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "book-ground",
+              "kind": "picture",
+              "picture": {
+                "src": "paper-2",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "book-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "paddingBlock": "2xl",
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "book-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "book.heading",
+                  "style": {
+                    "textSize": "3xl",
+                    "weight": "regular",
+                    "color": "accent"
+                  },
+                  "phone": {
+                    "textSize": "2xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "ask",
+                  "kind": "form",
+                  "entry": "fittings",
+                  "fields": [
+                    {
+                      "column": "name",
+                      "label": "ask.name",
+                      "kind": "text",
+                      "required": true
+                    },
+                    {
+                      "column": "garment",
+                      "label": "ask.garment",
+                      "kind": "choice",
+                      "required": true
+                    },
+                    {
+                      "column": "which",
+                      "label": "ask.which",
+                      "kind": "choice",
+                      "required": true
+                    },
+                    {
+                      "column": "day",
+                      "label": "ask.day",
+                      "kind": "date",
+                      "required": true
+                    },
+                    {
+                      "column": "time",
+                      "label": "ask.time",
+                      "kind": "choice",
+                      "required": true
+                    },
+                    {
+                      "column": "note",
+                      "label": "ask.note",
+                      "kind": "text"
+                    },
+                    {
+                      "column": "contact",
+                      "label": "ask.contact",
+                      "kind": "email",
+                      "required": true
+                    }
+                  ],
+                  "submit": "ask.send",
+                  "done": "ask.done",
+                  "look": "sentence"
+                },
+                {
+                  "id": "book-lead",
+                  "kind": "text",
+                  "as": "paragraph",
+                  "text": "book.lead",
+                  "style": {
+                    "textSize": "l",
+                    "self": "start"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "address": "shop",
+      "title": "shop.title",
+      "description": "shop.description",
+      "sections": [
+        {
+          "id": "shop-top",
+          "kind": "section",
+          "name": "The shop",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "shop-p",
+              "kind": "picture",
+              "picture": {
+                "src": "shop",
+                "alt": "shop.alt"
+              },
+              "style": {
+                "layer": "behind"
+              },
+              "motion": {
+                "idle": "breathe"
+              }
+            },
+            {
+              "id": "shop-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "shop-sign",
+                  "kind": "stack",
+                  "style": {
+                    "background": "bg",
+                    "color": "fg",
+                    "padding": "xl",
+                    "gap": "l",
+                    "width": "narrow",
+                    "self": "start",
+                    "shadow": "lifted"
+                  },
+                  "children": [
+                    {
+                      "id": "shop-seam",
+                      "kind": "picture",
+                      "picture": {
+                        "src": "seam",
+                        "decorative": true
+                      },
+                      "style": {
+                        "ratio": "auto",
+                        "background": "none",
+                        "radius": "none"
+                      }
+                    },
+                    {
+                      "id": "shop-title",
+                      "kind": "text",
+                      "as": "heading",
+                      "level": 1,
+                      "text": "shop.heading",
+                      "style": {
+                        "textSize": "4xl",
+                        "weight": "regular",
+                        "textAlign": "center"
+                      },
+                      "tablet": {
+                        "textSize": "3xl"
+                      },
+                      "phone": {
+                        "textSize": "2xl"
+                      }
+                    },
+                    {
+                      "id": "shop-lead",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "shop.lead",
+                      "style": {
+                        "textAlign": "center"
+                      }
+                    },
+                    {
+                      "id": "open-list",
+                      "kind": "stack",
+                      "style": {
+                        "gap": "s",
+                        "textSize": "m"
+                      },
+                      "children": [
+                        {
+                          "id": "open-list-1",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-1-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.day"
+                            },
+                            {
+                              "id": "open-list-1-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.1.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "open-list-r1",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "open-list-2",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-2-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.day"
+                            },
+                            {
+                              "id": "open-list-2-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.2.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "open-list-r2",
+                          "kind": "divider"
+                        },
+                        {
+                          "id": "open-list-3",
+                          "kind": "stack",
+                          "style": {
+                            "direction": "row",
+                            "justify": "between",
+                            "gap": "m",
+                            "wrap": true
+                          },
+                          "children": [
+                            {
+                              "id": "open-list-3-day",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.day"
+                            },
+                            {
+                              "id": "open-list-3-time",
+                              "kind": "text",
+                              "as": "paragraph",
+                              "text": "hours.3.time",
+                              "style": {
+                                "weight": "bold"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "phone": {
+                    "padding": "l"
+                  }
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "kind": "section",
+          "name": "Often asked",
+          "style": {
+            "content": "full",
+            "paddingBlock": "none",
+            "background": "surface"
+          },
+          "children": [
+            {
+              "id": "faq-ground",
+              "kind": "picture",
+              "picture": {
+                "src": "paper",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "faq-in",
+              "kind": "stack",
+              "style": {
+                "padding": "xl",
+                "paddingBlock": "2xl",
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "faq-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 2,
+                  "text": "faq.title",
+                  "style": {
+                    "textSize": "5xl",
+                    "weight": "medium"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "faq-list",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "none",
+                    "textSize": "xl",
+                    "width": "wide",
+                    "self": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-long",
+                      "kind": "disclosure",
+                      "summary": "faq.long.q",
+                      "children": [
+                        {
+                          "id": "faq-long-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.long.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-fast",
+                      "kind": "disclosure",
+                      "summary": "faq.fast.q",
+                      "children": [
+                        {
+                          "id": "faq-fast-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.fast.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-women",
+                      "kind": "disclosure",
+                      "summary": "faq.women.q",
+                      "children": [
+                        {
+                          "id": "faq-women-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.women.a"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "faq-old",
+                      "kind": "disclosure",
+                      "summary": "faq.old.q",
+                      "children": [
+                        {
+                          "id": "faq-old-a",
+                          "kind": "text",
+                          "as": "paragraph",
+                          "text": "faq.old.a"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "l",
+                "paddingBlock": "xl"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "address": "not-found",
+      "title": "missing.title",
+      "description": "missing.description",
+      "sections": [
+        {
+          "id": "missing",
+          "kind": "section",
+          "name": "Not found",
+          "style": {
+            "content": "full",
+            "height": "screen",
+            "justify": "center",
+            "paddingBlock": "none",
+            "background": "accent-2",
+            "color": "accent-2-fg"
+          },
+          "children": [
+            {
+              "id": "missing-ground",
+              "kind": "picture",
+              "picture": {
+                "src": "twill",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind"
+              }
+            },
+            {
+              "id": "missing-l",
+              "kind": "picture",
+              "picture": {
+                "src": "thread-a",
+                "decorative": true
+              },
+              "style": {
+                "layer": "behind",
+                "background": "none",
+                "fit": "contain"
+              }
+            },
+            {
+              "id": "missing-words",
+              "kind": "stack",
+              "style": {
+                "gap": "l",
+                "align": "start",
+                "padding": "2xl",
+                "justify": "between",
+                "height": "half"
+              },
+              "children": [
+                {
+                  "id": "missing-title",
+                  "kind": "text",
+                  "as": "heading",
+                  "level": 1,
+                  "text": "missing.heading",
+                  "style": {
+                    "textSize": "6xl",
+                    "weight": "regular"
+                  },
+                  "tablet": {
+                    "textSize": "4xl"
+                  },
+                  "phone": {
+                    "textSize": "4xl"
+                  },
+                  "motion": {
+                    "appear": "words"
+                  }
+                },
+                {
+                  "id": "missing-s",
+                  "kind": "stack",
+                  "style": {
+                    "gap": "l",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "missing-text",
+                      "kind": "text",
+                      "as": "paragraph",
+                      "text": "missing.text",
+                      "style": {
+                        "textSize": "l"
+                      }
+                    },
+                    {
+                      "id": "missing-home",
+                      "kind": "button",
+                      "label": "missing.home",
+                      "link": {
+                        "kind": "page",
+                        "page": "home"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "phone": {
+                "padding": "l"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": {
+    "en": {
+      "site.name": "Fifth Fitting",
+      "home.title": "The table",
+      "home.description": "Fifth Fitting is a tailor who tries everything on you five times before it is yours.",
+      "hero.title": "It fits after the fifth",
+      "hero.text": "Other tailors stop at two. Helen has never understood how they sleep.",
+      "fit.0.no": "1",
+      "fit.0.name": "You look terrible",
+      "fit.0.text": "No sleeves, no collar, white thread everywhere. Everybody is shocked. That is normal.",
+      "fit.1.no": "2",
+      "fit.1.name": "One arm",
+      "fit.1.text": "A sleeve goes on, and comes off again. You learn that your shoulders are not the same height. Nobody’s are.",
+      "fit.2.no": "3",
+      "fit.2.name": "You stand up straight",
+      "fit.2.text": "There is a collar now, and it knows what you did to your neck at your desk.",
+      "fit.3.no": "4",
+      "fit.3.name": "The part nobody sees",
+      "fit.3.text": "Red lining. You will know it is there, and that is what it is for.",
+      "fit.4.no": "5",
+      "fit.4.name": "And there you are",
+      "fit.4.text": "Helen takes one step back, says “hm”, and moves a button by two millimetres.",
+      "mirror.title": "You see a jacket. She sees three things to fix.",
+      "mirror.text": "A fitting takes forty minutes. You stand, she kneels, and nobody talks about the weather.",
+      "mirror.link": "Pick a day",
+      "thread.title": "Red thread means: not finished",
+      "thread.text": "Everything Helen still wants to change is sewn in red. When the red is gone, we ring you. One thread always stays, under the lapel, and she won’t say why.",
+      "prices.title": "Prices",
+      "prices.description": "What suits, jackets, coats and repairs cost at Fifth Fitting.",
+      "prices.heading": "Once, and then for twenty years",
+      "prices.lead": "Cloth is in the price. We always leave three centimetres inside the seams, because life happens to waists.",
+      "cloth.title": "Cloth",
+      "cloth.description": "The cloths on the shelf at Fifth Fitting and what each is good for.",
+      "cloth.heading": "Forty blues, and one red",
+      "cloth.lead": "Yes, they are all different. Take three to the window and you will see it. Take ten and you will move in.",
+      "book.title": "Book",
+      "book.description": "Book a fitting at Fifth Fitting.",
+      "book.heading": "Say it in one sentence",
+      "book.lead": "For the first fitting, bring the shoes you will wear and the jacket you hate. Both tell us a lot.",
+      "ask.name": "My name is",
+      "ask.contact": ". Write to me at",
+      "ask.garment": "and I need",
+      "ask.which": ". This is",
+      "ask.day": "I can come on",
+      "ask.time": "at",
+      "ask.note": "It is for",
+      "ask.send": "Book the fitting",
+      "ask.done": "Thank you. Helen confirms by tomorrow, by hand, so be patient with the letters.",
+      "shop.title": "Shop",
+      "shop.description": "Where Fifth Fitting is, when it is open and what people ask.",
+      "shop.heading": "The window with one jacket",
+      "shop.lead": "Cutler’s Hill, below the church. We change the jacket when it is sold.",
+      "hours.1.day": "Tuesday to Friday",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Saturday",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Sunday and Monday",
+      "hours.3.time": "We sew",
+      "faq.title": "Often asked",
+      "faq.long.q": "How long does it take?",
+      "faq.long.a": "Nine weeks for a suit. For a wedding, come when you know the year, not when you know the menu.",
+      "faq.fast.q": "My wedding is in three weeks.",
+      "faq.fast.a": "Congratulations. Come tomorrow, and be nice to Helen.",
+      "faq.women.q": "Do you sew for women?",
+      "faq.women.a": "For everybody with two arms, and once for a customer with one. The best jacket we ever made.",
+      "faq.old.q": "Can you change my grandfather’s suit?",
+      "faq.old.a": "Almost always. The cloth from then is better than most of what one can buy today.",
+      "missing.title": "Page not found",
+      "missing.description": "This page does not exist.",
+      "missing.heading": "Dropped a stitch",
+      "missing.text": "This page was only basted. It came apart when you sat down.",
+      "missing.home": "Back to the start",
+      "label.size": "Size",
+      "label.size.v": "Yours",
+      "label.cloth": "Cloth",
+      "label.cloth.v": "Wool",
+      "label.wash": "Wash",
+      "label.wash.v": "Never",
+      "footer.line": "Cutler’s Hill, below the church",
+      "footer.credits": "Photographs made with ChatGPT for this template. The tailor and her customers are invented.",
+      "chalk.alt": "A tailor with short white hair draws a chalk line on navy cloth, a red thread beside her",
+      "logo-pale.alt": "The logo: Fifth Fitting, written with a red thread that ends in its needle",
+      "fit-1.alt": "A navy jacket on a dummy at the first fitting: a jacket without sleeves, sewn with white thread",
+      "fit-2.alt": "A navy jacket on a dummy at the second fitting: one sleeve is pinned on",
+      "fit-3.alt": "A navy jacket on a dummy at the third fitting: a collar and red thread along the edge",
+      "fit-4.alt": "A navy jacket on a dummy at the fourth fitting: the red lining shows",
+      "fit-5.alt": "A navy jacket on a dummy at the fifth fitting: the finished jacket",
+      "needle.alt": "A needle with red thread in navy cloth",
+      "mirror.alt": "The tailor pins the back of a jacket while a man looks into three mirrors",
+      "cloth.alt": "Shelves full of rolls of blue and grey cloth, and a single red one",
+      "shop.alt": "A dark blue shop in an old stone street at dusk, one jacket lit in its window",
+      "rows.110-g": "110 g",
+      "rows.240-g": "240 g",
+      "rows.280-g": "280 g",
+      "rows.320-g": "320 g",
+      "rows.370-g": "370 g",
+      "rows.620-g": "620 g",
+      "rows.a-suit": "A suit",
+      "rows.jacket-and-trousers-nine-weeks": "Jacket and trousers, nine weeks",
+      "rows.a-jacket": "A jacket",
+      "rows.lined-with-one-red-thread": "Lined, with one red thread",
+      "rows.a-coat": "A coat",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "Heavy cloth, down to the knee or further",
+      "rows.trousers": "Trousers",
+      "rows.they-stay-up-without-a-belt": "They stay up without a belt",
+      "rows.a-dress": "A dress",
+      "rows.with-pockets-real-ones": "With pockets. Real ones",
+      "rows.something-old-made-to-fit": "Something old, made to fit",
+      "rows.we-look-at-it-first-then-we-say": "We look at it first, then we say the price",
+      "rows.night-blue-wool": "Night blue wool",
+      "rows.the-first-suit-and-the-last-one": "The first suit, and the last one",
+      "rows.grey-flannel": "Grey flannel",
+      "rows.winter-offices-being-trusted": "Winter, offices, being trusted",
+      "rows.thin-navy-twill": "Thin navy twill",
+      "rows.summer-weddings-second-dances": "Summer weddings, second dances",
+      "rows.black-coat-cloth": "Black coat cloth",
+      "rows.wind-from-the-side": "Wind from the side",
+      "rows.white-linen": "White linen",
+      "rows.people-who-do-not-spill": "People who do not spill",
+      "rows.the-red-one": "The red one",
+      "rows.linings-one-customer-had-trousers-made-of-it": "Linings. One customer had trousers made of it",
+      "rows.the-first-for-measuring": "The first, for measuring",
+      "rows.the-next-one": "The next one",
+      "rows.the-last-one": "The last one",
+      "rows.asked": "Asked",
+      "rows.confirmed": "Confirmed",
+      "rows.pinned": "Pinned",
+      "rows.collected": "Collected"
+    },
+    "de": {
+      "site.name": "Fifth Fitting",
+      "home.title": "Der Tisch",
+      "home.description": "Fifth Fitting ist eine Schneiderei, die alles fünfmal an Ihnen anprobiert, bevor es Ihnen gehört.",
+      "hero.title": "Nach der fünften passt es",
+      "hero.text": "Andere hören nach zwei auf. Helen hat nie verstanden, wie die schlafen können.",
+      "fit.0.no": "1",
+      "fit.0.name": "Sie sehen furchtbar aus",
+      "fit.0.text": "Keine Ärmel, kein Kragen, überall weißer Faden. Alle sind entsetzt. Das ist normal.",
+      "fit.1.no": "2",
+      "fit.1.name": "Ein Arm",
+      "fit.1.text": "Ein Ärmel kommt dran und wieder ab. Sie erfahren, dass Ihre Schultern nicht gleich hoch sind. Niemandes Schultern sind das.",
+      "fit.2.no": "3",
+      "fit.2.name": "Sie stehen gerade",
+      "fit.2.text": "Jetzt gibt es einen Kragen, und er weiß, was Sie Ihrem Nacken am Schreibtisch angetan haben.",
+      "fit.3.no": "4",
+      "fit.3.name": "Der Teil, den niemand sieht",
+      "fit.3.text": "Rotes Futter. Sie werden wissen, dass es da ist, und genau dafür ist es da.",
+      "fit.4.no": "5",
+      "fit.4.name": "Und da sind Sie",
+      "fit.4.text": "Helen tritt einen Schritt zurück, sagt „hm“ und versetzt einen Knopf um zwei Millimeter.",
+      "mirror.title": "Sie sehen ein Sakko. Sie sieht drei Dinge, die noch zu richten sind.",
+      "mirror.text": "Eine Anprobe dauert vierzig Minuten. Sie stehen, sie kniet, und niemand redet übers Wetter.",
+      "mirror.link": "Einen Tag aussuchen",
+      "thread.title": "Roter Faden heißt: noch nicht fertig",
+      "thread.text": "Alles, was Helen noch ändern will, ist rot geheftet. Ist das Rot weg, rufen wir an. Ein Faden bleibt immer, unter dem Revers, und sie verrät nicht, warum.",
+      "prices.title": "Preise",
+      "prices.description": "Was Anzüge, Sakkos, Mäntel und Änderungen bei Fifth Fitting kosten.",
+      "prices.heading": "Einmal, und dann für zwanzig Jahre",
+      "prices.lead": "Der Stoff ist im Preis. In den Nähten lassen wir immer drei Zentimeter Luft, denn Taillen haben ein Eigenleben.",
+      "cloth.title": "Stoffe",
+      "cloth.description": "Die Stoffe im Regal von Fifth Fitting und wofür jeder gut ist.",
+      "cloth.heading": "Vierzig Blau und ein Rot",
+      "cloth.lead": "Ja, sie sind alle verschieden. Nehmen Sie drei mit ans Fenster, dann sehen Sie es. Nehmen Sie zehn, dann ziehen Sie bei uns ein.",
+      "book.title": "Termin",
+      "book.description": "Eine Anprobe bei Fifth Fitting buchen.",
+      "book.heading": "Sagen Sie es in einem Satz",
+      "book.lead": "Bringen Sie zur ersten Anprobe die Schuhe mit, die Sie tragen werden, und das Sakko, das Sie hassen. Beide verraten uns viel.",
+      "ask.name": "Ich heiße",
+      "ask.contact": ". Schreiben Sie mir an",
+      "ask.garment": "und mir fehlt",
+      "ask.which": ". Das ist",
+      "ask.day": "Ich kann kommen am",
+      "ask.time": "um",
+      "ask.note": "Es ist für",
+      "ask.send": "Anprobe buchen",
+      "ask.done": "Danke. Helen bestätigt bis morgen, von Hand, also haben Sie Geduld mit der Schrift.",
+      "shop.title": "Laden",
+      "shop.description": "Wo Fifth Fitting ist, wann geöffnet ist und was Leute fragen.",
+      "shop.heading": "Das Fenster mit dem einen Sakko",
+      "shop.lead": "Cutler’s Hill, unterhalb der Kirche. Das Sakko wechselt, wenn es verkauft ist.",
+      "hours.1.day": "Dienstag bis Freitag",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Samstag",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Sonntag und Montag",
+      "hours.3.time": "Wir nähen",
+      "faq.title": "Oft gefragt",
+      "faq.long.q": "Wie lange dauert es?",
+      "faq.long.a": "Neun Wochen für einen Anzug. Für eine Hochzeit kommen Sie, wenn das Jahr feststeht, nicht erst, wenn das Menü feststeht.",
+      "faq.fast.q": "Meine Hochzeit ist in drei Wochen.",
+      "faq.fast.a": "Glückwunsch. Kommen Sie morgen, und seien Sie nett zu Helen.",
+      "faq.women.q": "Nähen Sie auch für Frauen?",
+      "faq.women.a": "Für alle mit zwei Armen, und einmal für einen Kunden mit einem. Das beste Sakko, das wir je gemacht haben.",
+      "faq.old.q": "Können Sie den Anzug meines Großvaters ändern?",
+      "faq.old.a": "Fast immer. Der Stoff von damals ist besser als das meiste, was man heute kaufen kann.",
+      "missing.title": "Seite nicht gefunden",
+      "missing.description": "Diese Seite gibt es nicht.",
+      "missing.heading": "Eine Masche gefallen",
+      "missing.text": "Diese Seite war nur geheftet. Beim Hinsetzen ist sie aufgegangen.",
+      "missing.home": "Zurück zum Anfang",
+      "label.size": "Größe",
+      "label.size.v": "Ihre",
+      "label.cloth": "Stoff",
+      "label.cloth.v": "Wolle",
+      "label.wash": "Wa­schen",
+      "label.wash.v": "Nie",
+      "footer.line": "Cutler’s Hill, unterhalb der Kirche",
+      "footer.credits": "Fotos mit ChatGPT für diese Vorlage erstellt. Die Schneiderin und ihre Kundschaft sind erfunden.",
+      "chalk.alt": "Eine Schneiderin mit kurzem weißem Haar zieht eine Kreidelinie auf marineblauem Stoff, neben ihr ein roter Faden",
+      "logo-pale.alt": "Das Logo: Fifth Fitting, mit einem roten Faden geschrieben, der in seiner Nadel endet",
+      "fit-1.alt": "Ein marineblaues Sakko an der Puppe bei der ersten Anprobe: ohne Ärmel, mit weißem Faden geheftet",
+      "fit-2.alt": "Ein marineblaues Sakko an der Puppe bei der zweiten Anprobe: Ein Ärmel ist angesteckt",
+      "fit-3.alt": "Ein marineblaues Sakko an der Puppe bei der dritten Anprobe: ein Kragen und roter Faden an der Kante",
+      "fit-4.alt": "Ein marineblaues Sakko an der Puppe bei der vierten Anprobe: Das rote Futter ist zu sehen",
+      "fit-5.alt": "Ein marineblaues Sakko an der Puppe bei der fünften Anprobe: das fertige Sakko",
+      "needle.alt": "Eine Nadel mit rotem Faden in marineblauem Stoff",
+      "mirror.alt": "Die Schneiderin steckt den Rücken eines Sakkos ab, während ein Mann in drei Spiegel schaut",
+      "cloth.alt": "Regale voller Rollen aus blauem und grauem Stoff und eine einzige rote",
+      "shop.alt": "Ein dunkelblauer Laden in einer alten Steingasse in der Dämmerung, im Fenster ein beleuchtetes Sakko",
+      "rows.110-g": "110 g",
+      "rows.240-g": "240 g",
+      "rows.280-g": "280 g",
+      "rows.320-g": "320 g",
+      "rows.370-g": "370 g",
+      "rows.620-g": "620 g",
+      "rows.a-suit": "Ein Anzug",
+      "rows.jacket-and-trousers-nine-weeks": "Sakko und Hose, neun Wochen",
+      "rows.a-jacket": "Ein Sakko",
+      "rows.lined-with-one-red-thread": "Gefüttert, mit einem roten Faden",
+      "rows.a-coat": "Ein Mantel",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "Schwerer Stoff, bis zum Knie oder weiter",
+      "rows.trousers": "Eine Hose",
+      "rows.they-stay-up-without-a-belt": "Hält auch ohne Gürtel",
+      "rows.a-dress": "Ein Kleid",
+      "rows.with-pockets-real-ones": "Mit Taschen. Echten",
+      "rows.something-old-made-to-fit": "Etwas Altes, passend gemacht",
+      "rows.we-look-at-it-first-then-we-say": "Wir sehen es uns erst an, dann nennen wir den Preis",
+      "rows.night-blue-wool": "Nacht­blaue Wolle",
+      "rows.the-first-suit-and-the-last-one": "Der erste Anzug und der letzte",
+      "rows.grey-flannel": "Grauer Flanell",
+      "rows.winter-offices-being-trusted": "Winter, Büros, Vertrauen",
+      "rows.thin-navy-twill": "Dünner marine­blauer Twill",
+      "rows.summer-weddings-second-dances": "Sommer­hochzeiten, zweite Tänze",
+      "rows.black-coat-cloth": "Schwarzer Mantel­stoff",
+      "rows.wind-from-the-side": "Wind von der Seite",
+      "rows.white-linen": "Weißes Leinen",
+      "rows.people-who-do-not-spill": "Menschen, die nicht kleckern",
+      "rows.the-red-one": "Der Rote",
+      "rows.linings-one-customer-had-trousers-made-of-it": "Futter. Ein Kunde ließ sich daraus eine Hose machen",
+      "rows.the-first-for-measuring": "Die erste, zum Maßnehmen",
+      "rows.the-next-one": "Die nächste",
+      "rows.the-last-one": "Die letzte",
+      "rows.asked": "Angefragt",
+      "rows.confirmed": "Bestätigt",
+      "rows.pinned": "Abgesteckt",
+      "rows.collected": "Abgeholt"
+    },
+    "fr": {
+      "site.name": "Fifth Fitting",
+      "home.title": "La table",
+      "home.description": "Fifth Fitting est un atelier de couture qui essaie tout cinq fois sur vous avant que ce soit à vous.",
+      "hero.title": "Au cinquième, ça tombe bien",
+      "hero.text": "D’autres s’arrêtent à deux. Helen n’a jamais compris comment ils dorment.",
+      "fit.0.no": "1",
+      "fit.0.name": "Vous avez l’air affreux",
+      "fit.0.text": "Pas de manches, pas de col, du fil blanc partout. Tout le monde est choqué. C’est normal.",
+      "fit.1.no": "2",
+      "fit.1.name": "Un bras",
+      "fit.1.text": "Une manche se pose, puis s’en va. Vous apprenez que vos épaules ne sont pas à la même hauteur. Celles de personne.",
+      "fit.2.no": "3",
+      "fit.2.name": "Vous vous tenez droit",
+      "fit.2.text": "Il y a un col maintenant, et il sait ce que vous avez fait à votre nuque au bureau.",
+      "fit.3.no": "4",
+      "fit.3.name": "Ce que personne ne voit",
+      "fit.3.text": "Une doublure rouge. Vous saurez qu’elle est là, et c’est à cela qu’elle sert.",
+      "fit.4.no": "5",
+      "fit.4.name": "Et vous voilà",
+      "fit.4.text": "Helen recule d’un pas, dit « hum », et déplace un bouton de deux millimètres.",
+      "mirror.title": "Vous voyez une veste. Elle voit trois choses à reprendre.",
+      "mirror.text": "Un essayage dure quarante minutes. Vous êtes debout, elle est à genoux, et personne ne parle du temps qu’il fait.",
+      "mirror.link": "Choisir un jour",
+      "thread.title": "Fil rouge veut dire : pas fini",
+      "thread.text": "Tout ce que Helen veut encore changer est cousu en rouge. Quand le rouge a disparu, nous vous appelons. Un fil reste toujours, sous le revers, et elle ne dira pas pourquoi.",
+      "prices.title": "Tarifs",
+      "prices.description": "Ce que coûtent costumes, vestes, manteaux et retouches chez Fifth Fitting.",
+      "prices.heading": "Une fois, puis pour vingt ans",
+      "prices.lead": "Le tissu est compris. Nous laissons toujours trois centimètres dans les coutures, car les tailles vivent leur vie.",
+      "cloth.title": "Tissus",
+      "cloth.description": "Les tissus en rayon chez Fifth Fitting et à quoi chacun sert.",
+      "cloth.heading": "Quarante bleus et un rouge",
+      "cloth.lead": "Oui, ils sont tous différents. Prenez-en trois près de la fenêtre et vous le verrez. Prenez-en dix et vous emménagez chez nous.",
+      "book.title": "Rendez-vous",
+      "book.description": "Réservez un essayage chez Fifth Fitting.",
+      "book.heading": "Dites-le en une phrase",
+      "book.lead": "Pour le premier essayage, apportez les chaussures que vous porterez et la veste que vous détestez. Les deux nous en disent long.",
+      "ask.name": "Je m’appelle",
+      "ask.contact": ". Écrivez-moi à",
+      "ask.garment": "et il me faut",
+      "ask.which": ". C’est",
+      "ask.day": "Je peux venir le",
+      "ask.time": "à",
+      "ask.note": "C’est pour",
+      "ask.send": "Réserver l’essayage",
+      "ask.done": "Merci. Helen confirme d’ici demain, à la main, alors soyez indulgent avec l’écriture.",
+      "shop.title": "Boutique",
+      "shop.description": "Où se trouve Fifth Fitting, quand c’est ouvert et ce que les gens demandent.",
+      "shop.heading": "La vitrine à une seule veste",
+      "shop.lead": "Cutler’s Hill, sous l’église. Nous changeons la veste quand elle est vendue.",
+      "hours.1.day": "Du mardi au vendredi",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Samedi",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Dimanche et lundi",
+      "hours.3.time": "Nous cousons",
+      "faq.title": "Bon à savoir",
+      "faq.long.q": "Combien de temps faut-il ?",
+      "faq.long.a": "Neuf semaines pour un costume. Pour un mariage, venez quand vous connaissez l’année, pas quand vous connaissez le menu.",
+      "faq.fast.q": "Je me marie dans trois semaines.",
+      "faq.fast.a": "Félicitations. Venez demain, et soyez gentil avec Helen.",
+      "faq.women.q": "Cousez-vous pour les femmes ?",
+      "faq.women.a": "Pour toute personne à deux bras, et une fois pour un client qui en avait un. La plus belle veste que nous ayons faite.",
+      "faq.old.q": "Pouvez-vous reprendre le costume de mon grand-père ?",
+      "faq.old.a": "Presque toujours. Le tissu d’alors vaut mieux que presque tout ce qu’on achète aujourd’hui.",
+      "missing.title": "Page introuvable",
+      "missing.description": "Cette page n’existe pas.",
+      "missing.heading": "Une maille a sauté",
+      "missing.text": "Cette page n’était que bâtie. Elle s’est défaite quand vous vous êtes assis.",
+      "missing.home": "Retour au début",
+      "label.size": "Taille",
+      "label.size.v": "La vôtre",
+      "label.cloth": "Tissu",
+      "label.cloth.v": "Laine",
+      "label.wash": "Lavage",
+      "label.wash.v": "Jamais",
+      "footer.line": "Cutler’s Hill, sous l’église",
+      "footer.credits": "Photographies créées avec ChatGPT pour ce modèle. La tailleuse et ses clients sont inventés.",
+      "chalk.alt": "Une tailleuse aux cheveux blancs courts trace une ligne à la craie sur un tissu marine, un fil rouge à côté d’elle",
+      "logo-pale.alt": "Le logo : Fifth Fitting, écrit d’un fil rouge qui finit dans son aiguille",
+      "fit-1.alt": "Une veste marine sur un mannequin au premier essayage : sans manches, bâtie au fil blanc",
+      "fit-2.alt": "Une veste marine sur un mannequin au deuxième essayage : une manche est épinglée",
+      "fit-3.alt": "Une veste marine sur un mannequin au troisième essayage : un col et du fil rouge le long du bord",
+      "fit-4.alt": "Une veste marine sur un mannequin au quatrième essayage : on voit la doublure rouge",
+      "fit-5.alt": "Une veste marine sur un mannequin au cinquième essayage : la veste terminée",
+      "needle.alt": "Une aiguille au fil rouge dans un tissu marine",
+      "mirror.alt": "La tailleuse épingle le dos d’une veste pendant qu’un homme se regarde dans trois miroirs",
+      "cloth.alt": "Des étagères pleines de rouleaux bleus et gris, et un seul rouge",
+      "shop.alt": "Une boutique bleu nuit dans une vieille rue de pierre au crépuscule, une veste éclairée en vitrine",
+      "rows.110-g": "110 g",
+      "rows.240-g": "240 g",
+      "rows.280-g": "280 g",
+      "rows.320-g": "320 g",
+      "rows.370-g": "370 g",
+      "rows.620-g": "620 g",
+      "rows.a-suit": "Un costume",
+      "rows.jacket-and-trousers-nine-weeks": "Veste et pantalon, neuf semaines",
+      "rows.a-jacket": "Une veste",
+      "rows.lined-with-one-red-thread": "Doublée, avec un fil rouge",
+      "rows.a-coat": "Un manteau",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "Tissu lourd, jusqu’au genou ou plus bas",
+      "rows.trousers": "Un pantalon",
+      "rows.they-stay-up-without-a-belt": "Il tient sans ceinture",
+      "rows.a-dress": "Une robe",
+      "rows.with-pockets-real-ones": "Avec des poches. De vraies",
+      "rows.something-old-made-to-fit": "Une vieille pièce remise à ma taille",
+      "rows.we-look-at-it-first-then-we-say": "Nous regardons d’abord, puis nous donnons le prix",
+      "rows.night-blue-wool": "Laine bleu nuit",
+      "rows.the-first-suit-and-the-last-one": "Le premier costume, et le dernier",
+      "rows.grey-flannel": "Flanelle grise",
+      "rows.winter-offices-being-trusted": "L’hiver, les bureaux, inspirer confiance",
+      "rows.thin-navy-twill": "Fin sergé marine",
+      "rows.summer-weddings-second-dances": "Mariages d’été, deuxièmes danses",
+      "rows.black-coat-cloth": "Drap de manteau noir",
+      "rows.wind-from-the-side": "Vent de côté",
+      "rows.white-linen": "Lin blanc",
+      "rows.people-who-do-not-spill": "Les gens qui ne se tachent pas",
+      "rows.the-red-one": "Le rouge",
+      "rows.linings-one-customer-had-trousers-made-of-it": "Doublures. Un client s’en est fait faire un pantalon",
+      "rows.the-first-for-measuring": "Le premier, pour les mesures",
+      "rows.the-next-one": "Le suivant",
+      "rows.the-last-one": "Le dernier",
+      "rows.asked": "Demandé",
+      "rows.confirmed": "Confirmé",
+      "rows.pinned": "Épinglé",
+      "rows.collected": "Retiré"
+    },
+    "cs": {
+      "site.name": "Fifth Fitting",
+      "home.title": "Stůl",
+      "home.description": "Fifth Fitting je krejčovství, kde vám všechno zkoušejí pětkrát, než je to vaše.",
+      "hero.title": "Napopáté sedne",
+      "hero.text": "Jiní krejčí končí u dvou. Helen nikdy nepochopila, jak můžou spát.",
+      "fit.0.no": "1",
+      "fit.0.name": "Vypadáte příšerně",
+      "fit.0.text": "Žádné rukávy, žádný límec, všude bílá nit. Každý je v šoku. To je normální.",
+      "fit.1.no": "2",
+      "fit.1.name": "Jedna ruka",
+      "fit.1.text": "Rukáv jde nahoru a zase dolů. Dozvíte se, že nemáte ramena stejně vysoko. Nikdo nemá.",
+      "fit.2.no": "3",
+      "fit.2.name": "Stojíte rovně",
+      "fit.2.text": "Teď má límec a ten ví, co jste svému krku u stolu provedli.",
+      "fit.3.no": "4",
+      "fit.3.name": "To, co nikdo nevidí",
+      "fit.3.text": "Červená podšívka. Budete vědět, že tam je, a přesně proto tam je.",
+      "fit.4.no": "5",
+      "fit.4.name": "A jste to vy",
+      "fit.4.text": "Helen o krok ustoupí, řekne „hm“ a posune knoflík o dva milimetry.",
+      "mirror.title": "Vy vidíte sako. Ona vidí tři věci k opravě.",
+      "mirror.text": "Zkouška trvá čtyřicet minut. Vy stojíte, ona klečí a nikdo nemluví o počasí.",
+      "mirror.link": "Vybrat den",
+      "thread.title": "Červená nit znamená: není hotovo",
+      "thread.text": "Všechno, co chce Helen ještě změnit, je sešité červeně. Když červená zmizí, zavoláme vám. Jedna nit vždycky zůstane, pod klopou, a ona neprozradí proč.",
+      "prices.title": "Ceny",
+      "prices.description": "Kolik stojí obleky, saka, kabáty a úpravy ve Fifth Fitting.",
+      "prices.heading": "Jednou, a pak na dvacet let",
+      "prices.lead": "Látka je v ceně. Ve švech vždycky necháváme tři centimetry, protože pas si žije vlastním životem.",
+      "cloth.title": "Látky",
+      "cloth.description": "Látky v regálu Fifth Fitting a k čemu se která hodí.",
+      "cloth.heading": "Čtyřicet modrých a jedna červená",
+      "cloth.lead": "Ano, všechny jsou jiné. Vezměte tři k oknu a uvidíte to. Vezměte jich deset a nastěhujete se k nám.",
+      "book.title": "Objednání",
+      "book.description": "Objednejte se na zkoušku do Fifth Fitting.",
+      "book.heading": "Řekněte to jednou větou",
+      "book.lead": "Na první zkoušku si vezměte boty, které budete nosit, a sako, které nesnášíte. Obojí nám hodně řekne.",
+      "ask.name": "Jmenuji se",
+      "ask.contact": ". Napište mi na",
+      "ask.garment": "a chybí mi",
+      "ask.which": ". Tohle je",
+      "ask.day": "Můžu přijít",
+      "ask.time": "v",
+      "ask.note": "Bude to na",
+      "ask.send": "Objednat zkoušku",
+      "ask.done": "Děkujeme. Helen vám to do zítřka potvrdí, rukou, tak mějte s písmem trpělivost.",
+      "shop.title": "Obchod",
+      "shop.description": "Kde Fifth Fitting je, kdy má otevřeno a na co se lidé ptají.",
+      "shop.heading": "Výloha s jedním sakem",
+      "shop.lead": "Cutler’s Hill, pod kostelem. Sako vyměníme, až se prodá.",
+      "hours.1.day": "Úterý až pátek",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Sobota",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Neděle a pondělí",
+      "hours.3.time": "Šijeme",
+      "faq.title": "Často se ptáte",
+      "faq.long.q": "Jak dlouho to trvá?",
+      "faq.long.a": "Devět týdnů na oblek. Kvůli svatbě přijďte, až budete znát rok, ne až budete znát menu.",
+      "faq.fast.q": "Svatbu mám za tři týdny.",
+      "faq.fast.a": "Gratulujeme. Přijďte zítra a buďte na Helen hodní.",
+      "faq.women.q": "Šijete i pro ženy?",
+      "faq.women.a": "Pro každého, kdo má dvě ruce, a jednou pro zákazníka s jednou. Nejlepší sako, jaké jsme kdy ušili.",
+      "faq.old.q": "Upravíte oblek po dědečkovi?",
+      "faq.old.a": "Skoro vždycky. Tehdejší látka je lepší než většina toho, co se dá koupit dnes.",
+      "missing.title": "Stránka nenalezena",
+      "missing.description": "Tato stránka neexistuje.",
+      "missing.heading": "Uteklo očko",
+      "missing.text": "Tahle stránka byla jen nastehovaná. Když jste si sedli, povolila.",
+      "missing.home": "Zpátky na začátek",
+      "label.size": "Velikost",
+      "label.size.v": "Vaše",
+      "label.cloth": "Látka",
+      "label.cloth.v": "Vlna",
+      "label.wash": "Praní",
+      "label.wash.v": "Nikdy",
+      "footer.line": "Cutler’s Hill, pod kostelem",
+      "footer.credits": "Fotografie vznikly pomocí ChatGPT pro tuto šablonu. Krejčová i její zákazníci jsou vymyšlení.",
+      "chalk.alt": "Krejčová s krátkými bílými vlasy kreslí křídou čáru na tmavě modrou látku, vedle ní červená nit",
+      "logo-pale.alt": "Logo: Fifth Fitting napsané červenou nití, která končí ve své jehle",
+      "fit-1.alt": "Tmavě modré sako na figuríně při první zkoušce: bez rukávů, sešité bílou nití",
+      "fit-2.alt": "Tmavě modré sako na figuríně při druhé zkoušce: jeden rukáv je přišpendlený",
+      "fit-3.alt": "Tmavě modré sako na figuríně při třetí zkoušce: límec a červená nit podél okraje",
+      "fit-4.alt": "Tmavě modré sako na figuríně při čtvrté zkoušce: je vidět červená podšívka",
+      "fit-5.alt": "Tmavě modré sako na figuríně při páté zkoušce: hotové sako",
+      "needle.alt": "Jehla s červenou nití v tmavě modré látce",
+      "mirror.alt": "Krejčová špendlí záda saka, zatímco se muž dívá do tří zrcadel",
+      "cloth.alt": "Regály plné rolí modré a šedé látky a jedna jediná červená",
+      "shop.alt": "Tmavě modrý obchod ve staré kamenné ulici za soumraku, ve výloze jedno osvětlené sako",
+      "rows.110-g": "110 g",
+      "rows.240-g": "240 g",
+      "rows.280-g": "280 g",
+      "rows.320-g": "320 g",
+      "rows.370-g": "370 g",
+      "rows.620-g": "620 g",
+      "rows.a-suit": "Oblek",
+      "rows.jacket-and-trousers-nine-weeks": "Sako a kalhoty, devět týdnů",
+      "rows.a-jacket": "Sako",
+      "rows.lined-with-one-red-thread": "S podšívkou a jednou červenou nití",
+      "rows.a-coat": "Kabát",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "Těžká látka, ke kolenům i níž",
+      "rows.trousers": "Kalhoty",
+      "rows.they-stay-up-without-a-belt": "Drží i bez pásku",
+      "rows.a-dress": "Šaty",
+      "rows.with-pockets-real-ones": "S kapsami. Opravdovými",
+      "rows.something-old-made-to-fit": "Něco starého, upraveného na míru",
+      "rows.we-look-at-it-first-then-we-say": "Nejdřív se podíváme, pak řekneme cenu",
+      "rows.night-blue-wool": "Noční modrá vlna",
+      "rows.the-first-suit-and-the-last-one": "První oblek a ten poslední",
+      "rows.grey-flannel": "Šedý flanel",
+      "rows.winter-offices-being-trusted": "Zima, kanceláře, budit důvěru",
+      "rows.thin-navy-twill": "Tenký tmavě modrý kepr",
+      "rows.summer-weddings-second-dances": "Letní svatby, druhé tance",
+      "rows.black-coat-cloth": "Černá kabá­tovina",
+      "rows.wind-from-the-side": "Vítr ze strany",
+      "rows.white-linen": "Bílý len",
+      "rows.people-who-do-not-spill": "Lidé, kteří se nepolijí",
+      "rows.the-red-one": "Ta červená",
+      "rows.linings-one-customer-had-trousers-made-of-it": "Podšívky. Jeden zákazník si z ní nechal ušít kalhoty",
+      "rows.the-first-for-measuring": "První, na míry",
+      "rows.the-next-one": "Další v pořadí",
+      "rows.the-last-one": "Poslední",
+      "rows.asked": "Poptáno",
+      "rows.confirmed": "Potvrzeno",
+      "rows.pinned": "Našpendleno",
+      "rows.collected": "Vyzvednuto"
+    },
+    "da": {
+      "site.name": "Fifth Fitting",
+      "home.title": "Bordet",
+      "home.description": "Fifth Fitting er et skrædderi, der prøver alt på dig fem gange, før det er dit.",
+      "hero.title": "Den femte gang passer det",
+      "hero.text": "Andre skræddere stopper ved to. Helen har aldrig forstået, hvordan de kan sove.",
+      "fit.0.no": "1",
+      "fit.0.name": "Du ser rædsom ud",
+      "fit.0.text": "Ingen ærmer, ingen krave, hvid tråd overalt. Alle er rystede. Det er normalt.",
+      "fit.1.no": "2",
+      "fit.1.name": "Én arm",
+      "fit.1.text": "Et ærme kommer på og ryger af igen. Du finder ud af, at dine skuldre ikke sidder lige højt. Det gør ingens.",
+      "fit.2.no": "3",
+      "fit.2.name": "Du retter dig op",
+      "fit.2.text": "Nu er der en krave, og den ved, hvad du har gjort ved din nakke ved skrivebordet.",
+      "fit.3.no": "4",
+      "fit.3.name": "Det, ingen ser",
+      "fit.3.text": "Rødt for. Du ved, det er der, og det er netop meningen med det.",
+      "fit.4.no": "5",
+      "fit.4.name": "Og der er du",
+      "fit.4.text": "Helen træder et skridt tilbage, siger „hm“ og flytter en knap to millimeter.",
+      "mirror.title": "Du ser en jakke. Hun ser tre ting, der skal rettes.",
+      "mirror.text": "En prøvning tager fyrre minutter. Du står, hun knæler, og ingen taler om vejret.",
+      "mirror.link": "Vælg en dag",
+      "thread.title": "Rød tråd betyder: ikke færdig",
+      "thread.text": "Alt, hvad Helen stadig vil ændre, er syet med rødt. Når det røde er væk, ringer vi. Én tråd bliver altid siddende under reversen, og hun siger ikke hvorfor.",
+      "prices.title": "Priser",
+      "prices.description": "Hvad jakkesæt, jakker, frakker og omsyninger koster hos Fifth Fitting.",
+      "prices.heading": "Én gang, og så i tyve år",
+      "prices.lead": "Stoffet er med i prisen. Vi lader altid tre centimeter blive i sømmene, for livet sker også for taljer.",
+      "cloth.title": "Stoffer",
+      "cloth.description": "Stofferne på hylden hos Fifth Fitting, og hvad de hver især er gode til.",
+      "cloth.heading": "Fyrre blå og en rød",
+      "cloth.lead": "Ja, de er alle forskellige. Tag tre med hen til vinduet, så ser du det. Tag ti, og du flytter ind.",
+      "book.title": "Bestil tid",
+      "book.description": "Bestil en prøvning hos Fifth Fitting.",
+      "book.heading": "Sig det i én sætning",
+      "book.lead": "Tag de sko, du skal have på, og den jakke, du hader, med til første prøvning. Begge fortæller os en masse.",
+      "ask.name": "Jeg hedder",
+      "ask.contact": ". Skriv til mig på",
+      "ask.garment": "og jeg mangler",
+      "ask.which": ". Det er",
+      "ask.day": "Jeg kan komme den",
+      "ask.time": "klokken",
+      "ask.note": "Det er til",
+      "ask.send": "Bestil prøvningen",
+      "ask.done": "Tak. Helen bekræfter senest i morgen, i hånden, så vær tålmodig med bogstaverne.",
+      "shop.title": "Butik",
+      "shop.description": "Hvor Fifth Fitting ligger, hvornår der er åbent, og hvad folk spørger om.",
+      "shop.heading": "Vinduet med den ene jakke",
+      "shop.lead": "Cutler’s Hill, neden for kirken. Vi skifter jakken, når den er solgt.",
+      "hours.1.day": "Tirsdag til fredag",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "Lørdag",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "Søndag og mandag",
+      "hours.3.time": "Vi syr",
+      "faq.title": "Ofte spurgt",
+      "faq.long.q": "Hvor lang tid tager det?",
+      "faq.long.a": "Ni uger for et jakkesæt. Til et bryllup skal du komme, når du kender året, ikke når du kender menuen.",
+      "faq.fast.q": "Mit bryllup er om tre uger.",
+      "faq.fast.a": "Tillykke. Kom i morgen, og vær sød ved Helen.",
+      "faq.women.q": "Syr I til kvinder?",
+      "faq.women.a": "Til alle med to arme og én gang til en kunde med én. Den bedste jakke, vi nogensinde har lavet.",
+      "faq.old.q": "Kan I sy min farfars jakkesæt om?",
+      "faq.old.a": "Næsten altid. Datidens stof er bedre end det meste, man kan købe i dag.",
+      "missing.title": "Siden blev ikke fundet",
+      "missing.description": "Denne side findes ikke.",
+      "missing.heading": "Tabt en maske",
+      "missing.text": "Siden var kun riet sammen. Den gik op, da du satte dig.",
+      "missing.home": "Tilbage til starten",
+      "label.size": "Størrelse",
+      "label.size.v": "Din",
+      "label.cloth": "Stof",
+      "label.cloth.v": "Uld",
+      "label.wash": "Vask",
+      "label.wash.v": "Aldrig",
+      "footer.line": "Cutler’s Hill, neden for kirken",
+      "footer.credits": "Fotografierne er lavet med ChatGPT til denne skabelon. Skrædderen og hendes kunder er opdigtede.",
+      "chalk.alt": "En skrædder med kort hvidt hår tegner en kridtstreg på marineblåt stof med en rød tråd ved siden af",
+      "logo-pale.alt": "Logoet: Fifth Fitting skrevet med en rød tråd, der ender i sin nål",
+      "fit-1.alt": "En marineblå jakke på en gine ved første prøvning: uden ærmer, syet med hvid tråd",
+      "fit-2.alt": "En marineblå jakke på en gine ved anden prøvning: et ærme er sat på med nåle",
+      "fit-3.alt": "En marineblå jakke på en gine ved tredje prøvning: en krave og rød tråd langs kanten",
+      "fit-4.alt": "En marineblå jakke på en gine ved fjerde prøvning: det røde for kan ses",
+      "fit-5.alt": "En marineblå jakke på en gine ved femte prøvning: den færdige jakke",
+      "needle.alt": "En nål med rød tråd i marineblåt stof",
+      "mirror.alt": "Skrædderen sætter nåle i ryggen på en jakke, mens en mand ser i tre spejle",
+      "cloth.alt": "Hylder fulde af ruller med blåt og gråt stof og en enkelt rød",
+      "shop.alt": "En mørkeblå butik i en gammel stengade i skumringen med én jakke oplyst i vinduet",
+      "rows.110-g": "110 g",
+      "rows.240-g": "240 g",
+      "rows.280-g": "280 g",
+      "rows.320-g": "320 g",
+      "rows.370-g": "370 g",
+      "rows.620-g": "620 g",
+      "rows.a-suit": "Et jakkesæt",
+      "rows.jacket-and-trousers-nine-weeks": "Jakke og bukser, ni uger",
+      "rows.a-jacket": "En jakke",
+      "rows.lined-with-one-red-thread": "Foret, med én rød tråd",
+      "rows.a-coat": "En frakke",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "Tungt stof, til knæet eller længere",
+      "rows.trousers": "Et par bukser",
+      "rows.they-stay-up-without-a-belt": "De bliver oppe uden bælte",
+      "rows.a-dress": "En kjole",
+      "rows.with-pockets-real-ones": "Med lommer. Rigtige",
+      "rows.something-old-made-to-fit": "Noget gammelt, syet om",
+      "rows.we-look-at-it-first-then-we-say": "Vi ser på det først, så siger vi prisen",
+      "rows.night-blue-wool": "Natblå uld",
+      "rows.the-first-suit-and-the-last-one": "Det første jakkesæt og det sidste",
+      "rows.grey-flannel": "Grå flannel",
+      "rows.winter-offices-being-trusted": "Vinter, kontorer, at vække tillid",
+      "rows.thin-navy-twill": "Tynd marine­blå twill",
+      "rows.summer-weddings-second-dances": "Sommer­bryllupper, anden dans",
+      "rows.black-coat-cloth": "Sort frakke­stof",
+      "rows.wind-from-the-side": "Vind fra siden",
+      "rows.white-linen": "Hvidt hør",
+      "rows.people-who-do-not-spill": "Folk, der ikke spilder",
+      "rows.the-red-one": "Den røde",
+      "rows.linings-one-customer-had-trousers-made-of-it": "For. Én kunde fik lavet bukser af det",
+      "rows.the-first-for-measuring": "Den første, til mål",
+      "rows.the-next-one": "Den næste",
+      "rows.the-last-one": "Den sidste",
+      "rows.asked": "Forespurgt",
+      "rows.confirmed": "Bekræftet",
+      "rows.pinned": "Sat med nåle",
+      "rows.collected": "Afhentet"
+    },
+    "ar": {
+      "site.name": "Fifth Fitting",
+      "home.title": "الطاولة",
+      "home.description": "خيّاطة Fifth Fitting تجرّب عليك كل شيء خمس مرات قبل أن يصير لك.",
+      "hero.title": "في الخامسة يصير على مقاسك",
+      "hero.text": "غيرنا يتوقف عند اثنتين. لم تفهم هيلين يومًا كيف ينامون.",
+      "fit.0.no": "1",
+      "fit.0.name": "منظرك مريع",
+      "fit.0.text": "لا أكمام ولا ياقة وخيط أبيض في كل مكان. الجميع مصدوم. هذا طبيعي.",
+      "fit.1.no": "2",
+      "fit.1.name": "ذراع واحدة",
+      "fit.1.text": "يُركّب كُمّ ثم يُنزع. تكتشف أن كتفيك ليستا على ارتفاع واحد. لا أحد كذلك.",
+      "fit.2.no": "3",
+      "fit.2.name": "تقف مستقيمًا",
+      "fit.2.text": "صارت هناك ياقة، وهي تعرف ما فعلته برقبتك عند مكتبك.",
+      "fit.3.no": "4",
+      "fit.3.name": "الجزء الذي لا يراه أحد",
+      "fit.3.text": "بطانة حمراء. ستعرف أنها هناك، ولهذا وُضعت.",
+      "fit.4.no": "5",
+      "fit.4.name": "وها أنت ذا",
+      "fit.4.text": "تتراجع هيلين خطوة وتقول «همم» وتحرّك زرًا مليمترين.",
+      "mirror.title": "أنت ترى سترة. هي ترى ثلاثة أشياء تحتاج إلى تعديل.",
+      "mirror.text": "تستغرق التجربة أربعين دقيقة. أنت واقف وهي راكعة، ولا أحد يتحدث عن الطقس.",
+      "mirror.link": "اختر يومًا",
+      "thread.title": "الخيط الأحمر يعني: لم ينتهِ بعد",
+      "thread.text": "كل ما ما زالت هيلين تريد تغييره مخيط بالأحمر. حين يختفي الأحمر نتصل بك. يبقى خيط واحد دائمًا تحت الطيّة، ولن تقول لماذا.",
+      "prices.title": "الأسعار",
+      "prices.description": "أسعار البدلات والسترات والمعاطف والتعديلات لدى Fifth Fitting.",
+      "prices.heading": "مرة واحدة، ثم لعشرين عامًا",
+      "prices.lead": "القماش ضمن السعر. نترك دائمًا ثلاثة سنتيمترات داخل الدرزات، فللخصر حياته الخاصة.",
+      "cloth.title": "الأقمشة",
+      "cloth.description": "الأقمشة على رفوف Fifth Fitting وما يصلح له كل منها.",
+      "cloth.heading": "أربعون أزرق وأحمر واحد",
+      "cloth.lead": "نعم، كلها مختلفة. خذ ثلاثة إلى النافذة وسترى. خذ عشرة وستسكن عندنا.",
+      "book.title": "الحجز",
+      "book.description": "احجز تجربة قياس لدى Fifth Fitting.",
+      "book.heading": "قلها في جملة واحدة",
+      "book.lead": "في التجربة الأولى أحضر الحذاء الذي سترتديه والسترة التي تكرهها. كلاهما يخبرنا بالكثير.",
+      "ask.name": "اسمي",
+      "ask.contact": ". راسلوني على",
+      "ask.garment": "وأحتاج إلى",
+      "ask.which": ". وهذه هي",
+      "ask.day": "يمكنني الحضور يوم",
+      "ask.time": "الساعة",
+      "ask.note": "والمناسبة هي",
+      "ask.send": "احجز التجربة",
+      "ask.done": "شكرًا. تؤكد هيلين الموعد قبل الغد بخط يدها، فكن صبورًا مع الحروف.",
+      "shop.title": "المحل",
+      "shop.description": "أين يقع Fifth Fitting ومتى يفتح وما يسأل عنه الناس.",
+      "shop.heading": "الواجهة ذات السترة الواحدة",
+      "shop.lead": "في Cutler’s Hill، أسفل الكنيسة. نبدّل السترة حين تُباع.",
+      "hours.1.day": "من الثلاثاء إلى الجمعة",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "السبت",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "الأحد والاثنين",
+      "hours.3.time": "نخيط",
+      "faq.title": "أسئلة متكررة",
+      "faq.long.q": "كم يستغرق ذلك؟",
+      "faq.long.a": "تسعة أسابيع للبدلة. ومن أجل الزفاف تعالَ حين تعرف السنة، لا حين تعرف قائمة الطعام.",
+      "faq.fast.q": "زفافي بعد ثلاثة أسابيع.",
+      "faq.fast.a": "مبارك. تعالَ غدًا وكن لطيفًا مع هيلين.",
+      "faq.women.q": "هل تخيطون للنساء؟",
+      "faq.women.a": "لكل من له ذراعان، ومرة لزبون بذراع واحدة. أفضل سترة صنعناها على الإطلاق.",
+      "faq.old.q": "هل يمكنكم تعديل بدلة جدي؟",
+      "faq.old.a": "دائمًا تقريبًا. قماش ذلك الزمن أفضل من معظم ما يُشترى اليوم.",
+      "missing.title": "الصفحة غير موجودة",
+      "missing.description": "هذه الصفحة غير موجودة.",
+      "missing.heading": "سقطت غرزة",
+      "missing.text": "كانت هذه الصفحة مسرّجة فقط. انفكّت حين جلست.",
+      "missing.home": "العودة إلى البداية",
+      "label.size": "المقاس",
+      "label.size.v": "مقاسك",
+      "label.cloth": "القماش",
+      "label.cloth.v": "صوف",
+      "label.wash": "الغسل",
+      "label.wash.v": "أبدًا",
+      "footer.line": "في Cutler’s Hill، أسفل الكنيسة",
+      "footer.credits": "الصور مصنوعة باستخدام ChatGPT لهذا القالب. الخياطة وزبائنها من نسج الخيال.",
+      "chalk.alt": "خياطة بشعر أبيض قصير ترسم خطًا بالطبشور على قماش كحلي وبجانبها خيط أحمر",
+      "logo-pale.alt": "الشعار: Fifth Fitting مكتوب بخيط أحمر ينتهي بإبرته",
+      "fit-1.alt": "سترة كحلية على دمية في التجربة الأولى: بلا أكمام ومخيطة بخيط أبيض",
+      "fit-2.alt": "سترة كحلية على دمية في التجربة الثانية: كُمّ واحد مثبّت بالدبابيس",
+      "fit-3.alt": "سترة كحلية على دمية في التجربة الثالثة: ياقة وخيط أحمر على الحافة",
+      "fit-4.alt": "سترة كحلية على دمية في التجربة الرابعة: تظهر البطانة الحمراء",
+      "fit-5.alt": "سترة كحلية على دمية في التجربة الخامسة: السترة جاهزة",
+      "needle.alt": "إبرة بخيط أحمر في قماش كحلي",
+      "mirror.alt": "الخياطة تثبّت ظهر سترة بالدبابيس بينما ينظر رجل في ثلاث مرايا",
+      "cloth.alt": "رفوف مليئة بلفائف قماش زرقاء ورمادية ولفافة حمراء وحيدة",
+      "shop.alt": "محل أزرق داكن في شارع حجري قديم عند الغسق، وفي واجهته سترة واحدة مضاءة",
+      "rows.110-g": "110 غ",
+      "rows.240-g": "240 غ",
+      "rows.280-g": "280 غ",
+      "rows.320-g": "320 غ",
+      "rows.370-g": "370 غ",
+      "rows.620-g": "620 غ",
+      "rows.a-suit": "بدلة",
+      "rows.jacket-and-trousers-nine-weeks": "سترة وبنطال، تسعة أسابيع",
+      "rows.a-jacket": "سترة",
+      "rows.lined-with-one-red-thread": "مبطّنة، بخيط أحمر واحد",
+      "rows.a-coat": "معطف",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "قماش ثقيل يصل إلى الركبة أو أبعد",
+      "rows.trousers": "بنطال",
+      "rows.they-stay-up-without-a-belt": "يثبت من دون حزام",
+      "rows.a-dress": "فستان",
+      "rows.with-pockets-real-ones": "بجيوب. حقيقية",
+      "rows.something-old-made-to-fit": "قطعة قديمة تُعدّل على المقاس",
+      "rows.we-look-at-it-first-then-we-say": "ننظر إليها أولًا ثم نذكر السعر",
+      "rows.night-blue-wool": "صوف أزرق ليلي",
+      "rows.the-first-suit-and-the-last-one": "البدلة الأولى والأخيرة",
+      "rows.grey-flannel": "فلانيل رمادي",
+      "rows.winter-offices-being-trusted": "الشتاء والمكاتب وكسب الثقة",
+      "rows.thin-navy-twill": "تويل كحلي رقيق",
+      "rows.summer-weddings-second-dances": "أعراس الصيف والرقصة الثانية",
+      "rows.black-coat-cloth": "قماش معاطف أسود",
+      "rows.wind-from-the-side": "الريح من الجانب",
+      "rows.white-linen": "كتان أبيض",
+      "rows.people-who-do-not-spill": "لمن لا يسكبون شيئًا",
+      "rows.the-red-one": "الأحمر",
+      "rows.linings-one-customer-had-trousers-made-of-it": "للبطانات. طلب أحد الزبائن بنطالًا منه",
+      "rows.the-first-for-measuring": "الأولى، لأخذ المقاسات",
+      "rows.the-next-one": "التالية",
+      "rows.the-last-one": "الأخيرة",
+      "rows.asked": "قيد الطلب",
+      "rows.confirmed": "مؤكد",
+      "rows.pinned": "مثبّت بالدبابيس",
+      "rows.collected": "تم الاستلام"
+    },
+    "zh-CN": {
+      "site.name": "Fifth Fitting",
+      "home.title": "工作台",
+      "home.description": "Fifth Fitting 裁缝店，每件衣服都要在您身上试五次，才算是您的。",
+      "hero.title": "第五次，刚刚好",
+      "hero.text": "别的裁缝试两次就停手。Helen 一直不明白他们怎么睡得着。",
+      "fit.0.no": "1",
+      "fit.0.name": "您看起来糟透了",
+      "fit.0.text": "没有袖子，没有领子，到处是白线。人人都吓一跳。这很正常。",
+      "fit.1.no": "2",
+      "fit.1.name": "一只袖子",
+      "fit.1.text": "袖子装上，又拆下。您会发现自己的肩膀不一样高。谁的都不一样高。",
+      "fit.2.no": "3",
+      "fit.2.name": "您站直了",
+      "fit.2.text": "现在有领子了，它知道您在书桌前对脖子做了什么。",
+      "fit.3.no": "4",
+      "fit.3.name": "谁也看不见的地方",
+      "fit.3.text": "红色里衬。您知道它在，这就是它的意义。",
+      "fit.4.no": "5",
+      "fit.4.name": "这就是您了",
+      "fit.4.text": "Helen 退后一步，说了声“嗯”，把一颗扣子挪了两毫米。",
+      "mirror.title": "您看到一件外套，她看到三处要改。",
+      "mirror.text": "一次试衣四十分钟。您站着，她跪着，谁也不聊天气。",
+      "mirror.link": "选个日子",
+      "thread.title": "红线的意思是：还没完成",
+      "thread.text": "Helen 还想改的地方，都用红线缝着。红线没了，我们就给您打电话。总有一根留在翻领下面，她不肯说为什么。",
+      "prices.title": "价格",
+      "prices.description": "Fifth Fitting 的西装、外套、大衣和改衣价格。",
+      "prices.heading": "做一次，穿二十年",
+      "prices.lead": "价格含布料。缝份里总留三厘米，因为腰围也有自己的人生。",
+      "cloth.title": "布料",
+      "cloth.description": "Fifth Fitting 架上的布料，以及各自适合做什么。",
+      "cloth.heading": "四十种蓝，一种红",
+      "cloth.lead": "是的，每种都不一样。拿三块到窗边看就明白了。拿十块，您就得住下了。",
+      "book.title": "预约",
+      "book.description": "预约 Fifth Fitting 试衣。",
+      "book.heading": "一句话说清楚",
+      "book.lead": "第一次试衣，请带上您要穿的鞋和您讨厌的那件外套。两样都能告诉我们很多。",
+      "ask.name": "我叫",
+      "ask.contact": "。请写信到",
+      "ask.garment": "，我需要",
+      "ask.which": "。这次是",
+      "ask.day": "我能来的日子是",
+      "ask.time": "，时间",
+      "ask.note": "是为了",
+      "ask.send": "预约试衣",
+      "ask.done": "谢谢。Helen 明天前会亲手写信确认，字迹请多包涵。",
+      "shop.title": "店铺",
+      "shop.description": "Fifth Fitting 的地址、营业时间和常见问题。",
+      "shop.heading": "橱窗里只有一件外套",
+      "shop.lead": "Cutler’s Hill，教堂下方。外套卖掉了，我们才换新的。",
+      "hours.1.day": "周二至周五",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "周六",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "周日和周一",
+      "hours.3.time": "我们在缝衣",
+      "faq.title": "常见问题",
+      "faq.long.q": "要多久？",
+      "faq.long.a": "一套西装九周。婚礼的话，定下年份就来，别等菜单定好才来。",
+      "faq.fast.q": "我三周后就结婚了。",
+      "faq.fast.a": "恭喜。明天就来，对 Helen 好一点。",
+      "faq.women.q": "你们给女士做衣服吗？",
+      "faq.women.a": "只要有两只胳膊都做，还给一位独臂客人做过一次。那是我们做过最好的外套。",
+      "faq.old.q": "能改我祖父的西装吗？",
+      "faq.old.a": "几乎都可以。那时的布料，比现在能买到的大多数都好。",
+      "missing.title": "找不到页面",
+      "missing.description": "此页面不存在。",
+      "missing.heading": "掉了一针",
+      "missing.text": "这一页只是疏缝的，您一坐下就散了。",
+      "missing.home": "回到开头",
+      "label.size": "尺码",
+      "label.size.v": "您的",
+      "label.cloth": "布料",
+      "label.cloth.v": "羊毛",
+      "label.wash": "水洗",
+      "label.wash.v": "绝不",
+      "footer.line": "Cutler’s Hill，教堂下方",
+      "footer.credits": "照片由 ChatGPT 为此模板制作。裁缝和客人均为虚构。",
+      "chalk.alt": "一位白色短发的裁缝在藏青布上画粉线，身旁有一根红线",
+      "logo-pale.alt": "标志：用红线写成的 Fifth Fitting，线尾穿在针上",
+      "fit-1.alt": "人台上的藏青外套，第一次试衣：没有袖子，用白线缝着",
+      "fit-2.alt": "人台上的藏青外套，第二次试衣：别上了一只袖子",
+      "fit-3.alt": "人台上的藏青外套，第三次试衣：有了领子，边缘缝着红线",
+      "fit-4.alt": "人台上的藏青外套，第四次试衣：露出红色里衬",
+      "fit-5.alt": "人台上的藏青外套，第五次试衣：成衣",
+      "needle.alt": "藏青布上一枚穿着红线的针",
+      "mirror.alt": "裁缝在别外套后背，男士正看着三面镜子",
+      "cloth.alt": "架上满是蓝色和灰色布卷，只有一卷红色",
+      "shop.alt": "黄昏的老石街上一家深蓝色店铺，橱窗里亮着一件外套",
+      "rows.110-g": "110 克",
+      "rows.240-g": "240 克",
+      "rows.280-g": "280 克",
+      "rows.320-g": "320 克",
+      "rows.370-g": "370 克",
+      "rows.620-g": "620 克",
+      "rows.a-suit": "一套西装",
+      "rows.jacket-and-trousers-nine-weeks": "外套和长裤，九周",
+      "rows.a-jacket": "一件外套",
+      "rows.lined-with-one-red-thread": "带里衬，留一根红线",
+      "rows.a-coat": "一件大衣",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "厚重布料，长及膝盖或更长",
+      "rows.trousers": "一条长裤",
+      "rows.they-stay-up-without-a-belt": "不系皮带也不会掉",
+      "rows.a-dress": "一条连衣裙",
+      "rows.with-pockets-real-ones": "有口袋，真口袋",
+      "rows.something-old-made-to-fit": "旧衣改合身",
+      "rows.we-look-at-it-first-then-we-say": "先看衣服，再报价",
+      "rows.night-blue-wool": "夜蓝羊毛",
+      "rows.the-first-suit-and-the-last-one": "第一套西装，也是最后一套",
+      "rows.grey-flannel": "灰色法兰绒",
+      "rows.winter-offices-being-trusted": "冬天、办公室、让人信任",
+      "rows.thin-navy-twill": "薄款藏青斜纹",
+      "rows.summer-weddings-second-dances": "夏日婚礼、第二支舞",
+      "rows.black-coat-cloth": "黑色大衣呢",
+      "rows.wind-from-the-side": "侧面来的风",
+      "rows.white-linen": "白色亚麻",
+      "rows.people-who-do-not-spill": "从不弄洒东西的人",
+      "rows.the-red-one": "那块红的",
+      "rows.linings-one-customer-had-trousers-made-of-it": "做里衬。有位客人拿它做了条裤子",
+      "rows.the-first-for-measuring": "第一次，量尺寸",
+      "rows.the-next-one": "下一次",
+      "rows.the-last-one": "最后一次",
+      "rows.asked": "已询问",
+      "rows.confirmed": "已确认",
+      "rows.pinned": "已别针",
+      "rows.collected": "已取走"
+    },
+    "zh-TW": {
+      "site.name": "Fifth Fitting",
+      "home.title": "工作台",
+      "home.description": "Fifth Fitting 裁縫店，每件衣服都要在您身上試五次，才算是您的。",
+      "hero.title": "第五次，剛剛好",
+      "hero.text": "別的裁縫試兩次就停手。Helen 一直不明白他們怎麼睡得著。",
+      "fit.0.no": "1",
+      "fit.0.name": "您看起來糟透了",
+      "fit.0.text": "沒有袖子，沒有領子，到處是白線。人人都嚇一跳。這很正常。",
+      "fit.1.no": "2",
+      "fit.1.name": "一只袖子",
+      "fit.1.text": "袖子裝上，又拆下。您會發現自己的肩膀不一樣高。誰的都不一樣高。",
+      "fit.2.no": "3",
+      "fit.2.name": "您站直了",
+      "fit.2.text": "現在有領子了，它知道您在書桌前對脖子做了什麼。",
+      "fit.3.no": "4",
+      "fit.3.name": "誰也看不見的地方",
+      "fit.3.text": "紅色裡襯。您知道它在，這就是它的意義。",
+      "fit.4.no": "5",
+      "fit.4.name": "這就是您了",
+      "fit.4.text": "Helen 退後一步，說了聲「嗯」，把一顆釦子挪了兩公釐。",
+      "mirror.title": "您看到一件外套，她看到三處要改。",
+      "mirror.text": "一次試衣四十分鐘。您站著，她跪著，誰也不聊天氣。",
+      "mirror.link": "選個日子",
+      "thread.title": "紅線的意思是：還沒完成",
+      "thread.text": "Helen 還想改的地方，都用紅線縫著。紅線沒了，我們就給您打電話。總有一根留在翻領下面，她不肯說為什麼。",
+      "prices.title": "價格",
+      "prices.description": "Fifth Fitting 的西裝、外套、大衣和改衣價格。",
+      "prices.heading": "做一次，穿二十年",
+      "prices.lead": "價格含布料。縫份裡總留三公分，因為腰圍也有自己的人生。",
+      "cloth.title": "布料",
+      "cloth.description": "Fifth Fitting 架上的布料，以及各自適合做什麼。",
+      "cloth.heading": "四十種藍，一種紅",
+      "cloth.lead": "是的，每種都不一樣。拿三塊到窗邊看就明白了。拿十塊，您就得住下了。",
+      "book.title": "預約",
+      "book.description": "預約 Fifth Fitting 試衣。",
+      "book.heading": "一句話說清楚",
+      "book.lead": "第一次試衣，請帶上您要穿的鞋和您討厭的那件外套。兩樣都能告訴我們很多。",
+      "ask.name": "我叫",
+      "ask.contact": "。請寫信到",
+      "ask.garment": "，我需要",
+      "ask.which": "。這次是",
+      "ask.day": "我能來的日子是",
+      "ask.time": "，時間",
+      "ask.note": "是為了",
+      "ask.send": "預約試衣",
+      "ask.done": "謝謝。Helen 明天前會親手寫信確認，字跡請多包涵。",
+      "shop.title": "店鋪",
+      "shop.description": "Fifth Fitting 的地址、營業時間和常見問題。",
+      "shop.heading": "櫥窗裡只有一件外套",
+      "shop.lead": "Cutler’s Hill，教堂下方。外套賣掉了，我們才換新的。",
+      "hours.1.day": "週二至週五",
+      "hours.1.time": "9:00–18:00",
+      "hours.2.day": "週六",
+      "hours.2.time": "9:00–13:00",
+      "hours.3.day": "週日和週一",
+      "hours.3.time": "我們在縫衣",
+      "faq.title": "常見問題",
+      "faq.long.q": "要多久？",
+      "faq.long.a": "一套西裝九週。婚禮的話，定下年份就來，別等菜單定好才來。",
+      "faq.fast.q": "我三週後就結婚了。",
+      "faq.fast.a": "恭喜。明天就來，對 Helen 好一點。",
+      "faq.women.q": "你們給女士做衣服嗎？",
+      "faq.women.a": "只要有兩只手臂都做，還給一位獨臂客人做過一次。那是我們做過最好的外套。",
+      "faq.old.q": "能改我祖父的西裝嗎？",
+      "faq.old.a": "幾乎都可以。那時的布料，比現在能買到的大多數都好。",
+      "missing.title": "找不到頁面",
+      "missing.description": "此頁面不存在。",
+      "missing.heading": "掉了一針",
+      "missing.text": "這一頁只是疏縫的，您一坐下就散了。",
+      "missing.home": "回到開頭",
+      "label.size": "尺碼",
+      "label.size.v": "您的",
+      "label.cloth": "布料",
+      "label.cloth.v": "羊毛",
+      "label.wash": "水洗",
+      "label.wash.v": "絕不",
+      "footer.line": "Cutler’s Hill，教堂下方",
+      "footer.credits": "照片由 ChatGPT 為此範本製作。裁縫和客人均為虛構。",
+      "chalk.alt": "一位白色短髮的裁縫在藏青布上畫粉線，身旁有一根紅線",
+      "logo-pale.alt": "標誌：用紅線寫成的 Fifth Fitting，線尾穿在針上",
+      "fit-1.alt": "人台上的藏青外套，第一次試衣：沒有袖子，用白線縫著",
+      "fit-2.alt": "人台上的藏青外套，第二次試衣：別上了一只袖子",
+      "fit-3.alt": "人台上的藏青外套，第三次試衣：有了領子，邊緣縫著紅線",
+      "fit-4.alt": "人台上的藏青外套，第四次試衣：露出紅色裡襯",
+      "fit-5.alt": "人台上的藏青外套，第五次試衣：成衣",
+      "needle.alt": "藏青布上一枚穿著紅線的針",
+      "mirror.alt": "裁縫在別外套後背，男士正看著三面鏡子",
+      "cloth.alt": "架上滿是藍色和灰色布捲，只有一捲紅色",
+      "shop.alt": "黃昏的老石街上一家深藍色店鋪，櫥窗裡亮著一件外套",
+      "rows.110-g": "110 克",
+      "rows.240-g": "240 克",
+      "rows.280-g": "280 克",
+      "rows.320-g": "320 克",
+      "rows.370-g": "370 克",
+      "rows.620-g": "620 克",
+      "rows.a-suit": "一套西裝",
+      "rows.jacket-and-trousers-nine-weeks": "外套和長褲，九週",
+      "rows.a-jacket": "一件外套",
+      "rows.lined-with-one-red-thread": "帶裡襯，留一根紅線",
+      "rows.a-coat": "一件大衣",
+      "rows.heavy-cloth-down-to-the-knee-or-further": "厚重布料，長及膝蓋或更長",
+      "rows.trousers": "一條長褲",
+      "rows.they-stay-up-without-a-belt": "不繫皮帶也不會掉",
+      "rows.a-dress": "一件洋裝",
+      "rows.with-pockets-real-ones": "有口袋，真口袋",
+      "rows.something-old-made-to-fit": "舊衣改合身",
+      "rows.we-look-at-it-first-then-we-say": "先看衣服，再報價",
+      "rows.night-blue-wool": "夜藍羊毛",
+      "rows.the-first-suit-and-the-last-one": "第一套西裝，也是最後一套",
+      "rows.grey-flannel": "灰色法蘭絨",
+      "rows.winter-offices-being-trusted": "冬天、辦公室、讓人信任",
+      "rows.thin-navy-twill": "薄款藏青斜紋",
+      "rows.summer-weddings-second-dances": "夏日婚禮、第二支舞",
+      "rows.black-coat-cloth": "黑色大衣呢",
+      "rows.wind-from-the-side": "側面來的風",
+      "rows.white-linen": "白色亞麻",
+      "rows.people-who-do-not-spill": "從不弄灑東西的人",
+      "rows.the-red-one": "那塊紅的",
+      "rows.linings-one-customer-had-trousers-made-of-it": "做裡襯。有位客人拿它做了條褲子",
+      "rows.the-first-for-measuring": "第一次，量尺寸",
+      "rows.the-next-one": "下一次",
+      "rows.the-last-one": "最後一次",
+      "rows.asked": "已詢問",
+      "rows.confirmed": "已確認",
+      "rows.pinned": "已別針",
+      "rows.collected": "已取走"
+    }
+  }
+}

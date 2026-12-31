@@ -1,0 +1,200 @@
+{
+  "step-2": {
+    "label": "Step-2",
+    "shape": "wide",
+    "shows": "the step back, part 2",
+    "search": "",
+    "file": "step-2-a7926afc.webp",
+    "alt": "It goes on going back",
+    "decorative": false
+  },
+  "step-3": {
+    "label": "Step-3",
+    "shape": "wide",
+    "shows": "the step back, part 3",
+    "search": "",
+    "file": "step-3-a391e9d2.webp",
+    "alt": "It goes on going back",
+    "decorative": false
+  },
+  "step-4": {
+    "label": "Step-4",
+    "shape": "wide",
+    "shows": "the step back, part 4",
+    "search": "",
+    "file": "step-4-5d3842b5.webp",
+    "alt": "It goes on going back",
+    "decorative": false
+  },
+  "step-moves": {
+    "label": "Step-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "step-moves-68396a7b.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "step-2-moves": {
+    "label": "Step-2-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "step-2-moves-68396a7b.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "step-3-moves": {
+    "label": "Step-3-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "step-3-moves-68396a7b.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "step-4-moves": {
+    "label": "Step-4-moves",
+    "shape": "wide",
+    "shows": "how it moves",
+    "search": "",
+    "file": "step-4-moves-2f13e5c5.webp",
+    "alt": "For the page only: how the film moves",
+    "decorative": false
+  },
+  "step": {
+    "label": "Step",
+    "shape": "wide",
+    "shows": "the step back",
+    "search": "",
+    "file": "step-cf7ffebc.webp",
+    "alt": "Thick orange and blue paint from very near, then the whole painting of a harbour in the rain, then the large room it hangs in",
+    "decorative": false
+  },
+  "harbour": {
+    "label": "Harbour",
+    "shape": "wide",
+    "shows": "the harbour",
+    "search": "",
+    "file": "harbour-626cc230.webp",
+    "alt": "A painting of a harbour in a storm in blue, white, black and orange",
+    "decorative": false
+  },
+  "jug": {
+    "label": "Jug",
+    "shape": "square",
+    "shows": "the jug",
+    "search": "",
+    "file": "jug-19ec9574.webp",
+    "alt": "A painting of a blue jug and three lemons on green",
+    "decorative": false
+  },
+  "coat": {
+    "label": "Coat",
+    "shape": "tall",
+    "shows": "the raincoat",
+    "search": "",
+    "file": "coat-79aec025.webp",
+    "alt": "A painted portrait of an old woman with short grey hair in a yellow raincoat",
+    "decorative": false
+  },
+  "pool": {
+    "label": "Pool",
+    "shape": "wide",
+    "shows": "the pool",
+    "search": "",
+    "file": "pool-203daefc.webp",
+    "alt": "A painting of a lit swimming pool at night",
+    "decorative": false
+  },
+  "chair": {
+    "label": "Chair",
+    "shape": "tall",
+    "shows": "the chair",
+    "search": "",
+    "file": "chair-3d5146cc.webp",
+    "alt": "A painting of a red chair with a blue shadow",
+    "decorative": false
+  },
+  "dog": {
+    "label": "Dog",
+    "shape": "square",
+    "shows": "the dog",
+    "search": "",
+    "file": "dog-2297da96.webp",
+    "alt": "A painting of a black dog curled up on a red and white striped blanket",
+    "decorative": false
+  },
+  "near": {
+    "label": "Near",
+    "shape": "wide",
+    "shows": "five visitors",
+    "search": "",
+    "file": "near-a5f4138b.webp",
+    "alt": "Five visitors stand at five distances from a very large painting",
+    "decorative": false
+  },
+  "hang": {
+    "label": "Hang",
+    "shape": "tall",
+    "shows": "hanging",
+    "search": "",
+    "file": "hang-2b72fa90.webp",
+    "alt": "A woman in white gloves hangs the painting of the red chair straight with a level",
+    "decorative": false
+  },
+  "studio": {
+    "label": "Studio",
+    "shape": "tall",
+    "shows": "the painter",
+    "search": "",
+    "file": "studio-4fdd5922.webp",
+    "alt": "A painter wipes his knife in front of an unfinished canvas",
+    "decorative": false
+  },
+  "logo": {
+    "label": "Logo",
+    "shape": "wide",
+    "shows": "the logo",
+    "search": "",
+    "file": "logo-77934aa5.webp",
+    "alt": "The logo: an old woman in a yellow coat leans in to look at a painting, and the name",
+    "decorative": false
+  },
+  "wall": {
+    "label": "Wall",
+    "shape": "wide",
+    "shows": "the wall",
+    "search": "",
+    "file": "wall-f2b6189c.webp",
+    "alt": "A grey plaster wall",
+    "decorative": false
+  },
+  "wall-blue": {
+    "label": "Wall-blue",
+    "shape": "wide",
+    "shows": "the blue wall",
+    "search": "",
+    "file": "wall-blue-50b7e990.webp",
+    "alt": "A blue plaster wall",
+    "decorative": false
+  },
+  "scale": {
+    "label": "Scale",
+    "shape": "wide",
+    "shows": "six works on one wall",
+    "search": "",
+    "file": "scale-3728b336.webp",
+    "alt": "Six paintings side by side on a grey wall: one five metres wide, the smallest forty centimetres",
+    "decorative": false
+  },
+  "plan": {
+    "label": "Plan",
+    "shape": "wide",
+    "shows": "the floor plan",
+    "search": "",
+    "file": "plan-ffe8ad9b.webp",
+    "alt": "A floor plan with four rooms, six numbered works and a dotted way through them",
+    "decorative": false
+  }
+}

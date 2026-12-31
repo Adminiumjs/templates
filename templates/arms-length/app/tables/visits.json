@@ -1,0 +1,122 @@
+{
+  "ref": "visits",
+  "label": {
+    "en-US": "Visit"
+  },
+  "labelPlural": {
+    "en-US": "Visits"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "date",
+      "label": {
+        "en-US": "Day"
+      }
+    },
+    {
+      "ref": "time",
+      "type": "enum",
+      "enum": [
+        "11:00",
+        "12:30",
+        "14:00",
+        "15:30",
+        "17:00"
+      ],
+      "label": {
+        "en-US": "Time"
+      }
+    },
+    {
+      "ref": "people",
+      "type": "enum",
+      "enum": [
+        "Just me",
+        "Two",
+        "Three to five",
+        "A school class"
+      ],
+      "label": {
+        "en-US": "People"
+      }
+    },
+    {
+      "ref": "reason",
+      "type": "enum",
+      "enum": [
+        "Just looking",
+        "One work in particular",
+        "I would like to buy",
+        "I paint"
+      ],
+      "label": {
+        "en-US": "What brings you"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Which work, or anything else"
+      }
+    },
+    {
+      "ref": "state",
+      "type": "enum",
+      "enum": [
+        "Asked",
+        "Confirmed",
+        "Been here"
+      ],
+      "default": "Asked",
+      "label": {
+        "en-US": "State"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

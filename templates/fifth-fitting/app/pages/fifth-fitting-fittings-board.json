@@ -1,0 +1,22 @@
+{
+  "ref": "fifth-fitting-fittings-board",
+  "template": "page-board",
+  "title": {
+    "key": "fifth-fitting.fittings-board",
+    "fallback": "Fittings"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "scissors",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "fittings"
+  },
+  "config": {
+    "board": {
+      "column": "state",
+      "title": "name"
+    }
+  }
+}

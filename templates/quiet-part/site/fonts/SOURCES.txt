@@ -1,0 +1,2 @@
+rethink-sans-400.woff2 https://raw.githubusercontent.com/hans-thiessen/Rethink-Sans/main/fonts/webfonts/RethinkSans-Regular.woff2
+rethink-sans-500.woff2 https://raw.githubusercontent.com/hans-thiessen/Rethink-Sans/main/fonts/webfonts/RethinkSans-Medium.woff2

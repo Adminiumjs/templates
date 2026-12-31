@@ -1,0 +1,22 @@
+{
+  "ref": "arms-length-visits-board",
+  "template": "page-board",
+  "title": {
+    "key": "arms-length.visits-board",
+    "fallback": "Visits"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "calendar",
+    "order": 0
+  },
+  "bindings": {
+    "rows": "visits"
+  },
+  "config": {
+    "board": {
+      "column": "state",
+      "title": "name"
+    }
+  }
+}

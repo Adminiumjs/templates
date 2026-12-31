@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "fifth-fitting",
+  "name": "Fifth Fitting",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "fifth-fitting.description",
+    "fallback": "A tailor: what a suit costs, the cloths on the shelf, and fittings with day and time."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.31"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Fifth Fitting"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

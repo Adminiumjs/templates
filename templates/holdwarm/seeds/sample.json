@@ -1,0 +1,74 @@
+{
+  "format": "adminium.sample/1",
+  "app": "holdwarm",
+  "tables": [
+    {
+      "ref": "orders",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "bottle": "Whole",
+          "colour": "Red",
+          "copies": "25",
+          "print": "Our logo",
+          "day": "2027-02-10",
+          "note": "For the rowing club. The cox wants a bigger one."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "bottle": "Half",
+          "colour": "Bare steel",
+          "copies": "10",
+          "print": "A name on each one",
+          "day": "2027-01-28",
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "bottle": "A mix",
+          "colour": "A mix",
+          "copies": "50",
+          "print": "Our logo",
+          "day": "2027-03-01",
+          "note": "Night shift gets the red ones, please."
+        }
+      ]
+    },
+    {
+      "ref": "bottles",
+      "rows": [
+        {
+          "name": "Half",
+          "notes": "Fits a coat pocket, a pram and most bad moods",
+          "holds": "350 ml, 14 hours hot",
+          "price": 29,
+          "rank": 10
+        },
+        {
+          "name": "Whole",
+          "notes": "The one everybody ends up with",
+          "holds": "500 ml, 24 hours hot",
+          "price": 36,
+          "rank": 20
+        },
+        {
+          "name": "Double",
+          "notes": "For two people, or one long shift",
+          "holds": "1 litre, 30 hours hot",
+          "price": 46,
+          "rank": 30
+        },
+        {
+          "name": "Spare lid",
+          "notes": "Because you will leave one on a train",
+          "holds": "Fits all three",
+          "price": 9,
+          "rank": 40
+        }
+      ]
+    }
+  ]
+}

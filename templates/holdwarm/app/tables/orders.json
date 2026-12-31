@@ -1,0 +1,138 @@
+{
+  "ref": "orders",
+  "label": {
+    "en-US": "Order"
+  },
+  "labelPlural": {
+    "en-US": "Orders"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "bottle",
+      "type": "enum",
+      "enum": [
+        "Half",
+        "Whole",
+        "Double",
+        "A mix"
+      ],
+      "label": {
+        "en-US": "Bottle"
+      }
+    },
+    {
+      "ref": "colour",
+      "type": "enum",
+      "enum": [
+        "Red",
+        "White",
+        "Ice blue",
+        "Bare steel",
+        "Night blue",
+        "A mix"
+      ],
+      "label": {
+        "en-US": "Colour"
+      }
+    },
+    {
+      "ref": "copies",
+      "type": "enum",
+      "enum": [
+        "10",
+        "25",
+        "50",
+        "100",
+        "More than 100"
+      ],
+      "label": {
+        "en-US": "How many"
+      }
+    },
+    {
+      "ref": "print",
+      "type": "enum",
+      "enum": [
+        "Our logo",
+        "A name on each one",
+        "Nothing"
+      ],
+      "label": {
+        "en-US": "On the bottle"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "date",
+      "label": {
+        "en-US": "Needed on"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "Anything else"
+      }
+    },
+    {
+      "ref": "state",
+      "type": "enum",
+      "enum": [
+        "Asked",
+        "Drawing sent",
+        "Engraving",
+        "On its way",
+        "Arrived"
+      ],
+      "default": "Asked",
+      "label": {
+        "en-US": "State"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

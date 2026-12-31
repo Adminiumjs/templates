@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 1,
+  "key": "quiet-part",
+  "name": "Quiet Part",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "local",
+    "name": "Local"
+  },
+  "license": "UNLICENSED",
+  "description": {
+    "key": "quiet-part.description",
+    "fallback": "A maker of headphones and speakers that can be repaired: its range, every spare part with a price, and repairs."
+  },
+  "categories": [
+    "operations"
+  ],
+  "compatibility": {
+    "minAdminiumVersion": "0.4.31"
+  },
+  "frontends": [
+    {
+      "side": "staff",
+      "kind": "none"
+    }
+  ],
+  "navGroups": [
+    {
+      "key": "main",
+      "label": {
+        "en-US": "Quiet Part"
+      },
+      "order": 1
+    }
+  ],
+  "prefixed": true
+}

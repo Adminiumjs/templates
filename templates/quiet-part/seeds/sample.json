@@ -1,0 +1,120 @@
+{
+  "format": "adminium.sample/1",
+  "app": "quiet-part",
+  "tables": [
+    {
+      "ref": "repairs",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "thing": "Headphones",
+          "fault": "A cushion is worn",
+          "wish": "Send me the part",
+          "day": "2027-01-18",
+          "note": "The left one. The cat likes the left one."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "thing": "Window speaker",
+          "fault": "It crackles",
+          "wish": "Repair it for me",
+          "day": "2027-01-20",
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "thing": "Headphones",
+          "fault": "I would like to look inside",
+          "wish": "Show me how, at the counter",
+          "day": "2027-01-25",
+          "note": "My daughter is nine and has questions."
+        }
+      ]
+    },
+    {
+      "ref": "parts",
+      "rows": [
+        {
+          "name": "Outer plate",
+          "notes": "Matt graphite, three holes, one cat",
+          "price": 9,
+          "rank": 1
+        },
+        {
+          "name": "Cushion",
+          "notes": "Pull off, push on",
+          "price": 12,
+          "rank": 2
+        },
+        {
+          "name": "Battery",
+          "notes": "Thirty hours, about four years",
+          "price": 14,
+          "rank": 3
+        },
+        {
+          "name": "Driver",
+          "notes": "Left and right are the same",
+          "price": 22,
+          "rank": 4
+        },
+        {
+          "name": "Circuit board",
+          "notes": "For the brave. We help on the phone",
+          "price": 29,
+          "rank": 5
+        },
+        {
+          "name": "Blue cable",
+          "notes": "1.5 metres. It is blue so you find it",
+          "price": 11,
+          "rank": 6
+        },
+        {
+          "name": "Head band",
+          "notes": "Bends, comes back",
+          "price": 19,
+          "rank": 7
+        },
+        {
+          "name": "Six screws",
+          "notes": "You will lose two",
+          "price": 2,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "ref": "products",
+      "rows": [
+        {
+          "name": "Headphones",
+          "notes": "Over the ear, thirty hours, three screws a side",
+          "price": 189,
+          "rank": 1
+        },
+        {
+          "name": "Window speaker",
+          "notes": "For a room and a half",
+          "price": 149,
+          "rank": 2
+        },
+        {
+          "name": "Charging plate",
+          "notes": "For all three, and for your phone",
+          "price": 39,
+          "rank": 3
+        },
+        {
+          "name": "Earphones",
+          "notes": "Smaller. You can still open them, with better light",
+          "price": 129,
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}

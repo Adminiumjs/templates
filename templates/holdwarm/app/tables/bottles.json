@@ -1,0 +1,57 @@
+{
+  "ref": "bottles",
+  "label": {
+    "en-US": "Bottle"
+  },
+  "labelPlural": {
+    "en-US": "Bottles"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Bottle"
+      }
+    },
+    {
+      "ref": "notes",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "What it is for"
+      }
+    },
+    {
+      "ref": "holds",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Holds"
+      }
+    },
+    {
+      "ref": "price",
+      "type": "money",
+      "scale": 2,
+      "label": {
+        "en-US": "Price"
+      }
+    },
+    {
+      "ref": "rank",
+      "type": "int",
+      "label": {
+        "en-US": "Place in the list"
+      }
+    }
+  ]
+}

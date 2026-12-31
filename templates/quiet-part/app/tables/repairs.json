@@ -1,0 +1,124 @@
+{
+  "ref": "repairs",
+  "label": {
+    "en-US": "Repair"
+  },
+  "labelPlural": {
+    "en-US": "Repairs"
+  },
+  "keyField": "name",
+  "columns": [
+    {
+      "ref": "id",
+      "type": "int",
+      "role": "pk"
+    },
+    {
+      "ref": "name",
+      "type": "text",
+      "maxLength": 80,
+      "label": {
+        "en-US": "Name"
+      }
+    },
+    {
+      "ref": "contact",
+      "type": "text",
+      "maxLength": 254,
+      "rules": {
+        "validation": {
+          "format": "email"
+        },
+        "normalize": "email"
+      },
+      "label": {
+        "en-US": "E-mail"
+      }
+    },
+    {
+      "ref": "thing",
+      "type": "enum",
+      "enum": [
+        "Headphones",
+        "Window speaker",
+        "Charging plate",
+        "Earphones"
+      ],
+      "label": {
+        "en-US": "Which one"
+      }
+    },
+    {
+      "ref": "fault",
+      "type": "enum",
+      "enum": [
+        "One side is silent",
+        "It crackles",
+        "The battery is tired",
+        "A cushion is worn",
+        "It got wet",
+        "I dropped it",
+        "I would like to look inside"
+      ],
+      "label": {
+        "en-US": "What is wrong"
+      }
+    },
+    {
+      "ref": "wish",
+      "type": "enum",
+      "enum": [
+        "Send me the part",
+        "Repair it for me",
+        "Show me how, at the counter"
+      ],
+      "label": {
+        "en-US": "What would you like"
+      }
+    },
+    {
+      "ref": "day",
+      "type": "date",
+      "label": {
+        "en-US": "When does it suit you"
+      }
+    },
+    {
+      "ref": "note",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "label": {
+        "en-US": "How did it happen"
+      }
+    },
+    {
+      "ref": "state",
+      "type": "enum",
+      "enum": [
+        "Asked",
+        "Part sent",
+        "On the bench",
+        "Back home"
+      ],
+      "default": "Asked",
+      "label": {
+        "en-US": "State"
+      }
+    },
+    {
+      "ref": "confirmed",
+      "type": "bool",
+      "default": false,
+      "label": {
+        "en-US": "Confirmed"
+      }
+    },
+    {
+      "ref": "created_at",
+      "type": "timestamptz",
+      "role": "created_at",
+      "default": "now"
+    }
+  ]
+}

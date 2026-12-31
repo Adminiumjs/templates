@@ -1,0 +1,85 @@
+{
+  "format": "adminium.sample/1",
+  "app": "arms-length",
+  "tables": [
+    {
+      "ref": "visits",
+      "rows": [
+        {
+          "name": "Ada Example",
+          "contact": "ada@example.com",
+          "day": "2027-01-15",
+          "time": "14:00",
+          "people": "Two",
+          "reason": "One work in particular",
+          "note": "The chair. My husband says no. He should see it."
+        },
+        {
+          "name": "Ben Sample",
+          "contact": "ben@example.org",
+          "day": "2027-01-16",
+          "time": "11:00",
+          "people": "Just me",
+          "reason": "I paint",
+          "note": ""
+        },
+        {
+          "name": "Chloé Test",
+          "contact": "chloe@example.net",
+          "day": "2027-01-22",
+          "time": "12:30",
+          "people": "A school class",
+          "reason": "Just looking",
+          "note": "Twenty-two children, all of them ten."
+        }
+      ]
+    },
+    {
+      "ref": "works",
+      "rows": [
+        {
+          "name": "Harbour, weather",
+          "notes": "Idris Calloway, 2026. Oil on canvas",
+          "size": "500 × 310 cm",
+          "price": 48000,
+          "rank": 10
+        },
+        {
+          "name": "My mother does not want to be painted",
+          "notes": "Jun Okabe, 2025. Oil on canvas",
+          "size": "120 × 150 cm",
+          "price": 9400,
+          "rank": 20
+        },
+        {
+          "name": "Closed on Mondays",
+          "notes": "Teodor Vance, 2026. Oil on canvas",
+          "size": "180 × 120 cm",
+          "price": 7800,
+          "rank": 30
+        },
+        {
+          "name": "The chair he always took",
+          "notes": "Marit Solheim, 2026. Oil on canvas",
+          "size": "80 × 100 cm",
+          "price": 3200,
+          "rank": 40
+        },
+        {
+          "name": "Three lemons, one of them difficult",
+          "notes": "Wilma Tarrant, 2026. Oil on board",
+          "size": "40 × 40 cm",
+          "price": 1150,
+          "rank": 50
+        },
+        {
+          "name": "Not asleep",
+          "notes": "Wilma Tarrant, 2025. Oil on board",
+          "size": "50 × 50 cm",
+          "price": 1400,
+          "rank": 60
+        }
+      ]
+    }
+  ]
+}

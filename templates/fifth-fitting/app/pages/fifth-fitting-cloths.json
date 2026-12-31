@@ -1,0 +1,16 @@
+{
+  "ref": "fifth-fitting-cloths",
+  "template": "page-crud",
+  "title": {
+    "key": "fifth-fitting.cloths",
+    "fallback": "Cloths"
+  },
+  "nav": {
+    "group": "main",
+    "icon": "layers",
+    "order": 2
+  },
+  "bindings": {
+    "rows": "cloths"
+  }
+}
