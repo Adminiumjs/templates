@@ -24,6 +24,8 @@ On one folder, staged as the package it would be (manifest made, version `0.0.0`
    files a template package holds, pictures by their bytes, the caps.
 2. **The upstream fonts** (`scripts/lib/upstream.mjs`): each `site/fonts/*.woff2` against the
    upstream file its `site/fonts/SOURCES.txt` line names. This is the only step with the network.
+   A font whose maker publishes no static woff2 has no upstream file to equal: a maintainer compares
+   it with its upstream source by hand and lists its exact bytes in `fonts-cleared.json`.
 3. Offline, in a network namespace with loopback only:
    - **the pictures re-encoded** (`scripts/reencode.mjs`, `scripts/lib/reencode.mjs`): decoded
      and encoded again with sharp, the same format, no metadata, at most 8192 pixels on a side

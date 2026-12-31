@@ -33,6 +33,7 @@ import { mergeFindings } from './lib/report.mjs';
 import { putShot, shotsConfigFromEnv } from './lib/shots.mjs';
 import { bytesOf, checkTemplatePackage } from './lib/template-package.mjs';
 import { compareFonts } from './lib/upstream.mjs';
+import { withCleared } from './lib/cleared-fonts.mjs';
 
 const FOLDER_RE = /^templates\/([a-z0-9]+(?:-[a-z0-9]+)*)\/./;
 const slugOf = (path) => FOLDER_RE.exec(path)?.[1];
@@ -61,7 +62,7 @@ export async function build({ slugs, root = '.', ledger, lock, work = 'work', ru
     const dir = join(work, stage.key, 'package');
     rmSync(dir, { recursive: true, force: true });
     writeFiles(dir, stage.files);
-    const upstream = await compareFonts(stage.files, fetchBytes === undefined ? {} : { fetchBytes });
+    const upstream = withCleared(await compareFonts(stage.files, fetchBytes === undefined ? {} : { fetchBytes }), stage.files);
     const reencode = stepOf('reencode', await runs.reencode(dir, { env }));
     const check = stepOf('check', await runs.check(dir, { env }));
     const merged = mergeFindings({ reencode, check, upstream });

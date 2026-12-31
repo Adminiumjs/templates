@@ -14,6 +14,7 @@ import { readLock } from './lib/lock.mjs';
 import { shapeCheck, stagePackage } from './lib/release.mjs';
 import { buildReviewReport, mergeFindings } from './lib/report.mjs';
 import { compareFonts } from './lib/upstream.mjs';
+import { withCleared } from './lib/cleared-fonts.mjs';
 
 /**
  * The review of a template folder's files. `runs` are the offline steps (tests hand in their own);
@@ -42,7 +43,7 @@ export async function reviewFiles(files, { slug, work = 'work', out = 'out', loc
   const dir = join(work, 'package');
   rmSync(dir, { recursive: true, force: true });
   writeFiles(dir, stage.files);
-  const upstream = await compareFonts(stage.files, fetchBytes === undefined ? {} : { fetchBytes });
+  const upstream = withCleared(await compareFonts(stage.files, fetchBytes === undefined ? {} : { fetchBytes }), stage.files);
   const reencode = stepOf('reencode', await runs.reencode(dir, { env }));
   const check = stepOf('check', await runs.check(dir, { env }));
   const shots = stepOf('shoot', await runs.shoot(dir, shotsDir, { env }));

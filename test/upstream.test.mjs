@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { test } from 'node:test';
 
+import { clearedFonts, withCleared } from '../scripts/lib/cleared-fonts.mjs';
 import { compareFonts, parseSources, sourceOf, tarFile, upstreamBytes } from '../scripts/lib/upstream.mjs';
 import { bytesFrom, tgz } from './helpers.mjs';
 
@@ -53,4 +55,24 @@ test('each site font: same, different, or not compared, with the reason', async 
   assert.match(out[2].why, /couldn't be compared/);
   assert.match(out[3].why, /isn't named in site\/fonts\/SOURCES\.txt/);
   assert.deepEqual(await compareFonts(new Map()), []);
+});
+
+test('a font a maintainer cleared passes by its exact bytes and source, and only by both', async () => {
+  const source = 'https://up.example/A%5Bwght%5D.ttf';
+  const cleared = [{ sha256: createHash('sha256').update(font).digest('hex'), source, checked: '2026-12-31' }];
+  const site = (bytes, from) => new Map([['site/fonts/SOURCES.txt', Buffer.from(`a.woff2 ${from}\n`)], ['site/fonts/a.woff2', bytes]]);
+  const fetchBytes = bytesFrom({ [source]: 'the variable ttf', 'https://up.example/b.ttf': 'another' });
+  const same = async (files) => withCleared(await compareFonts(files, { fetchBytes }), files, cleared)[0].same;
+  assert.equal(await same(site(font, source)), true);
+  assert.equal(await same(site(Buffer.from('wOF2 other bytes'), source)), false);
+  assert.equal(await same(site(font, 'https://up.example/b.ttf')), false);
+});
+
+test('every cleared font names its bytes, its OFL source, the day and what was compared', () => {
+  for (const c of clearedFonts()) {
+    assert.match(c.sha256, /^[0-9a-f]{64}$/, c.file);
+    assert.match(c.source, /^https:\/\/raw\.githubusercontent\.com\/google\/fonts\/main\/ofl\//, c.file);
+    assert.match(c.checked, /^\d{4}-\d\d-\d\d$/, c.file);
+    assert.ok(c.how.length > 40, c.file);
+  }
 });

@@ -1,0 +1,55 @@
+{
+  "format": "adminium-templates-cleared-fonts/1",
+  "note": "Fonts under the OFL whose maker publishes no static woff2, so there is no upstream file to equal. A maintainer compared each with its upstream source and cleared exactly these bytes. Any other file must equal its upstream.",
+  "fonts": [
+    {
+      "file": "albert-sans-400.woff2",
+      "sha256": "751c74918ad197952177830f44185d75ed279914a873cb7251d9ae49cb38bbf1",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/albertsans/AlbertSans%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 400, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "albert-sans-500.woff2",
+      "sha256": "3cb66a17f85c95f558893c8e0b7636962303dc6c1fe24685bbf38b56d1e5f846",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/albertsans/AlbertSans%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 500, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "albert-sans-600.woff2",
+      "sha256": "0664745e0973423f0645142ea777aa6cf0da0e4f7c6dc6a49d2f291e384d53d7",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/albertsans/AlbertSans%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 600, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "host-grotesk-400.woff2",
+      "sha256": "7e49b130a08d8eccdd3f878bab3114bcf7822f3963dcd57c16a0ccec40e445f5",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/hostgrotesk/HostGrotesk%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 400, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "host-grotesk-500.woff2",
+      "sha256": "00a890b04821a9bb8d048f739c0ea9adc4a2774fc4d49fc7719353c98f6203c6",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/hostgrotesk/HostGrotesk%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 500, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "host-grotesk-600.woff2",
+      "sha256": "2cbff7320de261ae5a40044e7b9f653cd86a6c69c5250cceb4957d5b02a13b83",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/hostgrotesk/HostGrotesk%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 600, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "tenor-sans-400.woff2",
+      "sha256": "1e8ed4a3e2d4a48ccfa6f46a1346f88657d769baa6eb65b1c7bb48c70de8a96c",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/tenorsans/TenorSans-Regular.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    }
+  ]
+}
