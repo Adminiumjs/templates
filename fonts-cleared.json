@@ -50,6 +50,20 @@
       "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/tenorsans/TenorSans-Regular.ttf",
       "checked": "2026-12-31",
       "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "jost-400.woff2",
+      "sha256": "2365db0e8e9d114b0111a3c1a48d2dbafd26d3e4a2b605786d0b463a4048233d",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 400, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
+    },
+    {
+      "file": "jost-500.woff2",
+      "sha256": "f92a8f2938c41e730e34df65a981c2e185ebe5282f63c5523831c69b74941cc6",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf",
+      "checked": "2026-12-31",
+      "how": "The maker publishes no woff2 of this weight. Compared with the upstream TTF at weight 500, character by character: the same characters and widths, and no outline point moved by more than 1/1000 em (rounding)."
     }
   ]
 }
